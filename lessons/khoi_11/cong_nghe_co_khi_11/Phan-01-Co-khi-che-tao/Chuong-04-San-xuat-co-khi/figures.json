@@ -1,0 +1,108 @@
+{
+  "H11-cong_nghe_co_khi-b11-01": {
+    "pdf_page": 55,
+    "bbox": [115, 202, 481, 603]
+  },
+  "H11-cong_nghe_co_khi-b11-02": {
+    "pdf_page": 56,
+    "bbox": [129, 227, 371, 693]
+  },
+  "H11-cong_nghe_co_khi-b11-03": {
+    "pdf_page": 57,
+    "bbox": [52, 420, 492, 541]
+  },
+  "H11-cong_nghe_co_khi-b11-04": {
+    "pdf_page": 58,
+    "bbox": [147, 302, 388, 441],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 11.4 nằm hoàn toàn trên nền xanh lam của hộp Thông tin bổ sung nên cạnh khung cắt đi qua màu nền hộp."
+  },
+  "H11-cong_nghe_co_khi-b11-05": {
+    "pdf_page": 58,
+    "bbox": [78, 469, 465, 694]
+  },
+  "H11-cong_nghe_co_khi-b11-06": {
+    "pdf_page": 59,
+    "bbox": [116, 177, 449, 325]
+  },
+  "H11-cong_nghe_co_khi-b12-01": {
+    "pdf_page": 61,
+    "bbox": [116, 191, 350, 372]
+  },
+  "H11-cong_nghe_co_khi-b12-02": {
+    "pdf_page": 62,
+    "bbox": [100, 100, 443, 316]
+  },
+  "H11-cong_nghe_co_khi-b12-03": {
+    "pdf_page": 63,
+    "bbox": [82, 70, 311, 238]
+  },
+  "H11-cong_nghe_co_khi-b12-04": {
+    "pdf_page": 63,
+    "bbox": [130, 565, 419, 690],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 12.4 nằm hoàn toàn trên nền xanh lam của hộp Thông tin bổ sung nên bốn cạnh khung cắt đi qua màu nền hộp."
+  },
+  "H11-cong_nghe_co_khi-b12-05": {
+    "pdf_page": 64,
+    "bbox": [128, 48, 402, 184]
+  },
+  "H11-cong_nghe_co_khi-b12-06": {
+    "pdf_page": 64,
+    "bbox": [47, 287, 487, 597]
+  },
+  "H11-cong_nghe_co_khi-b12-07": {
+    "pdf_page": 65,
+    "bbox": [81, 193, 493, 507]
+  },
+  "H11-cong_nghe_co_khi-b13-01": {
+    "pdf_page": 66,
+    "bbox": [111, 208, 348, 405]
+  },
+  "H11-cong_nghe_co_khi-b13-02": {
+    "pdf_page": 67,
+    "bbox": [100, 51, 275, 184]
+  },
+  "H11-cong_nghe_co_khi-b13-03": {
+    "pdf_page": 68,
+    "bbox": [67, 44, 302, 272]
+  },
+  "H11-cong_nghe_co_khi-b13-04": {
+    "pdf_page": 68,
+    "bbox": [125, 375, 409, 565]
+  },
+  "H11-cong_nghe_co_khi-b13-05": {
+    "pdf_page": 69,
+    "bbox": [53, 232, 493, 561]
+  },
+  "H11-cong_nghe_co_khi-b14-01": {
+    "pdf_page": 70,
+    "bbox": [110, 209, 359, 398]
+  },
+  "H11-cong_nghe_co_khi-b14-02": {
+    "pdf_page": 71,
+    "bbox": [72, 47, 305, 186]
+  },
+  "H11-cong_nghe_co_khi-b14-03": {
+    "pdf_page": 71,
+    "bbox": [93, 428, 484, 612]
+  },
+  "H11-cong_nghe_co_khi-b14-04": {
+    "pdf_page": 72,
+    "bbox": [135, 541, 385, 697]
+  },
+  "H11-cong_nghe_co_khi-b14-05": {
+    "pdf_page": 73,
+    "bbox": [122, 453, 461, 581],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Tiêu đề hộp Luyện tập nằm sát góc dưới trái của Hình 14.5 và cao ngang phần chân chữ dòng chú thích Hình 14.5 nên không có đường ngang trắng nào tách biệt hoàn toàn hai vùng."
+  },
+  "H11-cong_nghe_co_khi-b14-06": {
+    "pdf_page": 74,
+    "bbox": [70, 207, 487, 371]
+  },
+  "H11-cong_nghe_co_khi-tong-ket-chuong-iv-01": {
+    "pdf_page": 75,
+    "bbox": [52, 152, 494, 595]
+  }
+}

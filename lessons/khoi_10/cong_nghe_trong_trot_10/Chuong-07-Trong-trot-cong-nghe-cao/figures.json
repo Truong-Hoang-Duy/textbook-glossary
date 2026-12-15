@@ -1,0 +1,104 @@
+{
+  "H10-cong_nghe_trong_trot-b23-01": {
+    "pdf_page": 117,
+    "bbox": [134, 188, 401, 348]
+  },
+  "H10-cong_nghe_trong_trot-b23-02": {
+    "pdf_page": 118,
+    "bbox": [135, 549, 411, 699]
+  },
+  "H10-cong_nghe_trong_trot-b23-03": {
+    "pdf_page": 119,
+    "bbox": [49, 259, 485, 519]
+  },
+  "H10-cong_nghe_trong_trot-b24-01": {
+    "pdf_page": 120,
+    "bbox": [335, 424, 488, 514]
+  },
+  "H10-cong_nghe_trong_trot-b24-02": {
+    "pdf_page": 120,
+    "bbox": [56, 485, 259, 620]
+  },
+  "H10-cong_nghe_trong_trot-b24-03": {
+    "pdf_page": 121,
+    "bbox": [51, 68, 254, 199]
+  },
+  "H10-cong_nghe_trong_trot-b24-04": {
+    "pdf_page": 121,
+    "bbox": [50, 381, 254, 517]
+  },
+  "H10-cong_nghe_trong_trot-b24-05": {
+    "pdf_page": 122,
+    "bbox": [56, 156, 490, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền băng màu xanh lá nhạt trải ngang trang phía sau Hình 24.5 nên các cạnh trái, phải, dưới nằm trên nền màu trang trí."
+  },
+  "H10-cong_nghe_trong_trot-b24-06": {
+    "pdf_page": 123,
+    "bbox": [46, 166, 311, 385],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu sóng Wi-Fi màu vàng ở góc phải Hình 24.6 kết thúc tại x=315 ngay sát biểu tượng Khám phá bắt đầu tại x=316 nên không có khoảng trắng dọc tách rời hoàn toàn."
+  },
+  "H10-cong_nghe_trong_trot-b24-07": {
+    "pdf_page": 123,
+    "bbox": [50, 512, 249, 689]
+  },
+  "H10-cong_nghe_trong_trot-b24-08": {
+    "pdf_page": 123,
+    "bbox": [267, 512, 484, 689]
+  },
+  "H10-cong_nghe_trong_trot-b24-09": {
+    "pdf_page": 124,
+    "bbox": [320, 67, 491, 225]
+  },
+  "H10-cong_nghe_trong_trot-b25-01": {
+    "pdf_page": 126,
+    "bbox": [55, 127, 491, 234]
+  },
+  "H10-cong_nghe_trong_trot-b25-02": {
+    "pdf_page": 126,
+    "bbox": [171, 386, 375, 537]
+  },
+  "H10-cong_nghe_trong_trot-b25-03": {
+    "pdf_page": 127,
+    "bbox": [49, 317, 486, 600]
+  },
+  "H10-cong_nghe_trong_trot-b25-04": {
+    "pdf_page": 128,
+    "bbox": [56, 105, 491, 449]
+  },
+  "H10-cong_nghe_trong_trot-b25-05": {
+    "pdf_page": 129,
+    "bbox": [43, 176, 307, 330]
+  },
+  "H10-cong_nghe_trong_trot-b25-06": {
+    "pdf_page": 130,
+    "bbox": [125, 227, 460, 393]
+  },
+  "H10-cong_nghe_trong_trot-b25-07": {
+    "pdf_page": 130,
+    "bbox": [112, 521, 412, 692]
+  },
+  "H10-cong_nghe_trong_trot-b25-08": {
+    "pdf_page": 131,
+    "bbox": [318, 116, 468, 253],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 25.8 nằm hoàn toàn bên trong hộp Thông tin bổ sung có nền màu xanh dương nhạt."
+  },
+  "H10-cong_nghe_trong_trot-b25-09": {
+    "pdf_page": 131,
+    "bbox": [50, 564, 485, 697]
+  },
+  "H10-cong_nghe_trong_trot-b25-10": {
+    "pdf_page": 132,
+    "bbox": [125, 134, 450, 324]
+  },
+  "H10-cong_nghe_trong_trot-b25-11": {
+    "pdf_page": 133,
+    "bbox": [331, 51, 467, 210]
+  },
+  "H10-cong_nghe_trong_trot-b25-12": {
+    "pdf_page": 134,
+    "bbox": [55, 155, 492, 421]
+  }
+}

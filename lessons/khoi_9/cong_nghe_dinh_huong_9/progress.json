@@ -1,0 +1,161 @@
+{
+  "unit": "cong_nghe_dinh_huong_9",
+  "subject": "cong_nghe_dinh_huong",
+  "subject_name": "Công nghệ 9 – Định hướng nghề nghiệp",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "volume": null,
+      "page_count": 39,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Nghề nghiệp trong lĩnh vực kĩ thuật và công nghệ",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Nghe-nghiep-trong-linh-vuc-ki-thuat-va-cong-nghe.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        11
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Cơ cấu hệ thống giáo dục quốc dân",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Co-cau-he-thong-giao-duc-quoc-dan.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        12,
+        18
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b03",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 3",
+      "number": 3,
+      "title": "Thị trường lao động kĩ thuật, công nghệ tại Việt Nam",
+      "lesson_type": "ly_thuyet",
+      "file": "B03-Thi-truong-lao-dong-ki-thuat-cong-nghe-tai-Viet.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        19,
+        25
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b04",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 4",
+      "number": 4,
+      "title": "Quy trình lựa chọn nghề nghiệp",
+      "lesson_type": "ly_thuyet",
+      "file": "B04-Quy-trinh-lua-chon-nghe-nghiep.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        26,
+        32
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b05",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 5",
+      "number": 5,
+      "title": "Dự án: Tự đánh giá mức độ phù hợp của bản thân với một số ngành nghề thuộc lĩnh vực kĩ thuật, công nghệ",
+      "lesson_type": "du_an",
+      "file": "B05-Du-an-Tu-danh-gia-muc-do-phu-hop-cua-ban-than-voi.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        33,
+        36
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 9 Dinh huong nghe nghiep - KNTT.pdf",
+      "pdf_pages": [
+        37,
+        37
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 37 = trang in 35)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

@@ -1,0 +1,100 @@
+{
+  "H10-cong_nghe_trong_trot-b19-01": {
+    "pdf_page": 98,
+    "bbox": [55, 67, 490, 117]
+  },
+  "H10-cong_nghe_trong_trot-b19-02": {
+    "pdf_page": 98,
+    "bbox": [71, 574, 475, 698]
+  },
+  "H10-cong_nghe_trong_trot-b19-03": {
+    "pdf_page": 99,
+    "bbox": [105, 562, 430, 698]
+  },
+  "H10-cong_nghe_trong_trot-b19-04": {
+    "pdf_page": 100,
+    "bbox": [55, 200, 491, 333]
+  },
+  "H10-cong_nghe_trong_trot-b19-05": {
+    "pdf_page": 100,
+    "bbox": [55, 513, 491, 644]
+  },
+  "H10-cong_nghe_trong_trot-b19-06": {
+    "pdf_page": 101,
+    "bbox": [75, 97, 459, 210]
+  },
+  "H10-cong_nghe_trong_trot-b19-07": {
+    "pdf_page": 101,
+    "bbox": [63, 407, 484, 465]
+  },
+  "H10-cong_nghe_trong_trot-b20-01": {
+    "pdf_page": 102,
+    "bbox": [55, 531, 491, 665]
+  },
+  "H10-cong_nghe_trong_trot-b20-02": {
+    "pdf_page": 103,
+    "bbox": [170, 333, 482, 456],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh bên phải đặt nghiêng có góc trên trái nhô ngang dòng chữ '– Nhược điểm: Chi phí đầu tư cao.' bên trái; đặt cạnh trên dưới dòng chữ để tránh dính đoạn văn."
+  },
+  "H10-cong_nghe_trong_trot-b20-03": {
+    "pdf_page": 103,
+    "bbox": [90, 550, 248, 692]
+  },
+  "H10-cong_nghe_trong_trot-b20-04": {
+    "pdf_page": 103,
+    "bbox": [269, 550, 455, 692]
+  },
+  "H10-cong_nghe_trong_trot-b20-05": {
+    "pdf_page": 104,
+    "bbox": [107, 299, 299, 453]
+  },
+  "H10-cong_nghe_trong_trot-b20-06": {
+    "pdf_page": 104,
+    "bbox": [323, 299, 438, 453]
+  },
+  "H10-cong_nghe_trong_trot-b20-07": {
+    "pdf_page": 105,
+    "bbox": [50, 236, 484, 524]
+  },
+  "H10-cong_nghe_trong_trot-b20-08": {
+    "pdf_page": 106,
+    "bbox": [182, 176, 364, 324]
+  },
+  "H10-cong_nghe_trong_trot-b21-01": {
+    "pdf_page": 108,
+    "bbox": [55, 265, 491, 385]
+  },
+  "H10-cong_nghe_trong_trot-b21-02": {
+    "pdf_page": 108,
+    "bbox": [320, 538, 491, 699]
+  },
+  "H10-cong_nghe_trong_trot-b21-03": {
+    "pdf_page": 109,
+    "bbox": [138, 309, 396, 437]
+  },
+  "H10-cong_nghe_trong_trot-b21-04": {
+    "pdf_page": 110,
+    "bbox": [162, 130, 384, 326]
+  },
+  "H10-cong_nghe_trong_trot-b21-05": {
+    "pdf_page": 111,
+    "bbox": [58, 126, 476, 258]
+  },
+  "H10-cong_nghe_trong_trot-b21-06": {
+    "pdf_page": 111,
+    "bbox": [99, 288, 436, 420]
+  },
+  "H10-cong_nghe_trong_trot-b21-07": {
+    "pdf_page": 111,
+    "bbox": [182, 553, 367, 696]
+  },
+  "H10-cong_nghe_trong_trot-b21-08": {
+    "pdf_page": 112,
+    "bbox": [172, 104, 374, 252]
+  },
+  "H10-cong_nghe_trong_trot-b22-01": {
+    "pdf_page": 115,
+    "bbox": [49, 142, 491, 434]
+  }
+}

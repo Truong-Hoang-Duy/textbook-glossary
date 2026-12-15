@@ -1,0 +1,80 @@
+{
+  "H12-cong_nghe_dien_dien_tu-b24-01": {
+    "pdf_page": 130,
+    "bbox": [109, 203, 281, 396]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-02": {
+    "pdf_page": 130,
+    "bbox": [120, 526, 438, 687]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-03": {
+    "pdf_page": 131,
+    "bbox": [117, 59, 458, 243]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-04": {
+    "pdf_page": 131,
+    "bbox": [331, 258, 481, 402]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-05": {
+    "pdf_page": 132,
+    "bbox": [94, 425, 426, 590]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-06": {
+    "pdf_page": 133,
+    "bbox": [129, 48, 414, 170]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-07": {
+    "pdf_page": 133,
+    "bbox": [52, 568, 494, 699]
+  },
+  "H12-cong_nghe_dien_dien_tu-b24-08": {
+    "pdf_page": 134,
+    "bbox": [140, 158, 403, 274]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-01": {
+    "pdf_page": 135,
+    "bbox": [115, 215, 434, 452]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-02": {
+    "pdf_page": 136,
+    "bbox": [91, 148, 455, 355],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trong hộp nền xanh 'Thông tin bổ sung', bốn cạnh khung cắt qua nền hộp màu xanh nhạt."
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-03": {
+    "pdf_page": 136,
+    "bbox": [69, 414, 469, 557]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-04": {
+    "pdf_page": 137,
+    "bbox": [63, 206, 480, 443]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-05": {
+    "pdf_page": 137,
+    "bbox": [248, 496, 492, 691]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-06": {
+    "pdf_page": 138,
+    "bbox": [322, 39, 477, 248]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-07": {
+    "pdf_page": 138,
+    "bbox": [92, 533, 445, 704]
+  },
+  "H12-cong_nghe_dien_dien_tu-b25-08": {
+    "pdf_page": 139,
+    "bbox": [66, 251, 495, 464]
+  },
+  "H12-cong_nghe_dien_dien_tu-b26-01": {
+    "pdf_page": 141,
+    "bbox": [145, 498, 415, 697]
+  },
+  "H12-cong_nghe_dien_dien_tu-b26-02": {
+    "pdf_page": 142,
+    "bbox": [137, 309, 433, 430]
+  },
+  "H12-cong_nghe_dien_dien_tu-tong-ket-chuong-ix-01": {
+    "pdf_page": 145,
+    "bbox": [52, 135, 494, 622]
+  }
+}

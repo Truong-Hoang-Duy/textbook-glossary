@@ -1,0 +1,62 @@
+{
+  "H11-cong_nghe_co_khi-b03-01": {
+    "pdf_page": 20,
+    "bbox": [110, 191, 412, 418]
+  },
+  "H11-cong_nghe_co_khi-b03-02": {
+    "pdf_page": 21,
+    "bbox": [90, 221, 455, 332]
+  },
+  "H11-cong_nghe_co_khi-b04-01": {
+    "pdf_page": 22,
+    "bbox": [110, 214, 487, 497]
+  },
+  "H11-cong_nghe_co_khi-b04-02": {
+    "pdf_page": 23,
+    "bbox": [52, 147, 494, 307]
+  },
+  "H11-cong_nghe_co_khi-b04-03": {
+    "pdf_page": 25,
+    "bbox": [52, 335, 494, 590]
+  },
+  "H11-cong_nghe_co_khi-b05-01": {
+    "pdf_page": 27,
+    "bbox": [115, 216, 442, 346]
+  },
+  "H11-cong_nghe_co_khi-b05-02": {
+    "pdf_page": 27,
+    "bbox": [85, 537, 468, 631]
+  },
+  "H11-cong_nghe_co_khi-b05-03": {
+    "pdf_page": 29,
+    "bbox": [52, 334, 494, 472]
+  },
+  "H11-cong_nghe_co_khi-b06-01": {
+    "pdf_page": 31,
+    "bbox": [115, 193, 396, 374]
+  },
+  "H11-cong_nghe_co_khi-b06-02": {
+    "pdf_page": 32,
+    "bbox": [116, 48, 417, 236]
+  },
+  "H11-cong_nghe_co_khi-b06-03": {
+    "pdf_page": 33,
+    "bbox": [125, 48, 434, 276]
+  },
+  "H11-cong_nghe_co_khi-b06-04": {
+    "pdf_page": 33,
+    "bbox": [108, 549, 437, 697]
+  },
+  "H11-cong_nghe_co_khi-b06-05": {
+    "pdf_page": 34,
+    "bbox": [72, 516, 464, 690]
+  },
+  "H11-cong_nghe_co_khi-b06-06": {
+    "pdf_page": 35,
+    "bbox": [75, 48, 494, 231]
+  },
+  "H11-cong_nghe_co_khi-tong-ket-chuong-ii-01": {
+    "pdf_page": 36,
+    "bbox": [46, 162, 488, 599]
+  }
+}

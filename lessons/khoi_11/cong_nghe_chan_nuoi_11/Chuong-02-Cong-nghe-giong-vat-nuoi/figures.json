@@ -1,0 +1,82 @@
+{
+  "H11-cong_nghe_chan_nuoi-b03-01": {
+    "pdf_page": 22,
+    "bbox": [49, 313, 331, 553]
+  },
+  "H11-cong_nghe_chan_nuoi-b03-02": {
+    "pdf_page": 23,
+    "bbox": [83, 240, 463, 419]
+  },
+  "H11-cong_nghe_chan_nuoi-b04-01": {
+    "pdf_page": 26,
+    "bbox": [49, 211, 485, 378]
+  },
+  "H11-cong_nghe_chan_nuoi-b04-02": {
+    "pdf_page": 28,
+    "bbox": [49, 214, 485, 469]
+  },
+  "H11-cong_nghe_chan_nuoi-b04-03": {
+    "pdf_page": 29,
+    "bbox": [55, 32, 491, 297]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-01": {
+    "pdf_page": 30,
+    "bbox": [104, 432, 431, 516]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-02": {
+    "pdf_page": 30,
+    "bbox": [360, 597, 475, 682],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 5.2 nằm trọn trong hộp Thông tin bổ sung có nền màu xanh lam nhạt"
+  },
+  "H11-cong_nghe_chan_nuoi-b05-03": {
+    "pdf_page": 31,
+    "bbox": [61, 469, 487, 562]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-04": {
+    "pdf_page": 32,
+    "bbox": [49, 291, 485, 492]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-05": {
+    "pdf_page": 33,
+    "bbox": [303, 102, 481, 278],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 5.5 nằm trọn trong hộp Thông tin bổ sung có nền màu xanh lam nhạt"
+  },
+  "H11-cong_nghe_chan_nuoi-b05-06": {
+    "pdf_page": 33,
+    "bbox": [321, 429, 491, 607]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-07": {
+    "pdf_page": 34,
+    "bbox": [259, 123, 481, 345]
+  },
+  "H11-cong_nghe_chan_nuoi-b05-08": {
+    "pdf_page": 34,
+    "bbox": [53, 447, 481, 617]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-01": {
+    "pdf_page": 35,
+    "bbox": [89, 420, 480, 706]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-02": {
+    "pdf_page": 36,
+    "bbox": [49, 394, 485, 523]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-03": {
+    "pdf_page": 36,
+    "bbox": [125, 532, 410, 702]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-04": {
+    "pdf_page": 37,
+    "bbox": [55, 455, 491, 574]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-05": {
+    "pdf_page": 38,
+    "bbox": [111, 192, 423, 393]
+  },
+  "H11-cong_nghe_chan_nuoi-b06-06": {
+    "pdf_page": 39,
+    "bbox": [55, 144, 491, 429]
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "unit": "cong_nghe_dien_dien_tu_12",
+  "subject": "cong_nghe_dien_dien_tu",
+  "subject_name": "Công nghệ 12 – Công nghệ Điện – Điện tử",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+      "volume": null,
+      "page_count": 148,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Công nghệ điện",
+      "dir": "Phan-01-Cong-nghe-dien",
+      "children": [
+        {
+          "id": "c01",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương I",
+          "number": 1,
+          "title": "Giới thiệu chung về kĩ thuật điện",
+          "dir": "Chuong-01-Gioi-thieu-chung-ve-ki-thuat-dien",
+          "children": [
+            {
+              "id": "b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Giới thiệu tổng quan về kĩ thuật điện",
+              "lesson_type": "ly_thuyet",
+              "file": "B01-Gioi-thieu-tong-quan-ve-ki-thuat-dien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                8,
+                11
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Ngành nghề trong lĩnh vực kĩ thuật điện",
+              "lesson_type": "ly_thuyet",
+              "file": "B02-Nganh-nghe-trong-linh-vuc-ki-thuat-dien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                12,
+                16
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-i",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương I",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-I.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                17,
+                17
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương II",
+          "number": 2,
+          "title": "Hệ thống điện quốc gia",
+          "dir": "Chuong-02-He-thong-dien-quoc-gia",
+          "children": [
+            {
+              "id": "b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Mạch điện xoay chiều ba pha",
+              "lesson_type": "ly_thuyet",
+              "file": "B03-Mach-dien-xoay-chieu-ba-pha.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                19,
+                23
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b04",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 4",
+              "number": 4,
+              "title": "Hệ thống điện quốc gia",
+              "lesson_type": "ly_thuyet",
+              "file": "B04-He-thong-dien-quoc-gia.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                24,
+                27
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b05",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 5",
+              "number": 5,
+              "title": "Sản xuất điện năng",
+              "lesson_type": "ly_thuyet",
+              "file": "B05-San-xuat-dien-nang.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                28,
+                32
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b06",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 6",
+              "number": 6,
+              "title": "Mạng điện sản xuất quy mô nhỏ",
+              "lesson_type": "ly_thuyet",
+              "file": "B06-Mang-dien-san-xuat-quy-mo-nho.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                33,
+                35
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b07",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 7",
+              "number": 7,
+              "title": "Mạng điện hạ áp dùng trong sinh hoạt",
+              "lesson_type": "ly_thuyet",
+              "file": "B07-Mang-dien-ha-ap-dung-trong-sinh-hoat.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                36,
+                38
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-ii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương II",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-II.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                39,
+                39
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c03",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương III",
+          "number": 3,
+          "title": "Hệ thống điện trong gia đình",
+          "dir": "Chuong-03-He-thong-dien-trong-gia-dinh",
+          "children": [
+            {
+              "id": "b08",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 8",
+              "number": 8,
+              "title": "Hệ thống điện trong gia đình",
+              "lesson_type": "ly_thuyet",
+              "file": "B08-He-thong-dien-trong-gia-dinh.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                41,
+                44
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b09",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 9",
+              "number": 9,
+              "title": "Thiết bị điện trong hệ thống điện gia đình",
+              "lesson_type": "ly_thuyet",
+              "file": "B09-Thiet-bi-dien-trong-he-thong-dien-gia-dinh.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                45,
+                51
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b10",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 10",
+              "number": 10,
+              "title": "Thiết kế và lắp đặt mạch điện điều khiển trong gia đình",
+              "lesson_type": "ly_thuyet",
+              "file": "B10-Thiet-ke-va-lap-dat-mach-dien-dieu-khien-trong-gia.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                52,
+                54
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-iii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương III",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-III.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                55,
+                55
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương IV",
+          "number": 4,
+          "title": "An toàn và tiết kiệm điện năng",
+          "dir": "Chuong-04-An-toan-va-tiet-kiem-dien-nang",
+          "children": [
+            {
+              "id": "b11",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 11",
+              "number": 11,
+              "title": "An toàn điện",
+              "lesson_type": "ly_thuyet",
+              "file": "B11-An-toan-dien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                57,
+                60
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b12",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 12",
+              "number": 12,
+              "title": "Tiết kiệm điện năng",
+              "lesson_type": "ly_thuyet",
+              "file": "B12-Tiet-kiem-dien-nang.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                61,
+                64
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-iv",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương IV",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-IV.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                65,
+                65
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Công nghệ điện tử",
+      "dir": "Phan-02-Cong-nghe-dien-tu",
+      "children": [
+        {
+          "id": "c05",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương V",
+          "number": 5,
+          "title": "Giới thiệu chung về kĩ thuật điện tử",
+          "dir": "Chuong-05-Gioi-thieu-chung-ve-ki-thuat-dien-tu",
+          "children": [
+            {
+              "id": "b13",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 13",
+              "number": 13,
+              "title": "Khái quát về kĩ thuật điện tử",
+              "lesson_type": "ly_thuyet",
+              "file": "B13-Khai-quat-ve-ki-thuat-dien-tu.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                67,
+                70
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b14",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 14",
+              "number": 14,
+              "title": "Ngành nghề và dịch vụ trong lĩnh vực kĩ thuật điện tử",
+              "lesson_type": "ly_thuyet",
+              "file": "B14-Nganh-nghe-va-dich-vu-trong-linh-vuc-ki-thuat-dien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                71,
+                74
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-v",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương V",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-V.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                75,
+                75
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương VI",
+          "number": 6,
+          "title": "Linh kiện điện tử",
+          "dir": "Chuong-06-Linh-kien-dien-tu",
+          "children": [
+            {
+              "id": "b15",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 15",
+              "number": 15,
+              "title": "Điện trở, tụ điện và cuộn cảm",
+              "lesson_type": "ly_thuyet",
+              "file": "B15-Dien-tro-tu-dien-va-cuon-cam.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                77,
+                85
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b16",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 16",
+              "number": 16,
+              "title": "Diode, transistor và mạch tích hợp IC",
+              "lesson_type": "ly_thuyet",
+              "file": "B16-Diode-transistor-va-mach-tich-hop-IC.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                86,
+                92
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b17",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 17",
+              "number": 17,
+              "title": "Thực hành: Mạch phát hiện dòng điện xoay chiều trong dây dẫn",
+              "lesson_type": "thuc_hanh",
+              "file": "B17-Thuc-hanh-Mach-phat-hien-dong-dien-xoay-chieu.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                93,
+                95
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-vi",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương VI",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-VI.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                96,
+                96
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c07",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương VII",
+          "number": 7,
+          "title": "Điện tử tương tự",
+          "dir": "Chuong-07-Dien-tu-tuong-tu",
+          "children": [
+            {
+              "id": "b18",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 18",
+              "number": 18,
+              "title": "Giới thiệu về điện tử tương tự",
+              "lesson_type": "ly_thuyet",
+              "file": "B18-Gioi-thieu-ve-dien-tu-tuong-tu.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                98,
+                102
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b19",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 19",
+              "number": 19,
+              "title": "Khuếch đại thuật toán",
+              "lesson_type": "ly_thuyet",
+              "file": "B19-Khuech-dai-thuat-toan.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                103,
+                108
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b20",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 20",
+              "number": 20,
+              "title": "Thực hành: Mạch khuếch đại đảo",
+              "lesson_type": "thuc_hanh",
+              "file": "B20-Thuc-hanh-Mach-khuech-dai-dao.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                109,
+                111
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-vii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương VII",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-VII.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                112,
+                112
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c08",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương VIII",
+          "number": 8,
+          "title": "Điện tử số",
+          "dir": "Chuong-08-Dien-tu-so",
+          "children": [
+            {
+              "id": "b21",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 21",
+              "number": 21,
+              "title": "Tín hiệu số và các cổng logic cơ bản",
+              "lesson_type": "ly_thuyet",
+              "file": "B21-Tin-hieu-so-va-cac-cong-logic-co-ban.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                114,
+                119
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b22",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 22",
+              "number": 22,
+              "title": "Một số mạch xử lí tín hiệu trong điện tử số",
+              "lesson_type": "ly_thuyet",
+              "file": "B22-Mot-so-mach-xu-li-tin-hieu-trong-dien-tu-so.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                120,
+                124
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b23",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 23",
+              "number": 23,
+              "title": "Thực hành: Lắp ráp, kiểm tra mạch báo cháy sử dụng các cổng logic cơ bản",
+              "lesson_type": "thuc_hanh",
+              "file": "B23-Thuc-hanh-Lap-rap-kiem-tra-mach-bao-chay-su-dung.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                125,
+                127
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-viii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương VIII",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-VIII.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                128,
+                128
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c09",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương IX",
+          "number": 9,
+          "title": "Vi điều khiển",
+          "dir": "Chuong-09-Vi-dieu-khien",
+          "children": [
+            {
+              "id": "b24",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 24",
+              "number": 24,
+              "title": "Khái quát về vi điều khiển",
+              "lesson_type": "ly_thuyet",
+              "file": "B24-Khai-quat-ve-vi-dieu-khien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                130,
+                134
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b25",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 25",
+              "number": 25,
+              "title": "Bo mạch lập trình vi điều khiển",
+              "lesson_type": "ly_thuyet",
+              "file": "B25-Bo-mach-lap-trinh-vi-dieu-khien.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                135,
+                140
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b26",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 26",
+              "number": 26,
+              "title": "Thực hành: Thiết kế, lắp ráp, kiểm tra mạch tự động điều chỉnh cường độ sáng của LED theo môi trường xung quanh",
+              "lesson_type": "thuc_hanh",
+              "file": "B26-Thuc-hanh-Thiet-ke-lap-rap-kiem-tra-mach-tu-dong.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                141,
+                144
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-ix",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương IX",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-IX.md",
+              "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+              "pdf_pages": [
+                145,
+                145
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 12 Cong nghe dien dien tu - KNTT.pdf",
+      "pdf_pages": [
+        146,
+        146
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 146 = trang in 144)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

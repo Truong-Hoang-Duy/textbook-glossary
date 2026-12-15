@@ -1,0 +1,536 @@
+{
+  "unit": "cong_nghe_8",
+  "subject": "cong_nghe",
+  "subject_name": "Công nghệ",
+  "grade": 8,
+  "files": [
+    {
+      "file": "SGK Cong nghe 8 - KNTT.pdf",
+      "volume": null,
+      "page_count": 111,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Vẽ kĩ thuật",
+      "dir": "Chuong-01-Ve-ki-thuat",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Một số tiêu chuẩn trình bày bản vẽ kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Mot-so-tieu-chuan-trinh-bay-ban-ve-ki-thuat.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            8,
+            11
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Hình chiếu vuông góc",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Hinh-chieu-vuong-goc.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            12,
+            21
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Bản vẽ chi tiết",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Ban-ve-chi-tiet.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            22,
+            25
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Bản vẽ lắp",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Ban-ve-lap.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            26,
+            29
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Bản vẽ nhà",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Ban-ve-nha.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-i",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương I",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-I.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            34
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Cơ khí",
+      "dir": "Chuong-02-Co-khi",
+      "children": [
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Vật liệu cơ khí",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Vat-lieu-co-khi.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            36,
+            38
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Truyền và biến đổi chuyển động",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Truyen-va-bien-doi-chuyen-dong.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            39,
+            45
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Gia công cơ khí bằng tay",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Gia-cong-co-khi-bang-tay.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            46,
+            53
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Ngành nghề trong lĩnh vực cơ khí",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Nganh-nghe-trong-linh-vuc-co-khi.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            54,
+            57
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Dự án: Gia công chi tiết bằng dụng cụ cầm tay",
+          "lesson_type": "du_an",
+          "file": "B10-Du-an-Gia-cong-chi-tiet-bang-dung-cu-cam-tay.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            58,
+            59
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-ii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương II",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-II.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            60,
+            60
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "An toàn điện",
+      "dir": "Chuong-03-An-toan-dien",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Tai nạn điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Tai-nan-dien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            62,
+            64
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Biện pháp an toàn điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Bien-phap-an-toan-dien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            65,
+            68
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Sơ cứu người bị tai nạn điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-So-cuu-nguoi-bi-tai-nan-dien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            69,
+            71
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương III",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-III.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            72,
+            72
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Kĩ thuật điện",
+      "dir": "Chuong-04-Ki-thuat-dien",
+      "children": [
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Khái quát về mạch điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Khai-quat-ve-mach-dien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            74,
+            76
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Cảm biến và mô đun cảm biến",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Cam-bien-va-mo-dun-cam-bien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            77,
+            79
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Mạch điện điều khiển sử dụng mô đun cảm biến",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Mach-dien-dieu-khien-su-dung-mo-dun-cam-bien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            80,
+            87
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b17",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 17",
+          "number": 17,
+          "title": "Ngành nghề trong lĩnh vực kĩ thuật điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B17-Nganh-nghe-trong-linh-vuc-ki-thuat-dien.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            88,
+            92
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iv",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương IV",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-IV.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            93,
+            93
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương V",
+      "number": 5,
+      "title": "Thiết kế kĩ thuật",
+      "dir": "Chuong-05-Thiet-ke-ki-thuat",
+      "children": [
+        {
+          "id": "b18",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 18",
+          "number": 18,
+          "title": "Giới thiệu về thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B18-Gioi-thieu-ve-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            95,
+            97
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b19",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 19",
+          "number": 19,
+          "title": "Các bước cơ bản trong thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B19-Cac-buoc-co-ban-trong-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            98,
+            102
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b20",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 20",
+          "number": 20,
+          "title": "Dự án: Thiết kế hệ thống tưới cây tự động",
+          "lesson_type": "du_an",
+          "file": "B20-Du-an-Thiet-ke-he-thong-tuoi-cay-tu-dong.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            103,
+            107
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-v",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương V",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-V.md",
+          "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+          "pdf_pages": [
+            108,
+            108
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 8 - KNTT.pdf",
+      "pdf_pages": [
+        109,
+        109
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 109 = trang in 107 Bảng giải thích thuật ngữ)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

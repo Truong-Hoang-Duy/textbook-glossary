@@ -1,0 +1,36 @@
+{
+  "H10-cong_nghe_trong_trot-b15-01": {"pdf_page": 77, "bbox": [50, 142, 486, 291]},
+  "H10-cong_nghe_trong_trot-b15-02": {"pdf_page": 77, "bbox": [83, 378, 440, 544]},
+  "H10-cong_nghe_trong_trot-b15-03": {"pdf_page": 78, "bbox": [56, 50, 491, 450]},
+  "H10-cong_nghe_trong_trot-b15-04": {
+    "pdf_page": 80,
+    "bbox": [70, 301, 478, 439],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 15.4 nằm hoàn toàn trong hộp nền xanh nhạt của mục Thông tin bổ sung nên 4 cạnh khung đi qua nền màu hộp, không cắt nét hình hay chữ."
+  },
+  "H10-cong_nghe_trong_trot-b16-01": {"pdf_page": 81, "bbox": [50, 610, 486, 696]},
+  "H10-cong_nghe_trong_trot-b16-02": {"pdf_page": 82, "bbox": [56, 114, 491, 243]},
+  "H10-cong_nghe_trong_trot-b16-03": {"pdf_page": 82, "bbox": [56, 578, 491, 696]},
+  "H10-cong_nghe_trong_trot-b16-04": {"pdf_page": 83, "bbox": [180, 100, 355, 234]},
+  "H10-cong_nghe_trong_trot-b16-05": {"pdf_page": 83, "bbox": [50, 609, 486, 696]},
+  "H10-cong_nghe_trong_trot-b16-06": {"pdf_page": 84, "bbox": [321, 60, 491, 268]},
+  "H10-cong_nghe_trong_trot-b16-07": {"pdf_page": 84, "bbox": [56, 423, 491, 517]},
+  "H10-cong_nghe_trong_trot-b16-08": {"pdf_page": 84, "bbox": [283, 542, 491, 682]},
+  "H10-cong_nghe_trong_trot-b16-09": {"pdf_page": 85, "bbox": [351, 584, 485, 703]},
+  "H10-cong_nghe_trong_trot-b17-01": {"pdf_page": 86, "bbox": [63, 560, 484, 699]},
+  "H10-cong_nghe_trong_trot-b17-02": {
+    "pdf_page": 87,
+    "bbox": [75, 291, 472, 409],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình tròn phóng to lá bệnh bên phải nhô cao ngang dòng văn bản bên trái nên đặt cạnh trên sát dưới dòng chữ, chạm nhẹ đỉnh hình tròn để không cắt dính chữ."
+  },
+  "H10-cong_nghe_trong_trot-b17-03": {"pdf_page": 88, "bbox": [56, 85, 491, 271]},
+  "H10-cong_nghe_trong_trot-b17-04": {"pdf_page": 88, "bbox": [56, 474, 491, 622]},
+  "H10-cong_nghe_trong_trot-b18-01": {"pdf_page": 91, "bbox": [114, 97, 421, 370]},
+  "H10-cong_nghe_trong_trot-b18-02": {"pdf_page": 91, "bbox": [251, 479, 486, 692]},
+  "H10-cong_nghe_trong_trot-b18-03": {"pdf_page": 92, "bbox": [120, 374, 426, 643]},
+  "H10-cong_nghe_trong_trot-b18-04": {"pdf_page": 93, "bbox": [140, 152, 394, 339]},
+  "H10-cong_nghe_trong_trot-b18-05": {"pdf_page": 94, "bbox": [120, 66, 426, 340]},
+  "H10-cong_nghe_trong_trot-b18-06": {"pdf_page": 94, "bbox": [321, 467, 491, 622]},
+  "H10-cong_nghe_trong_trot-b18-07": {"pdf_page": 96, "bbox": [50, 135, 496, 424]}
+}

@@ -1,0 +1,209 @@
+{
+  "unit": "cong_nghe_trong_cay_an_qua_9",
+  "subject": "cong_nghe_trong_cay_an_qua",
+  "subject_name": "Công nghệ 9 – Trồng cây ăn quả",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "volume": null,
+      "page_count": 71,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Giới thiệu chung về cây ăn quả",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Gioi-thieu-chung-ve-cay-an-qua.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        14
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Nhân giống vô tính cây ăn quả",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Nhan-giong-vo-tinh-cay-an-qua.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        15,
+        21
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b03",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 3",
+      "number": 3,
+      "title": "Kĩ thuật trồng và chăm sóc cây ăn quả có múi",
+      "lesson_type": "ly_thuyet",
+      "file": "B03-Ki-thuat-trong-va-cham-soc-cay-an-qua-co-mui.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        22,
+        29
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b04",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 4",
+      "number": 4,
+      "title": "Kĩ thuật trồng và chăm sóc cây nhãn",
+      "lesson_type": "ly_thuyet",
+      "file": "B04-Ki-thuat-trong-va-cham-soc-cay-nhan.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        30,
+        38
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b05",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 5",
+      "number": 5,
+      "title": "Kĩ thuật trồng và chăm sóc cây xoài",
+      "lesson_type": "ly_thuyet",
+      "file": "B05-Ki-thuat-trong-va-cham-soc-cay-xoai.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        39,
+        46
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b06",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 6",
+      "number": 6,
+      "title": "Kĩ thuật trồng và chăm sóc cây sầu riêng",
+      "lesson_type": "ly_thuyet",
+      "file": "B06-Ki-thuat-trong-va-cham-soc-cay-sau-rieng.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        47,
+        55
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b07",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 7",
+      "number": 7,
+      "title": "Kĩ thuật trồng và chăm sóc cây chuối",
+      "lesson_type": "ly_thuyet",
+      "file": "B07-Ki-thuat-trong-va-cham-soc-cay-chuoi.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        56,
+        63
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b08",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 8",
+      "number": 8,
+      "title": "Dự án: Trồng cây ăn quả",
+      "lesson_type": "du_an",
+      "file": "B08-Du-an-Trong-cay-an-qua.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        64,
+        68
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 9 Trong cay an qua - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        69
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 69 = trang in 67)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

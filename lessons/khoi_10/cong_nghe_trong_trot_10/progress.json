@@ -1,0 +1,617 @@
+{
+  "unit": "cong_nghe_trong_trot_10",
+  "subject": "cong_nghe_trong_trot",
+  "subject_name": "Công nghệ 10 – Công nghệ trồng trọt",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+      "volume": null,
+      "page_count": 146,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Giới thiệu chung về trồng trọt",
+      "dir": "Chuong-01-Gioi-thieu-chung-ve-trong-trot",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Giới thiệu về trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Gioi-thieu-ve-trong-trot.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            14
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Cây trồng và các yếu tố chính trong trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Cay-trong-va-cac-yeu-to-chinh-trong-trong-trot.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            19
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Đất trồng",
+      "dir": "Chuong-02-Dat-trong",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Giới thiệu về đất trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Gioi-thieu-ve-dat-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            20,
+            23
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Sử dụng, cải tạo và bảo vệ đất trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Su-dung-cai-tao-va-bao-ve-dat-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            24,
+            27
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Giá thể trồng cây",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Gia-the-trong-cay.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            28,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Thực hành: Xác định độ chua và độ mặn của đất",
+          "lesson_type": "thuc_hanh",
+          "file": "B06-Thuc-hanh-Xac-dinh-do-chua-va-do-man-cua-dat.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            41
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Phân bón",
+      "dir": "Chuong-03-Phan-bon",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Giới thiệu về phân bón",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Gioi-thieu-ve-phan-bon.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            42,
+            44
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Sử dụng và bảo quản phân bón",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Su-dung-va-bao-quan-phan-bon.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            45,
+            48
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Ứng dụng công nghệ vi sinh trong sản xuất phân bón",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Ung-dung-cong-nghe-vi-sinh-trong-san-xuat-phan-bon.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            49,
+            52
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Thực hành: Nhận biết một số loại phân bón hoá học",
+          "lesson_type": "thuc_hanh",
+          "file": "B10-Thuc-hanh-Nhan-biet-mot-so-loai-phan-bon-hoa-hoc.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            53,
+            57
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Công nghệ giống cây trồng",
+      "dir": "Chuong-04-Cong-nghe-giong-cay-trong",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Khái niệm và vai trò của giống cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Khai-niem-va-vai-tro-cua-giong-cay-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            58,
+            60
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Một số phương pháp chọn, tạo giống cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Mot-so-phuong-phap-chon-tao-giong-cay-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Nhân giống cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Nhan-giong-cay-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            67,
+            71
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Thực hành: Nhân giống cây ăn quả bằng phương pháp ghép",
+          "lesson_type": "thuc_hanh",
+          "file": "B14-Thuc-hanh-Nhan-giong-cay-an-qua-bang-phuong-phap.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            72,
+            75
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương V",
+      "number": 5,
+      "title": "Phòng trừ sâu, bệnh hại cây trồng",
+      "dir": "Chuong-05-Phong-tru-sau-benh-hai-cay-trong",
+      "children": [
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Sâu, bệnh hại cây trồng và ý nghĩa của việc phòng trừ",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Sau-benh-hai-cay-trong-va-y-nghia-cua-viec-phong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            76,
+            80
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Một số sâu hại cây trồng thường gặp và biện pháp phòng trừ",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Mot-so-sau-hai-cay-trong-thuong-gap-va-bien-phap.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            81,
+            85
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b17",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 17",
+          "number": 17,
+          "title": "Một số bệnh hại cây trồng thường gặp và biện pháp phòng trừ",
+          "lesson_type": "ly_thuyet",
+          "file": "B17-Mot-so-benh-hai-cay-trong-thuong-gap-va-bien-phap.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            86,
+            89
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b18",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 18",
+          "number": 18,
+          "title": "Ứng dụng công nghệ vi sinh trong phòng trừ sâu, bệnh hại cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B18-Ung-dung-cong-nghe-vi-sinh-trong-phong-tru-sau.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            90,
+            96
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VI",
+      "number": 6,
+      "title": "Kĩ thuật trồng trọt",
+      "dir": "Chuong-06-Ki-thuat-trong-trot",
+      "children": [
+        {
+          "id": "b19",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 19",
+          "number": 19,
+          "title": "Quy trình trồng trọt và cơ giới hoá trong trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B19-Quy-trinh-trong-trot-va-co-gioi-hoa-trong-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            97,
+            101
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b20",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 20",
+          "number": 20,
+          "title": "Công nghệ cao trong thu hoạch và bảo quản sản phẩm trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B20-Cong-nghe-cao-trong-thu-hoach-va-bao-quan-san-pham.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            102,
+            106
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b21",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 21",
+          "number": 21,
+          "title": "Chế biến sản phẩm trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B21-Che-bien-san-pham-trong-trot.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            107,
+            112
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b22",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 22",
+          "number": 22,
+          "title": "Dự án trồng hoa trong chậu",
+          "lesson_type": "du_an",
+          "file": "B22-Du-an-trong-hoa-trong-chau.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            113,
+            115
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VII",
+      "number": 7,
+      "title": "Trồng trọt công nghệ cao",
+      "dir": "Chuong-07-Trong-trot-cong-nghe-cao",
+      "children": [
+        {
+          "id": "b23",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 23",
+          "number": 23,
+          "title": "Giới thiệu về trồng trọt công nghệ cao",
+          "lesson_type": "ly_thuyet",
+          "file": "B23-Gioi-thieu-ve-trong-trot-cong-nghe-cao.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            116,
+            119
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b24",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 24",
+          "number": 24,
+          "title": "Một số công nghệ cao trong trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B24-Mot-so-cong-nghe-cao-trong-trong-trot.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            120,
+            124
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b25",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 25",
+          "number": 25,
+          "title": "Công nghệ trồng cây không dùng đất",
+          "lesson_type": "ly_thuyet",
+          "file": "B25-Cong-nghe-trong-cay-khong-dung-dat.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            125,
+            134
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VIII",
+      "number": 8,
+      "title": "Bảo vệ môi trường trong trồng trọt",
+      "dir": "Chuong-08-Bao-ve-moi-truong-trong-trong-trot",
+      "children": [
+        {
+          "id": "b26",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 26",
+          "number": 26,
+          "title": "Sự cần thiết phải bảo vệ môi trường trong trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B26-Su-can-thiet-phai-bao-ve-moi-truong-trong-trong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            135,
+            137
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b27",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 27",
+          "number": 27,
+          "title": "Ứng dụng công nghệ vi sinh trong bảo vệ môi trường và xử lí chất thải trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B27-Ung-dung-cong-nghe-vi-sinh-trong-bao-ve-moi-truong.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            138,
+            140
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b28",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 28",
+          "number": 28,
+          "title": "Thực hành: Sử dụng rơm, rạ để trồng nấm rơm",
+          "lesson_type": "thuc_hanh",
+          "file": "B28-Thuc-hanh-Su-dung-rom-ra-de-trong-nam-rom.md",
+          "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+          "pdf_pages": [
+            141,
+            143
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 10 Cong nghe trong trot - KNTT.pdf",
+      "pdf_pages": [
+        144,
+        144
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5–6 = trang in 4–5 Mục lục .. PDF 144 = trang in 143)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

@@ -1,0 +1,273 @@
+{
+  "unit": "gdqpan_10",
+  "subject": "gdqpan",
+  "subject_name": "Giáo dục Quốc phòng và An ninh",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "volume": null,
+      "page_count": 86,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Lịch sử, truyền thống của lực lượng vũ trang nhân dân Việt Nam",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Lich-su-truyen-thong-cua-luc-luong-vu-trang-nhan.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        12
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Nội dung cơ bản một số luật về quốc phòng và an ninh Việt Nam",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Noi-dung-co-ban-mot-so-luat-ve-quoc-phong-va-an.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        13,
+        16
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b03",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 3",
+      "number": 3,
+      "title": "Ma tuý, tác hại của ma tuý",
+      "lesson_type": "ly_thuyet",
+      "file": "B03-Ma-tuy-tac-hai-cua-ma-tuy.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        17,
+        21
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b04",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 4",
+      "number": 4,
+      "title": "Phòng, chống vi phạm pháp luật về trật tự an toàn giao thông",
+      "lesson_type": "ly_thuyet",
+      "file": "B04-Phong-chong-vi-pham-phap-luat-ve-trat-tu-an-toan.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        22,
+        27
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b05",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 5",
+      "number": 5,
+      "title": "Bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội",
+      "lesson_type": "ly_thuyet",
+      "file": "B05-Bao-ve-an-ninh-quoc-gia-va-bao-dam-trat-tu-an-toan.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        28,
+        31
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b06",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 6",
+      "number": 6,
+      "title": "Một số hiểu biết về an ninh mạng",
+      "lesson_type": "ly_thuyet",
+      "file": "B06-Mot-so-hieu-biet-ve-an-ninh-mang.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        32,
+        36
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b07",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 7",
+      "number": 7,
+      "title": "Thường thức phòng tránh một số loại bom, mìn, đạn, vũ khí hoá học, vũ khí sinh học, vũ khí công nghệ cao, thiên tai, dịch bệnh và cháy nổ",
+      "lesson_type": "ly_thuyet",
+      "file": "B07-Thuong-thuc-phong-tranh-mot-so-loai-bom-min-dan-vu.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        37,
+        42
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b08",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 8",
+      "number": 8,
+      "title": "Một số nội dung Điều lệnh Quản lí bộ đội và Điều lệnh Công an nhân dân",
+      "lesson_type": "ly_thuyet",
+      "file": "B08-Mot-so-noi-dung-Dieu-lenh-Quan-li-bo-doi-va-Dieu.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        43,
+        48
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b09",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 9",
+      "number": 9,
+      "title": "Đội ngũ từng người không có súng",
+      "lesson_type": "ly_thuyet",
+      "file": "B09-Doi-ngu-tung-nguoi-khong-co-sung.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        49,
+        60
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b10",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 10",
+      "number": 10,
+      "title": "Đội ngũ tiểu đội",
+      "lesson_type": "ly_thuyet",
+      "file": "B10-Doi-ngu-tieu-doi.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        61,
+        67
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b11",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 11",
+      "number": 11,
+      "title": "Các tư thế, động tác cơ bản vận động trong chiến đấu",
+      "lesson_type": "ly_thuyet",
+      "file": "B11-Cac-tu-the-dong-tac-co-ban-van-dong-trong-chien.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        68,
+        73
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b12",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 12",
+      "number": 12,
+      "title": "Kĩ thuật cấp cứu và chuyển thương",
+      "lesson_type": "ly_thuyet",
+      "file": "B12-Ki-thuat-cap-cuu-va-chuyen-thuong.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        74,
+        83
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích một số thuật ngữ",
+      "file": "Bang-giai-thich-mot-so-thuat-ngu.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 10 - KNTT.pdf",
+      "pdf_pages": [
+        84,
+        84
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 3 = trang in 2 .. PDF 84 = trang in 83 Bảng giải thích một số thuật ngữ)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

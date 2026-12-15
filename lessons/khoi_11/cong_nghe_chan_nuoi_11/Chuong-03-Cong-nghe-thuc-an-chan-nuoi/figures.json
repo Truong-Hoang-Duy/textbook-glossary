@@ -1,0 +1,104 @@
+{
+  "H11-cong_nghe_chan_nuoi-b07-01": {
+    "pdf_page": 41,
+    "bbox": [96, 442, 450, 595]
+  },
+  "H11-cong_nghe_chan_nuoi-b07-02": {
+    "pdf_page": 42,
+    "bbox": [44, 188, 491, 425]
+  },
+  "H11-cong_nghe_chan_nuoi-b07-03": {
+    "pdf_page": 44,
+    "bbox": [46, 67, 490, 250]
+  },
+  "H11-cong_nghe_chan_nuoi-b07-04": {
+    "pdf_page": 45,
+    "bbox": [67, 88, 231, 210],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 7.4 nằm trong hộp nền xanh Thông tin bổ sung nên cạnh khung đi qua nền màu hộp"
+  },
+  "H11-cong_nghe_chan_nuoi-b07-05": {
+    "pdf_page": 46,
+    "bbox": [45, 173, 490, 374]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-01": {
+    "pdf_page": 47,
+    "bbox": [51, 531, 495, 696]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-02": {
+    "pdf_page": 48,
+    "bbox": [45, 54, 490, 294]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-03": {
+    "pdf_page": 48,
+    "bbox": [45, 357, 490, 691]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-04": {
+    "pdf_page": 49,
+    "bbox": [146, 322, 399, 527]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-05": {
+    "pdf_page": 50,
+    "bbox": [312, 40, 489, 315]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-06": {
+    "pdf_page": 50,
+    "bbox": [95, 406, 442, 615]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-07": {
+    "pdf_page": 51,
+    "bbox": [51, 144, 495, 436]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-08": {
+    "pdf_page": 51,
+    "bbox": [51, 478, 495, 638]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-09": {
+    "pdf_page": 52,
+    "bbox": [45, 46, 303, 227]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-10": {
+    "pdf_page": 52,
+    "bbox": [45, 352, 490, 641]
+  },
+  "H11-cong_nghe_chan_nuoi-b08-11": {
+    "pdf_page": 53,
+    "bbox": [51, 118, 495, 445]
+  },
+  "H11-cong_nghe_chan_nuoi-b09-01": {
+    "pdf_page": 54,
+    "bbox": [312, 552, 489, 696]
+  },
+  "H11-cong_nghe_chan_nuoi-b09-02": {
+    "pdf_page": 55,
+    "bbox": [319, 61, 495, 207]
+  },
+  "H11-cong_nghe_chan_nuoi-b09-03": {
+    "pdf_page": 55,
+    "bbox": [51, 270, 309, 468]
+  },
+  "H11-cong_nghe_chan_nuoi-b09-04": {
+    "pdf_page": 56,
+    "bbox": [153, 47, 381, 221]
+  },
+  "H11-cong_nghe_chan_nuoi-b09-05": {
+    "pdf_page": 56,
+    "bbox": [45, 351, 304, 537]
+  },
+  "H11-cong_nghe_chan_nuoi-b10-01": {
+    "pdf_page": 57,
+    "bbox": [51, 513, 495, 706]
+  },
+  "H11-cong_nghe_chan_nuoi-b10-02": {
+    "pdf_page": 58,
+    "bbox": [45, 452, 490, 666]
+  },
+  "H11-cong_nghe_chan_nuoi-b10-03": {
+    "pdf_page": 59,
+    "bbox": [51, 57, 495, 393]
+  },
+  "H11-cong_nghe_chan_nuoi-b10-04": {
+    "pdf_page": 60,
+    "bbox": [45, 132, 490, 432]
+  }
+}

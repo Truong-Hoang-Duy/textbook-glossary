@@ -1,0 +1,445 @@
+{
+  "unit": "cong_nghe_7",
+  "subject": "cong_nghe",
+  "subject_name": "Công nghệ",
+  "grade": 7,
+  "files": [
+    {
+      "file": "SGK Cong nghe 7 - KNTT.pdf",
+      "volume": null,
+      "page_count": 86,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Trồng trọt",
+      "dir": "Chuong-01-Trong-trot",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Giới thiệu về trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Gioi-thieu-ve-trong-trot.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            12
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Làm đất trồng cây",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Lam-dat-trong-cay.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            13,
+            14
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Gieo trồng, chăm sóc và phòng trừ sâu, bệnh cho cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Gieo-trong-cham-soc-va-phong-tru-sau-benh-cho-cay.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            19
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Thu hoạch sản phẩm trồng trọt",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Thu-hoach-san-pham-trong-trot.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            20,
+            21
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Nhân giống vô tính cây trồng",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Nhan-giong-vo-tinh-cay-trong.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            22,
+            24
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Dự án trồng rau an toàn",
+          "lesson_type": "du_an",
+          "file": "B06-Du-an-trong-rau-an-toan.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            25,
+            27
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-i",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương I",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-I.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            28,
+            28
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Lâm nghiệp",
+      "dir": "Chuong-02-Lam-nghiep",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Giới thiệu về rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Gioi-thieu-ve-rung.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Trồng, chăm sóc và bảo vệ rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Trong-cham-soc-va-bao-ve-rung.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            38
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-ii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương II",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-II.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Chăn nuôi",
+      "dir": "Chuong-03-Chan-nuoi",
+      "children": [
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Giới thiệu về chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Gioi-thieu-ve-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            41,
+            47
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Nuôi dưỡng và chăm sóc vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Nuoi-duong-va-cham-soc-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            48,
+            52
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Phòng và trị bệnh cho vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Phong-va-tri-benh-cho-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            53,
+            57
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Chăn nuôi gà thịt trong nông hộ",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Chan-nuoi-ga-thit-trong-nong-ho.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            58,
+            63
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Thực hành: Lập kế hoạch nuôi vật nuôi trong gia đình",
+          "lesson_type": "thuc_hanh",
+          "file": "B13-Thuc-hanh-Lap-ke-hoach-nuoi-vat-nuoi-trong-gia.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            64,
+            68
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương III",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-III.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            69,
+            69
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Thuỷ sản",
+      "dir": "Chuong-04-Thuy-san",
+      "children": [
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Giới thiệu về thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Gioi-thieu-ve-thuy-san.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            71,
+            73
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Nuôi cá ao",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Nuoi-ca-ao.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            74,
+            79
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Thực hành: Lập kế hoạch nuôi cá cảnh",
+          "lesson_type": "thuc_hanh",
+          "file": "B16-Thuc-hanh-Lap-ke-hoach-nuoi-ca-canh.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            80,
+            82
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iv",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương IV",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-IV.md",
+          "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+          "pdf_pages": [
+            83,
+            83
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 7 - KNTT.pdf",
+      "pdf_pages": [
+        84,
+        84
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục .. PDF 84 = trang in 83 Bảng giải thích thuật ngữ)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

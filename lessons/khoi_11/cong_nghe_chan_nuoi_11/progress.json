@@ -1,0 +1,499 @@
+{
+  "unit": "cong_nghe_chan_nuoi_11",
+  "subject": "cong_nghe_chan_nuoi",
+  "subject_name": "Công nghệ 11 – Công nghệ chăn nuôi",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+      "volume": null,
+      "page_count": 123,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Giới thiệu chung về chăn nuôi",
+      "dir": "Chuong-01-Gioi-thieu-chung-ve-chan-nuoi",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Vai trò và triển vọng của chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Vai-tro-va-trien-vong-cua-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            9,
+            14
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Vật nuôi và phương thức chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Vat-nuoi-va-phuong-thuc-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            20
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Công nghệ giống vật nuôi",
+      "dir": "Chuong-02-Cong-nghe-giong-vat-nuoi",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Khái niệm, vai trò của giống trong chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Khai-niem-vai-tro-cua-giong-trong-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            22,
+            24
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Chọn giống vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Chon-giong-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            25,
+            29
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Nhân giống vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Nhan-giong-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            34
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Ứng dụng công nghệ sinh học trong chọn và nhân giống vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Ung-dung-cong-nghe-sinh-hoc-trong-chon-va-nhan.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            35,
+            39
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Công nghệ thức ăn chăn nuôi",
+      "dir": "Chuong-03-Cong-nghe-thuc-an-chan-nuoi",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Thức ăn và nhu cầu dinh dưỡng của vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Thuc-an-va-nhu-cau-dinh-duong-cua-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            41,
+            46
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Sản xuất và chế biến thức ăn chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-San-xuat-va-che-bien-thuc-an-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            47,
+            53
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Bảo quản thức ăn chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Bao-quan-thuc-an-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            54,
+            56
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Thực hành: Chế biến, bảo quản thức ăn cho vật nuôi",
+          "lesson_type": "thuc_hanh",
+          "file": "B10-Thuc-hanh-Che-bien-bao-quan-thuc-an-cho-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            57,
+            60
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Phòng, trị bệnh cho vật nuôi",
+      "dir": "Chuong-04-Phong-tri-benh-cho-vat-nuoi",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Vai trò của phòng, trị bệnh trong chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Vai-tro-cua-phong-tri-benh-trong-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            62,
+            64
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Một số bệnh phổ biến ở lợn và biện pháp phòng, trị",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Mot-so-benh-pho-bien-o-lon-va-bien-phap-phong-tri.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            65,
+            68
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Một số bệnh phổ biến ở gia cầm và biện pháp phòng, trị",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Mot-so-benh-pho-bien-o-gia-cam-va-bien-phap-phong.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            69,
+            72
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Một số bệnh phổ biến ở trâu, bò và biện pháp phòng, trị",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Mot-so-benh-pho-bien-o-trau-bo-va-bien-phap-phong.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            73,
+            75
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Ứng dụng công nghệ sinh học trong phòng, trị bệnh cho vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Ung-dung-cong-nghe-sinh-hoc-trong-phong-tri-benh.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            76,
+            79
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương V",
+      "number": 5,
+      "title": "Công nghệ chăn nuôi",
+      "dir": "Chuong-05-Cong-nghe-chan-nuoi",
+      "children": [
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Chuồng nuôi và biện pháp vệ sinh trong chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Chuong-nuoi-va-bien-phap-ve-sinh-trong-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            81,
+            85
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b17",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 17",
+          "number": 17,
+          "title": "Nuôi dưỡng và chăm sóc vật nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B17-Nuoi-duong-va-cham-soc-vat-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            86,
+            93
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b18",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 18",
+          "number": 18,
+          "title": "Chăn nuôi theo tiêu chuẩn VietGAP",
+          "lesson_type": "ly_thuyet",
+          "file": "B18-Chan-nuoi-theo-tieu-chuan-VietGAP.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            94,
+            96
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b19",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 19",
+          "number": 19,
+          "title": "Chăn nuôi công nghệ cao",
+          "lesson_type": "ly_thuyet",
+          "file": "B19-Chan-nuoi-cong-nghe-cao.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            97,
+            99
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b20",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 20",
+          "number": 20,
+          "title": "Bảo quản và chế biến sản phẩm chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B20-Bao-quan-va-che-bien-san-pham-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            100,
+            109
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VI",
+      "number": 6,
+      "title": "Bảo vệ môi trường trong chăn nuôi",
+      "dir": "Chuong-06-Bao-ve-moi-truong-trong-chan-nuoi",
+      "children": [
+        {
+          "id": "b21",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 21",
+          "number": 21,
+          "title": "Sự cần thiết phải bảo vệ môi trường trong chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B21-Su-can-thiet-phai-bao-ve-moi-truong-trong-chan.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            111,
+            114
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b22",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 22",
+          "number": 22,
+          "title": "Xử lí chất thải chăn nuôi",
+          "lesson_type": "ly_thuyet",
+          "file": "B22-Xu-li-chat-thai-chan-nuoi.md",
+          "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+          "pdf_pages": [
+            115,
+            119
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 11 Cong nghe chan nuoi - KNTT.pdf",
+      "pdf_pages": [
+        120,
+        121
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6–7 = trang in 4–5 Mục lục .. PDF 120–121 = trang in 118–119 Bảng giải thích thuật ngữ)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

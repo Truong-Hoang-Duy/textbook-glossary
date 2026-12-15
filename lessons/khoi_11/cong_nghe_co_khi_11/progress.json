@@ -1,0 +1,692 @@
+{
+  "unit": "cong_nghe_co_khi_11",
+  "subject": "cong_nghe_co_khi",
+  "subject_name": "Công nghệ 11 – Công nghệ cơ khí",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+      "volume": null,
+      "page_count": 143,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Cơ khí chế tạo",
+      "dir": "Phan-01-Co-khi-che-tao",
+      "children": [
+        {
+          "id": "c01",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương I",
+          "number": 1,
+          "title": "Giới thiệu chung về cơ khí chế tạo",
+          "dir": "Chuong-01-Gioi-thieu-chung-ve-co-khi-che-tao",
+          "children": [
+            {
+              "id": "b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Khái quát về cơ khí chế tạo",
+              "lesson_type": "ly_thuyet",
+              "file": "B01-Khai-quat-ve-co-khi-che-tao.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                9,
+                12
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Ngành nghề trong lĩnh vực cơ khí chế tạo",
+              "lesson_type": "ly_thuyet",
+              "file": "B02-Nganh-nghe-trong-linh-vuc-co-khi-che-tao.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                13,
+                17
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-i",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương I",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-I.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                18,
+                18
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương II",
+          "number": 2,
+          "title": "Vật liệu cơ khí",
+          "dir": "Chuong-02-Vat-lieu-co-khi",
+          "children": [
+            {
+              "id": "b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Tổng quan về vật liệu cơ khí",
+              "lesson_type": "ly_thuyet",
+              "file": "B03-Tong-quan-ve-vat-lieu-co-khi.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                20,
+                21
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b04",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 4",
+              "number": 4,
+              "title": "Vật liệu kim loại và hợp kim",
+              "lesson_type": "ly_thuyet",
+              "file": "B04-Vat-lieu-kim-loai-va-hop-kim.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                22,
+                26
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b05",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 5",
+              "number": 5,
+              "title": "Vật liệu phi kim loại",
+              "lesson_type": "ly_thuyet",
+              "file": "B05-Vat-lieu-phi-kim-loai.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                27,
+                30
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b06",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 6",
+              "number": 6,
+              "title": "Vật liệu mới",
+              "lesson_type": "ly_thuyet",
+              "file": "B06-Vat-lieu-moi.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                31,
+                35
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-ii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương II",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-II.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                36,
+                36
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c03",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương III",
+          "number": 3,
+          "title": "Các phương pháp gia công cơ khí",
+          "dir": "Chuong-03-Cac-phuong-phap-gia-cong-co-khi",
+          "children": [
+            {
+              "id": "b07",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 7",
+              "number": 7,
+              "title": "Khái quát về gia công cơ khí",
+              "lesson_type": "ly_thuyet",
+              "file": "B07-Khai-quat-ve-gia-cong-co-khi.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                38,
+                41
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b08",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 8",
+              "number": 8,
+              "title": "Một số phương pháp gia công cơ khí",
+              "lesson_type": "ly_thuyet",
+              "file": "B08-Mot-so-phuong-phap-gia-cong-co-khi.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                42,
+                46
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b09",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 9",
+              "number": 9,
+              "title": "Quy trình công nghệ gia công chi tiết",
+              "lesson_type": "ly_thuyet",
+              "file": "B09-Quy-trinh-cong-nghe-gia-cong-chi-tiet.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                47,
+                50
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b10",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 10",
+              "number": 10,
+              "title": "Dự án: Chế tạo sản phẩm bằng phương pháp gia công cắt gọt",
+              "lesson_type": "du_an",
+              "file": "B10-Du-an-Che-tao-san-pham-bang-phuong-phap-gia-cong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                51,
+                52
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-iii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương III",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-III.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                53,
+                53
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương IV",
+          "number": 4,
+          "title": "Sản xuất cơ khí",
+          "dir": "Chuong-04-San-xuat-co-khi",
+          "children": [
+            {
+              "id": "b11",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 11",
+              "number": 11,
+              "title": "Quá trình sản xuất cơ khí",
+              "lesson_type": "ly_thuyet",
+              "file": "B11-Qua-trinh-san-xuat-co-khi.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                55,
+                60
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b12",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 12",
+              "number": 12,
+              "title": "Dây chuyền sản xuất tự động với sự tham gia của robot",
+              "lesson_type": "ly_thuyet",
+              "file": "B12-Day-chuyen-san-xuat-tu-dong-voi-su-tham-gia-cua.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                61,
+                65
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b13",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 13",
+              "number": 13,
+              "title": "Tự động hoá quá trình sản xuất dưới tác động của Cách mạng công nghiệp lần thứ 4",
+              "lesson_type": "ly_thuyet",
+              "file": "B13-Tu-dong-hoa-qua-trinh-san-xuat-duoi-tac-dong-cua.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                66,
+                69
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b14",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 14",
+              "number": 14,
+              "title": "An toàn lao động và bảo vệ môi trường trong sản xuất cơ khí",
+              "lesson_type": "ly_thuyet",
+              "file": "B14-An-toan-lao-dong-va-bao-ve-moi-truong-trong-san.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                70,
+                74
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-iv",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương IV",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-IV.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                75,
+                75
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Cơ khí động lực",
+      "dir": "Phan-02-Co-khi-dong-luc",
+      "children": [
+        {
+          "id": "c05",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương V",
+          "number": 5,
+          "title": "Giới thiệu chung về cơ khí động lực",
+          "dir": "Chuong-05-Gioi-thieu-chung-ve-co-khi-dong-luc",
+          "children": [
+            {
+              "id": "b15",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 15",
+              "number": 15,
+              "title": "Khái quát về cơ khí động lực",
+              "lesson_type": "ly_thuyet",
+              "file": "B15-Khai-quat-ve-co-khi-dong-luc.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                77,
+                80
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b16",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 16",
+              "number": 16,
+              "title": "Ngành nghề trong lĩnh vực cơ khí động lực",
+              "lesson_type": "ly_thuyet",
+              "file": "B16-Nganh-nghe-trong-linh-vuc-co-khi-dong-luc.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                81,
+                83
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-v",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương V",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-V.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                84,
+                84
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương VI",
+          "number": 6,
+          "title": "Động cơ đốt trong",
+          "dir": "Chuong-06-Dong-co-dot-trong",
+          "children": [
+            {
+              "id": "b17",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 17",
+              "number": 17,
+              "title": "Đại cương về động cơ đốt trong",
+              "lesson_type": "ly_thuyet",
+              "file": "B17-Dai-cuong-ve-dong-co-dot-trong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                86,
+                88
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b18",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 18",
+              "number": 18,
+              "title": "Nguyên lí làm việc của động cơ đốt trong",
+              "lesson_type": "ly_thuyet",
+              "file": "B18-Nguyen-li-lam-viec-cua-dong-co-dot-trong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                89,
+                94
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b19",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 19",
+              "number": 19,
+              "title": "Các cơ cấu trong động cơ đốt trong",
+              "lesson_type": "ly_thuyet",
+              "file": "B19-Cac-co-cau-trong-dong-co-dot-trong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                95,
+                100
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b20",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 20",
+              "number": 20,
+              "title": "Các hệ thống trong động cơ đốt trong",
+              "lesson_type": "ly_thuyet",
+              "file": "B20-Cac-he-thong-trong-dong-co-dot-trong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                101,
+                110
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-vi",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương VI",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-VI.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                111,
+                111
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "c07",
+          "role": "group",
+          "kind": "chuong",
+          "label": "Chương VII",
+          "number": 7,
+          "title": "Ô tô",
+          "dir": "Chuong-07-O-to",
+          "children": [
+            {
+              "id": "b21",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 21",
+              "number": 21,
+              "title": "Khái quát chung về ô tô",
+              "lesson_type": "ly_thuyet",
+              "file": "B21-Khai-quat-chung-ve-o-to.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                113,
+                116
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b22",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 22",
+              "number": 22,
+              "title": "Hệ thống truyền lực",
+              "lesson_type": "ly_thuyet",
+              "file": "B22-He-thong-truyen-luc.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                117,
+                122
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b23",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 23",
+              "number": 23,
+              "title": "Bánh xe và hệ thống treo",
+              "lesson_type": "ly_thuyet",
+              "file": "B23-Banh-xe-va-he-thong-treo.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                123,
+                126
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b24",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 24",
+              "number": 24,
+              "title": "Hệ thống lái",
+              "lesson_type": "ly_thuyet",
+              "file": "B24-He-thong-lai.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                127,
+                131
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "b25",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 25",
+              "number": 25,
+              "title": "Hệ thống phanh và an toàn khi tham gia giao thông",
+              "lesson_type": "ly_thuyet",
+              "file": "B25-He-thong-phanh-va-an-toan-khi-tham-gia-giao-thong.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                132,
+                139
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "tong-ket-chuong-vii",
+              "role": "lesson",
+              "kind": "on_tap",
+              "label": null,
+              "number": null,
+              "title": "Tổng kết Chương VII",
+              "lesson_type": "on_tap",
+              "file": "Tong-ket-Chuong-VII.md",
+              "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+              "pdf_pages": [
+                140,
+                140
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 11 Cong nghe co khi - KNTT.pdf",
+      "pdf_pages": [
+        141,
+        141
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6–7 = trang in 4–5 Mục lục .. PDF 141 = trang in 139)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

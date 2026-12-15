@@ -1,0 +1,102 @@
+{
+  "H7-cong_nghe-b01-01": {
+    "pdf_page": 8,
+    "bbox": [48, 57, 484, 374]
+  },
+  "H7-cong_nghe-b01-02": {
+    "pdf_page": 9,
+    "bbox": [54, 242, 492, 512]
+  },
+  "H7-cong_nghe-b01-03": {
+    "pdf_page": 10,
+    "bbox": [275, 188, 486, 315]
+  },
+  "H7-cong_nghe-b01-04": {
+    "pdf_page": 10,
+    "bbox": [275, 319, 486, 455]
+  },
+  "H7-cong_nghe-b01-05": {
+    "pdf_page": 11,
+    "bbox": [285, 86, 486, 221]
+  },
+  "H7-cong_nghe-b01-06": {
+    "pdf_page": 12,
+    "bbox": [46, 227, 486, 354]
+  },
+  "H7-cong_nghe-b02-01": {
+    "pdf_page": 13,
+    "bbox": [54, 309, 493, 443],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Biểu tượng hộp Khám phá ở góc trái dưới nhô cao ngang dòng chú thích Hình 2.1, không thể đóng khung chữ nhật chứa đủ chú thích mà không chạm cạnh trên biểu tượng."
+  },
+  "H7-cong_nghe-b02-02": {
+    "pdf_page": 14,
+    "bbox": [46, 119, 486, 236]
+  },
+  "H7-cong_nghe-b02-03": {
+    "pdf_page": 14,
+    "bbox": [46, 398, 486, 517],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Biểu tượng hộp Kết nối năng lực ở góc trái dưới nhô cao ngang dòng chú thích Hình 2.3, không thể đóng khung chữ nhật chứa đủ chú thích mà không chạm cạnh trên biểu tượng."
+  },
+  "H7-cong_nghe-b03-01": {
+    "pdf_page": 15,
+    "bbox": [60, 568, 489, 692]
+  },
+  "H7-cong_nghe-b03-02": {
+    "pdf_page": 16,
+    "bbox": [323, 514, 486, 639]
+  },
+  "H7-cong_nghe-b03-03": {
+    "pdf_page": 17,
+    "bbox": [332, 54, 494, 196]
+  },
+  "H7-cong_nghe-b03-04": {
+    "pdf_page": 17,
+    "bbox": [332, 204, 494, 344]
+  },
+  "H7-cong_nghe-b03-05": {
+    "pdf_page": 17,
+    "bbox": [332, 354, 494, 495]
+  },
+  "H7-cong_nghe-b03-06": {
+    "pdf_page": 17,
+    "bbox": [332, 515, 494, 644]
+  },
+  "H7-cong_nghe-b03-07": {
+    "pdf_page": 19,
+    "bbox": [261, 88, 487, 243]
+  },
+  "H7-cong_nghe-b04-01": {
+    "pdf_page": 21,
+    "bbox": [55, 56, 491, 323]
+  },
+  "H7-cong_nghe-b04-02": {
+    "pdf_page": 21,
+    "bbox": [197, 365, 486, 497]
+  },
+  "H7-cong_nghe-b05-01": {
+    "pdf_page": 22,
+    "bbox": [338, 435, 486, 570]
+  },
+  "H7-cong_nghe-b05-02": {
+    "pdf_page": 22,
+    "bbox": [338, 576, 486, 704]
+  },
+  "H7-cong_nghe-b05-03": {
+    "pdf_page": 23,
+    "bbox": [318, 54, 493, 222]
+  },
+  "H7-cong_nghe-b05-04": {
+    "pdf_page": 24,
+    "bbox": [73, 54, 450, 478]
+  },
+  "H7-cong_nghe-b06-01": {
+    "pdf_page": 27,
+    "bbox": [108, 53, 440, 324]
+  },
+  "H7-cong_nghe-on-tap-chuong-i-01": {
+    "pdf_page": 28,
+    "bbox": [48, 109, 485, 376]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "H10-cong_nghe_thiet_ke-b01-01": {
+    "pdf_page": 7,
+    "bbox": [125, 224, 362, 399]
+  },
+  "H10-cong_nghe_thiet_ke-b01-02": {
+    "pdf_page": 7,
+    "bbox": [60, 488, 490, 686]
+  },
+  "H10-cong_nghe_thiet_ke-b01-03": {
+    "pdf_page": 8,
+    "bbox": [274, 430, 482, 577]
+  },
+  "H10-cong_nghe_thiet_ke-b01-04": {
+    "pdf_page": 9,
+    "bbox": [64, 286, 491, 418]
+  },
+  "H10-cong_nghe_thiet_ke-b01-05": {
+    "pdf_page": 10,
+    "bbox": [130, 236, 421, 396]
+  },
+  "H10-cong_nghe_thiet_ke-b01-06": {
+    "pdf_page": 11,
+    "bbox": [325, 143, 499, 304]
+  },
+  "H10-cong_nghe_thiet_ke-b01-07": {
+    "pdf_page": 11,
+    "bbox": [325, 312, 499, 485]
+  },
+  "H10-cong_nghe_thiet_ke-b01-08": {
+    "pdf_page": 11,
+    "bbox": [325, 491, 499, 628]
+  },
+  "H10-cong_nghe_thiet_ke-b02-01": {
+    "pdf_page": 12,
+    "bbox": [40, 195, 352, 423]
+  },
+  "H10-cong_nghe_thiet_ke-b02-02": {
+    "pdf_page": 12,
+    "bbox": [47, 519, 304, 682]
+  },
+  "H10-cong_nghe_thiet_ke-b02-03": {
+    "pdf_page": 13,
+    "bbox": [139, 242, 409, 416]
+  },
+  "H10-cong_nghe_thiet_ke-b02-04": {
+    "pdf_page": 13,
+    "bbox": [115, 485, 418, 696]
+  },
+  "H10-cong_nghe_thiet_ke-b02-05": {
+    "pdf_page": 14,
+    "bbox": [158, 121, 389, 195]
+  },
+  "H10-cong_nghe_thiet_ke-b02-06": {
+    "pdf_page": 14,
+    "bbox": [141, 273, 404, 425]
+  },
+  "H10-cong_nghe_thiet_ke-b03-01": {
+    "pdf_page": 15,
+    "bbox": [126, 205, 347, 376]
+  },
+  "H10-cong_nghe_thiet_ke-b03-02": {
+    "pdf_page": 15,
+    "bbox": [194, 489, 488, 691]
+  },
+  "H10-cong_nghe_thiet_ke-b03-03": {
+    "pdf_page": 16,
+    "bbox": [53, 412, 487, 559]
+  },
+  "H10-cong_nghe_thiet_ke-b03-04": {
+    "pdf_page": 17,
+    "bbox": [78, 246, 478, 384]
+  },
+  "H10-cong_nghe_thiet_ke-b03-05": {
+    "pdf_page": 18,
+    "bbox": [102, 160, 434, 352],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 3.5 nằm trong khung nền xanh nhạt của hộp Thông tin bổ sung có đoạn văn phía trên; cạnh khung chỉ đi qua nền màu xanh nhạt, không cắt nét hình hay chữ."
+  },
+  "H10-cong_nghe_thiet_ke-b03-06": {
+    "pdf_page": 19,
+    "bbox": [83, 154, 470, 302]
+  },
+  "H10-cong_nghe_thiet_ke-b03-07": {
+    "pdf_page": 19,
+    "bbox": [62, 501, 489, 670]
+  },
+  "H10-cong_nghe_thiet_ke-b03-08": {
+    "pdf_page": 20,
+    "bbox": [86, 243, 448, 555]
+  },
+  "H10-cong_nghe_thiet_ke-b03-09": {
+    "pdf_page": 21,
+    "bbox": [64, 233, 308, 453]
+  },
+  "H10-cong_nghe_thiet_ke-b03-10": {
+    "pdf_page": 22,
+    "bbox": [61, 49, 491, 187],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới trái khung Hình 3.10 chồng vị trí với dấu '+' của biểu tượng Thông tin bổ sung ngay phía dưới (x=58..68, y=187..197), không thể khoanh hình chữ nhật mà không cắt khung ảnh a hoặc chú thích Hình 3.10."
+  },
+  "H10-cong_nghe_thiet_ke-b03-11": {
+    "pdf_page": 22,
+    "bbox": [96, 484, 447, 594]
+  },
+  "H10-cong_nghe_thiet_ke-b03-12": {
+    "pdf_page": 23,
+    "bbox": [134, 284, 421, 467]
+  },
+  "H10-cong_nghe_thiet_ke-b04-01": {
+    "pdf_page": 24,
+    "bbox": [52, 222, 368, 433]
+  },
+  "H10-cong_nghe_thiet_ke-b04-02": {
+    "pdf_page": 25,
+    "bbox": [62, 122, 299, 364]
+  },
+  "H10-cong_nghe_thiet_ke-b04-03": {
+    "pdf_page": 25,
+    "bbox": [124, 548, 385, 696]
+  },
+  "H10-cong_nghe_thiet_ke-b04-04": {
+    "pdf_page": 26,
+    "bbox": [54, 102, 480, 229]
+  },
+  "H10-cong_nghe_thiet_ke-b04-05": {
+    "pdf_page": 26,
+    "bbox": [233, 386, 477, 540]
+  },
+  "H10-cong_nghe_thiet_ke-b04-06": {
+    "pdf_page": 27,
+    "bbox": [64, 113, 484, 332]
+  },
+  "H10-cong_nghe_thiet_ke-b04-07": {
+    "pdf_page": 27,
+    "bbox": [48, 432, 497, 697]
+  },
+  "H10-cong_nghe_thiet_ke-b04-08": {
+    "pdf_page": 28,
+    "bbox": [104, 392, 430, 596]
+  },
+  "H10-cong_nghe_thiet_ke-b04-09": {
+    "pdf_page": 29,
+    "bbox": [80, 258, 264, 462]
+  },
+  "H10-cong_nghe_thiet_ke-b05-01": {
+    "pdf_page": 30,
+    "bbox": [53, 212, 492, 460]
+  },
+  "H10-cong_nghe_thiet_ke-b05-02": {
+    "pdf_page": 31,
+    "bbox": [364, 251, 457, 352]
+  },
+  "H10-cong_nghe_thiet_ke-b05-03": {
+    "pdf_page": 32,
+    "bbox": [66, 325, 488, 438]
+  },
+  "H10-cong_nghe_thiet_ke-b05-04": {
+    "pdf_page": 33,
+    "bbox": [104, 136, 495, 443]
+  },
+  "H10-cong_nghe_thiet_ke-b06-01": {
+    "pdf_page": 34,
+    "bbox": [39, 213, 491, 422]
+  },
+  "H10-cong_nghe_thiet_ke-b06-02": {
+    "pdf_page": 35,
+    "bbox": [68, 245, 486, 415]
+  },
+  "H10-cong_nghe_thiet_ke-b06-03": {
+    "pdf_page": 36,
+    "bbox": [114, 118, 406, 326]
+  },
+  "H10-cong_nghe_thiet_ke-b06-04": {
+    "pdf_page": 37,
+    "bbox": [331, 153, 496, 278]
+  },
+  "H10-cong_nghe_thiet_ke-b06-05": {
+    "pdf_page": 38,
+    "bbox": [65, 442, 466, 682]
+  },
+  "H10-cong_nghe_thiet_ke-b06-06": {
+    "pdf_page": 39,
+    "bbox": [149, 147, 397, 408],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 6.6 nằm trong khung nền xanh nhạt của hộp Thông tin bổ sung có đoạn văn phía trên; cạnh khung chỉ đi qua nền màu xanh nhạt, không cắt nét hình hay chữ."
+  },
+  "H10-cong_nghe_thiet_ke-b07-01": {
+    "pdf_page": 40,
+    "bbox": [118, 231, 357, 419]
+  },
+  "H10-cong_nghe_thiet_ke-b07-02": {
+    "pdf_page": 43,
+    "bbox": [55, 440, 492, 700]
+  },
+  "H10-cong_nghe_thiet_ke-tong-ket-chuong-i-01": {
+    "pdf_page": 44,
+    "bbox": [66, 82, 464, 695]
+  }
+}

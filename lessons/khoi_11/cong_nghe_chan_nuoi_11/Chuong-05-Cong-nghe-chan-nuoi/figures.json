@@ -1,0 +1,130 @@
+{
+  "H11-cong_nghe_chan_nuoi-b16-01": {
+    "pdf_page": 82,
+    "bbox": [50, 383, 484, 518]
+  },
+  "H11-cong_nghe_chan_nuoi-b16-02": {
+    "pdf_page": 83,
+    "bbox": [56, 122, 290, 290]
+  },
+  "H11-cong_nghe_chan_nuoi-b16-03": {
+    "pdf_page": 83,
+    "bbox": [297, 127, 493, 296]
+  },
+  "H11-cong_nghe_chan_nuoi-b16-04": {
+    "pdf_page": 84,
+    "bbox": [128, 36, 406, 223]
+  },
+  "H11-cong_nghe_chan_nuoi-b16-05": {
+    "pdf_page": 84,
+    "bbox": [100, 429, 400, 589]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-01": {
+    "pdf_page": 86,
+    "bbox": [317, 326, 484, 463]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-02": {
+    "pdf_page": 87,
+    "bbox": [56, 397, 266, 550]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-03": {
+    "pdf_page": 87,
+    "bbox": [279, 397, 490, 560]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-04": {
+    "pdf_page": 88,
+    "bbox": [131, 304, 403, 476]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-05": {
+    "pdf_page": 89,
+    "bbox": [56, 133, 274, 266]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-06": {
+    "pdf_page": 89,
+    "bbox": [289, 133, 488, 266]
+  },
+  "H11-cong_nghe_chan_nuoi-b17-07": {
+    "pdf_page": 92,
+    "bbox": [50, 176, 484, 521]
+  },
+  "H11-cong_nghe_chan_nuoi-b18-01": {
+    "pdf_page": 94,
+    "bbox": [317, 556, 484, 696]
+  },
+  "H11-cong_nghe_chan_nuoi-b18-02": {
+    "pdf_page": 95,
+    "bbox": [322, 519, 489, 656]
+  },
+  "H11-cong_nghe_chan_nuoi-b18-03": {
+    "pdf_page": 96,
+    "bbox": [50, 147, 302, 362]
+  },
+  "H11-cong_nghe_chan_nuoi-b19-01": {
+    "pdf_page": 97,
+    "bbox": [100, 355, 446, 561]
+  },
+  "H11-cong_nghe_chan_nuoi-b19-02": {
+    "pdf_page": 98,
+    "bbox": [100, 191, 435, 330]
+  },
+  "H11-cong_nghe_chan_nuoi-b19-03": {
+    "pdf_page": 98,
+    "bbox": [80, 495, 454, 642]
+  },
+  "H11-cong_nghe_chan_nuoi-b19-04": {
+    "pdf_page": 99,
+    "bbox": [322, 51, 489, 381]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-01": {
+    "pdf_page": 101,
+    "bbox": [56, 110, 489, 321]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-02": {
+    "pdf_page": 101,
+    "bbox": [56, 333, 307, 507]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-03": {
+    "pdf_page": 101,
+    "bbox": [322, 588, 489, 703]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-04": {
+    "pdf_page": 102,
+    "bbox": [50, 236, 484, 418]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-05": {
+    "pdf_page": 102,
+    "bbox": [50, 496, 484, 682]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-06": {
+    "pdf_page": 104,
+    "bbox": [50, 192, 484, 475]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-07": {
+    "pdf_page": 105,
+    "bbox": [56, 50, 489, 358]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-08": {
+    "pdf_page": 106,
+    "bbox": [144, 66, 393, 347]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-09": {
+    "pdf_page": 107,
+    "bbox": [322, 325, 489, 448]
+  },
+  "H11-cong_nghe_chan_nuoi-b20-10": {
+    "pdf_page": 107,
+    "bbox": [322, 502, 474, 602],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trong khung nền màu cam nhạt của hộp bước thực hành, không có viền trắng bao quanh"
+  },
+  "H11-cong_nghe_chan_nuoi-b20-11": {
+    "pdf_page": 108,
+    "bbox": [317, 72, 469, 186],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trong khung nền màu cam nhạt của hộp bước thực hành, không có viền trắng bao quanh"
+  },
+  "H11-cong_nghe_chan_nuoi-b20-12": {
+    "pdf_page": 109,
+    "bbox": [52, 132, 496, 417]
+  }
+}

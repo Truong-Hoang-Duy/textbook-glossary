@@ -1,0 +1,130 @@
+{
+  "H11-cong_nghe_co_khi-b17-01": {
+    "pdf_page": 86,
+    "bbox": [109, 198, 488, 364]
+  },
+  "H11-cong_nghe_co_khi-b17-02": {
+    "pdf_page": 86,
+    "bbox": [64, 542, 484, 608]
+  },
+  "H11-cong_nghe_co_khi-b17-03": {
+    "pdf_page": 87,
+    "bbox": [75, 193, 492, 342]
+  },
+  "H11-cong_nghe_co_khi-b17-04": {
+    "pdf_page": 88,
+    "bbox": [165, 170, 456, 422]
+  },
+  "H11-cong_nghe_co_khi-b18-01": {
+    "pdf_page": 89,
+    "bbox": [115, 213, 325, 381]
+  },
+  "H11-cong_nghe_co_khi-b18-02": {
+    "pdf_page": 90,
+    "bbox": [110, 343, 440, 551]
+  },
+  "H11-cong_nghe_co_khi-b18-03": {
+    "pdf_page": 91,
+    "bbox": [115, 288, 437, 430]
+  },
+  "H11-cong_nghe_co_khi-b18-04": {
+    "pdf_page": 92,
+    "bbox": [315, 498, 485, 686]
+  },
+  "H11-cong_nghe_co_khi-b18-05": {
+    "pdf_page": 92,
+    "bbox": [51, 555, 297, 699]
+  },
+  "H11-cong_nghe_co_khi-b19-01": {
+    "pdf_page": 95,
+    "bbox": [116, 201, 337, 431]
+  },
+  "H11-cong_nghe_co_khi-b19-02": {
+    "pdf_page": 95,
+    "bbox": [58, 570, 488, 697]
+  },
+  "H11-cong_nghe_co_khi-b19-03": {
+    "pdf_page": 96,
+    "bbox": [59, 246, 302, 416]
+  },
+  "H11-cong_nghe_co_khi-b19-04": {
+    "pdf_page": 96,
+    "bbox": [98, 558, 280, 691]
+  },
+  "H11-cong_nghe_co_khi-b19-05": {
+    "pdf_page": 97,
+    "bbox": [134, 272, 440, 442]
+  },
+  "H11-cong_nghe_co_khi-b19-06": {
+    "pdf_page": 98,
+    "bbox": [142, 483, 430, 699]
+  },
+  "H11-cong_nghe_co_khi-b19-07": {
+    "pdf_page": 99,
+    "bbox": [90, 48, 265, 256]
+  },
+  "H11-cong_nghe_co_khi-b19-08": {
+    "pdf_page": 99,
+    "bbox": [172, 476, 355, 620]
+  },
+  "H11-cong_nghe_co_khi-b19-09": {
+    "pdf_page": 100,
+    "bbox": [182, 188, 364, 334]
+  },
+  "H11-cong_nghe_co_khi-b20-01": {
+    "pdf_page": 101,
+    "bbox": [116, 200, 492, 383]
+  },
+  "H11-cong_nghe_co_khi-b20-02": {
+    "pdf_page": 102,
+    "bbox": [45, 196, 482, 390]
+  },
+  "H11-cong_nghe_co_khi-b20-03": {
+    "pdf_page": 103,
+    "bbox": [78, 401, 480, 559]
+  },
+  "H11-cong_nghe_co_khi-b20-04": {
+    "pdf_page": 104,
+    "bbox": [107, 330, 472, 510]
+  },
+  "H11-cong_nghe_co_khi-b20-05": {
+    "pdf_page": 105,
+    "bbox": [55, 214, 308, 407]
+  },
+  "H11-cong_nghe_co_khi-b20-06": {
+    "pdf_page": 105,
+    "bbox": [78, 523, 468, 696]
+  },
+  "H11-cong_nghe_co_khi-b20-07": {
+    "pdf_page": 106,
+    "bbox": [64, 281, 421, 457],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích Hình 20.7 (y=450..460 bên trái) sát liền hàng chữ đầu hộp Khám phá (y=461 bên phải), không có hàng trống giữa hai vùng."
+  },
+  "H11-cong_nghe_co_khi-b20-08": {
+    "pdf_page": 107,
+    "bbox": [108, 228, 472, 486]
+  },
+  "H11-cong_nghe_co_khi-b20-09": {
+    "pdf_page": 108,
+    "bbox": [116, 151, 397, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hộp xanh trên cùng của Hình 20.9 bắt đầu ở y=148, sát liền chân dấu ngoặc của dòng văn bản phía trên (y=147), không có hàng trống giữa hai vùng."
+  },
+  "H11-cong_nghe_co_khi-b20-10": {
+    "pdf_page": 108,
+    "bbox": [59, 368, 476, 531]
+  },
+  "H11-cong_nghe_co_khi-b20-11": {
+    "pdf_page": 109,
+    "bbox": [321, 507, 492, 662]
+  },
+  "H11-cong_nghe_co_khi-b20-12": {
+    "pdf_page": 110,
+    "bbox": [310, 205, 480, 339]
+  },
+  "H11-cong_nghe_co_khi-tong-ket-chuong-vi-01": {
+    "pdf_page": 111,
+    "bbox": [51, 146, 494, 577]
+  }
+}

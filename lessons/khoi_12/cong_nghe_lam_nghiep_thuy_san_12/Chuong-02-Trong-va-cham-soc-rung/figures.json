@@ -1,0 +1,30 @@
+{
+  "H12-cong_nghe_lam_nghiep_thuy_san-b03-01": {
+    "pdf_page": 22,
+    "bbox": [290, 132, 490, 294]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b03-02": {
+    "pdf_page": 23,
+    "bbox": [179, 49, 492, 293]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b04-01": {
+    "pdf_page": 25,
+    "bbox": [315, 152, 494, 294]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b04-02": {
+    "pdf_page": 27,
+    "bbox": [54, 197, 491, 482]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b05-01": {
+    "pdf_page": 28,
+    "bbox": [318, 148, 490, 294]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b05-02": {
+    "pdf_page": 31,
+    "bbox": [54, 149, 491, 439]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b05-03": {
+    "pdf_page": 32,
+    "bbox": [46, 152, 488, 434]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "H10-cong_nghe_trong_trot-b07-01": {
+    "pdf_page": 43,
+    "bbox": [49, 168, 485, 269]
+  },
+  "H10-cong_nghe_trong_trot-b09-01": {
+    "pdf_page": 50,
+    "bbox": [72, 380, 480, 668]
+  },
+  "H10-cong_nghe_trong_trot-b09-02": {
+    "pdf_page": 51,
+    "bbox": [59, 330, 470, 619]
+  },
+  "H10-cong_nghe_trong_trot-b09-03": {
+    "pdf_page": 52,
+    "bbox": [72, 307, 474, 510]
+  },
+  "H10-cong_nghe_trong_trot-b10-01": {
+    "pdf_page": 53,
+    "bbox": [49, 436, 485, 578]
+  },
+  "H10-cong_nghe_trong_trot-b10-02": {
+    "pdf_page": 54,
+    "bbox": [55, 92, 490, 419]
+  },
+  "H10-cong_nghe_trong_trot-b10-03": {
+    "pdf_page": 54,
+    "bbox": [55, 450, 490, 692]
+  },
+  "H10-cong_nghe_trong_trot-b10-04": {
+    "pdf_page": 55,
+    "bbox": [49, 65, 485, 395],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu ống nhỏ giọt (y=62) chồng lấn theo phương dọc với chân chữ tiêu đề mục c) (y=52..63); chọn y0=65 (box.y0=61) để lấy trọn hình vẽ mà không cắt nét hình và không gộp dòng tiêu đề mục c)."
+  },
+  "H10-cong_nghe_trong_trot-b10-05": {
+    "pdf_page": 55,
+    "bbox": [49, 428, 485, 696]
+  },
+  "H10-cong_nghe_trong_trot-b10-06": {
+    "pdf_page": 57,
+    "bbox": [40, 134, 498, 446]
+  }
+}

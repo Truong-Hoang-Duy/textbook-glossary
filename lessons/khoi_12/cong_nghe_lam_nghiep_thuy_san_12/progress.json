@@ -1,0 +1,623 @@
+{
+  "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+  "subject": "cong_nghe_lam_nghiep_thuy_san",
+  "subject_name": "Công nghệ 12 – Lâm nghiệp – Thuỷ sản",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+      "volume": null,
+      "page_count": 148,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Giới thiệu chung về lâm nghiệp",
+      "dir": "Chuong-01-Gioi-thieu-chung-ve-lam-nghiep",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Vai trò và triển vọng của lâm nghiệp",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Vai-tro-va-trien-vong-cua-lam-nghiep.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            9,
+            13
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Các hoạt động lâm nghiệp cơ bản và nguyên nhân chủ yếu làm suy thoái tài nguyên rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Cac-hoat-dong-lam-nghiep-co-ban-va-nguyen-nhan-chu.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            14,
+            20
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Trồng và chăm sóc rừng",
+      "dir": "Chuong-02-Trong-va-cham-soc-rung",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Vai trò, nhiệm vụ của trồng và chăm sóc rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Vai-tro-nhiem-vu-cua-trong-va-cham-soc-rung.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            22,
+            24
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Quy luật sinh trưởng và phát triển của cây rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Quy-luat-sinh-truong-va-phat-trien-cua-cay-rung.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            25,
+            27
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Kĩ thuật trồng và chăm sóc rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Ki-thuat-trong-va-cham-soc-rung.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            28,
+            32
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Bảo vệ và khai thác tài nguyên rừng bền vững",
+      "dir": "Chuong-03-Bao-ve-va-khai-thac-tai-nguyen-rung-ben-vung",
+      "children": [
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Y-nghia-nhiem-vu-thuc-trang-cua-viec-bao-ve-va.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            37
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Biện pháp bảo vệ và khai thác tài nguyên rừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Bien-phap-bao-ve-va-khai-thac-tai-nguyen-rung.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            38,
+            41
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Giới thiệu chung về thuỷ sản",
+      "dir": "Chuong-04-Gioi-thieu-chung-ve-thuy-san",
+      "children": [
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Vai trò và triển vọng của thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Vai-tro-va-trien-vong-cua-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            43,
+            47
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Các nhóm thuỷ sản và một số phương thức nuôi phổ biến",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Cac-nhom-thuy-san-va-mot-so-phuong-thuc-nuoi-pho.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            48,
+            52
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương V",
+      "number": 5,
+      "title": "Môi trường nuôi thuỷ sản",
+      "dir": "Chuong-05-Moi-truong-nuoi-thuy-san",
+      "children": [
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Giới thiệu về môi trường nuôi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Gioi-thieu-ve-moi-truong-nuoi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            54,
+            59
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Quản lí môi trường nuôi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Quan-li-moi-truong-nuoi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            60,
+            63
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Biện pháp xử lí môi trường nuôi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Bien-phap-xu-li-moi-truong-nuoi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            64,
+            67
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VI",
+      "number": 6,
+      "title": "Công nghệ giống thuỷ sản",
+      "dir": "Chuong-06-Cong-nghe-giong-thuy-san",
+      "children": [
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Vai trò của giống thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Vai-tro-cua-giong-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            69,
+            70
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Sinh sản của cá và tôm",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Sinh-san-cua-ca-va-tom.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            71,
+            77
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Ứng dụng công nghệ sinh học trong chọn và nhân giống thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Ung-dung-cong-nghe-sinh-hoc-trong-chon-va-nhan.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            78,
+            82
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VII",
+      "number": 7,
+      "title": "Công nghệ thức ăn thuỷ sản",
+      "dir": "Chuong-07-Cong-nghe-thuc-an-thuy-san",
+      "children": [
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Thức ăn thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Thuc-an-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            84,
+            86
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b17",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 17",
+          "number": 17,
+          "title": "Phương pháp bảo quản và chế biến thức ăn thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B17-Phuong-phap-bao-quan-va-che-bien-thuc-an-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            87,
+            90
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b18",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 18",
+          "number": 18,
+          "title": "Ứng dụng công nghệ sinh học trong bảo quản, chế biến thức ăn thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B18-Ung-dung-cong-nghe-sinh-hoc-trong-bao-quan-che.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            91,
+            94
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương VIII",
+      "number": 8,
+      "title": "Công nghệ nuôi thuỷ sản",
+      "dir": "Chuong-08-Cong-nghe-nuoi-thuy-san",
+      "children": [
+        {
+          "id": "b19",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 19",
+          "number": 19,
+          "title": "Công nghệ nuôi một số loài thuỷ sản phổ biến ở Việt Nam",
+          "lesson_type": "ly_thuyet",
+          "file": "B19-Cong-nghe-nuoi-mot-so-loai-thuy-san-pho-bien-o.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            96,
+            102
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b20",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 20",
+          "number": 20,
+          "title": "Nuôi thuỷ sản theo tiêu chuẩn VietGAP",
+          "lesson_type": "ly_thuyet",
+          "file": "B20-Nuoi-thuy-san-theo-tieu-chuan-VietGAP.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            103,
+            106
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b21",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 21",
+          "number": 21,
+          "title": "Một số ứng dụng công nghệ cao trong nuôi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B21-Mot-so-ung-dung-cong-nghe-cao-trong-nuoi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            107,
+            109
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b22",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 22",
+          "number": 22,
+          "title": "Bảo quản và chế biến sản phẩm thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B22-Bao-quan-va-che-bien-san-pham-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            110,
+            119
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IX",
+      "number": 9,
+      "title": "Phòng, trị bệnh thuỷ sản",
+      "dir": "Chuong-09-Phong-tri-benh-thuy-san",
+      "children": [
+        {
+          "id": "b23",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 23",
+          "number": 23,
+          "title": "Vai trò của phòng, trị bệnh thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B23-Vai-tro-cua-phong-tri-benh-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            121,
+            123
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b24",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 24",
+          "number": 24,
+          "title": "Một số bệnh thuỷ sản phổ biến và biện pháp phòng, trị",
+          "lesson_type": "ly_thuyet",
+          "file": "B24-Mot-so-benh-thuy-san-pho-bien-va-bien-phap-phong.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            124,
+            129
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b25",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 25",
+          "number": 25,
+          "title": "Ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B25-Ung-dung-cong-nghe-sinh-hoc-trong-phong-tri-benh.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            130,
+            135
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương X",
+      "number": 10,
+      "title": "Bảo vệ và khai thác nguồn lợi thuỷ sản",
+      "dir": "Chuong-10-Bao-ve-va-khai-thac-nguon-loi-thuy-san",
+      "children": [
+        {
+          "id": "b26",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 26",
+          "number": 26,
+          "title": "Bảo vệ nguồn lợi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B26-Bao-ve-nguon-loi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            137,
+            139
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b27",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 27",
+          "number": 27,
+          "title": "Khai thác nguồn lợi thuỷ sản",
+          "lesson_type": "ly_thuyet",
+          "file": "B27-Khai-thac-nguon-loi-thuy-san.md",
+          "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+          "pdf_pages": [
+            140,
+            145
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 12 Lam nghiep Thuy san - KNTT.pdf",
+      "pdf_pages": [
+        146,
+        146
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6–7 = trang in 4–5 Mục lục .. PDF 146 = trang in 144)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

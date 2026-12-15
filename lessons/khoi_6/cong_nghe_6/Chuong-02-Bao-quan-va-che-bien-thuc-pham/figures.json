@@ -1,0 +1,84 @@
+{
+  "H6-cong_nghe-b04-01": {
+    "pdf_page": 23,
+    "bbox": [57, 470, 490, 699]
+  },
+  "H6-cong_nghe-b04-02": {
+    "pdf_page": 24,
+    "bbox": [82, 488, 465, 688]
+  },
+  "H6-cong_nghe-b04-03": {
+    "pdf_page": 26,
+    "bbox": [57, 96, 476, 288]
+  },
+  "H6-cong_nghe-b05-01": {
+    "pdf_page": 28,
+    "bbox": [70, 78, 481, 352]
+  },
+  "H6-cong_nghe-b05-02": {
+    "pdf_page": 28,
+    "bbox": [270, 493, 470, 692]
+  },
+  "H6-cong_nghe-b05-03": {
+    "pdf_page": 29,
+    "bbox": [93, 275, 264, 451]
+  },
+  "H6-cong_nghe-b05-04": {
+    "pdf_page": 29,
+    "bbox": [299, 275, 471, 451]
+  },
+  "H6-cong_nghe-b05-05": {
+    "pdf_page": 29,
+    "bbox": [304, 549, 462, 680]
+  },
+  "H6-cong_nghe-b05-06": {
+    "pdf_page": 30,
+    "bbox": [304, 73, 438, 189]
+  },
+  "H6-cong_nghe-b05-07": {
+    "pdf_page": 30,
+    "bbox": [298, 234, 448, 338]
+  },
+  "H6-cong_nghe-b05-08": {
+    "pdf_page": 30,
+    "bbox": [300, 376, 450, 518]
+  },
+  "H6-cong_nghe-b05-09": {
+    "pdf_page": 31,
+    "bbox": [307, 107, 483, 268]
+  },
+  "H6-cong_nghe-b05-10": {
+    "pdf_page": 31,
+    "bbox": [335, 314, 455, 451]
+  },
+  "H6-cong_nghe-b05-11": {
+    "pdf_page": 31,
+    "bbox": [222, 519, 465, 687]
+  },
+  "H6-cong_nghe-b05-12": {
+    "pdf_page": 32,
+    "bbox": [276, 339, 463, 543],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh đĩa salad hình tròn, chữ Bước 1 cột trái bọc sát góc dưới-trái đĩa nên cạnh trái khung chữ nhật bắt buộc đi qua rìa chữ."
+  },
+  "H6-cong_nghe-b05-13": {
+    "pdf_page": 33,
+    "bbox": [315, 165, 485, 391]
+  },
+  "H6-cong_nghe-b06-01": {
+    "pdf_page": 34,
+    "bbox": [329, 518, 487, 690]
+  },
+  "H6-cong_nghe-b06-02": {
+    "pdf_page": 35,
+    "bbox": [87, 481, 467, 699]
+  },
+  "H6-cong_nghe-b06-03": {
+    "pdf_page": 38,
+    "bbox": [74, 77, 464, 670]
+  },
+  "H6-cong_nghe-on-tap-chuong-ii-01": {
+    "pdf_page": 39,
+    "bbox": [57, 126, 490, 381]
+  }
+}

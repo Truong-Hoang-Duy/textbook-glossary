@@ -1,0 +1,116 @@
+{
+  "H9-cong_nghe_che_bien_thuc_pham-b01-01": {
+    "pdf_page": 7,
+    "bbox": [49, 150, 221, 356]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-02": {
+    "pdf_page": 7,
+    "bbox": [274, 524, 483, 699]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-03": {
+    "pdf_page": 8,
+    "bbox": [148, 557, 395, 672]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-04": {
+    "pdf_page": 9,
+    "bbox": [55, 96, 474, 199]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-05": {
+    "pdf_page": 9,
+    "bbox": [196, 553, 483, 698]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-06": {
+    "pdf_page": 10,
+    "bbox": [194, 294, 487, 425]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b01-07": {
+    "pdf_page": 12,
+    "bbox": [71, 550, 492, 709]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-01": {
+    "pdf_page": 15,
+    "bbox": [49, 121, 215, 294]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-02": {
+    "pdf_page": 16,
+    "bbox": [56, 522, 491, 606]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-03": {
+    "pdf_page": 17,
+    "bbox": [260, 280, 483, 385]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-04": {
+    "pdf_page": 17,
+    "bbox": [337, 467, 483, 590]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-05": {
+    "pdf_page": 18,
+    "bbox": [339, 54, 491, 174]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-06": {
+    "pdf_page": 18,
+    "bbox": [219, 465, 491, 598]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-07": {
+    "pdf_page": 19,
+    "bbox": [201, 55, 484, 182]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-08": {
+    "pdf_page": 20,
+    "bbox": [55, 319, 491, 444]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-09": {
+    "pdf_page": 21,
+    "bbox": [49, 170, 483, 317]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-10": {
+    "pdf_page": 21,
+    "bbox": [68, 578, 483, 694]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-11": {
+    "pdf_page": 22,
+    "bbox": [299, 54, 491, 183]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-12": {
+    "pdf_page": 22,
+    "bbox": [297, 565, 491, 713]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-13": {
+    "pdf_page": 23,
+    "bbox": [47, 441, 183, 578]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-14": {
+    "pdf_page": 23,
+    "bbox": [191, 441, 332, 567]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b02-15": {
+    "pdf_page": 23,
+    "bbox": [340, 441, 483, 567]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b03-01": {
+    "pdf_page": 25,
+    "bbox": [50, 210, 483, 413]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b03-02": {
+    "pdf_page": 26,
+    "bbox": [72, 578, 491, 705]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-b03-03": {
+    "pdf_page": 27,
+    "bbox": [269, 584, 485, 712],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích Hình 3.3 trải dài sang trái vượt quá lề phải của đoạn văn bên cạnh nên khung chữ nhật bao đủ chú thích bắt buộc chạm vào chữ cuối dòng bên trái."
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-on-tap-chuong-i-01": {
+    "pdf_page": 30,
+    "bbox": [56, 87, 496, 515]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-on-tap-chuong-i-02": {
+    "pdf_page": 30,
+    "bbox": [54, 571, 491, 706]
+  },
+  "H9-cong_nghe_che_bien_thuc_pham-on-tap-chuong-i-03": {
+    "pdf_page": 31,
+    "bbox": [64, 75, 483, 441]
+  }
+}

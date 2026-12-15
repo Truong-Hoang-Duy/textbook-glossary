@@ -1,0 +1,514 @@
+{
+  "unit": "cong_nghe_thiet_ke_10",
+  "subject": "cong_nghe_thiet_ke",
+  "subject_name": "Công nghệ 10 – Thiết kế và Công nghệ",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+      "volume": null,
+      "page_count": 138,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Đại cương về công nghệ",
+      "dir": "Chuong-01-Dai-cuong-ve-cong-nghe",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Công nghệ và đời sống",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Cong-nghe-va-doi-song.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            11
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Hệ thống kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-He-thong-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            12,
+            14
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Công nghệ phổ biến",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Cong-nghe-pho-bien.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            23
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Một số công nghệ mới",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Mot-so-cong-nghe-moi.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            24,
+            29
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Đánh giá công nghệ",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Danh-gia-cong-nghe.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Cách mạng công nghiệp",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Cach-mang-cong-nghiep.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            39
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Ngành nghề kĩ thuật, công nghệ",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Nganh-nghe-ki-thuat-cong-nghe.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            40,
+            43
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "tong-ket-chuong-i",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Tổng kết Chương I",
+          "lesson_type": "on_tap",
+          "file": "Tong-ket-Chuong-I.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            44,
+            44
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Vẽ kĩ thuật",
+      "dir": "Chuong-02-Ve-ki-thuat",
+      "children": [
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Bản vẽ kĩ thuật và tiêu chuẩn trình bày bản vẽ kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Ban-ve-ki-thuat-va-tieu-chuan-trinh-bay-ban-ve-ki.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            46,
+            52
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Hình chiếu vuông góc",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Hinh-chieu-vuong-goc.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            53,
+            57
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Hình cắt và mặt cắt",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Hinh-cat-va-mat-cat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            58,
+            64
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Hình chiếu trục đo",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Hinh-chieu-truc-do.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            65,
+            71
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Hình chiếu phối cảnh",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Hinh-chieu-phoi-canh.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            72,
+            75
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Biểu diễn quy ước ren",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Bieu-dien-quy-uoc-ren.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            76,
+            80
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Bản vẽ cơ khí",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Ban-ve-co-khi.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            81,
+            85
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Bản vẽ xây dựng",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Ban-ve-xay-dung.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            86,
+            93
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Vẽ kĩ thuật với sự trợ giúp của máy tính",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Ve-ki-thuat-voi-su-tro-giup-cua-may-tinh.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            94,
+            99
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "tong-ket-chuong-ii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Tổng kết Chương II",
+          "lesson_type": "on_tap",
+          "file": "Tong-ket-Chuong-II.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            100,
+            100
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Thiết kế kĩ thuật",
+      "dir": "Chuong-03-Thiet-ke-ki-thuat",
+      "children": [
+        {
+          "id": "b17",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 17",
+          "number": 17,
+          "title": "Khái quát về thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B17-Khai-quat-ve-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            102,
+            105
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b18",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 18",
+          "number": 18,
+          "title": "Quy trình thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B18-Quy-trinh-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            106,
+            109
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b19",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 19",
+          "number": 19,
+          "title": "Những yếu tố ảnh hưởng đến thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B19-Nhung-yeu-to-anh-huong-den-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            110,
+            114
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b20",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 20",
+          "number": 20,
+          "title": "Nguyên tắc thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B20-Nguyen-tac-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            115,
+            119
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b21",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 21",
+          "number": 21,
+          "title": "Phương pháp, phương tiện hỗ trợ thiết kế kĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B21-Phuong-phap-phuong-tien-ho-tro-thiet-ke-ki-thuat.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            120,
+            128
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b22",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 22",
+          "number": 22,
+          "title": "Dự án: Thiết kế sản phẩm đơn giản",
+          "lesson_type": "du_an",
+          "file": "B22-Du-an-Thiet-ke-san-pham-don-gian.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            129,
+            134
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "tong-ket-chuong-iii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Tổng kết Chương III",
+          "lesson_type": "on_tap",
+          "file": "Tong-ket-Chuong-III.md",
+          "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+          "pdf_pages": [
+            135,
+            135
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 10 Thiet ke va cong nghe - KNTT.pdf",
+      "pdf_pages": [
+        136,
+        136
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục .. PDF 136 = trang in 135)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

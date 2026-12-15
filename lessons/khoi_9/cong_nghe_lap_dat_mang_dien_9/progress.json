@@ -1,0 +1,193 @@
+{
+  "unit": "cong_nghe_lap_dat_mang_dien_9",
+  "subject": "cong_nghe_lap_dat_mang_dien",
+  "subject_name": "Công nghệ 9 – Lắp đặt mạng điện trong nhà",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "volume": null,
+      "page_count": 47,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Thiết bị đóng cắt và lấy điện trong gia đình",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Thiet-bi-dong-cat-va-lay-dien-trong-gia-dinh.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        10
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Dụng cụ đo điện cơ bản",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Dung-cu-do-dien-co-ban.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        11,
+        15
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b03",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 3",
+      "number": 3,
+      "title": "Thiết kế mạng điện trong nhà",
+      "lesson_type": "ly_thuyet",
+      "file": "B03-Thiet-ke-mang-dien-trong-nha.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        16,
+        19
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b04",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 4",
+      "number": 4,
+      "title": "Vật liệu, thiết bị và dụng cụ dùng cho lắp đặt mạng điện trong nhà",
+      "lesson_type": "ly_thuyet",
+      "file": "B04-Vat-lieu-thiet-bi-va-dung-cu-dung-cho-lap-dat-mang.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        20,
+        25
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b05",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 5",
+      "number": 5,
+      "title": "Tính toán chi phí mạng điện trong nhà",
+      "lesson_type": "ly_thuyet",
+      "file": "B05-Tinh-toan-chi-phi-mang-dien-trong-nha.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        26,
+        30
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b06",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 6",
+      "number": 6,
+      "title": "Thực hành: Lắp đặt mạng điện trong nhà",
+      "lesson_type": "thuc_hanh",
+      "file": "B06-Thuc-hanh-Lap-dat-mang-dien-trong-nha.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        31,
+        37
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b07",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 7",
+      "number": 7,
+      "title": "Một số ngành nghề liên quan đến lắp đặt mạng điện trong nhà",
+      "lesson_type": "ly_thuyet",
+      "file": "B07-Mot-so-nganh-nghe-lien-quan-den-lap-dat-mang-dien.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        38,
+        44
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 9 Lap dat mang dien trong nha - KNTT.pdf",
+      "pdf_pages": [
+        45,
+        45
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 45 = trang in 43)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

@@ -1,0 +1,88 @@
+{
+  "H12-cong_nghe_lam_nghiep_thuy_san-b23-01": {
+    "pdf_page": 121,
+    "bbox": [320, 148, 491, 280]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b23-02": {
+    "pdf_page": 121,
+    "bbox": [70, 532, 481, 684],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trọn trong nền xanh nhạt của hộp Thông tin bổ sung"
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b23-03": {
+    "pdf_page": 122,
+    "bbox": [86, 144, 448, 429]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-01": {
+    "pdf_page": 124,
+    "bbox": [315, 144, 487, 280]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-02": {
+    "pdf_page": 124,
+    "bbox": [49, 448, 485, 580]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-03": {
+    "pdf_page": 124,
+    "bbox": [338, 588, 485, 704]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-04": {
+    "pdf_page": 125,
+    "bbox": [55, 528, 491, 692]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-05": {
+    "pdf_page": 126,
+    "bbox": [293, 49, 485, 189]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-06": {
+    "pdf_page": 127,
+    "bbox": [149, 175, 387, 343]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-07": {
+    "pdf_page": 127,
+    "bbox": [55, 477, 491, 635]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-08": {
+    "pdf_page": 128,
+    "bbox": [49, 124, 485, 305]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b24-09": {
+    "pdf_page": 128,
+    "bbox": [49, 518, 302, 692]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-01": {
+    "pdf_page": 130,
+    "bbox": [314, 128, 487, 271]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-02": {
+    "pdf_page": 130,
+    "bbox": [49, 543, 485, 701]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-03": {
+    "pdf_page": 131,
+    "bbox": [297, 56, 490, 266]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-04": {
+    "pdf_page": 131,
+    "bbox": [64, 494, 481, 694]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-05": {
+    "pdf_page": 132,
+    "bbox": [49, 277, 485, 570]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-06": {
+    "pdf_page": 133,
+    "bbox": [55, 70, 491, 278]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-07": {
+    "pdf_page": 133,
+    "bbox": [55, 376, 491, 612]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-08": {
+    "pdf_page": 134,
+    "bbox": [49, 252, 485, 485]
+  },
+  "H12-cong_nghe_lam_nghiep_thuy_san-b25-09": {
+    "pdf_page": 135,
+    "bbox": [55, 132, 494, 429]
+  }
+}

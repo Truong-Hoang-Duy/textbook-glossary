@@ -1,0 +1,96 @@
+{
+  "H8-cong_nghe-b14-01": {
+    "pdf_page": 74,
+    "bbox": [52, 124, 221, 258]
+  },
+  "H8-cong_nghe-b14-02": {
+    "pdf_page": 74,
+    "bbox": [107, 355, 441, 413]
+  },
+  "H8-cong_nghe-b14-03": {
+    "pdf_page": 74,
+    "bbox": [56, 420, 492, 649],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Biểu tượng hộp Khám phá (y=651) chồng lấn theo phương dọc với dòng chú thích Hình 14.3 (y=642..652); cạnh dưới y=653 lấy trọn chú thích Hình 14.3 và chỉ chạm 2 pt mép trên biểu tượng Khám phá, không chạm chữ."
+  },
+  "H8-cong_nghe-b14-04": {
+    "pdf_page": 75,
+    "bbox": [65, 201, 483, 457]
+  },
+  "H8-cong_nghe-b14-05": {
+    "pdf_page": 75,
+    "bbox": [82, 518, 449, 581]
+  },
+  "H8-cong_nghe-b14-06": {
+    "pdf_page": 76,
+    "bbox": [98, 197, 451, 527]
+  },
+  "H8-cong_nghe-b15-01": {
+    "pdf_page": 77,
+    "bbox": [49, 130, 206, 279]
+  },
+  "H8-cong_nghe-b15-02": {
+    "pdf_page": 77,
+    "bbox": [48, 446, 483, 629]
+  },
+  "H8-cong_nghe-b15-03": {
+    "pdf_page": 78,
+    "bbox": [384, 146, 476, 245]
+  },
+  "H8-cong_nghe-b15-04": {
+    "pdf_page": 78,
+    "bbox": [79, 277, 469, 689]
+  },
+  "H8-cong_nghe-b16-01": {
+    "pdf_page": 80,
+    "bbox": [56, 143, 214, 290]
+  },
+  "H8-cong_nghe-b16-02": {
+    "pdf_page": 80,
+    "bbox": [98, 396, 432, 689]
+  },
+  "H8-cong_nghe-b16-03": {
+    "pdf_page": 81,
+    "bbox": [148, 90, 383, 215]
+  },
+  "H8-cong_nghe-b16-04": {
+    "pdf_page": 82,
+    "bbox": [60, 180, 489, 288]
+  },
+  "H8-cong_nghe-b16-05": {
+    "pdf_page": 82,
+    "bbox": [351, 313, 485, 412]
+  },
+  "H8-cong_nghe-b16-06": {
+    "pdf_page": 82,
+    "bbox": [199, 490, 507, 706]
+  },
+  "H8-cong_nghe-b16-07": {
+    "pdf_page": 84,
+    "bbox": [203, 98, 498, 282]
+  },
+  "H8-cong_nghe-b16-08": {
+    "pdf_page": 84,
+    "bbox": [353, 299, 506, 449]
+  },
+  "H8-cong_nghe-b16-09": {
+    "pdf_page": 84,
+    "bbox": [214, 459, 499, 710]
+  },
+  "H8-cong_nghe-b16-10": {
+    "pdf_page": 86,
+    "bbox": [57, 158, 480, 359]
+  },
+  "H8-cong_nghe-b16-11": {
+    "pdf_page": 86,
+    "bbox": [96, 452, 469, 702]
+  },
+  "H8-cong_nghe-b17-01": {
+    "pdf_page": 88,
+    "bbox": [56, 143, 214, 290]
+  },
+  "H8-cong_nghe-on-tap-chuong-iv-01": {
+    "pdf_page": 93,
+    "bbox": [48, 109, 483, 431]
+  }
+}

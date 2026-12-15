@@ -1,0 +1,413 @@
+{
+  "unit": "cong_nghe_6",
+  "subject": "cong_nghe",
+  "subject_name": "Công nghệ",
+  "grade": 6,
+  "files": [
+    {
+      "file": "SGK Cong nghe 6 - KNTT.pdf",
+      "volume": null,
+      "page_count": 78,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        7
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Nhà ở",
+      "dir": "Chuong-01-Nha-o",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Khái quát về nhà ở",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Khai-quat-ve-nha-o.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            9,
+            12
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Xây dựng nhà ở",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Xay-dung-nha-o.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            13,
+            16
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Ngôi nhà thông minh",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Ngoi-nha-thong-minh.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            17,
+            20
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-i",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương I",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-I.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            21,
+            21
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Bảo quản và chế biến thực phẩm",
+      "dir": "Chuong-02-Bao-quan-va-che-bien-thuc-pham",
+      "children": [
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Thực phẩm và dinh dưỡng",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Thuc-pham-va-dinh-duong.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            23,
+            26
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Phương pháp bảo quản và chế biến thực phẩm",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Phuong-phap-bao-quan-va-che-bien-thuc-pham.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            27,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Dự án: Bữa ăn kết nối yêu thương",
+          "lesson_type": "du_an",
+          "file": "B06-Du-an-Bua-an-ket-noi-yeu-thuong.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            38
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-ii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương II",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-II.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            39,
+            39
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương III",
+      "number": 3,
+      "title": "Trang phục và thời trang",
+      "dir": "Chuong-03-Trang-phuc-va-thoi-trang",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Trang phục trong đời sống",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Trang-phuc-trong-doi-song.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            41,
+            44
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Sử dụng và bảo quản trang phục",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Su-dung-va-bao-quan-trang-phuc.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            45,
+            51
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Thời trang",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Thoi-trang.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            52,
+            53
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương III",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-III.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            54,
+            54
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương IV",
+      "number": 4,
+      "title": "Đồ dùng điện trong gia đình",
+      "dir": "Chuong-04-Do-dung-dien-trong-gia-dinh",
+      "children": [
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Khái quát về đồ dùng điện trong gia đình",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Khai-quat-ve-do-dung-dien-trong-gia-dinh.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            56,
+            60
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Đèn điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Den-dien.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            61,
+            64
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Nồi cơm điện",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Noi-com-dien.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            65,
+            68
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Bếp hồng ngoại",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Bep-hong-ngoai.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            69,
+            72
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Dự án: An toàn và tiết kiệm điện năng trong gia đình",
+          "lesson_type": "du_an",
+          "file": "B14-Du-an-An-toan-va-tiet-kiem-dien-nang-trong-gia.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            73,
+            74
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-iv",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương IV",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-IV.md",
+          "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+          "pdf_pages": [
+            75,
+            75
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 6 - KNTT.pdf",
+      "pdf_pages": [
+        76,
+        76
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 3 = trang in 2 .. PDF 76 = trang in 75). Bảng cuối sách là mục lục tra trang cho hộp Giải nghĩa thuật ngữ in ngay lề bài học."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

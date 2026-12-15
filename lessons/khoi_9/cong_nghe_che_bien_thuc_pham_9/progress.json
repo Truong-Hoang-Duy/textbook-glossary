@@ -1,0 +1,247 @@
+{
+  "unit": "cong_nghe_che_bien_thuc_pham_9",
+  "subject": "cong_nghe_che_bien_thuc_pham",
+  "subject_name": "Công nghệ 9 – Chế biến thực phẩm",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+      "volume": null,
+      "page_count": 71,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "c01",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương I",
+      "number": 1,
+      "title": "Dinh dưỡng và thực phẩm",
+      "dir": "Chuong-01-Dinh-duong-va-thuc-pham",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Thành phần dinh dưỡng trong thực phẩm",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Thanh-phan-dinh-duong-trong-thuc-pham.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            14
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Lựa chọn và bảo quản thực phẩm",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Lua-chon-va-bao-quan-thuc-pham.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            24
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Một số ngành nghề liên quan đến chế biến thực phẩm",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Mot-so-nganh-nghe-lien-quan-den-che-bien-thuc-pham.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            25,
+            29
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-i",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương I",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-I.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            31
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "role": "group",
+      "kind": "chuong",
+      "label": "Chương II",
+      "number": 2,
+      "title": "Tổ chức và chế biến món ăn",
+      "dir": "Chuong-02-To-chuc-va-che-bien-mon-an",
+      "children": [
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "An toàn lao động và an toàn vệ sinh thực phẩm",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-An-toan-lao-dong-va-an-toan-ve-sinh-thuc-pham.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            32,
+            41
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Dự án: Tính toán chi phí bữa ăn theo thực đơn",
+          "lesson_type": "du_an",
+          "file": "B05-Du-an-Tinh-toan-chi-phi-bua-an-theo-thuc-don.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            42,
+            45
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Chế biến thực phẩm có sử dụng nhiệt",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Che-bien-thuc-pham-co-su-dung-nhiet.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            46,
+            60
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Chế biến thực phẩm không sử dụng nhiệt",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Che-bien-thuc-pham-khong-su-dung-nhiet.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            61,
+            66
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "on-tap-chuong-ii",
+          "role": "lesson",
+          "kind": "on_tap",
+          "label": null,
+          "number": null,
+          "title": "Ôn tập Chương II",
+          "lesson_type": "on_tap",
+          "file": "On-tap-Chuong-II.md",
+          "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+          "pdf_pages": [
+            67,
+            68
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ dùng trong sách",
+      "file": "Giai-thich-mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Cong nghe 9 Che bien thuc pham - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        69
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 69 = trang in 67)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

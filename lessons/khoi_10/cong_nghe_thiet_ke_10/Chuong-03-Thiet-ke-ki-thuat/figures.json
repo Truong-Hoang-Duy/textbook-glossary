@@ -1,0 +1,128 @@
+{
+  "H10-cong_nghe_thiet_ke-b17-01": {
+    "pdf_page": 102,
+    "bbox": [120, 222, 344, 426]
+  },
+  "H10-cong_nghe_thiet_ke-b17-02": {
+    "pdf_page": 103,
+    "bbox": [108, 325, 472, 620]
+  },
+  "H10-cong_nghe_thiet_ke-b17-03": {
+    "pdf_page": 104,
+    "bbox": [330, 221, 476, 386]
+  },
+  "H10-cong_nghe_thiet_ke-b17-04": {
+    "pdf_page": 104,
+    "bbox": [92, 469, 452, 686]
+  },
+  "H10-cong_nghe_thiet_ke-b18-01": {
+    "pdf_page": 106,
+    "bbox": [37, 215, 333, 391]
+  },
+  "H10-cong_nghe_thiet_ke-b18-02": {
+    "pdf_page": 106,
+    "bbox": [278, 435, 493, 696]
+  },
+  "H10-cong_nghe_thiet_ke-b18-03": {
+    "pdf_page": 107,
+    "bbox": [60, 314, 491, 535]
+  },
+  "H10-cong_nghe_thiet_ke-b19-01": {
+    "pdf_page": 110,
+    "bbox": [39, 209, 333, 355]
+  },
+  "H10-cong_nghe_thiet_ke-b19-02": {
+    "pdf_page": 110,
+    "bbox": [75, 546, 463, 687]
+  },
+  "H10-cong_nghe_thiet_ke-b19-03": {
+    "pdf_page": 111,
+    "bbox": [62, 202, 493, 358]
+  },
+  "H10-cong_nghe_thiet_ke-b19-04": {
+    "pdf_page": 111,
+    "bbox": [248, 521, 482, 691]
+  },
+  "H10-cong_nghe_thiet_ke-b19-05": {
+    "pdf_page": 112,
+    "bbox": [210, 322, 468, 415]
+  },
+  "H10-cong_nghe_thiet_ke-b19-06": {
+    "pdf_page": 112,
+    "bbox": [328, 572, 485, 687],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 19.6 nằm trong nền xanh dương của hộp Thông tin bổ sung (saturation > 50), không có khe trắng tách giữa đoạn chữ phía trên và hình."
+  },
+  "H10-cong_nghe_thiet_ke-b19-07": {
+    "pdf_page": 113,
+    "bbox": [301, 51, 494, 411]
+  },
+  "H10-cong_nghe_thiet_ke-b19-08": {
+    "pdf_page": 114,
+    "bbox": [93, 152, 438, 343]
+  },
+  "H10-cong_nghe_thiet_ke-b20-01": {
+    "pdf_page": 115,
+    "bbox": [64, 227, 375, 461]
+  },
+  "H10-cong_nghe_thiet_ke-b20-02": {
+    "pdf_page": 116,
+    "bbox": [223, 105, 487, 252]
+  },
+  "H10-cong_nghe_thiet_ke-b20-03": {
+    "pdf_page": 116,
+    "bbox": [93, 460, 440, 556]
+  },
+  "H10-cong_nghe_thiet_ke-b20-04": {
+    "pdf_page": 117,
+    "bbox": [67, 404, 492, 618],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 20.4 nằm trong nền xanh dương của hộp Thông tin bổ sung (saturation > 50), không có khe trắng tách giữa đoạn chữ phía trên và hình."
+  },
+  "H10-cong_nghe_thiet_ke-b20-05": {
+    "pdf_page": 119,
+    "bbox": [120, 117, 440, 439]
+  },
+  "H10-cong_nghe_thiet_ke-b21-01": {
+    "pdf_page": 120,
+    "bbox": [39, 211, 349, 432]
+  },
+  "H10-cong_nghe_thiet_ke-b21-02": {
+    "pdf_page": 122,
+    "bbox": [75, 541, 466, 697]
+  },
+  "H10-cong_nghe_thiet_ke-b21-03": {
+    "pdf_page": 123,
+    "bbox": [47, 124, 499, 480]
+  },
+  "H10-cong_nghe_thiet_ke-b21-04": {
+    "pdf_page": 124,
+    "bbox": [39, 48, 492, 352]
+  },
+  "H10-cong_nghe_thiet_ke-b21-05": {
+    "pdf_page": 125,
+    "bbox": [302, 78, 471, 272]
+  },
+  "H10-cong_nghe_thiet_ke-b21-06": {
+    "pdf_page": 127,
+    "bbox": [69, 392, 497, 690],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích Hình 21.5 nằm sát mép đường viền nét đứt đáy khung ví dụ, nên cạnh trái và phải đi qua 1 điểm đường nét đứt đáy khung để không xén chân chữ chú thích."
+  },
+  "H10-cong_nghe_thiet_ke-b21-07": {
+    "pdf_page": 128,
+    "bbox": [55, 226, 488, 449]
+  },
+  "H10-cong_nghe_thiet_ke-b22-01": {
+    "pdf_page": 129,
+    "bbox": [125, 205, 452, 393]
+  },
+  "H10-cong_nghe_thiet_ke-b22-02": {
+    "pdf_page": 132,
+    "bbox": [117, 475, 417, 705]
+  },
+  "H10-cong_nghe_thiet_ke-tong-ket-chuong-iii-01": {
+    "pdf_page": 135,
+    "bbox": [50, 123, 499, 638]
+  }
+}

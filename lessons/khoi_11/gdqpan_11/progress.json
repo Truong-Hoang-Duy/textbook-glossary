@@ -1,0 +1,241 @@
+{
+  "unit": "gdqpan_11",
+  "subject": "gdqpan",
+  "subject_name": "Giáo dục Quốc phòng và An ninh",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "volume": null,
+      "page_count": 70,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Bao-ve-chu-quyen-lanh-tho-bien-gioi-quoc-gia-nuoc.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        11
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Luat-Nghia-vu-quan-su-va-trach-nhiem-cua-hoc-sinh.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        12,
+        19
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b03",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 3",
+      "number": 3,
+      "title": "Phòng chống tệ nạn xã hội ở Việt Nam trong thời kì hội nhập quốc tế",
+      "lesson_type": "ly_thuyet",
+      "file": "B03-Phong-chong-te-nan-xa-hoi-o-Viet-Nam-trong-thoi-ki.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        20,
+        24
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b04",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 4",
+      "number": 4,
+      "title": "Một số vấn đề về vi phạm pháp luật bảo vệ môi trường",
+      "lesson_type": "ly_thuyet",
+      "file": "B04-Mot-so-van-de-ve-vi-pham-phap-luat-bao-ve-moi.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        25,
+        30
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b05",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 5",
+      "number": 5,
+      "title": "Kiến thức phổ thông về phòng không nhân dân",
+      "lesson_type": "ly_thuyet",
+      "file": "B05-Kien-thuc-pho-thong-ve-phong-khong-nhan-dan.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        31,
+        36
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b06",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 6",
+      "number": 6,
+      "title": "Giới thiệu một số loại súng bộ binh, thuốc nổ, vật cản và vũ khí tự tạo",
+      "lesson_type": "ly_thuyet",
+      "file": "B06-Gioi-thieu-mot-so-loai-sung-bo-binh-thuoc-no-vat.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        37,
+        46
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b07",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 7",
+      "number": 7,
+      "title": "Pháp luật về quản lí vũ khí, vật liệu nổ, công cụ hỗ trợ",
+      "lesson_type": "ly_thuyet",
+      "file": "B07-Phap-luat-ve-quan-li-vu-khi-vat-lieu-no-cong-cu-ho.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        47,
+        50
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b08",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 8",
+      "number": 8,
+      "title": "Lợi dụng địa hình, địa vật",
+      "lesson_type": "ly_thuyet",
+      "file": "B08-Loi-dung-dia-hinh-dia-vat.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        51,
+        54
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b09",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 9",
+      "number": 9,
+      "title": "Nhìn, nghe, phát hiện địch, chỉ mục tiêu, truyền tin liên lạc, báo cáo",
+      "lesson_type": "ly_thuyet",
+      "file": "B09-Nhin-nghe-phat-hien-dich-chi-muc-tieu-truyen-tin.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        55,
+        59
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b10",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 10",
+      "number": 10,
+      "title": "Kĩ thuật sử dụng lựu đạn",
+      "lesson_type": "ly_thuyet",
+      "file": "B10-Ki-thuat-su-dung-luu-dan.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        60,
+        67
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích một số thuật ngữ",
+      "file": "Bang-giai-thich-mot-so-thuat-ngu.md",
+      "source_file": "SGK Giao duc quoc phong va an ninh 11 - KNTT.pdf",
+      "pdf_pages": [
+        68,
+        68
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 3 = trang in 2 .. PDF 68 = trang in 67 Bảng giải thích một số thuật ngữ)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}
