@@ -1,0 +1,48 @@
+{
+  "H10-gdtc_cau_long-p02-cd04-b01-01": {
+    "pdf_page": 46,
+    "bbox": [48, 66, 496, 290]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b01-02": {
+    "pdf_page": 46,
+    "bbox": [46, 509, 502, 708]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b01-03": {
+    "pdf_page": 47,
+    "bbox": [128, 264, 406, 405]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b01-04": {
+    "pdf_page": 47,
+    "bbox": [111, 462, 424, 603]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b01-05": {
+    "pdf_page": 48,
+    "bbox": [118, 52, 426, 211]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b01-06": {
+    "pdf_page": 48,
+    "bbox": [110, 389, 444, 542]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b02-01": {
+    "pdf_page": 49,
+    "bbox": [112, 556, 418, 708]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b02-02": {
+    "pdf_page": 50,
+    "bbox": [130, 214, 424, 396]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b02-03": {
+    "pdf_page": 50,
+    "bbox": [250, 587, 496, 708],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chữ 'sân đối diện.' phía trên (x=246..310, y=572..582) ngang hàng theo trục y với đỉnh cột lưới của Hình 3 (x=395, y=582), nên không có khung chữ nhật nào vừa bỏ hẳn chữ đoạn văn vừa hở trên đỉnh cột lưới; chọn y0=587 (khung y=583) để tránh dính chữ, chỉ chạm 2 điểm đầu cột lưới."
+  },
+  "H10-gdtc_cau_long-p02-cd04-b02-04": {
+    "pdf_page": 51,
+    "bbox": [126, 127, 418, 260]
+  },
+  "H10-gdtc_cau_long-p02-cd04-b02-05": {
+    "pdf_page": 51,
+    "bbox": [146, 390, 402, 524]
+  }
+}

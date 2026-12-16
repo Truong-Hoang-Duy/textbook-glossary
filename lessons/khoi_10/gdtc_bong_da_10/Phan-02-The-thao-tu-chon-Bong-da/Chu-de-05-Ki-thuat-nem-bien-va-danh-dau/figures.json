@@ -1,0 +1,82 @@
+{
+  "H10-gdtc_bong_da-p02-cd05-b01-01": {
+    "pdf_page": 49,
+    "bbox": [46, 55, 488, 267]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-02": {
+    "pdf_page": 49,
+    "bbox": [65, 509, 486, 697],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh quả bóng bên phải (y=506) nằm sát đáy chữ g trong 'ném bóng.' bên trái (y=505), không có khoảng trắng dọc giữa hai đối tượng"
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-03": {
+    "pdf_page": 50,
+    "bbox": [72, 194, 484, 395]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-04": {
+    "pdf_page": 50,
+    "bbox": [269, 468, 485, 673],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái chạm nhẹ dấu câu cuối dòng cột văn bản bên trái (cách chữ H của chú thích Hình 4 chỉ 1 pt)"
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-05": {
+    "pdf_page": 51,
+    "bbox": [146, 98, 394, 293]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-06": {
+    "pdf_page": 51,
+    "bbox": [167, 358, 373, 483]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-07": {
+    "pdf_page": 51,
+    "bbox": [132, 552, 428, 708]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-08": {
+    "pdf_page": 52,
+    "bbox": [108, 133, 456, 310]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-09": {
+    "pdf_page": 52,
+    "bbox": [111, 363, 454, 523]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b01-10": {
+    "pdf_page": 53,
+    "bbox": [46, 55, 488, 334]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-01": {
+    "pdf_page": 55,
+    "bbox": [53, 49, 478, 285]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-02": {
+    "pdf_page": 55,
+    "bbox": [96, 485, 449, 708]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-03": {
+    "pdf_page": 56,
+    "bbox": [111, 174, 445, 439]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-04": {
+    "pdf_page": 56,
+    "bbox": [368, 475, 462, 689]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-05": {
+    "pdf_page": 57,
+    "bbox": [98, 86, 442, 337],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh quả bóng (y=83) nằm sát đáy dòng 'rơi xuống (H.5).' (y=82), không có khoảng trắng dọc giữa hai đối tượng"
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-06": {
+    "pdf_page": 57,
+    "bbox": [88, 435, 418, 564]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-07": {
+    "pdf_page": 58,
+    "bbox": [128, 55, 417, 204]
+  },
+  "H10-gdtc_bong_da-p02-cd05-b02-08": {
+    "pdf_page": 58,
+    "bbox": [51, 346, 493, 603],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đáy chú thích Hình 8 (y=606) nằm sát chấm vàng đỉnh biểu tượng VẬN DỤNG bên trái (y=607), không có khoảng trắng dọc giữa hai đối tượng"
+  }
+}

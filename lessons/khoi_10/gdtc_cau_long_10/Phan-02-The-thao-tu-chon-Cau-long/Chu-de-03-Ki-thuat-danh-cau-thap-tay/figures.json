@@ -1,0 +1,124 @@
+{
+  "H10-gdtc_cau_long-p02-cd03-b01-01": {
+    "pdf_page": 30,
+    "bbox": [264, 556, 496, 702]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-02": {
+    "pdf_page": 31,
+    "bbox": [286, 51, 480, 222]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-03": {
+    "pdf_page": 31,
+    "bbox": [76, 435, 476, 550]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-04": {
+    "pdf_page": 32,
+    "bbox": [166, 58, 406, 211]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-05": {
+    "pdf_page": 32,
+    "bbox": [52, 371, 496, 519]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-06": {
+    "pdf_page": 33,
+    "bbox": [298, 52, 472, 218]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-07": {
+    "pdf_page": 33,
+    "bbox": [81, 230, 469, 416],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên (y=226) trùng ngang chân dấu ngoặc của '(H.7).' (y=226–227) và đỉnh cột lưới Hình 7 (y=226), không có dòng trắng ngang tách biệt."
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-08": {
+    "pdf_page": 33,
+    "bbox": [140, 522, 390, 716]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b01-09": {
+    "pdf_page": 34,
+    "bbox": [86, 270, 460, 468]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-01": {
+    "pdf_page": 35,
+    "bbox": [159, 553, 358, 714]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-02": {
+    "pdf_page": 36,
+    "bbox": [40, 269, 502, 408]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-03": {
+    "pdf_page": 36,
+    "bbox": [405, 507, 492, 660]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-04": {
+    "pdf_page": 37,
+    "bbox": [138, 36, 408, 176]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-05": {
+    "pdf_page": 37,
+    "bbox": [273, 185, 488, 329]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b02-06": {
+    "pdf_page": 37,
+    "bbox": [118, 455, 430, 586],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh tóc học sinh đứng giữa (y=451) ngang bằng nét dưới chữ g của dòng văn bản phía trên (y=451–452), không có dòng trắng ngang tách biệt."
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-01": {
+    "pdf_page": 38,
+    "bbox": [100, 525, 450, 698],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh tóc nhân vật bên phải (y=522) sát ngay dưới nét dưới chữ g của dòng văn bản phía trên (y=521), cách nhau <1 pt."
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-02": {
+    "pdf_page": 39,
+    "bbox": [68, 223, 476, 450]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-03": {
+    "pdf_page": 39,
+    "bbox": [326, 541, 498, 710]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-04": {
+    "pdf_page": 40,
+    "bbox": [286, 48, 490, 175]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-05": {
+    "pdf_page": 40,
+    "bbox": [276, 183, 497, 313]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b03-06": {
+    "pdf_page": 40,
+    "bbox": [273, 344, 500, 464]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-01": {
+    "pdf_page": 41,
+    "bbox": [70, 530, 452, 710],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu nhân vật bên phải (y=533) trùng độ cao với dòng cuối đoạn Thực hiện (y=527–539); mép trên (y=526) chạm 1 điểm dấu chữ giữa hai dòng văn bản để giữ trọn đầu nhân vật."
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-02": {
+    "pdf_page": 42,
+    "bbox": [99, 250, 446, 416]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-03": {
+    "pdf_page": 42,
+    "bbox": [107, 502, 443, 678]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-04": {
+    "pdf_page": 43,
+    "bbox": [95, 261, 440, 401],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh cột lưới Hình 4 (y=257) sát ngay dưới dòng chữ 'cầu treo.' phía trên (y=256), cách nhau <1 pt."
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-05": {
+    "pdf_page": 43,
+    "bbox": [95, 460, 440, 594]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-06": {
+    "pdf_page": 44,
+    "bbox": [87, 49, 458, 199]
+  },
+  "H10-gdtc_cau_long-p02-cd03-b04-07": {
+    "pdf_page": 44,
+    "bbox": [78, 227, 444, 440]
+  }
+}

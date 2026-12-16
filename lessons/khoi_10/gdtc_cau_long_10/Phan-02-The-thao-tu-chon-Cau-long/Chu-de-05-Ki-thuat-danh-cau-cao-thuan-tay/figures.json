@@ -1,0 +1,80 @@
+{
+  "H10-gdtc_cau_long-p02-cd05-b01-01": {
+    "pdf_page": 53,
+    "bbox": [96, 54, 434, 250]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b01-02": {
+    "pdf_page": 53,
+    "bbox": [51, 487, 485, 686]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b01-03": {
+    "pdf_page": 54,
+    "bbox": [368, 111, 483, 298]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b01-04": {
+    "pdf_page": 54,
+    "bbox": [134, 344, 408, 486]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b01-05": {
+    "pdf_page": 54,
+    "bbox": [124, 568, 423, 706]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b01-06": {
+    "pdf_page": 55,
+    "bbox": [127, 221, 432, 372]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-01": {
+    "pdf_page": 56,
+    "bbox": [100, 534, 446, 716]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-02": {
+    "pdf_page": 57,
+    "bbox": [44, 238, 489, 435]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-03": {
+    "pdf_page": 57,
+    "bbox": [308, 508, 450, 686]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-04": {
+    "pdf_page": 58,
+    "bbox": [270, 29, 492, 156]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-05": {
+    "pdf_page": 58,
+    "bbox": [271, 167, 487, 293]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b02-06": {
+    "pdf_page": 58,
+    "bbox": [140, 433, 406, 590]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-01": {
+    "pdf_page": 59,
+    "bbox": [122, 572, 405, 723]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-02": {
+    "pdf_page": 60,
+    "bbox": [102, 259, 443, 438]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-03": {
+    "pdf_page": 60,
+    "bbox": [106, 531, 441, 706],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng 'Kết thúc: Về TTCB.' (x=56..171, y=528..537) chồng theo phương đứng với đỉnh vợt hình 3c (y=532) và nằm phía trên đầu chú thích 'Hình 3.' (x=108..437), nên mọi khung chữ nhật bao đủ cả đỉnh vợt và chú thích đều buộc phải cắt qua chữ 'thúc:' ở cạnh trái"
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-04": {
+    "pdf_page": 61,
+    "bbox": [84, 253, 452, 384]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-05": {
+    "pdf_page": 61,
+    "bbox": [84, 439, 452, 577]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-06": {
+    "pdf_page": 62,
+    "bbox": [74, 72, 470, 208]
+  },
+  "H10-gdtc_cau_long-p02-cd05-b03-07": {
+    "pdf_page": 62,
+    "bbox": [143, 362, 389, 507]
+  }
+}

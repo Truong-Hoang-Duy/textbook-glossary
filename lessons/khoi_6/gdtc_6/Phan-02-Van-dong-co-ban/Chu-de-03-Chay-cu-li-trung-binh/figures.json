@@ -1,0 +1,52 @@
+{
+  "H6-gdtc-p02-cd03-b01-01": {
+    "pdf_page": 39,
+    "bbox": [122, 179, 406, 363]
+  },
+  "H6-gdtc-p02-cd03-b01-02": {
+    "pdf_page": 39,
+    "bbox": [279, 567, 474, 707]
+  },
+  "H6-gdtc-p02-cd03-b01-03": {
+    "pdf_page": 40,
+    "bbox": [76, 135, 454, 260]
+  },
+  "H6-gdtc-p02-cd03-b01-04": {
+    "pdf_page": 40,
+    "bbox": [41, 344, 483, 468]
+  },
+  "H6-gdtc-p02-cd03-b01-05": {
+    "pdf_page": 41,
+    "bbox": [56, 225, 503, 522]
+  },
+  "H6-gdtc-p02-cd03-b02-01": {
+    "pdf_page": 42,
+    "bbox": [74, 422, 432, 614],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu giáo viên trong Hình 1 sát chân chữ dòng văn bản phía trên bên trái"
+  },
+  "H6-gdtc-p02-cd03-b02-02": {
+    "pdf_page": 43,
+    "bbox": [73, 152, 424, 287]
+  },
+  "H6-gdtc-p02-cd03-b02-03": {
+    "pdf_page": 43,
+    "bbox": [309, 477, 492, 629]
+  },
+  "H6-gdtc-p02-cd03-b02-04": {
+    "pdf_page": 44,
+    "bbox": [52, 266, 426, 495]
+  },
+  "H6-gdtc-p02-cd03-b03-01": {
+    "pdf_page": 45,
+    "bbox": [108, 412, 407, 567]
+  },
+  "H6-gdtc-p02-cd03-b03-02": {
+    "pdf_page": 46,
+    "bbox": [55, 359, 476, 683]
+  },
+  "H6-gdtc-p02-cd03-b03-03": {
+    "pdf_page": 48,
+    "bbox": [58, 66, 484, 306]
+  }
+}

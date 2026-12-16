@@ -1,0 +1,70 @@
+{
+  "H11-gdtc_cau_long-p02-cd02-b01-01": {
+    "pdf_page": 19,
+    "bbox": [48, 428, 488, 704]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-02": {
+    "pdf_page": 20,
+    "bbox": [48, 302, 486, 536],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên (y=298 pt) sát đỉnh đầu giáo viên để tránh dính chân chữ 'g' của đoạn văn phía trên (y=297 pt)."
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-03": {
+    "pdf_page": 21,
+    "bbox": [250, 46, 492, 318]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-04": {
+    "pdf_page": 21,
+    "bbox": [252, 350, 492, 610]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-05": {
+    "pdf_page": 22,
+    "bbox": [250, 80, 488, 255]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-06": {
+    "pdf_page": 22,
+    "bbox": [116, 292, 438, 474]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-07": {
+    "pdf_page": 22,
+    "bbox": [106, 534, 452, 706]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-08": {
+    "pdf_page": 23,
+    "bbox": [211, 76, 510, 244]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b01-09": {
+    "pdf_page": 23,
+    "bbox": [202, 360, 494, 574]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-01": {
+    "pdf_page": 24,
+    "bbox": [190, 504, 494, 706]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-02": {
+    "pdf_page": 25,
+    "bbox": [208, 236, 492, 426]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-03": {
+    "pdf_page": 25,
+    "bbox": [225, 502, 496, 705]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-04": {
+    "pdf_page": 26,
+    "bbox": [204, 90, 492, 252]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-05": {
+    "pdf_page": 26,
+    "bbox": [114, 306, 430, 460],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên (y=302 pt) sát đỉnh cột lưới để tránh dính dấu ngoặc '(H.5)' của dòng văn bản phía trên (y=301 pt)."
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-06": {
+    "pdf_page": 26,
+    "bbox": [102, 545, 432, 708]
+  },
+  "H11-gdtc_cau_long-p02-cd02-b02-07": {
+    "pdf_page": 27,
+    "bbox": [56, 250, 494, 514]
+  }
+}

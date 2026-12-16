@@ -1,0 +1,76 @@
+{
+  "H12-gdtc_bong_da-p02-cd02-b01-01": {
+    "pdf_page": 30,
+    "bbox": [49, 126, 488, 311]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-02": {
+    "pdf_page": 30,
+    "bbox": [354, 319, 495, 447],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chữ 'mắt' của đoạn văn bên trái (x=350) tiếp giáp trực tiếp với chữ 'H' nghiêng của chú thích Hình 2 (x=351), không có cột trắng ở giữa."
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-03": {
+    "pdf_page": 31,
+    "bbox": [49, 109, 491, 266]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-04": {
+    "pdf_page": 32,
+    "bbox": [110, 52, 469, 196]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-05": {
+    "pdf_page": 32,
+    "bbox": [88, 272, 446, 435]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-06": {
+    "pdf_page": 32,
+    "bbox": [54, 478, 479, 642]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-07": {
+    "pdf_page": 33,
+    "bbox": [115, 53, 463, 195]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b01-08": {
+    "pdf_page": 33,
+    "bbox": [55, 364, 492, 573]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-01": {
+    "pdf_page": 35,
+    "bbox": [55, 58, 492, 255]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-02": {
+    "pdf_page": 35,
+    "bbox": [56, 494, 505, 648]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-03": {
+    "pdf_page": 36,
+    "bbox": [60, 193, 500, 330]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-04": {
+    "pdf_page": 36,
+    "bbox": [204, 461, 487, 584]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-05": {
+    "pdf_page": 36,
+    "bbox": [204, 592, 488, 716]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-06": {
+    "pdf_page": 37,
+    "bbox": [232, 78, 492, 224]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-07": {
+    "pdf_page": 37,
+    "bbox": [232, 233, 492, 339]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-08": {
+    "pdf_page": 37,
+    "bbox": [232, 348, 492, 528]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-09": {
+    "pdf_page": 37,
+    "bbox": [198, 539, 492, 706]
+  },
+  "H12-gdtc_bong_da-p02-cd02-b02-10": {
+    "pdf_page": 38,
+    "bbox": [49, 227, 486, 478]
+  }
+}

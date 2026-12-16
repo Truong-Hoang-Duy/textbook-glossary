@@ -1,0 +1,56 @@
+{
+  "H12-gdtc_bong_da-p02-cd04-b01-01": {
+    "pdf_page": 50,
+    "bbox": [68, 116, 478, 393]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b01-02": {
+    "pdf_page": 51,
+    "bbox": [48, 40, 497, 279]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b01-03": {
+    "pdf_page": 52,
+    "bbox": [70, 93, 488, 252]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b01-04": {
+    "pdf_page": 52,
+    "bbox": [63, 384, 488, 605]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b01-05": {
+    "pdf_page": 53,
+    "bbox": [52, 181, 493, 452]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-01": {
+    "pdf_page": 55,
+    "bbox": [132, 51, 405, 342]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-02": {
+    "pdf_page": 55,
+    "bbox": [194, 540, 489, 710]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-03": {
+    "pdf_page": 56,
+    "bbox": [374, 156, 489, 392]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-04": {
+    "pdf_page": 56,
+    "bbox": [152, 538, 387, 714]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-05": {
+    "pdf_page": 57,
+    "bbox": [191, 77, 493, 230]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-06": {
+    "pdf_page": 57,
+    "bbox": [191, 258, 493, 462]
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-07": {
+    "pdf_page": 57,
+    "bbox": [188, 480, 494, 659],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chữ 'Hình 7.' nhô sang trái tới x=184 pt, chồng ngang ~0,5 pt với lề phải cột văn bản bên trái (kết thúc ở x=184,5 pt), không tồn tại khung chữ nhật giữ trọn chú thích mà không chạm mép văn bản."
+  },
+  "H12-gdtc_bong_da-p02-cd04-b02-08": {
+    "pdf_page": 58,
+    "bbox": [72, 224, 488, 520]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "H12-gdtc_bong_da-p02-cd06-b01-01": {
+    "pdf_page": 71,
+    "bbox": [54, 156, 494, 398]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-02": {
+    "pdf_page": 72,
+    "bbox": [50, 54, 492, 193]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-03": {
+    "pdf_page": 72,
+    "bbox": [88, 478, 454, 705]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-04": {
+    "pdf_page": 73,
+    "bbox": [224, 75, 492, 176]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-05": {
+    "pdf_page": 73,
+    "bbox": [54, 245.4, 495, 414],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên (y=241) sát đáy dấu ngoặc dòng '(H.5).' (y=241) ngay phía trên đỉnh đầu người đứng góc phải (y=242), không có dải trắng 1 pt tách biệt."
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-06": {
+    "pdf_page": 73,
+    "bbox": [158, 454, 397, 670]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b01-07": {
+    "pdf_page": 74,
+    "bbox": [71, 250, 486, 514]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-01": {
+    "pdf_page": 76,
+    "bbox": [70, 56, 487, 312]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-02": {
+    "pdf_page": 76,
+    "bbox": [48, 591, 490, 714],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên (y=587) giao cùng hàng giữa chân chữ 'g/(H.2d)' dòng trên (y=587-588) và đỉnh đầu cầu thủ a bên phải (y=587); cạnh dưới (y=718) giao cùng hàng giữa chấm dưới chú thích (y=718) và đỉnh số trang 74 góc trái (y=718)."
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-03": {
+    "pdf_page": 77,
+    "bbox": [318, 284, 486, 476]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-04": {
+    "pdf_page": 77,
+    "bbox": [119, 528, 438, 704]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-05": {
+    "pdf_page": 78,
+    "bbox": [174, 56, 486, 197]
+  },
+  "H12-gdtc_bong_da-p02-cd06-b02-06": {
+    "pdf_page": 78,
+    "bbox": [171, 326, 486, 568]
+  }
+}

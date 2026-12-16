@@ -1,0 +1,38 @@
+{
+  "H12-gdtc_bong_ro-p02-cd01-b01-01": {
+    "pdf_page": 15,
+    "bbox": [155, 260, 370, 560]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-01": {
+    "pdf_page": 18,
+    "bbox": [96, 204, 485, 434]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-02": {
+    "pdf_page": 23,
+    "bbox": [140, 44, 404, 249]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-03": {
+    "pdf_page": 23,
+    "bbox": [54, 483, 489, 693]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-04": {
+    "pdf_page": 24,
+    "bbox": [50, 69, 485, 258]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-05": {
+    "pdf_page": 24,
+    "bbox": [50, 268, 484, 460]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-06": {
+    "pdf_page": 24,
+    "bbox": [50, 494, 484, 693]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-07": {
+    "pdf_page": 25,
+    "bbox": [55, 50, 489, 278]
+  },
+  "H12-gdtc_bong_ro-p02-cd01-b02-08": {
+    "pdf_page": 25,
+    "bbox": [55, 298, 489, 524]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "H10-gdtc_bong_chuyen-p02-cd01-b01-01": {
+    "pdf_page": 12,
+    "bbox": [200, 48, 345, 248]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd01-b02-01": {
+    "pdf_page": 16,
+    "bbox": [106, 36, 438, 260]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd01-b02-02": {
+    "pdf_page": 16,
+    "bbox": [94, 420, 438, 678]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd01-b02-03": {
+    "pdf_page": 18,
+    "bbox": [96, 158, 448, 391]
+  }
+}

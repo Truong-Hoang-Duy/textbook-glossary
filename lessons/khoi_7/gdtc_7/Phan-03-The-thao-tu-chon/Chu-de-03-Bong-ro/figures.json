@@ -1,0 +1,88 @@
+{
+  "H7-gdtc-p03-cd03-b01-01": {
+    "pdf_page": 79,
+    "bbox": [40, 390, 511, 586]
+  },
+  "H7-gdtc-p03-cd03-b01-02": {
+    "pdf_page": 80,
+    "bbox": [290, 115, 498, 253]
+  },
+  "H7-gdtc-p03-cd03-b01-03": {
+    "pdf_page": 80,
+    "bbox": [294, 316, 498, 458]
+  },
+  "H7-gdtc-p03-cd03-b01-04": {
+    "pdf_page": 80,
+    "bbox": [282, 499, 498, 698]
+  },
+  "H7-gdtc-p03-cd03-b01-05": {
+    "pdf_page": 81,
+    "bbox": [46, 443, 502, 658]
+  },
+  "H7-gdtc-p03-cd03-b01-06": {
+    "pdf_page": 82,
+    "bbox": [36, 151, 496, 334]
+  },
+  "H7-gdtc-p03-cd03-b01-07": {
+    "pdf_page": 82,
+    "bbox": [300, 528, 494, 700]
+  },
+  "H7-gdtc-p03-cd03-b02-01": {
+    "pdf_page": 83,
+    "bbox": [49, 346, 426, 577]
+  },
+  "H7-gdtc-p03-cd03-b02-02": {
+    "pdf_page": 84,
+    "bbox": [83, 112, 470, 284]
+  },
+  "H7-gdtc-p03-cd03-b02-03": {
+    "pdf_page": 84,
+    "bbox": [88, 383, 454, 567]
+  },
+  "H7-gdtc-p03-cd03-b02-04": {
+    "pdf_page": 85,
+    "bbox": [49, 46, 510, 189]
+  },
+  "H7-gdtc-p03-cd03-b02-05": {
+    "pdf_page": 85,
+    "bbox": [265, 419, 502, 692]
+  },
+  "H7-gdtc-p03-cd03-b02-06": {
+    "pdf_page": 86,
+    "bbox": [297, 36, 494, 222]
+  },
+  "H7-gdtc-p03-cd03-b02-07": {
+    "pdf_page": 86,
+    "bbox": [91, 365, 452, 623]
+  },
+  "H7-gdtc-p03-cd03-b03-01": {
+    "pdf_page": 87,
+    "bbox": [268, 527, 502, 699]
+  },
+  "H7-gdtc-p03-cd03-b03-02": {
+    "pdf_page": 88,
+    "bbox": [314, 150, 496, 272]
+  },
+  "H7-gdtc-p03-cd03-b03-03": {
+    "pdf_page": 88,
+    "bbox": [50, 505, 477, 705],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên bảng rổ ở góc trên phải cùng hàng ngang với dòng chữ 'từ người khác chuyền đến).' ở góc trên trái, không có khung chữ nhật nào không chạm nét"
+  },
+  "H7-gdtc-p03-cd03-b03-04": {
+    "pdf_page": 89,
+    "bbox": [292, 254, 505, 444]
+  },
+  "H7-gdtc-p03-cd03-b03-05": {
+    "pdf_page": 89,
+    "bbox": [299, 507, 502, 695]
+  },
+  "H7-gdtc-p03-cd03-b03-06": {
+    "pdf_page": 90,
+    "bbox": [272, 102, 498, 285]
+  },
+  "H7-gdtc-p03-cd03-b03-07": {
+    "pdf_page": 90,
+    "bbox": [122, 456, 453, 633]
+  }
+}

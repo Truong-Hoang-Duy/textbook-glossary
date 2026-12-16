@@ -1,0 +1,60 @@
+{
+  "H11-gdtc_bong_da-p02-cd05-b01-01": {
+    "pdf_page": 49,
+    "bbox": [38, 104, 498, 267]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b01-02": {
+    "pdf_page": 49,
+    "bbox": [150, 484, 514, 704],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình 2 bố cục chữ L: hai quả bóng ở đỉnh hình b, c nằm ngang hàng với đoạn văn Kết thúc bên trái nên cạnh trái khung chữ nhật buộc phải đi qua phần cuối đoạn văn này để bao trọn cả 4 động tác a–d và hai quả bóng."
+  },
+  "H11-gdtc_bong_da-p02-cd05-b01-03": {
+    "pdf_page": 50,
+    "bbox": [232, 152, 486, 386]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b01-04": {
+    "pdf_page": 50,
+    "bbox": [72, 494, 462, 686]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b01-05": {
+    "pdf_page": 51,
+    "bbox": [54, 321, 492, 569],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh biểu tượng mục Vận dụng ở mép trái nhô cao ngang dòng chú thích Hình 5 nên cạnh dưới khung chữ nhật buộc phải chạm đỉnh biểu tượng để không cắt mất chân chữ chú thích."
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-01": {
+    "pdf_page": 53,
+    "bbox": [54, 44, 492, 217]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-02": {
+    "pdf_page": 53,
+    "bbox": [166, 516, 502, 695]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-03": {
+    "pdf_page": 54,
+    "bbox": [294, 58, 480, 266]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-04": {
+    "pdf_page": 54,
+    "bbox": [78, 315, 458, 483]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-05": {
+    "pdf_page": 54,
+    "bbox": [114, 538, 422, 695]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-06": {
+    "pdf_page": 55,
+    "bbox": [70, 130, 442, 388]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-07": {
+    "pdf_page": 55,
+    "bbox": [106, 460, 434, 668]
+  },
+  "H11-gdtc_bong_da-p02-cd05-b02-08": {
+    "pdf_page": 56,
+    "bbox": [48, 266, 486, 509],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh biểu tượng mục Vận dụng ở mép trái nhô cao ngang dòng chú thích Hình 8 nên cạnh dưới khung chữ nhật buộc phải chạm đỉnh biểu tượng để không cắt mất chân chữ chú thích."
+  }
+}

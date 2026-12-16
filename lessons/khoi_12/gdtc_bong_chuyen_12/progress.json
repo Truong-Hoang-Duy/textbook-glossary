@@ -1,0 +1,291 @@
+{
+  "unit": "gdtc_bong_chuyen_12",
+  "subject": "gdtc_bong_chuyen",
+  "subject_name": "Giáo dục thể chất 12 – Bóng chuyền",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+      "volume": null,
+      "page_count": 64,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "p01-cd",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề",
+          "number": null,
+          "title": "Sử dụng các yếu tố tự nhiên, dinh dưỡng để rèn luyện sức khoẻ và phát triển thể chất",
+          "lesson_type": "ly_thuyet",
+          "file": "P01-CD-Su-dung-cac-yeu-to-tu-nhien-dinh-duong-de-ren.md",
+          "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+          "pdf_pages": [
+            6,
+            12
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Thể thao tự chọn – Bóng chuyền",
+      "dir": "Phan-02-The-thao-tu-chon-Bong-chuyen",
+      "children": [
+        {
+          "id": "p02-cd01",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Những vấn đề chung",
+          "dir": "Chu-de-01-Nhung-van-de-chung",
+          "children": [
+            {
+              "id": "p02-cd01-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Vai trò, ảnh hưởng của môn Bóng chuyền đối với sức khoẻ và xã hội; Kế hoạch tập luyện môn Bóng chuyền",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B01-Vai-tro-anh-huong-cua-mon-Bong-chuyen-doi-voi-suc.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                13,
+                17
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd01-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Một số điều luật thi đấu và phương pháp trọng tài môn Bóng chuyền",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B02-Mot-so-dieu-luat-thi-dau-va-phuong-phap-trong-tai.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                18,
+                24
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd02",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Kĩ thuật phát bóng",
+          "dir": "Chu-de-02-Ki-thuat-phat-bong",
+          "children": [
+            {
+              "id": "p02-cd02-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật phát bóng thấp tay nghiêng mình",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B01-Ki-thuat-phat-bong-thap-tay-nghieng-minh.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                25,
+                30
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật phát bóng cao tay nghiêng mình",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B02-Ki-thuat-phat-bong-cao-tay-nghieng-minh.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                31,
+                35
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd03",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Phối hợp kĩ thuật",
+          "dir": "Chu-de-03-Phoi-hop-ki-thuat",
+          "children": [
+            {
+              "id": "p02-cd03-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Phối hợp di chuyển chuyền bóng thấp tay bằng hai tay trước mặt",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B01-Phoi-hop-di-chuyen-chuyen-bong-thap-tay-bang-hai.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                36,
+                40
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Phối hợp di chuyển chuyền bóng cao tay bằng hai tay trước mặt",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B02-Phoi-hop-di-chuyen-chuyen-bong-cao-tay-bang-hai.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                41,
+                45
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd04",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Chiến thuật thi đấu",
+          "dir": "Chu-de-04-Chien-thuat-thi-dau",
+          "children": [
+            {
+              "id": "p02-cd04-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Chiến thuật tấn công đội hình 1 – 5",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B01-Chien-thuat-tan-cong-doi-hinh-1-5.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                46,
+                53
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Chiến thuật phòng thủ đội hình số 6 lùi",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B02-Chien-thuat-phong-thu-doi-hinh-so-6-lui.md",
+              "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+              "pdf_pages": [
+                54,
+                60
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích thuật ngữ",
+      "file": "Bang-giai-thich-thuat-ngu.md",
+      "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+      "pdf_pages": [
+        61,
+        61
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Bong chuyen - KNTT.pdf",
+      "pdf_pages": [
+        62,
+        62
+      ],
+      "status": "skip"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (Mục lục ở cuối sách trang in 60, PDF 62)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

@@ -1,0 +1,307 @@
+{
+  "unit": "gdtc_bong_ro_11",
+  "subject": "gdtc_bong_ro",
+  "subject_name": "Giáo dục thể chất 11 – Bóng rổ",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+      "volume": null,
+      "page_count": 67,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "p01-cd",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề",
+          "number": null,
+          "title": "Sử dụng các yếu tố tự nhiên, dinh dưỡng để rèn luyện sức khoẻ và phát triển thể chất",
+          "lesson_type": "ly_thuyet",
+          "file": "P01-CD-Su-dung-cac-yeu-to-tu-nhien-dinh-duong-de-ren.md",
+          "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+          "pdf_pages": [
+            6,
+            10
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Thể thao tự chọn – Bóng rổ",
+      "dir": "Phan-02-The-thao-tu-chon-Bong-ro",
+      "children": [
+        {
+          "id": "p02-cd01",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Vai trò, tác dụng của môn Bóng rổ đối với sự phát triển thể chất – Các tình huống được phát bóng biên và ném phạt trong thi đấu môn Bóng rổ",
+          "dir": "Chu-de-01-Vai-tro-tac-dung-cua-mon-Bong-ro-doi-voi-su-phat",
+          "children": [
+            {
+              "id": "p02-cd01-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Vai trò, tác dụng của môn Bóng rổ đối với sự phát triển thể chất",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B01-Vai-tro-tac-dung-cua-mon-Bong-ro-doi-voi-su-phat.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                11,
+                13
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd01-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Các tình huống được phát bóng biên và ném phạt trong thi đấu môn Bóng rổ",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B02-Cac-tinh-huong-duoc-phat-bong-bien-va-nem-phat.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                14,
+                19
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd02",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Kĩ thuật chuyền bóng – nhảy dừng bắt bóng, xoay chân trụ – nhảy ném rổ",
+          "dir": "Chu-de-02-Ki-thuat-chuyen-bong-nhay-dung-bat-bong-xoay-chan",
+          "children": [
+            {
+              "id": "p02-cd02-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật chuyền bóng một tay bên hông và hai tay trên đầu",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B01-Ki-thuat-chuyen-bong-mot-tay-ben-hong-va-hai-tay.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                20,
+                26
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật nhảy dừng bắt bóng và xoay chân trụ",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B02-Ki-thuat-nhay-dung-bat-bong-va-xoay-chan-tru.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                27,
+                32
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Kĩ thuật nhảy ném rổ một tay trên vai",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B03-Ki-thuat-nhay-nem-ro-mot-tay-tren-vai.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                33,
+                37
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd03",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Phối hợp động tác giả dẫn bóng và ném rổ",
+          "dir": "Chu-de-03-Phoi-hop-dong-tac-gia-dan-bong-va-nem-ro",
+          "children": [
+            {
+              "id": "p02-cd03-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Phối hợp động tác giả và kĩ thuật dẫn bóng",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B01-Phoi-hop-dong-tac-gia-va-ki-thuat-dan-bong.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                38,
+                43
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật bước lên ném rổ và động tác giả trước khi ném rổ",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B02-Ki-thuat-buoc-len-nem-ro-va-dong-tac-gia-truoc-khi.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                44,
+                48
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd04",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Chiến thuật thi đấu cơ bản",
+          "dir": "Chu-de-04-Chien-thuat-thi-dau-co-ban",
+          "children": [
+            {
+              "id": "p02-cd04-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Chiến thuật tấn công phối hợp nhóm 2 – 3 người",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B01-Chien-thuat-tan-cong-phoi-hop-nhom-2-3-nguoi.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                49,
+                57
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Chiến thuật phòng thủ khu vực (thủ liên phòng)",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B02-Chien-thuat-phong-thu-khu-vuc-thu-lien-phong.md",
+              "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+              "pdf_pages": [
+                58,
+                63
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích thuật ngữ",
+      "file": "Bang-giai-thich-thuat-ngu.md",
+      "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+      "pdf_pages": [
+        64,
+        64
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 11 Bong ro - KNTT.pdf",
+      "pdf_pages": [
+        65,
+        65
+      ],
+      "status": "skip"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (Mục lục ở cuối sách trang in 63, PDF 65)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

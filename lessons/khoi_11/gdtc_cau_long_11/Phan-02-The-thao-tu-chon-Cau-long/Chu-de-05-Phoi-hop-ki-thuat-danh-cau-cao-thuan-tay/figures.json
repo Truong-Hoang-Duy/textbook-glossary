@@ -1,0 +1,64 @@
+{
+  "H11-gdtc_cau_long-p02-cd05-b01-01": {
+    "pdf_page": 45,
+    "bbox": [80, 20, 465, 264]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b01-02": {
+    "pdf_page": 45,
+    "bbox": [52, 509, 492, 706]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b01-03": {
+    "pdf_page": 46,
+    "bbox": [218, 275, 510, 433]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b01-04": {
+    "pdf_page": 46,
+    "bbox": [75, 516, 450, 694]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b01-05": {
+    "pdf_page": 47,
+    "bbox": [64, 251, 492, 510]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b02-01": {
+    "pdf_page": 48,
+    "bbox": [238, 478, 502, 706]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b02-02": {
+    "pdf_page": 49,
+    "bbox": [65, 265, 494, 468]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b02-03": {
+    "pdf_page": 50,
+    "bbox": [83, 109, 468, 316]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b02-04": {
+    "pdf_page": 50,
+    "bbox": [76, 472, 470, 702]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b02-05": {
+    "pdf_page": 51,
+    "bbox": [61, 270, 495, 509]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b03-01": {
+    "pdf_page": 53,
+    "bbox": [78, 36, 490, 221]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b03-02": {
+    "pdf_page": 53,
+    "bbox": [58, 454, 485, 658]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b03-03": {
+    "pdf_page": 54,
+    "bbox": [65, 242, 476, 409],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang 54 in dòng 'tay (H.3).' (y=227..238, x=65..106) trùng tung độ với đỉnh đường cầu bay xanh của Hình 3 (y=237..239, x=365..385), trong khi chú thích 'Hình 3.' bắt đầu từ x=68 nên không có khung chữ nhật nào tách hoàn toàn hai phần."
+  },
+  "H11-gdtc_cau_long-p02-cd05-b03-04": {
+    "pdf_page": 54,
+    "bbox": [60, 529, 465, 710]
+  },
+  "H11-gdtc_cau_long-p02-cd05-b03-05": {
+    "pdf_page": 55,
+    "bbox": [61, 253, 495, 488]
+  }
+}

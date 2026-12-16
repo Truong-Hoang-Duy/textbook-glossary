@@ -1,0 +1,64 @@
+{
+  "H9-gdtc-p03-cd03-b01-01": {
+    "pdf_page": 82,
+    "bbox": [42, 456, 498, 700]
+  },
+  "H9-gdtc-p03-cd03-b01-02": {
+    "pdf_page": 83,
+    "bbox": [121, 256, 427, 380]
+  },
+  "H9-gdtc-p03-cd03-b01-03": {
+    "pdf_page": 84,
+    "bbox": [65, 157, 496, 291]
+  },
+  "H9-gdtc-p03-cd03-b01-04": {
+    "pdf_page": 85,
+    "bbox": [55, 305, 478, 498],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên (y=301) chạm chân chữ mục 'c) Luyện tập nhóm' và phần nền xám trên bảng rổ vì nền hình kéo cao ngang tiêu đề mục (y=295), mép bảng rổ ở y=302"
+  },
+  "H9-gdtc-p03-cd03-b01-05": {
+    "pdf_page": 86,
+    "bbox": [63, 174, 449, 395],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên (y=170) chạm chân chữ 'vận động' của tiêu đề mục vì đỉnh đầu nhân vật góc trên phải bắt đầu tại y=171"
+  },
+  "H9-gdtc-p03-cd03-b02-01": {
+    "pdf_page": 87,
+    "bbox": [48, 379, 480, 569]
+  },
+  "H9-gdtc-p03-cd03-b02-02": {
+    "pdf_page": 88,
+    "bbox": [112, 270, 438, 396]
+  },
+  "H9-gdtc-p03-cd03-b02-03": {
+    "pdf_page": 88,
+    "bbox": [65, 486, 499, 627]
+  },
+  "H9-gdtc-p03-cd03-b02-04": {
+    "pdf_page": 89,
+    "bbox": [40, 504, 493, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên (y=500) đi qua 1 điểm cạnh nền xám phía trên bảng rổ vì nền xám kéo cao ngang tiêu đề mục 'c) Luyện tập nhóm' (y=492–498)"
+  },
+  "H9-gdtc-p03-cd03-b02-05": {
+    "pdf_page": 90,
+    "bbox": [46, 363, 498, 578]
+  },
+  "H9-gdtc-p03-cd03-b03-01": {
+    "pdf_page": 92,
+    "bbox": [38, 176, 509, 434]
+  },
+  "H9-gdtc-p03-cd03-b03-02": {
+    "pdf_page": 92,
+    "bbox": [87, 550, 464, 700]
+  },
+  "H9-gdtc-p03-cd03-b03-03": {
+    "pdf_page": 93,
+    "bbox": [37, 260, 498, 474]
+  },
+  "H9-gdtc-p03-cd03-b03-04": {
+    "pdf_page": 95,
+    "bbox": [37, 195, 505, 377]
+  }
+}

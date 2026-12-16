@@ -1,0 +1,16 @@
+{
+  "H10-gdtc_cau_long-p02-cd01-b02-01": {
+    "pdf_page": 16,
+    "bbox": [56, 497, 471, 719]
+  },
+  "H10-gdtc_cau_long-p02-cd01-b02-02": {
+    "pdf_page": 17,
+    "bbox": [128, 156, 415, 313],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh mũi tên quỹ đạo cầu bên phải (y≈153) trùng độ cao với dòng chữ 'quy định (H.2,3).' bên trái phía trên (y=146..156), không thể vẽ khung chữ nhật chứa đủ quỹ đạo cầu mà cạnh trên không chạm dòng chữ này."
+  },
+  "H10-gdtc_cau_long-p02-cd01-b02-03": {
+    "pdf_page": 17,
+    "bbox": [120, 320, 410, 486]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "H11-gdtc_bong_da-p02-cd06-b01-01": {
+    "pdf_page": 58,
+    "bbox": [49, 64, 485, 297]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-02": {
+    "pdf_page": 58,
+    "bbox": [53, 514, 475, 709]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-03": {
+    "pdf_page": 59,
+    "bbox": [88, 235, 470, 428]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-04": {
+    "pdf_page": 59,
+    "bbox": [218, 444, 492, 708]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-05": {
+    "pdf_page": 60,
+    "bbox": [108, 110, 416, 297]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-06": {
+    "pdf_page": 60,
+    "bbox": [102, 388, 424, 628]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-07": {
+    "pdf_page": 61,
+    "bbox": [54, 56, 490, 228]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b01-08": {
+    "pdf_page": 61,
+    "bbox": [74, 390, 491, 580],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh tóc nhân vật trọng tài góc phải trên hình chồng lấn cao độ (y=383..387) với dòng cuối đoạn Thực hiện bên trái; giữ y0-PAD=386 để giữ trọn khuôn mặt nhân vật mà không cắt vào thân chữ đoạn văn."
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-01": {
+    "pdf_page": 63,
+    "bbox": [53, 47, 492, 290]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-02": {
+    "pdf_page": 63,
+    "bbox": [47, 562, 504, 698],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh tóc nhân vật hình a chồng lấn 2 pt (y=556..557) với nét chân chữ dòng Kết thúc ngay phía trên; giữ y0-PAD=558 để không cắt vào chữ đoạn văn."
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-03": {
+    "pdf_page": 64,
+    "bbox": [62, 217, 488, 371]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-04": {
+    "pdf_page": 64,
+    "bbox": [80, 484, 488, 687]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-05": {
+    "pdf_page": 65,
+    "bbox": [76, 154, 469, 346]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-06": {
+    "pdf_page": 65,
+    "bbox": [112, 446, 433, 636]
+  },
+  "H11-gdtc_bong_da-p02-cd06-b02-07": {
+    "pdf_page": 66,
+    "bbox": [47, 236, 487, 537],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích Hình 7 kết thúc ở y=540 còn biểu tượng VẬN DỤNG góc trái dưới bắt đầu ở y=541 (chồng cao độ 1 pt); giữ y1+PAD=541 để lấy trọn chú thích không dính biểu tượng."
+  }
+}

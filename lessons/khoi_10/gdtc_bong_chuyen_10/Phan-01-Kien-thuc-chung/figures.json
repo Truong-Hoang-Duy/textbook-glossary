@@ -1,0 +1,26 @@
+{
+  "H10-gdtc_bong_chuyen-p01-cd-01": {
+    "pdf_page": 7,
+    "bbox": [290, 567, 488, 700]
+  },
+  "H10-gdtc_bong_chuyen-p01-cd-02": {
+    "pdf_page": 8,
+    "bbox": [246, 78, 492, 255]
+  },
+  "H10-gdtc_bong_chuyen-p01-cd-03": {
+    "pdf_page": 8,
+    "bbox": [246, 372, 492, 551]
+  },
+  "H10-gdtc_bong_chuyen-p01-cd-04": {
+    "pdf_page": 9,
+    "bbox": [88, 63, 444, 263]
+  },
+  "H10-gdtc_bong_chuyen-p01-cd-05": {
+    "pdf_page": 9,
+    "bbox": [242, 465, 488, 658]
+  },
+  "H10-gdtc_bong_chuyen-p01-cd-06": {
+    "pdf_page": 10,
+    "bbox": [256, 62, 483, 378]
+  }
+}

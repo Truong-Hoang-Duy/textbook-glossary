@@ -1,0 +1,82 @@
+{
+  "H10-gdtc_bong_da-p02-cd06-b01-01": {
+    "pdf_page": 60,
+    "bbox": [50, 55, 492, 285]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-02": {
+    "pdf_page": 60,
+    "bbox": [164, 425, 380, 547]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-03": {
+    "pdf_page": 61,
+    "bbox": [52, 74, 477, 272]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-04": {
+    "pdf_page": 61,
+    "bbox": [35, 420, 476, 600]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-05": {
+    "pdf_page": 62,
+    "bbox": [146, 82, 417, 265]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-06": {
+    "pdf_page": 62,
+    "bbox": [193, 292, 399, 421]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-07": {
+    "pdf_page": 62,
+    "bbox": [132, 505, 493, 691],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên cắt phần mép trên tường gạch để tránh dính đoạn văn bản 'Luyện tập có bóng...' nằm ngang hàng bên trái"
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-08": {
+    "pdf_page": 63,
+    "bbox": [72, 152, 466, 319]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-09": {
+    "pdf_page": 63,
+    "bbox": [46, 508, 488, 699]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b01-10": {
+    "pdf_page": 64,
+    "bbox": [51, 207, 493, 510]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-01": {
+    "pdf_page": 65,
+    "bbox": [121, 551, 424, 718]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-02": {
+    "pdf_page": 66,
+    "bbox": [64, 310, 495, 504]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-03": {
+    "pdf_page": 67,
+    "bbox": [53, 54, 486, 250]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-04": {
+    "pdf_page": 67,
+    "bbox": [108, 383, 407, 618]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-05": {
+    "pdf_page": 68,
+    "bbox": [88, 54, 454, 310]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-06": {
+    "pdf_page": 68,
+    "bbox": [82, 432, 496, 632],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên cắt nhẹ phần mép trên tường gạch để tránh dính dòng văn bản '+ Phối hợp 3 – 5 bước đà...' nằm ngang hàng bên trái"
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-07": {
+    "pdf_page": 69,
+    "bbox": [67, 26, 488, 215]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-08": {
+    "pdf_page": 69,
+    "bbox": [76, 308, 474, 521]
+  },
+  "H10-gdtc_bong_da-p02-cd06-b02-09": {
+    "pdf_page": 70,
+    "bbox": [51, 48, 489, 440]
+  }
+}

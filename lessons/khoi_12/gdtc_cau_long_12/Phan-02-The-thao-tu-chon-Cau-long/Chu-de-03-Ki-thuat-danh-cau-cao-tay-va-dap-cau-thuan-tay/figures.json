@@ -1,0 +1,70 @@
+{
+  "H12-gdtc_cau_long-p02-cd03-b01-01": {
+    "pdf_page": 43,
+    "bbox": [115, 107, 420, 295],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu và bàn tay giơ lên của trọng tài bên phải (y≈94..103) ngang hàng với dòng chữ cuối đoạn Thực hiện ('điểm nhiều hơn là thắng cuộc.', y≈92..103); chọn y0=107 (mép trên y=103) để không dính chữ đoạn văn."
+  },
+  "H12-gdtc_cau_long-p02-cd03-b01-02": {
+    "pdf_page": 43,
+    "bbox": [34, 521, 498, 705]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b01-03": {
+    "pdf_page": 44,
+    "bbox": [75, 382, 464, 498]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b01-04": {
+    "pdf_page": 44,
+    "bbox": [67, 576, 473, 703]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b01-05": {
+    "pdf_page": 45,
+    "bbox": [80, 274, 463, 549]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-01": {
+    "pdf_page": 47,
+    "bbox": [130, 42, 404, 274]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-02": {
+    "pdf_page": 47,
+    "bbox": [50, 522, 492, 704],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh mặt vợt của hình e bên phải (y≈508..518) ngang hàng với dòng chữ 'Kết thúc: Xoay người sang phải, di chuyển về TTCB.' bên trái (y≈506..518); chọn y0=522 (mép trên y=518) để không dính chữ đoạn văn."
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-03": {
+    "pdf_page": 48,
+    "bbox": [278, 144, 494, 351]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-04": {
+    "pdf_page": 48,
+    "bbox": [116, 434, 433, 628]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-05": {
+    "pdf_page": 49,
+    "bbox": [137, 45, 405, 199]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b02-06": {
+    "pdf_page": 49,
+    "bbox": [112, 437, 427, 596]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b03-01": {
+    "pdf_page": 51,
+    "bbox": [96, 48, 450, 260]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b03-02": {
+    "pdf_page": 51,
+    "bbox": [62, 512, 489, 704]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b03-03": {
+    "pdf_page": 52,
+    "bbox": [88, 351, 452, 483]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b03-04": {
+    "pdf_page": 52,
+    "bbox": [79, 559, 461, 705]
+  },
+  "H12-gdtc_cau_long-p02-cd03-b03-05": {
+    "pdf_page": 53,
+    "bbox": [76, 272, 467, 546]
+  }
+}

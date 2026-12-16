@@ -1,0 +1,42 @@
+{
+  "H8-gdtc-p02-cd01-b01-01": {
+    "pdf_page": 11,
+    "bbox": [203, 506, 504, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu học sinh (y=502) ngang hàng với chân dòng chữ '15 m.' ở góc trên trái (y=503), không thể tách khe trắng bằng khung chữ nhật"
+  },
+  "H8-gdtc-p02-cd01-b01-02": {
+    "pdf_page": 12,
+    "bbox": [266, 209, 495, 383]
+  },
+  "H8-gdtc-p02-cd01-b01-03": {
+    "pdf_page": 12,
+    "bbox": [43, 582, 510, 700]
+  },
+  "H8-gdtc-p02-cd01-b01-04": {
+    "pdf_page": 14,
+    "bbox": [54, 261, 498, 468],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Tên trò chơi 'Đổi vị trí' (dấu nặng chữ 'vị' y=257) ngang hàng với đỉnh đầu trọng tài (y=257), không có khe trắng ngang"
+  },
+  "H8-gdtc-p02-cd01-b02-01": {
+    "pdf_page": 15,
+    "bbox": [189, 312, 496, 544]
+  },
+  "H8-gdtc-p02-cd01-b02-02": {
+    "pdf_page": 16,
+    "bbox": [52, 95, 496, 190]
+  },
+  "H8-gdtc-p02-cd01-b02-03": {
+    "pdf_page": 18,
+    "bbox": [54, 219, 499, 442]
+  },
+  "H8-gdtc-p02-cd01-b03-01": {
+    "pdf_page": 19,
+    "bbox": [44, 355, 499, 560]
+  },
+  "H8-gdtc-p02-cd01-b03-02": {
+    "pdf_page": 21,
+    "bbox": [53, 264, 476, 480]
+  }
+}

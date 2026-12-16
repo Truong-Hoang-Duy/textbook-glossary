@@ -1,0 +1,30 @@
+{
+  "H12-gdtc_bong_da-p02-cd01-b02-01": {
+    "pdf_page": 27,
+    "bbox": [60, 174, 486, 338]
+  },
+  "H12-gdtc_bong_da-p02-cd01-b02-02": {
+    "pdf_page": 27,
+    "bbox": [46, 560, 482, 713],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc trên cờ hình 2c nhô lên tới y=556, trùng theo phương dọc với nét đuôi chữ '(H.2g)' của dòng văn bản phía trên (y=546..558); cắt tại y=556 để giữ trọn lá cờ không bị xén."
+  },
+  "H12-gdtc_bong_da-p02-cd01-b02-03": {
+    "pdf_page": 28,
+    "bbox": [180, 80, 486, 224],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới trái mép cỏ ngoài đường biên hình thang nhô sang trái tới x=168, trùng theo phương ngang với chữ đoạn văn bên trái (x=168..175); cắt tại x=176 để không dính chữ và giữ trọn sân bóng, cờ góc và chú thích."
+  },
+  "H12-gdtc_bong_da-p02-cd01-b02-04": {
+    "pdf_page": 28,
+    "bbox": [180, 237, 486, 382],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới trái mép cỏ ngoài đường biên hình thang nhô sang trái tới x=168, trùng theo phương ngang với chữ đoạn văn bên trái (x=168..175); cắt tại x=176 để không dính chữ và giữ trọn sân bóng, cờ góc và chú thích."
+  },
+  "H12-gdtc_bong_da-p02-cd01-b02-05": {
+    "pdf_page": 28,
+    "bbox": [180, 394, 486, 539],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới trái mép cỏ ngoài đường biên hình thang nhô sang trái tới x=168, trùng theo phương ngang với chữ đoạn văn bên trái (x=168..175); cắt tại x=176 để không dính chữ và giữ trọn sân bóng, cờ góc và chú thích."
+  }
+}

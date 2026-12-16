@@ -1,0 +1,355 @@
+{
+  "unit": "gdtc_cau_long_12",
+  "subject": "gdtc_cau_long",
+  "subject_name": "Giáo dục thể chất 12 – Cầu lông",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+      "volume": null,
+      "page_count": 72,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "p01-cd",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề",
+          "number": null,
+          "title": "Sử dụng các yếu tố tự nhiên, dinh dưỡng để rèn luyện sức khoẻ và phát triển thể chất",
+          "lesson_type": "ly_thuyet",
+          "file": "P01-CD-Su-dung-cac-yeu-to-tu-nhien-dinh-duong-de-ren.md",
+          "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+          "pdf_pages": [
+            6,
+            12
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Thể thao tự chọn: Cầu lông",
+      "dir": "Phan-02-The-thao-tu-chon-Cau-long",
+      "children": [
+        {
+          "id": "p02-cd01",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Những vấn đề chung",
+          "dir": "Chu-de-01-Nhung-van-de-chung",
+          "children": [
+            {
+              "id": "p02-cd01-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Vai trò, ảnh hưởng của môn Cầu lông đối với sức khoẻ và xã hội; Kế hoạch tập luyện môn Cầu lông",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B01-Vai-tro-anh-huong-cua-mon-Cau-long-doi-voi-suc.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                13,
+                16
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd01-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Một số điều luật thi đấu; Phương pháp trọng tài cầu lông",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B02-Mot-so-dieu-luat-thi-dau-Phuong-phap-trong-tai-cau.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                17,
+                25
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd02",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Kĩ thuật bỏ nhỏ",
+          "dir": "Chu-de-02-Ki-thuat-bo-nho",
+          "children": [
+            {
+              "id": "p02-cd02-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật bỏ nhỏ chéo thuận tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B01-Ki-thuat-bo-nho-cheo-thuan-tay.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                26,
+                29
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật bỏ nhỏ chéo trái tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B02-Ki-thuat-bo-nho-cheo-trai-tay.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                30,
+                33
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Phối hợp kĩ thuật di chuyển tiến chéo bên phải bỏ nhỏ thuận tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B03-Phoi-hop-ki-thuat-di-chuyen-tien-cheo-ben-phai-bo.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                34,
+                37
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b04",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 4",
+              "number": 4,
+              "title": "Phối hợp kĩ thuật di chuyển tiến chéo bên trái bỏ nhỏ trái tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B04-Phoi-hop-ki-thuat-di-chuyen-tien-cheo-ben-trai-bo.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                38,
+                41
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd03",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Kĩ thuật đánh cầu cao tay và đập cầu thuận tay",
+          "dir": "Chu-de-03-Ki-thuat-danh-cau-cao-tay-va-dap-cau-thuan-tay",
+          "children": [
+            {
+              "id": "p02-cd03-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Phối hợp kĩ thuật di chuyển lùi bật nhảy đánh cầu cao thuận tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B01-Phoi-hop-ki-thuat-di-chuyen-lui-bat-nhay-danh-cau.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                42,
+                45
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật đánh cầu cao trái tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B02-Ki-thuat-danh-cau-cao-trai-tay.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                46,
+                49
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Phối hợp kĩ thuật di chuyển lùi bật nhảy đập cầu thuận tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B03-Phoi-hop-ki-thuat-di-chuyen-lui-bat-nhay-dap-cau.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                50,
+                53
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd04",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Chiến thuật trong thi đấu đôi",
+          "dir": "Chu-de-04-Chien-thuat-trong-thi-dau-doi",
+          "children": [
+            {
+              "id": "p02-cd04-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Chiến thuật giao cầu trong thi đấu đôi",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B01-Chien-thuat-giao-cau-trong-thi-dau-doi.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                54,
+                58
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Chiến thuật đánh cầu tấn công trong thi đấu đôi",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B02-Chien-thuat-danh-cau-tan-cong-trong-thi-dau-doi.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                59,
+                63
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Chiến thuật đánh cầu phòng thủ trong thi đấu đôi",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B03-Chien-thuat-danh-cau-phong-thu-trong-thi-dau-doi.md",
+              "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+              "pdf_pages": [
+                64,
+                68
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích một số thuật ngữ",
+      "file": "Bang-giai-thich-mot-so-thuat-ngu.md",
+      "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        69
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 12 Cau long - KNTT.pdf",
+      "pdf_pages": [
+        70,
+        70
+      ],
+      "status": "skip"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (Mục lục ở cuối sách trang in 68, PDF 70)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

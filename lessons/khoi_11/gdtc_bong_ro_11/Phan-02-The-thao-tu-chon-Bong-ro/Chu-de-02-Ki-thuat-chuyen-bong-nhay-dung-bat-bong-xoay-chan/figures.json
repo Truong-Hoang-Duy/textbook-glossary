@@ -1,0 +1,78 @@
+{
+  "H11-gdtc_bong_ro-p02-cd02-b01-01": {
+    "pdf_page": 20,
+    "bbox": [20, 532, 508, 697]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-02": {
+    "pdf_page": 21,
+    "bbox": [46, 49, 491, 208]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-03": {
+    "pdf_page": 21,
+    "bbox": [63, 265, 492, 596]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-04": {
+    "pdf_page": 22,
+    "bbox": [115, 158, 418, 399]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-05": {
+    "pdf_page": 23,
+    "bbox": [53, 44, 492, 243]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-06": {
+    "pdf_page": 23,
+    "bbox": [82, 473, 461, 703],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh quả bóng bên phải (y=469) chạm sát chân chữ dòng Lưu ý ngay phía trên, không còn hàng điểm trắng phân tách ở 72 dpi"
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-07": {
+    "pdf_page": 24,
+    "bbox": [79, 393, 449, 696],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên bảng rổ bên phải nằm cùng cao độ với dòng cuối đoạn văn Bài tập 4 bên trái, không thể tách bằng đường ngang"
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b01-08": {
+    "pdf_page": 26,
+    "bbox": [103, 53, 430, 317]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b02-01": {
+    "pdf_page": 28,
+    "bbox": [74, 85, 447, 379]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b02-02": {
+    "pdf_page": 29,
+    "bbox": [142, 50, 392, 235]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b02-03": {
+    "pdf_page": 29,
+    "bbox": [54, 441, 494, 619]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b02-04": {
+    "pdf_page": 30,
+    "bbox": [217, 490, 485, 708],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ sân hình thoi nằm cạnh đoạn văn Bài tập 5 (bọc chữ chéo), không thể đặt khung chữ nhật bọc hết góc trái sân mà không đi qua chữ đoạn văn bên trái"
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b02-05": {
+    "pdf_page": 32,
+    "bbox": [90, 52, 450, 345]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b03-01": {
+    "pdf_page": 34,
+    "bbox": [101, 83, 449, 363]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b03-02": {
+    "pdf_page": 34,
+    "bbox": [294, 403, 487, 614]
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b03-03": {
+    "pdf_page": 35,
+    "bbox": [76, 299, 470, 531],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chữ 'tấn công).' của đoạn Lưu ý bên trên nằm cùng cao độ với quả bóng bay cao nhất bên phải; khung chữ nhật bọc đủ dải sàn xanh và quả bóng buộc phải đi qua cạnh trái chữ 'tấn'"
+  },
+  "H11-gdtc_bong_ro-p02-cd02-b03-04": {
+    "pdf_page": 37,
+    "bbox": [128, 302, 418, 532]
+  }
+}

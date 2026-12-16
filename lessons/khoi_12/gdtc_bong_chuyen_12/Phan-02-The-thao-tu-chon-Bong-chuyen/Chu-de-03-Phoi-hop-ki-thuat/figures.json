@@ -1,0 +1,64 @@
+{
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-01": {
+    "pdf_page": 36,
+    "bbox": [297, 490, 493, 682]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-02": {
+    "pdf_page": 37,
+    "bbox": [256, 114, 493, 303]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-03": {
+    "pdf_page": 38,
+    "bbox": [48, 69, 486, 236]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-04": {
+    "pdf_page": 39,
+    "bbox": [298, 50, 492, 217]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-05": {
+    "pdf_page": 39,
+    "bbox": [298, 224, 492, 392]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-06": {
+    "pdf_page": 39,
+    "bbox": [298, 526, 492, 694]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b01-07": {
+    "pdf_page": 40,
+    "bbox": [230, 312, 487, 508]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-01": {
+    "pdf_page": 41,
+    "bbox": [279, 366, 487, 594]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-02": {
+    "pdf_page": 42,
+    "bbox": [264, 46, 488, 223]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-03": {
+    "pdf_page": 42,
+    "bbox": [48, 524, 488, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mũi tên nét đứt quỹ đạo bóng ở góc trên phải vươn ngang dòng chữ Kết thúc bên trái; phải dừng cạnh trên ngay dưới dòng văn bản."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-04": {
+    "pdf_page": 43,
+    "bbox": [298, 504, 492, 672]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-05": {
+    "pdf_page": 44,
+    "bbox": [292, 46, 487, 209]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-06": {
+    "pdf_page": 44,
+    "bbox": [292, 217, 487, 372]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-07": {
+    "pdf_page": 44,
+    "bbox": [292, 380, 487, 540]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd03-b02-08": {
+    "pdf_page": 45,
+    "bbox": [206, 203, 492, 440]
+  }
+}

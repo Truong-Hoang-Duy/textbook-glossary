@@ -1,0 +1,100 @@
+{
+  "H12-gdtc_cau_long-p02-cd02-b01-01": {
+    "pdf_page": 27,
+    "bbox": [52, 142, 498, 407]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b01-02": {
+    "pdf_page": 28,
+    "bbox": [42, 54, 502, 232]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b01-03": {
+    "pdf_page": 28,
+    "bbox": [264, 350, 496, 546]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b01-04": {
+    "pdf_page": 28,
+    "bbox": [256, 552, 496, 706]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b01-05": {
+    "pdf_page": 29,
+    "bbox": [250, 50, 502, 205]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b01-06": {
+    "pdf_page": 29,
+    "bbox": [92, 409, 452, 595]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-01": {
+    "pdf_page": 31,
+    "bbox": [70, 124, 472, 301],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu và tay giơ cao của trọng tài (góc trên phải, y=114..119) chồng theo chiều dọc với dòng chữ cuối đoạn văn phía trên bên trái 'là đội thắng cuộc.' (y=107..119); đặt cạnh trên tại y=120 để không cắt dính chữ đoạn văn."
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-02": {
+    "pdf_page": 31,
+    "bbox": [46, 554, 492, 710]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-03": {
+    "pdf_page": 32,
+    "bbox": [258, 160, 494, 372]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-04": {
+    "pdf_page": 32,
+    "bbox": [255, 384, 497, 544]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-05": {
+    "pdf_page": 33,
+    "bbox": [78, 42, 464, 224]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b02-06": {
+    "pdf_page": 33,
+    "bbox": [58, 408, 482, 587]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-01": {
+    "pdf_page": 35,
+    "bbox": [42, 122, 478, 406]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-02": {
+    "pdf_page": 36,
+    "bbox": [46, 48, 492, 256]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-03": {
+    "pdf_page": 36,
+    "bbox": [260, 346, 496, 550]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-04": {
+    "pdf_page": 36,
+    "bbox": [258, 558, 496, 708]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-05": {
+    "pdf_page": 37,
+    "bbox": [240, 50, 498, 211]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b03-06": {
+    "pdf_page": 37,
+    "bbox": [96, 403, 442, 572]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-01": {
+    "pdf_page": 39,
+    "bbox": [92, 120, 438, 432]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-02": {
+    "pdf_page": 40,
+    "bbox": [46, 47, 492, 249]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-03": {
+    "pdf_page": 40,
+    "bbox": [264, 348, 486, 536]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-04": {
+    "pdf_page": 40,
+    "bbox": [262, 541, 510, 708]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-05": {
+    "pdf_page": 41,
+    "bbox": [252, 48, 506, 203]
+  },
+  "H12-gdtc_cau_long-p02-cd02-b04-06": {
+    "pdf_page": 41,
+    "bbox": [72, 387, 468, 582]
+  }
+}

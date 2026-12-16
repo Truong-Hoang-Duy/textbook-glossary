@@ -1,0 +1,48 @@
+{
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-01": {
+    "pdf_page": 27,
+    "bbox": [58, 558, 277, 701]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-02": {
+    "pdf_page": 27,
+    "bbox": [285, 559, 492, 701]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-03": {
+    "pdf_page": 28,
+    "bbox": [50, 52, 487, 182]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-04": {
+    "pdf_page": 28,
+    "bbox": [48, 390, 486, 698]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-05": {
+    "pdf_page": 29,
+    "bbox": [50, 503, 515, 701],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng văn bản 'thi đấu (H.5c).' (y=493..502) trùng tung độ với đầu mũi tên quả bóng trên cùng của Hình 5 (y=500..502), không có khung chữ nhật nào tách hoàn toàn mà không cắt mũi tên."
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b01-06": {
+    "pdf_page": 32,
+    "bbox": [48, 99, 486, 408]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b02-01": {
+    "pdf_page": 34,
+    "bbox": [48, 77, 486, 414]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b02-02": {
+    "pdf_page": 35,
+    "bbox": [45, 76, 501, 270]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b02-03": {
+    "pdf_page": 35,
+    "bbox": [54, 466, 476, 698]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b02-04": {
+    "pdf_page": 36,
+    "bbox": [48, 202, 486, 387]
+  },
+  "H11-gdtc_bong_chuyen-p02-cd03-b02-05": {
+    "pdf_page": 38,
+    "bbox": [48, 260, 486, 546]
+  }
+}

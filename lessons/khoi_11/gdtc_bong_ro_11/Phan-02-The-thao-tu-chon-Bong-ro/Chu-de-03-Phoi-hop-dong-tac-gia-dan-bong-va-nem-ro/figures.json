@@ -1,0 +1,44 @@
+{
+  "H11-gdtc_bong_ro-p02-cd03-b01-01": {
+    "pdf_page": 39,
+    "bbox": [141, 74, 396, 280],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên bảng rổ bên phải nằm cùng cao độ với dòng chữ 'thời gian cho phù hợp.' bên trái, không thể tách bằng đường ngang"
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b01-02": {
+    "pdf_page": 39,
+    "bbox": [127, 430, 417, 600]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b01-03": {
+    "pdf_page": 40,
+    "bbox": [120, 46, 416, 213]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b01-04": {
+    "pdf_page": 40,
+    "bbox": [269, 251, 465, 485]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b01-05": {
+    "pdf_page": 41,
+    "bbox": [128, 76, 406, 351]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b01-06": {
+    "pdf_page": 43,
+    "bbox": [104, 113, 437, 388]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b02-01": {
+    "pdf_page": 45,
+    "bbox": [106, 48, 440, 321]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b02-02": {
+    "pdf_page": 45,
+    "bbox": [112, 495, 443, 699]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b02-03": {
+    "pdf_page": 46,
+    "bbox": [83, 305, 459, 540]
+  },
+  "H11-gdtc_bong_ro-p02-cd03-b02-04": {
+    "pdf_page": 48,
+    "bbox": [97, 211, 434, 485]
+  }
+}

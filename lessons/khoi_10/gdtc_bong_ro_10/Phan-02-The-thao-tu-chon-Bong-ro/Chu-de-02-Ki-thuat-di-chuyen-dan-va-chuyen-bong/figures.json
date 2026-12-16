@@ -1,0 +1,80 @@
+{
+  "H10-gdtc_bong_ro-p02-cd02-b01-01": {
+    "pdf_page": 23,
+    "bbox": [23, 526, 509, 698]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-02": {
+    "pdf_page": 24,
+    "bbox": [44, 50, 498, 207]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-03": {
+    "pdf_page": 24,
+    "bbox": [46, 264, 498, 581]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-04": {
+    "pdf_page": 25,
+    "bbox": [217, 46, 518, 298]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-05": {
+    "pdf_page": 25,
+    "bbox": [292, 489, 488, 671]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-06": {
+    "pdf_page": 26,
+    "bbox": [50, 214, 493, 520],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Vòng tròn số 1 của Hình 6 bắt đầu ở y=210, trùng cao độ với chân chữ 'tiếp theo (H.6c).' (y=200–212) phía trên góc trái hình"
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b01-07": {
+    "pdf_page": 28,
+    "bbox": [103, 86, 436, 357]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b02-01": {
+    "pdf_page": 30,
+    "bbox": [103, 30, 447, 320]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b02-02": {
+    "pdf_page": 30,
+    "bbox": [193, 465, 377, 705]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b02-03": {
+    "pdf_page": 31,
+    "bbox": [45, 144, 489, 388]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b02-04": {
+    "pdf_page": 32,
+    "bbox": [49, 55, 496, 202]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b02-05": {
+    "pdf_page": 34,
+    "bbox": [88, 47, 450, 346]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-01": {
+    "pdf_page": 36,
+    "bbox": [133, 30, 407, 275]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-02": {
+    "pdf_page": 36,
+    "bbox": [80, 448, 255, 603]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-03": {
+    "pdf_page": 36,
+    "bbox": [302, 464, 460, 603]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-04": {
+    "pdf_page": 37,
+    "bbox": [45, 49, 488, 228]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-05": {
+    "pdf_page": 37,
+    "bbox": [45, 307, 488, 465]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-06": {
+    "pdf_page": 37,
+    "bbox": [45, 523, 488, 660]
+  },
+  "H10-gdtc_bong_ro-p02-cd02-b03-07": {
+    "pdf_page": 39,
+    "bbox": [105, 252, 438, 533]
+  }
+}

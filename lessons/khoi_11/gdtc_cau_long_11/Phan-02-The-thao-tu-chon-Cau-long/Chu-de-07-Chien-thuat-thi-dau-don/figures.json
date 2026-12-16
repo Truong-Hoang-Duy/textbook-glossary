@@ -1,0 +1,86 @@
+{
+  "H11-gdtc_cau_long-p02-cd07-b01-01": {
+    "pdf_page": 68,
+    "bbox": [263, 487, 502, 712]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b01-02": {
+    "pdf_page": 69,
+    "bbox": [80, 202, 463, 398]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b01-03": {
+    "pdf_page": 69,
+    "bbox": [68, 514, 445, 708]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b01-04": {
+    "pdf_page": 70,
+    "bbox": [110, 194, 435, 364]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b01-05": {
+    "pdf_page": 70,
+    "bbox": [110, 541, 435, 706],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 5 (y=534..536) nhô ngang hàng dòng '– Đấu tập: Đơn nam, đơn nữ.' nên cắt ngay dưới dòng chữ (y=537), chỉ chạm 2 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b01-06": {
+    "pdf_page": 71,
+    "bbox": [46, 243, 493, 502]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-01": {
+    "pdf_page": 72,
+    "bbox": [246, 442, 486, 638]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-02": {
+    "pdf_page": 73,
+    "bbox": [78, 197, 462, 398]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-03": {
+    "pdf_page": 73,
+    "bbox": [75, 510, 467, 703],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 3 (y=505) ngang chân dòng 'đối phương để giành điểm (H.3).' nên cắt ngay dưới dòng chữ (y=506), chỉ chạm 3 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-04": {
+    "pdf_page": 74,
+    "bbox": [109, 298, 430, 463]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-05": {
+    "pdf_page": 74,
+    "bbox": [92, 541, 432, 708],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 5 (y=536) ngang chân dòng '– Đấu tập: Đơn nam, đơn nữ.' nên cắt ngay dưới dòng chữ (y=537), chỉ chạm 2 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b02-06": {
+    "pdf_page": 75,
+    "bbox": [46, 244, 489, 458]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-01": {
+    "pdf_page": 76,
+    "bbox": [86, 582, 468, 711]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-02": {
+    "pdf_page": 77,
+    "bbox": [87, 194, 454, 381]
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-03": {
+    "pdf_page": 77,
+    "bbox": [90, 525, 454, 705],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 3 (y=518..520) ngang hàng dòng 'khu vực 1,98 m (H.3).' nên cắt ngay dưới dòng chữ (y=521), chỉ chạm 2 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-04": {
+    "pdf_page": 78,
+    "bbox": [123, 299, 453, 458],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 4 (y=293..294) ngang chân dòng 'bằng kĩ thuật đánh cầu thấp tay.' nên cắt ngay dưới dòng chữ (y=295), chỉ chạm 2 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-05": {
+    "pdf_page": 78,
+    "bbox": [108, 541, 444, 708],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cột lưới trên của Hình 5 (y=535..536) ngang chân dòng '– Đấu tập: Đơn nam, đơn nữ.' nên cắt ngay dưới dòng chữ (y=537), chỉ chạm 2 điểm đỉnh cột lưới"
+  },
+  "H11-gdtc_cau_long-p02-cd07-b03-06": {
+    "pdf_page": 79,
+    "bbox": [60, 219, 494, 448]
+  }
+}

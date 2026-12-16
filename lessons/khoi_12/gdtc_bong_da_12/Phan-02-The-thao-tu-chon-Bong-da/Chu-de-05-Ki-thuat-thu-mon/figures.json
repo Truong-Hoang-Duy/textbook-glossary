@@ -1,0 +1,70 @@
+{
+  "H12-gdtc_bong_da-p02-cd05-b01-01": {
+    "pdf_page": 60,
+    "bbox": [188, 90, 488, 374]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-02": {
+    "pdf_page": 60,
+    "bbox": [242, 510, 488, 699]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-03": {
+    "pdf_page": 61,
+    "bbox": [104, 366, 442, 588],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mũi tên quỹ đạo bóng phía trên hình 3d bắt đầu ở y=363 pt, trùng độ cao theo trục y với dòng cuối đoạn văn 'xung (H.3e) và trở về TTCB.' bên trái (y=354..365 pt), nên khung chữ nhật giữ trọn đầu mũi tên (y=362 pt) buộc phải chạm mép dưới dòng chữ bên trái."
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-04": {
+    "pdf_page": 62,
+    "bbox": [247, 121, 486, 403],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích 'Hình 4. Luyện tập phán đoán hướng và vị trí bóng rơi' bắt đầu từ x=245 pt, nằm thụt sang trái so với lề phải cột văn bản phía trên bên trái (kết thúc ở x=276 pt), nên mọi khung chữ nhật bao đủ cả hình và chú thích đều buộc phải cắt qua phần cuối các dòng văn bản ở cạnh trái."
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-05": {
+    "pdf_page": 62,
+    "bbox": [254, 418, 488, 564]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-06": {
+    "pdf_page": 63,
+    "bbox": [252, 55, 494, 212]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-07": {
+    "pdf_page": 63,
+    "bbox": [252, 232, 493, 463]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-08": {
+    "pdf_page": 63,
+    "bbox": [252, 476, 493, 692]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b01-09": {
+    "pdf_page": 64,
+    "bbox": [72, 230, 488, 520]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-01": {
+    "pdf_page": 66,
+    "bbox": [106, 119, 428, 363]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-02": {
+    "pdf_page": 67,
+    "bbox": [50, 53, 497, 205]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-03": {
+    "pdf_page": 67,
+    "bbox": [47, 299, 499, 449]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-04": {
+    "pdf_page": 68,
+    "bbox": [286, 54, 488, 186]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-05": {
+    "pdf_page": 68,
+    "bbox": [175, 320, 488, 493]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-06": {
+    "pdf_page": 68,
+    "bbox": [175, 500, 488, 676]
+  },
+  "H12-gdtc_bong_da-p02-cd05-b02-07": {
+    "pdf_page": 69,
+    "bbox": [73, 222, 493, 493]
+  }
+}

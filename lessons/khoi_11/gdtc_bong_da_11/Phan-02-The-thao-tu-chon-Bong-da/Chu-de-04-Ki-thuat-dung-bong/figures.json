@@ -1,0 +1,48 @@
+{
+  "H11-gdtc_bong_da-p02-cd04-b01-01": {
+    "pdf_page": 40,
+    "bbox": [48, 55, 487, 332]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b01-02": {
+    "pdf_page": 41,
+    "bbox": [15, 54, 522, 234]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b01-03": {
+    "pdf_page": 41,
+    "bbox": [108, 527.5, 425, 706],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh cung quỹ đạo bóng Hình 3 (y≈523,2 pt) chồng lấn theo phương đứng với chân dòng chữ '7 – 10 m.' bên trái phía trên (y≈523,5 pt, x≤118 pt) trong khi tay nhân vật bên trái tới x≈107 pt, không có khung chữ nhật tách rời hoàn toàn."
+  },
+  "H11-gdtc_bong_da-p02-cd04-b01-04": {
+    "pdf_page": 42,
+    "bbox": [84, 143, 442, 368]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b01-05": {
+    "pdf_page": 42,
+    "bbox": [55, 436, 458, 689]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b01-06": {
+    "pdf_page": 43,
+    "bbox": [54, 266, 492, 508]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b02-01": {
+    "pdf_page": 45,
+    "bbox": [104, 56, 442, 278]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b02-02": {
+    "pdf_page": 45,
+    "bbox": [49, 536, 495, 689]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b02-03": {
+    "pdf_page": 46,
+    "bbox": [214, 248, 493, 405]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b02-04": {
+    "pdf_page": 46,
+    "bbox": [110, 500, 429, 698]
+  },
+  "H11-gdtc_bong_da-p02-cd04-b02-05": {
+    "pdf_page": 47,
+    "bbox": [71, 221, 494, 511]
+  }
+}

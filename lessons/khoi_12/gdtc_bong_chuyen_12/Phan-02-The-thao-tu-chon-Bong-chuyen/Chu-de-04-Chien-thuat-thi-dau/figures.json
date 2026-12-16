@@ -1,0 +1,128 @@
+{
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-01": {
+    "pdf_page": 47,
+    "bbox": [298, 161, 492, 329]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-02": {
+    "pdf_page": 48,
+    "bbox": [284, 46, 488, 208]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-03": {
+    "pdf_page": 48,
+    "bbox": [272, 216, 502, 376],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chú thích Hình 3 dài hơn chiều rộng sơ đồ và nhô sang trái dưới cột chữ; khung chữ nhật bao trọn chú thích buộc chạm mép cuối một số chữ cột trái."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-04": {
+    "pdf_page": 48,
+    "bbox": [272, 384, 502, 544],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chú thích Hình 4 dài hơn chiều rộng sơ đồ và nhô sang trái dưới cột chữ; khung chữ nhật bao trọn chú thích buộc chạm mép cuối một số chữ cột trái."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-05": {
+    "pdf_page": 48,
+    "bbox": [272, 552, 502, 715],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chú thích Hình 5 dài hơn chiều rộng sơ đồ và nhô sang trái dưới cột chữ; khung chữ nhật bao trọn chú thích buộc chạm mép cuối một số chữ cột trái."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-06": {
+    "pdf_page": 49,
+    "bbox": [279, 52, 506, 218],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chú thích Hình 6 dài hơn chiều rộng sơ đồ và nhô sang trái dưới cột chữ; khung chữ nhật bao trọn chú thích buộc chạm mép cuối một số chữ cột trái."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-07": {
+    "pdf_page": 49,
+    "bbox": [279, 226, 506, 390],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng chú thích Hình 7 dài hơn chiều rộng sơ đồ và nhô sang trái dưới cột chữ; khung chữ nhật bao trọn chú thích buộc chạm mép cuối một số chữ cột trái."
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-08": {
+    "pdf_page": 50,
+    "bbox": [290, 169, 488, 349]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-09": {
+    "pdf_page": 50,
+    "bbox": [290, 357, 488, 534]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-10": {
+    "pdf_page": 50,
+    "bbox": [288, 542, 488, 700]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-11": {
+    "pdf_page": 51,
+    "bbox": [294, 76, 493, 248]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-12": {
+    "pdf_page": 51,
+    "bbox": [294, 278, 493, 436]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-13": {
+    "pdf_page": 51,
+    "bbox": [294, 498, 493, 656]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-14": {
+    "pdf_page": 52,
+    "bbox": [290, 62, 488, 222]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-15": {
+    "pdf_page": 52,
+    "bbox": [290, 279, 488, 438]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-16": {
+    "pdf_page": 52,
+    "bbox": [290, 500, 488, 660]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b01-17": {
+    "pdf_page": 53,
+    "bbox": [296, 338, 493, 493]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-01": {
+    "pdf_page": 55,
+    "bbox": [294, 69, 492, 221]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-02": {
+    "pdf_page": 55,
+    "bbox": [294, 394, 492, 562]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-03": {
+    "pdf_page": 56,
+    "bbox": [289, 323, 488, 492]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-04": {
+    "pdf_page": 56,
+    "bbox": [289, 524, 488, 692]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-05": {
+    "pdf_page": 57,
+    "bbox": [294, 50, 492, 216]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-06": {
+    "pdf_page": 57,
+    "bbox": [294, 263, 492, 458]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-07": {
+    "pdf_page": 57,
+    "bbox": [294, 507, 492, 690]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-08": {
+    "pdf_page": 58,
+    "bbox": [289, 85, 488, 268]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-09": {
+    "pdf_page": 59,
+    "bbox": [294, 46, 492, 233]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-10": {
+    "pdf_page": 59,
+    "bbox": [294, 273, 492, 458]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-11": {
+    "pdf_page": 59,
+    "bbox": [294, 506, 492, 692]
+  },
+  "H12-gdtc_bong_chuyen-p02-cd04-b02-12": {
+    "pdf_page": 60,
+    "bbox": [289, 342, 488, 493]
+  }
+}

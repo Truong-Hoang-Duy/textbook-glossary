@@ -1,0 +1,180 @@
+{
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-01": {
+    "pdf_page": 46,
+    "bbox": [51, 50, 482, 231]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-02": {
+    "pdf_page": 46,
+    "bbox": [76, 424, 468, 705]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-03": {
+    "pdf_page": 47,
+    "bbox": [373, 120, 489, 278]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-04": {
+    "pdf_page": 47,
+    "bbox": [47, 353, 492, 516]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-05": {
+    "pdf_page": 47,
+    "bbox": [373, 551, 489, 712]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-06": {
+    "pdf_page": 48,
+    "bbox": [60, 179, 489, 344]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-07": {
+    "pdf_page": 48,
+    "bbox": [52, 518, 494, 665]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-08": {
+    "pdf_page": 49,
+    "bbox": [218, 76, 483, 241]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-09": {
+    "pdf_page": 49,
+    "bbox": [224, 249, 482, 412]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-10": {
+    "pdf_page": 49,
+    "bbox": [47, 464, 488, 638]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-11": {
+    "pdf_page": 50,
+    "bbox": [52, 35, 494, 223]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-12": {
+    "pdf_page": 50,
+    "bbox": [52, 275, 494, 458],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chân chữ '(H.12).' phía trên bên trái cách đỉnh đường bay bóng của Hình 12 chưa đầy 1 pt"
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b01-13": {
+    "pdf_page": 51,
+    "bbox": [69, 244, 465, 524]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-01": {
+    "pdf_page": 53,
+    "bbox": [69, 67, 465, 345]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-02": {
+    "pdf_page": 53,
+    "bbox": [359, 386, 469, 546]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-03": {
+    "pdf_page": 54,
+    "bbox": [52, 34, 494, 173],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu ngón tay giơ cao của Hình 17 nằm ngay dưới góc phải dải nền Hình 16 cùng hàng y với chú thích Hình 16"
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-04": {
+    "pdf_page": 54,
+    "bbox": [329, 164, 486, 350]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-05": {
+    "pdf_page": 54,
+    "bbox": [52, 478, 494, 692]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-06": {
+    "pdf_page": 55,
+    "bbox": [47, 145, 488, 324]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-07": {
+    "pdf_page": 55,
+    "bbox": [47, 502, 488, 673]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-08": {
+    "pdf_page": 56,
+    "bbox": [52, 102, 494, 269]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-09": {
+    "pdf_page": 56,
+    "bbox": [52, 332, 494, 491]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-10": {
+    "pdf_page": 56,
+    "bbox": [52, 500, 494, 682]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-11": {
+    "pdf_page": 57,
+    "bbox": [292, 77, 488, 217],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái cắt qua phần nền sân trống màu cam trải ngang trang để không dính chữ Bài tập 5"
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-12": {
+    "pdf_page": 57,
+    "bbox": [47, 319, 488, 474]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-13": {
+    "pdf_page": 57,
+    "bbox": [47, 493, 488, 681]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-14": {
+    "pdf_page": 58,
+    "bbox": [52, 47, 494, 238]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-15": {
+    "pdf_page": 58,
+    "bbox": [52, 268, 494, 476]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-16": {
+    "pdf_page": 58,
+    "bbox": [52, 494, 494, 700]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-17": {
+    "pdf_page": 59,
+    "bbox": [47, 148, 488, 329]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b02-18": {
+    "pdf_page": 60,
+    "bbox": [57, 177, 489, 484]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-01": {
+    "pdf_page": 62,
+    "bbox": [77, 67, 466, 333]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-02": {
+    "pdf_page": 62,
+    "bbox": [370, 366, 480, 503]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-03": {
+    "pdf_page": 62,
+    "bbox": [359, 531, 488, 684]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-04": {
+    "pdf_page": 63,
+    "bbox": [357, 32, 489, 177]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-05": {
+    "pdf_page": 63,
+    "bbox": [362, 183, 482, 336]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-06": {
+    "pdf_page": 63,
+    "bbox": [47, 552, 488, 710]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-07": {
+    "pdf_page": 64,
+    "bbox": [52, 87, 494, 254]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-08": {
+    "pdf_page": 64,
+    "bbox": [52, 296, 494, 455]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-09": {
+    "pdf_page": 64,
+    "bbox": [52, 524, 494, 696]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-10": {
+    "pdf_page": 65,
+    "bbox": [267, 51, 488, 210]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-11": {
+    "pdf_page": 65,
+    "bbox": [264, 246, 488, 409]
+  },
+  "H10-gdtc_bong_chuyen-p02-cd03-b03-12": {
+    "pdf_page": 66,
+    "bbox": [52, 216, 494, 528]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "H11-gdtc_bong_ro-p02-cd04-b01-01": {
+    "pdf_page": 50,
+    "bbox": [101, 192, 434, 451],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên bảng rổ bên phải nằm cùng cao độ với chân chữ 'gây chấn thương.' bên trái, không thể tách bằng đường ngang"
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-02": {
+    "pdf_page": 53,
+    "bbox": [73, 381, 470, 694]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-03": {
+    "pdf_page": 54,
+    "bbox": [242, 187, 488, 398]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-04": {
+    "pdf_page": 54,
+    "bbox": [117, 460, 409, 696]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-05": {
+    "pdf_page": 55,
+    "bbox": [103, 132, 441, 352]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-06": {
+    "pdf_page": 55,
+    "bbox": [133, 476, 411, 699]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b01-07": {
+    "pdf_page": 57,
+    "bbox": [89, 53, 457, 351]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b02-01": {
+    "pdf_page": 59,
+    "bbox": [89, 152, 458, 449]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b02-02": {
+    "pdf_page": 60,
+    "bbox": [111, 48, 423, 277]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b02-03": {
+    "pdf_page": 62,
+    "bbox": [238, 66, 488, 284]
+  },
+  "H11-gdtc_bong_ro-p02-cd04-b02-04": {
+    "pdf_page": 63,
+    "bbox": [243, 313, 489, 517]
+  }
+}

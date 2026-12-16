@@ -1,0 +1,78 @@
+{
+  "H7-gdtc-p03-cd01-b01-01": {
+    "pdf_page": 51,
+    "bbox": [123, 513, 447, 669]
+  },
+  "H7-gdtc-p03-cd01-b01-02": {
+    "pdf_page": 52,
+    "bbox": [183, 234, 497, 433],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh nhãn (A) cùng hàng ngang với chân chữ 'y' của tiêu đề 'a) Kĩ thuật phát cầu thuận tay' ở góc trên trái (chỉ chạm 2 điểm ở lề PAD)"
+  },
+  "H7-gdtc-p03-cd01-b01-03": {
+    "pdf_page": 52,
+    "bbox": [110, 517, 416, 649]
+  },
+  "H7-gdtc-p03-cd01-b01-04": {
+    "pdf_page": 53,
+    "bbox": [95, 416, 474, 582],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu người chỉ huy phía trên cùng hàng ngang với tiêu đề 'c) Luyện tập nhóm', không có khung chữ nhật nào bao trọn hình mà không chạm chữ tiêu đề"
+  },
+  "H7-gdtc-p03-cd01-b01-05": {
+    "pdf_page": 54,
+    "bbox": [54, 88, 487, 278]
+  },
+  "H7-gdtc-p03-cd01-b02-01": {
+    "pdf_page": 55,
+    "bbox": [49, 192, 502, 407]
+  },
+  "H7-gdtc-p03-cd01-b02-02": {
+    "pdf_page": 55,
+    "bbox": [293, 524, 504, 699]
+  },
+  "H7-gdtc-p03-cd01-b02-03": {
+    "pdf_page": 56,
+    "bbox": [42, 148, 496, 339]
+  },
+  "H7-gdtc-p03-cd01-b02-04": {
+    "pdf_page": 56,
+    "bbox": [33, 532, 494, 701]
+  },
+  "H7-gdtc-p03-cd01-b02-05": {
+    "pdf_page": 57,
+    "bbox": [349, 136, 494, 388]
+  },
+  "H7-gdtc-p03-cd01-b02-06": {
+    "pdf_page": 58,
+    "bbox": [66, 120, 488, 343]
+  },
+  "H7-gdtc-p03-cd01-b03-01": {
+    "pdf_page": 59,
+    "bbox": [53, 364, 486, 624]
+  },
+  "H7-gdtc-p03-cd01-b03-02": {
+    "pdf_page": 60,
+    "bbox": [146, 205, 404, 360]
+  },
+  "H7-gdtc-p03-cd01-b03-03": {
+    "pdf_page": 60,
+    "bbox": [128, 553, 398, 710]
+  },
+  "H7-gdtc-p03-cd01-b03-04": {
+    "pdf_page": 61,
+    "bbox": [80, 218, 248, 413]
+  },
+  "H7-gdtc-p03-cd01-b03-05": {
+    "pdf_page": 61,
+    "bbox": [306, 232, 470, 413]
+  },
+  "H7-gdtc-p03-cd01-b03-06": {
+    "pdf_page": 62,
+    "bbox": [39, 180, 499, 423]
+  },
+  "H7-gdtc-p03-cd01-b03-07": {
+    "pdf_page": 63,
+    "bbox": [41, 124, 499, 437]
+  }
+}

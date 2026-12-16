@@ -1,0 +1,78 @@
+{
+  "H8-gdtc-p02-cd02-b01-01": {
+    "pdf_page": 22,
+    "bbox": [42, 425, 456, 700]
+  },
+  "H8-gdtc-p02-cd02-b01-02": {
+    "pdf_page": 23,
+    "bbox": [44, 374, 495, 506]
+  },
+  "H8-gdtc-p02-cd02-b01-03": {
+    "pdf_page": 24,
+    "bbox": [274, 415, 497, 545]
+  },
+  "H8-gdtc-p02-cd02-b01-04": {
+    "pdf_page": 24,
+    "bbox": [272, 553, 500, 709]
+  },
+  "H8-gdtc-p02-cd02-b01-05": {
+    "pdf_page": 25,
+    "bbox": [42, 251, 496, 472],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đầu cọc giàn treo bóng góc trên phải (y=232..249) chồng ngang dòng chữ mục 3c nên cắt tại y=247 để tránh dính chữ mục 3c"
+  },
+  "H8-gdtc-p02-cd02-b02-01": {
+    "pdf_page": 26,
+    "bbox": [42, 341, 472, 597]
+  },
+  "H8-gdtc-p02-cd02-b02-02": {
+    "pdf_page": 27,
+    "bbox": [253, 93, 491, 243]
+  },
+  "H8-gdtc-p02-cd02-b02-03": {
+    "pdf_page": 27,
+    "bbox": [277, 250, 464, 435]
+  },
+  "H8-gdtc-p02-cd02-b02-04": {
+    "pdf_page": 28,
+    "bbox": [243, 52, 489, 177]
+  },
+  "H8-gdtc-p02-cd02-b02-05": {
+    "pdf_page": 28,
+    "bbox": [42, 412, 496, 587]
+  },
+  "H8-gdtc-p02-cd02-b02-06": {
+    "pdf_page": 29,
+    "bbox": [36, 255, 502, 444]
+  },
+  "H8-gdtc-p02-cd02-b03-01": {
+    "pdf_page": 30,
+    "bbox": [42, 317, 495, 553]
+  },
+  "H8-gdtc-p02-cd02-b03-02": {
+    "pdf_page": 31,
+    "bbox": [76, 89, 462, 232]
+  },
+  "H8-gdtc-p02-cd02-b03-03": {
+    "pdf_page": 31,
+    "bbox": [101, 477, 421, 612]
+  },
+  "H8-gdtc-p02-cd02-b03-04": {
+    "pdf_page": 32,
+    "bbox": [82, 121, 466, 295],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh hai cột xà ngang (y=114..116) chồng ngang tiêu đề 'b) Luyện tập nhóm' nên cắt tại y=117 để không dính tiêu đề"
+  },
+  "H8-gdtc-p02-cd02-b03-05": {
+    "pdf_page": 33,
+    "bbox": [46, 47, 493, 255]
+  },
+  "H8-gdtc-p02-cd02-b04-01": {
+    "pdf_page": 34,
+    "bbox": [47, 67, 493, 291]
+  },
+  "H8-gdtc-p02-cd02-b04-02": {
+    "pdf_page": 36,
+    "bbox": [77, 91, 473, 423]
+  }
+}

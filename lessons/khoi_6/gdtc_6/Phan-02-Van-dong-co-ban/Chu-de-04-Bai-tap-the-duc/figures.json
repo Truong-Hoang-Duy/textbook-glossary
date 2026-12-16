@@ -1,0 +1,84 @@
+{
+  "H6-gdtc-p02-cd04-b01-01": {
+    "pdf_page": 50,
+    "bbox": [282, 68, 474, 203]
+  },
+  "H6-gdtc-p02-cd04-b01-02": {
+    "pdf_page": 50,
+    "bbox": [54, 255, 472, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới bên phải khung Hình 2 sát viền bo tròn của khung trang trắng"
+  },
+  "H6-gdtc-p02-cd04-b01-03": {
+    "pdf_page": 51,
+    "bbox": [56, 111, 493, 639]
+  },
+  "H6-gdtc-p02-cd04-b01-04": {
+    "pdf_page": 52,
+    "bbox": [355, 50, 443, 227]
+  },
+  "H6-gdtc-p02-cd04-b01-05": {
+    "pdf_page": 52,
+    "bbox": [351, 237, 470, 458]
+  },
+  "H6-gdtc-p02-cd04-b01-06": {
+    "pdf_page": 52,
+    "bbox": [92, 502, 425, 705]
+  },
+  "H6-gdtc-p02-cd04-b01-07": {
+    "pdf_page": 53,
+    "bbox": [83, 310, 450, 542]
+  },
+  "H6-gdtc-p02-cd04-b02-01": {
+    "pdf_page": 54,
+    "bbox": [56, 484, 471, 696]
+  },
+  "H6-gdtc-p02-cd04-b02-02": {
+    "pdf_page": 55,
+    "bbox": [54, 146, 492, 666]
+  },
+  "H6-gdtc-p02-cd04-b02-03": {
+    "pdf_page": 56,
+    "bbox": [48, 47, 478, 709]
+  },
+  "H6-gdtc-p02-cd04-b02-04": {
+    "pdf_page": 57,
+    "bbox": [401, 42, 493, 213]
+  },
+  "H6-gdtc-p02-cd04-b02-05": {
+    "pdf_page": 57,
+    "bbox": [382, 219, 492, 412]
+  },
+  "H6-gdtc-p02-cd04-b02-06": {
+    "pdf_page": 57,
+    "bbox": [55, 438, 494, 711]
+  },
+  "H6-gdtc-p02-cd04-b02-07": {
+    "pdf_page": 58,
+    "bbox": [255, 71, 483, 234]
+  },
+  "H6-gdtc-p02-cd04-b03-01": {
+    "pdf_page": 59,
+    "bbox": [67, 80, 443, 218]
+  },
+  "H6-gdtc-p02-cd04-b03-02": {
+    "pdf_page": 59,
+    "bbox": [76, 422, 491, 712]
+  },
+  "H6-gdtc-p02-cd04-b03-03": {
+    "pdf_page": 60,
+    "bbox": [51, 61, 484, 552]
+  },
+  "H6-gdtc-p02-cd04-b03-04": {
+    "pdf_page": 61,
+    "bbox": [160, 130, 355, 356]
+  },
+  "H6-gdtc-p02-cd04-b03-05": {
+    "pdf_page": 61,
+    "bbox": [69, 485, 449, 704]
+  },
+  "H6-gdtc-p02-cd04-b03-06": {
+    "pdf_page": 62,
+    "bbox": [50, 228, 476, 522]
+  }
+}

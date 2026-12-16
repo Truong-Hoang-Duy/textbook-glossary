@@ -1,0 +1,64 @@
+{
+  "H12-gdtc_bong_da-p02-cd03-b01-01": {
+    "pdf_page": 40,
+    "bbox": [71, 57, 486, 289]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-02": {
+    "pdf_page": 40,
+    "bbox": [48, 499, 493, 623]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-03": {
+    "pdf_page": 41,
+    "bbox": [66, 236, 492, 410]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-04": {
+    "pdf_page": 41,
+    "bbox": [79, 523, 492, 714],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích Hình 4 kết thúc ở y=717 và số trang 39 ở góc phải bắt đầu ngay tại y=718 (không có dòng trắng ở giữa); khung dừng ở y=718 để giữ trọn chú thích và không lấy số trang."
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-05": {
+    "pdf_page": 42,
+    "bbox": [76, 144, 446, 365]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-06": {
+    "pdf_page": 42,
+    "bbox": [99, 420, 439, 699]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b01-07": {
+    "pdf_page": 43,
+    "bbox": [55, 197, 492, 459]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-01": {
+    "pdf_page": 45,
+    "bbox": [102, 57, 471, 309]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-02": {
+    "pdf_page": 45,
+    "bbox": [51, 544, 505, 699]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-03": {
+    "pdf_page": 46,
+    "bbox": [101, 428, 434, 549]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-04": {
+    "pdf_page": 46,
+    "bbox": [50, 589, 485, 705]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-05": {
+    "pdf_page": 47,
+    "bbox": [98, 130, 448, 327]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-06": {
+    "pdf_page": 47,
+    "bbox": [117, 370, 434, 531]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-07": {
+    "pdf_page": 47,
+    "bbox": [109, 572, 436, 715]
+  },
+  "H12-gdtc_bong_da-p02-cd03-b02-08": {
+    "pdf_page": 48,
+    "bbox": [49, 236, 486, 498]
+  }
+}

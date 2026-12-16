@@ -1,0 +1,96 @@
+{
+  "H6-gdtc-p02-cd02-b01-01": {
+    "pdf_page": 26,
+    "bbox": [58, 120, 474, 341],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu giáo viên trong Hình 1 ngang hàng với dòng chữ cuối đoạn văn phía trên bên trái"
+  },
+  "H6-gdtc-p02-cd02-b01-02": {
+    "pdf_page": 26,
+    "bbox": [351, 416, 466, 499]
+  },
+  "H6-gdtc-p02-cd02-b01-03": {
+    "pdf_page": 26,
+    "bbox": [348, 505, 469, 700]
+  },
+  "H6-gdtc-p02-cd02-b01-04": {
+    "pdf_page": 27,
+    "bbox": [394, 28, 496, 235]
+  },
+  "H6-gdtc-p02-cd02-b01-05": {
+    "pdf_page": 27,
+    "bbox": [371, 240, 487, 405]
+  },
+  "H6-gdtc-p02-cd02-b01-06": {
+    "pdf_page": 27,
+    "bbox": [74, 533, 463, 711]
+  },
+  "H6-gdtc-p02-cd02-b01-07": {
+    "pdf_page": 28,
+    "bbox": [50, 306, 481, 567]
+  },
+  "H6-gdtc-p02-cd02-b01-08": {
+    "pdf_page": 29,
+    "bbox": [148, 96, 347, 228]
+  },
+  "H6-gdtc-p02-cd02-b02-01": {
+    "pdf_page": 30,
+    "bbox": [56, 102, 466, 304],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền sân tập Hình 1 trải hết chiều rộng khung trang trắng phía trái"
+  },
+  "H6-gdtc-p02-cd02-b02-02": {
+    "pdf_page": 30,
+    "bbox": [298, 494, 438, 678]
+  },
+  "H6-gdtc-p02-cd02-b02-03": {
+    "pdf_page": 31,
+    "bbox": [324, 69, 473, 277]
+  },
+  "H6-gdtc-p02-cd02-b02-04": {
+    "pdf_page": 31,
+    "bbox": [284, 290, 490, 502]
+  },
+  "H6-gdtc-p02-cd02-b02-05": {
+    "pdf_page": 31,
+    "bbox": [284, 523, 484, 698]
+  },
+  "H6-gdtc-p02-cd02-b02-06": {
+    "pdf_page": 32,
+    "bbox": [55, 269, 439, 500]
+  },
+  "H6-gdtc-p02-cd02-b02-07": {
+    "pdf_page": 33,
+    "bbox": [55, 63, 498, 267]
+  },
+  "H6-gdtc-p02-cd02-b02-08": {
+    "pdf_page": 33,
+    "bbox": [308, 279, 487, 492]
+  },
+  "H6-gdtc-p02-cd02-b03-01": {
+    "pdf_page": 34,
+    "bbox": [55, 204, 471, 362]
+  },
+  "H6-gdtc-p02-cd02-b03-02": {
+    "pdf_page": 34,
+    "bbox": [394, 542, 475, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới bên phải chú thích Hình 2 nằm sát viền bo tròn của khung trang trắng"
+  },
+  "H6-gdtc-p02-cd02-b03-03": {
+    "pdf_page": 35,
+    "bbox": [64, 182, 416, 337]
+  },
+  "H6-gdtc-p02-cd02-b03-04": {
+    "pdf_page": 35,
+    "bbox": [108, 591, 399, 714]
+  },
+  "H6-gdtc-p02-cd02-b03-05": {
+    "pdf_page": 36,
+    "bbox": [80, 363, 443, 530]
+  },
+  "H6-gdtc-p02-cd02-b03-06": {
+    "pdf_page": 37,
+    "bbox": [58, 90, 447, 308]
+  }
+}

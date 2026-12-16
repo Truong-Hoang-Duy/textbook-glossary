@@ -1,0 +1,56 @@
+{
+  "H8-gdtc-p02-cd04-b01-01": {
+    "pdf_page": 47,
+    "bbox": [64, 427, 466, 664]
+  },
+  "H8-gdtc-p02-cd04-b01-02": {
+    "pdf_page": 48,
+    "bbox": [46, 223, 504, 411]
+  },
+  "H8-gdtc-p02-cd04-b01-03": {
+    "pdf_page": 48,
+    "bbox": [46, 564, 505, 699]
+  },
+  "H8-gdtc-p02-cd04-b01-04": {
+    "pdf_page": 49,
+    "bbox": [42, 48, 492, 214]
+  },
+  "H8-gdtc-p02-cd04-b01-05": {
+    "pdf_page": 49,
+    "bbox": [42, 282, 492, 682]
+  },
+  "H8-gdtc-p02-cd04-b01-06": {
+    "pdf_page": 50,
+    "bbox": [46, 90, 499, 488]
+  },
+  "H8-gdtc-p02-cd04-b01-07": {
+    "pdf_page": 51,
+    "bbox": [42, 271, 460, 489]
+  },
+  "H8-gdtc-p02-cd04-b02-01": {
+    "pdf_page": 52,
+    "bbox": [90, 376, 486, 581]
+  },
+  "H8-gdtc-p02-cd04-b02-02": {
+    "pdf_page": 53,
+    "bbox": [40, 122, 499, 471]
+  },
+  "H8-gdtc-p02-cd04-b02-03": {
+    "pdf_page": 53,
+    "bbox": [40, 538, 493, 686]
+  },
+  "H8-gdtc-p02-cd04-b02-04": {
+    "pdf_page": 54,
+    "bbox": [46, 84, 506, 432]
+  },
+  "H8-gdtc-p02-cd04-b02-05": {
+    "pdf_page": 54,
+    "bbox": [46, 480, 504, 685]
+  },
+  "H8-gdtc-p02-cd04-b02-06": {
+    "pdf_page": 56,
+    "bbox": [70, 241, 486, 462],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh tóc trọng tài bên phải (y=237) nằm sát ngay dưới dấu nặng tên trò chơi 'Đội nào khéo hơn' (y=236), không có khe trắng ngang"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "H9-gdtc-p03-cd02-b01-01": {
+    "pdf_page": 67,
+    "bbox": [39, 493, 503, 711]
+  },
+  "H9-gdtc-p03-cd02-b01-02": {
+    "pdf_page": 68,
+    "bbox": [333, 202, 501, 353]
+  },
+  "H9-gdtc-p03-cd02-b01-03": {
+    "pdf_page": 68,
+    "bbox": [130, 476, 443, 614]
+  },
+  "H9-gdtc-p03-cd02-b01-04": {
+    "pdf_page": 69,
+    "bbox": [316, 46, 493, 165]
+  },
+  "H9-gdtc-p03-cd02-b01-05": {
+    "pdf_page": 69,
+    "bbox": [110, 340, 416, 474]
+  },
+  "H9-gdtc-p03-cd02-b01-06": {
+    "pdf_page": 70,
+    "bbox": [48, 384, 502, 588]
+  },
+  "H9-gdtc-p03-cd02-b01-07": {
+    "pdf_page": 71,
+    "bbox": [39, 86, 490, 270]
+  },
+  "H9-gdtc-p03-cd02-b01-08": {
+    "pdf_page": 71,
+    "bbox": [55, 403, 427, 602],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép trên (y=399) chạm nhẹ chân chữ 'vận động' của tiêu đề mục vì đỉnh đầu nhân vật góc trên phải bắt đầu ngay tại y=400"
+  },
+  "H9-gdtc-p03-cd02-b02-01": {
+    "pdf_page": 73,
+    "bbox": [180, 48, 494, 270]
+  },
+  "H9-gdtc-p03-cd02-b02-02": {
+    "pdf_page": 73,
+    "bbox": [114, 324, 404, 458]
+  },
+  "H9-gdtc-p03-cd02-b02-03": {
+    "pdf_page": 74,
+    "bbox": [48, 112, 509, 328]
+  },
+  "H9-gdtc-p03-cd02-b02-04": {
+    "pdf_page": 75,
+    "bbox": [67, 184, 465, 414]
+  },
+  "H9-gdtc-p03-cd02-b02-05": {
+    "pdf_page": 75,
+    "bbox": [214, 460, 497, 700]
+  },
+  "H9-gdtc-p03-cd02-b02-06": {
+    "pdf_page": 76,
+    "bbox": [46, 201, 501, 398]
+  },
+  "H9-gdtc-p03-cd02-b03-01": {
+    "pdf_page": 77,
+    "bbox": [39, 360, 494, 588]
+  },
+  "H9-gdtc-p03-cd02-b03-02": {
+    "pdf_page": 78,
+    "bbox": [261, 110, 503, 254]
+  },
+  "H9-gdtc-p03-cd02-b03-03": {
+    "pdf_page": 78,
+    "bbox": [44, 387, 509, 588]
+  },
+  "H9-gdtc-p03-cd02-b03-04": {
+    "pdf_page": 80,
+    "bbox": [58, 267, 497, 460]
+  },
+  "H9-gdtc-p03-cd02-b03-05": {
+    "pdf_page": 81,
+    "bbox": [42, 92, 484, 267]
+  }
+}

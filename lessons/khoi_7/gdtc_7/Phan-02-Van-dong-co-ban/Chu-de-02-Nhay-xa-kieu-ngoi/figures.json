@@ -1,0 +1,68 @@
+{
+  "H7-gdtc-p02-cd02-b01-01": {
+    "pdf_page": 18,
+    "bbox": [43, 432, 494, 678]
+  },
+  "H7-gdtc-p02-cd02-b01-02": {
+    "pdf_page": 19,
+    "bbox": [61, 306, 487, 475]
+  },
+  "H7-gdtc-p02-cd02-b01-03": {
+    "pdf_page": 20,
+    "bbox": [96, 234, 395, 416],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên (y=230) chạm 2 điểm chân chữ 'p' của dòng 'a) Luyện tập cá nhân', trong khi đỉnh bàn tay giơ cao của hình bắt đầu ngay tại y=231."
+  },
+  "H7-gdtc-p02-cd02-b01-04": {
+    "pdf_page": 21,
+    "bbox": [49, 99, 509, 286]
+  },
+  "H7-gdtc-p02-cd02-b02-01": {
+    "pdf_page": 22,
+    "bbox": [73, 311, 447, 552]
+  },
+  "H7-gdtc-p02-cd02-b02-02": {
+    "pdf_page": 23,
+    "bbox": [380, 94, 499, 255]
+  },
+  "H7-gdtc-p02-cd02-b02-03": {
+    "pdf_page": 23,
+    "bbox": [328, 298, 501, 511]
+  },
+  "H7-gdtc-p02-cd02-b02-04": {
+    "pdf_page": 23,
+    "bbox": [52, 527, 500, 701]
+  },
+  "H7-gdtc-p02-cd02-b02-05": {
+    "pdf_page": 24,
+    "bbox": [78, 219, 446, 445]
+  },
+  "H7-gdtc-p02-cd02-b03-01": {
+    "pdf_page": 25,
+    "bbox": [46, 339, 503, 586]
+  },
+  "H7-gdtc-p02-cd02-b03-02": {
+    "pdf_page": 26,
+    "bbox": [294, 178, 494, 315]
+  },
+  "H7-gdtc-p02-cd02-b03-03": {
+    "pdf_page": 26,
+    "bbox": [66, 408, 483, 564]
+  },
+  "H7-gdtc-p02-cd02-b03-04": {
+    "pdf_page": 27,
+    "bbox": [43, 39, 508, 191]
+  },
+  "H7-gdtc-p02-cd02-b03-05": {
+    "pdf_page": 27,
+    "bbox": [60, 335, 478, 571]
+  },
+  "H7-gdtc-p02-cd02-b04-01": {
+    "pdf_page": 28,
+    "bbox": [40, 363, 493, 678]
+  },
+  "H7-gdtc-p02-cd02-b04-02": {
+    "pdf_page": 30,
+    "bbox": [41, 172, 498, 430]
+  }
+}

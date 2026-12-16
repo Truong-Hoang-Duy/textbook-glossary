@@ -1,0 +1,48 @@
+{
+  "H11-gdtc_bong_da-p02-cd07-b01-01": {
+    "pdf_page": 68,
+    "bbox": [20, 56, 526, 265]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-02": {
+    "pdf_page": 69,
+    "bbox": [76, 274, 492, 427]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-03": {
+    "pdf_page": 69,
+    "bbox": [156, 510, 392, 703]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-04": {
+    "pdf_page": 70,
+    "bbox": [221, 56, 488, 232]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-05": {
+    "pdf_page": 70,
+    "bbox": [98, 281, 460, 436]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-06": {
+    "pdf_page": 70,
+    "bbox": [110, 477, 436, 699]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b01-07": {
+    "pdf_page": 71,
+    "bbox": [74, 328, 498, 564],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái đi qua phần viền nền cỏ xanh mờ ngoài cùng (x=70) để tránh cắt vào biểu tượng mục Vận dụng (x=43..69, y=554..590) chồng lấn theo chiều dọc với chú thích Hình 7."
+  },
+  "H11-gdtc_bong_da-p02-cd07-b02-01": {
+    "pdf_page": 72,
+    "bbox": [226, 486, 534, 712]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b02-02": {
+    "pdf_page": 74,
+    "bbox": [66, 56, 469, 291]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b02-03": {
+    "pdf_page": 74,
+    "bbox": [88, 338, 446, 588]
+  },
+  "H11-gdtc_bong_da-p02-cd07-b02-04": {
+    "pdf_page": 75,
+    "bbox": [74, 142, 493, 456]
+  }
+}

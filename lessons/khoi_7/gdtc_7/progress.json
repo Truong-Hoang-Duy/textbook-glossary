@@ -1,0 +1,559 @@
+{
+  "unit": "gdtc_7",
+  "subject": "gdtc",
+  "subject_name": "Giáo dục thể chất",
+  "grade": 7,
+  "files": [
+    {
+      "file": "SGK Giao duc the chat 7 - KNTT.pdf",
+      "volume": null,
+      "page_count": 94,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "p01-cd",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề",
+          "number": null,
+          "title": "Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập",
+          "lesson_type": "ly_thuyet",
+          "file": "P01-CD-Lua-chon-va-su-dung-cac-yeu-to-cua-moi-truong-tu.md",
+          "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+          "pdf_pages": [
+            5,
+            8
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần hai",
+      "number": 2,
+      "title": "Vận động cơ bản",
+      "dir": "Phan-02-Van-dong-co-ban",
+      "children": [
+        {
+          "id": "p02-cd01",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Chạy cự li ngắn (60 m)",
+          "dir": "Chu-de-01-Chay-cu-li-ngan-60-m",
+          "children": [
+            {
+              "id": "p02-cd01-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Phối hợp trong giai đoạn xuất phát cao và chạy lao sau xuất phát",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B01-Phoi-hop-trong-giai-doan-xuat-phat-cao-va-chay-lao.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                9,
+                11
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd01-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Phối hợp trong giai đoạn chạy lao sau xuất phát và chạy giữa quãng",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B02-Phoi-hop-trong-giai-doan-chay-lao-sau-xuat-phat-va.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                12,
+                14
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd01-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Phối hợp các giai đoạn chạy cự li ngắn (60 m)",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD01-B03-Phoi-hop-cac-giai-doan-chay-cu-li-ngan-60-m.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                15,
+                17
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd02",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Nhảy xa kiểu ngồi",
+          "dir": "Chu-de-02-Nhay-xa-kieu-ngoi",
+          "children": [
+            {
+              "id": "p02-cd02-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật giậm nhảy và bước bộ",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B01-Ki-thuat-giam-nhay-va-buoc-bo.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                18,
+                21
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật chạy đà và giậm nhảy",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B02-Ki-thuat-chay-da-va-giam-nhay.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                22,
+                24
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Kĩ thuật bay trên không và rơi xuống cát",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B03-Ki-thuat-bay-tren-khong-va-roi-xuong-cat.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                25,
+                27
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd02-b04",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 4",
+              "number": 4,
+              "title": "Phối hợp các giai đoạn kĩ thuật nhảy xa kiểu ngồi",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD02-B04-Phoi-hop-cac-giai-doan-ki-thuat-nhay-xa-kieu-ngoi.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                28,
+                30
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd03",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Chạy cự li trung bình",
+          "dir": "Chu-de-03-Chay-cu-li-trung-binh",
+          "children": [
+            {
+              "id": "p02-cd03-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Phối hợp trong giai đoạn chạy giữa quãng",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B01-Phoi-hop-trong-giai-doan-chay-giua-quang.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                31,
+                33
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Phối hợp trong giai đoạn xuất phát và tăng tốc độ sau xuất phát",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B02-Phoi-hop-trong-giai-doan-xuat-phat-va-tang-toc-do.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                34,
+                36
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd03-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Phối hợp các giai đoạn trong chạy cự li trung bình",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD03-B03-Phoi-hop-cac-giai-doan-trong-chay-cu-li-trung-binh.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                37,
+                39
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p02-cd04",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Bài tập thể dục",
+          "dir": "Chu-de-04-Bai-tap-the-duc",
+          "children": [
+            {
+              "id": "p02-cd04-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Bài thể dục liên hoàn (từ nhịp 1 đến nhịp 10)",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B01-Bai-the-duc-lien-hoan-tu-nhip-1-den-nhip-10.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                40,
+                43
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Bài thể dục liên hoàn (từ nhịp 11 đến nhịp 20)",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B02-Bai-the-duc-lien-hoan-tu-nhip-11-den-nhip-20.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                44,
+                46
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p02-cd04-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Bài thể dục liên hoàn (từ nhịp 21 đến nhịp 30)",
+              "lesson_type": "thuc_hanh",
+              "file": "P02-CD04-B03-Bai-the-duc-lien-hoan-tu-nhip-21-den-nhip-30.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                47,
+                50
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần ba",
+      "number": 3,
+      "title": "Thể thao tự chọn",
+      "dir": "Phan-03-The-thao-tu-chon",
+      "children": [
+        {
+          "id": "p03-cd01",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Cầu lông",
+          "dir": "Chu-de-01-Cau-long",
+          "children": [
+            {
+              "id": "p03-cd01-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật phát cầu thuận tay",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD01-B01-Ki-thuat-phat-cau-thuan-tay.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                51,
+                53
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd01-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật đánh cầu cao tay bên phải",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD01-B02-Ki-thuat-danh-cau-cao-tay-ben-phai.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                54,
+                58
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd01-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Di chuyển ngang đánh cầu cao tay bên phải",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD01-B03-Di-chuyen-ngang-danh-cau-cao-tay-ben-phai.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                59,
+                63
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p03-cd02",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Bóng đá",
+          "dir": "Chu-de-02-Bong-da",
+          "children": [
+            {
+              "id": "p03-cd02-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật đá bóng bằng mu trong bàn chân",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD02-B01-Ki-thuat-da-bong-bang-mu-trong-ban-chan.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                64,
+                69
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd02-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật dừng bóng lăn bằng mu giữa bàn chân",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD02-B02-Ki-thuat-dung-bong-lan-bang-mu-giua-ban-chan.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                70,
+                73
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd02-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Kĩ thuật dẫn bóng bằng mu trong bàn chân",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD02-B03-Ki-thuat-dan-bong-bang-mu-trong-ban-chan.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                74,
+                78
+              ],
+              "status": "layer1"
+            }
+          ]
+        },
+        {
+          "id": "p03-cd03",
+          "role": "group",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Bóng rổ",
+          "dir": "Chu-de-03-Bong-ro",
+          "children": [
+            {
+              "id": "p03-cd03-b01",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 1",
+              "number": 1,
+              "title": "Kĩ thuật dẫn bóng",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD03-B01-Ki-thuat-dan-bong.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                79,
+                82
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd03-b02",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 2",
+              "number": 2,
+              "title": "Kĩ thuật chuyền và bắt bóng hai tay trước ngực bật đất",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD03-B02-Ki-thuat-chuyen-va-bat-bong-hai-tay-truoc-nguc-bat.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                83,
+                86
+              ],
+              "status": "layer1"
+            },
+            {
+              "id": "p03-cd03-b03",
+              "role": "lesson",
+              "kind": "bai",
+              "label": "Bài 3",
+              "number": 3,
+              "title": "Kĩ thuật hai bước ném rổ một tay trên vai",
+              "lesson_type": "thuc_hanh",
+              "file": "P03-CD03-B03-Ki-thuat-hai-buoc-nem-ro-mot-tay-tren-vai.md",
+              "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+              "pdf_pages": [
+                87,
+                90
+              ],
+              "status": "layer1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Bảng giải thích thuật ngữ",
+      "file": "Bang-giai-thich-thuat-ngu.md",
+      "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+      "pdf_pages": [
+        91,
+        91
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Giao duc the chat 7 - KNTT.pdf",
+      "pdf_pages": [
+        92,
+        92
+      ],
+      "status": "skip"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (Mục lục ở cuối sách trang in 91, PDF 92)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

@@ -1,0 +1,60 @@
+{
+  "H7-gdtc-p02-cd04-b01-01": {
+    "pdf_page": 40,
+    "bbox": [36, 403, 476, 639]
+  },
+  "H7-gdtc-p02-cd04-b01-02": {
+    "pdf_page": 41,
+    "bbox": [47, 175, 502, 704]
+  },
+  "H7-gdtc-p02-cd04-b01-03": {
+    "pdf_page": 42,
+    "bbox": [41, 36, 493, 456]
+  },
+  "H7-gdtc-p02-cd04-b01-04": {
+    "pdf_page": 42,
+    "bbox": [303, 526, 502, 699]
+  },
+  "H7-gdtc-p02-cd04-b01-05": {
+    "pdf_page": 43,
+    "bbox": [151, 66, 413, 175]
+  },
+  "H7-gdtc-p02-cd04-b01-06": {
+    "pdf_page": 43,
+    "bbox": [53, 284, 486, 484]
+  },
+  "H7-gdtc-p02-cd04-b02-01": {
+    "pdf_page": 44,
+    "bbox": [38, 322, 491, 539]
+  },
+  "H7-gdtc-p02-cd04-b02-02": {
+    "pdf_page": 45,
+    "bbox": [47, 99, 499, 700]
+  },
+  "H7-gdtc-p02-cd04-b02-03": {
+    "pdf_page": 46,
+    "bbox": [40, 40, 492, 232],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh dưới (y=236) nằm ngay dưới toàn bộ chú thích Hình 2 (kết thúc ở y=235) nhưng chạm mép trên biểu tượng tròn mục '3 Luyện tập' (bắt đầu ở y=234, X=39..51) nên không có hàng trắng ngăn cách toàn chiều rộng."
+  },
+  "H7-gdtc-p02-cd04-b02-04": {
+    "pdf_page": 46,
+    "bbox": [52, 530, 476, 706]
+  },
+  "H7-gdtc-p02-cd04-b03-01": {
+    "pdf_page": 48,
+    "bbox": [65, 34, 464, 280]
+  },
+  "H7-gdtc-p02-cd04-b03-02": {
+    "pdf_page": 48,
+    "bbox": [39, 329, 494, 701]
+  },
+  "H7-gdtc-p02-cd04-b03-03": {
+    "pdf_page": 49,
+    "bbox": [47, 40, 507, 376]
+  },
+  "H7-gdtc-p02-cd04-b03-04": {
+    "pdf_page": 50,
+    "bbox": [44, 182, 488, 444]
+  }
+}
