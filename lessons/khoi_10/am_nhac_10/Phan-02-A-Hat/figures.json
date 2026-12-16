@@ -1,0 +1,114 @@
+{
+  "H10-am_nhac-pa-a-b01-01": {
+    "pdf_page": 50,
+    "bbox": [247, 242, 376, 464]
+  },
+  "H10-am_nhac-pa-a-b01-02": {
+    "pdf_page": 50,
+    "bbox": [378, 268, 506, 464]
+  },
+  "H10-am_nhac-pa-a-b01-03": {
+    "pdf_page": 51,
+    "bbox": [66, 46, 190, 160]
+  },
+  "H10-am_nhac-pa-a-b01-04": {
+    "pdf_page": 51,
+    "bbox": [202, 46, 326, 160]
+  },
+  "H10-am_nhac-pa-a-b01-05": {
+    "pdf_page": 51,
+    "bbox": [348, 40, 472, 158]
+  },
+  "H10-am_nhac-pa-a-b01-06": {
+    "pdf_page": 51,
+    "bbox": [56, 186, 484, 288]
+  },
+  "H10-am_nhac-pa-a-b01-07": {
+    "pdf_page": 51,
+    "bbox": [56, 292, 484, 392]
+  },
+  "H10-am_nhac-pa-a-b01-08": {
+    "pdf_page": 51,
+    "bbox": [54, 490, 480, 707]
+  },
+  "H10-am_nhac-pa-a-b01-09": {
+    "pdf_page": 52,
+    "bbox": [54, 48, 482, 204]
+  },
+  "H10-am_nhac-pa-a-b01-10": {
+    "pdf_page": 52,
+    "bbox": [54, 434, 488, 676]
+  },
+  "H10-am_nhac-pa-a-b01-11": {
+    "pdf_page": 53,
+    "bbox": [54, 50, 488, 478]
+  },
+  "H10-am_nhac-pa-a-b02-01": {
+    "pdf_page": 55,
+    "bbox": [88, 246, 452, 300]
+  },
+  "H10-am_nhac-pa-a-b02-02": {
+    "pdf_page": 55,
+    "bbox": [94, 438, 446, 660]
+  },
+  "H10-am_nhac-pa-a-b02-03": {
+    "pdf_page": 56,
+    "bbox": [56, 70, 488, 165]
+  },
+  "H10-am_nhac-pa-a-b02-04": {
+    "pdf_page": 56,
+    "bbox": [56, 172, 488, 270]
+  },
+  "H10-am_nhac-pa-a-b02-05": {
+    "pdf_page": 56,
+    "bbox": [56, 366, 488, 700]
+  },
+  "H10-am_nhac-pa-a-b02-06": {
+    "pdf_page": 57,
+    "bbox": [54, 230, 486, 708]
+  },
+  "H10-am_nhac-pa-a-b03-01": {
+    "pdf_page": 59,
+    "bbox": [56, 500, 484, 594]
+  },
+  "H10-am_nhac-pa-a-b03-02": {
+    "pdf_page": 59,
+    "bbox": [56, 608, 484, 704]
+  },
+  "H10-am_nhac-pa-a-b03-03": {
+    "pdf_page": 60,
+    "bbox": [54, 146, 488, 460]
+  },
+  "H10-am_nhac-pa-a-b03-04": {
+    "pdf_page": 61,
+    "bbox": [54, 72, 484, 634]
+  },
+  "H10-am_nhac-pa-a-b04-01": {
+    "pdf_page": 63,
+    "bbox": [162, 246, 372, 290]
+  },
+  "H10-am_nhac-pa-a-b04-02": {
+    "pdf_page": 63,
+    "bbox": [125, 405, 415, 510]
+  },
+  "H10-am_nhac-pa-a-b04-03": {
+    "pdf_page": 63,
+    "bbox": [125, 518, 415, 617]
+  },
+  "H10-am_nhac-pa-a-b04-04": {
+    "pdf_page": 64,
+    "bbox": [54, 88, 488, 692]
+  },
+  "H10-am_nhac-pa-a-b04-05": {
+    "pdf_page": 65,
+    "bbox": [52, 48, 484, 224]
+  },
+  "H10-am_nhac-pa-a-b04-06": {
+    "pdf_page": 65,
+    "bbox": [52, 418, 488, 660]
+  },
+  "H10-am_nhac-pa-a-b04-07": {
+    "pdf_page": 66,
+    "bbox": [52, 50, 488, 170]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "H8-hdtn-cd01-01": {
+    "pdf_page": 10,
+    "bbox": [56, 122, 488, 279]
+  },
+  "H8-hdtn-cd01-02": {
+    "pdf_page": 11,
+    "bbox": [112, 104, 420, 294]
+  },
+  "H8-hdtn-cd01-03": {
+    "pdf_page": 11,
+    "bbox": [130, 532, 412, 694]
+  },
+  "H8-hdtn-cd01-04": {
+    "pdf_page": 12,
+    "bbox": [98, 556, 448, 694]
+  },
+  "H8-hdtn-cd01-05": {
+    "pdf_page": 13,
+    "bbox": [236, 496, 480, 690]
+  },
+  "H8-hdtn-cd01-06": {
+    "pdf_page": 14,
+    "bbox": [84, 198, 464, 428]
+  },
+  "H8-hdtn-cd02-01": {
+    "pdf_page": 17,
+    "bbox": [64, 162, 456, 344]
+  },
+  "H8-hdtn-cd02-02": {
+    "pdf_page": 18,
+    "bbox": [54, 210, 492, 353],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Biểu tượng chuông Thực hành góc dưới trái trùng tung độ (y=346..357) với đáy đám mây xanh giữa sơ đồ nên không có khung chữ nhật nào tách hoàn toàn."
+  },
+  "H8-hdtn-cd02-03": {
+    "pdf_page": 18,
+    "bbox": [82, 470, 464, 672]
+  },
+  "H8-hdtn-cd02-04": {
+    "pdf_page": 20,
+    "bbox": [136, 382, 418, 560]
+  },
+  "H8-hdtn-cd02-05": {
+    "pdf_page": 22,
+    "bbox": [74, 268, 496, 377]
+  },
+  "H8-hdtn-cd03-01": {
+    "pdf_page": 25,
+    "bbox": [52, 512, 488, 692]
+  },
+  "H8-hdtn-cd03-02": {
+    "pdf_page": 26,
+    "bbox": [56, 70, 492, 232]
+  },
+  "H8-hdtn-cd03-03": {
+    "pdf_page": 26,
+    "bbox": [56, 268, 492, 434]
+  },
+  "H8-hdtn-cd03-04": {
+    "pdf_page": 27,
+    "bbox": [62, 256, 474, 536]
+  },
+  "H8-hdtn-cd03-05": {
+    "pdf_page": 28,
+    "bbox": [56, 254, 486, 482]
+  },
+  "H8-hdtn-cd03-06": {
+    "pdf_page": 28,
+    "bbox": [56, 494, 492, 694]
+  },
+  "H8-hdtn-cd03-07": {
+    "pdf_page": 29,
+    "bbox": [56, 48, 488, 250]
+  },
+  "H8-hdtn-cd03-08": {
+    "pdf_page": 29,
+    "bbox": [114, 292, 428, 422]
+  },
+  "H8-hdtn-cd04-01": {
+    "pdf_page": 34,
+    "bbox": [62, 260, 490, 434]
+  },
+  "H8-hdtn-cd04-02": {
+    "pdf_page": 34,
+    "bbox": [62, 548, 490, 694]
+  },
+  "H8-hdtn-cd04-03": {
+    "pdf_page": 35,
+    "bbox": [62, 142, 490, 290]
+  },
+  "H8-hdtn-cd04-04": {
+    "pdf_page": 35,
+    "bbox": [54, 412, 490, 562]
+  },
+  "H8-hdtn-cd05-01": {
+    "pdf_page": 41,
+    "bbox": [62, 526, 484, 692]
+  },
+  "H8-hdtn-cd05-02": {
+    "pdf_page": 44,
+    "bbox": [320, 128, 490, 254]
+  },
+  "H8-hdtn-cd05-03": {
+    "pdf_page": 44,
+    "bbox": [318, 274, 490, 374]
+  },
+  "H8-hdtn-cd06-01": {
+    "pdf_page": 47,
+    "bbox": [150, 160, 384, 256]
+  },
+  "H8-hdtn-cd06-02": {
+    "pdf_page": 47,
+    "bbox": [70, 540, 474, 694]
+  },
+  "H8-hdtn-cd06-03": {
+    "pdf_page": 48,
+    "bbox": [72, 50, 382, 160]
+  },
+  "H8-hdtn-cd06-04": {
+    "pdf_page": 48,
+    "bbox": [60, 506, 486, 658],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Tranh minh hoạ nằm trong cùng khung viền xanh nét đứt với văn bản phía trên; cạnh trên cắt qua 2 đường viền dọc của khung (3 điểm)."
+  },
+  "H8-hdtn-cd07-01": {
+    "pdf_page": 53,
+    "bbox": [52, 294, 486, 544]
+  },
+  "H8-hdtn-cd07-02": {
+    "pdf_page": 54,
+    "bbox": [58, 52, 492, 198]
+  },
+  "H8-hdtn-cd07-03": {
+    "pdf_page": 55,
+    "bbox": [106, 418, 426, 566]
+  },
+  "H8-hdtn-cd08-01": {
+    "pdf_page": 61,
+    "bbox": [52, 184, 484, 682]
+  },
+  "H8-hdtn-cd08-02": {
+    "pdf_page": 64,
+    "bbox": [74, 90, 432, 298]
+  },
+  "H8-hdtn-cd09-01": {
+    "pdf_page": 68,
+    "bbox": [58, 70, 492, 346]
+  },
+  "H8-hdtn-cd09-02": {
+    "pdf_page": 71,
+    "bbox": [50, 72, 434, 298]
+  }
+}

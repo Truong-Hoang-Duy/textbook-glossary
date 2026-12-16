@@ -1,0 +1,132 @@
+{
+  "H6-hdtn-cd01-01": {
+    "pdf_page": 6,
+    "bbox": [54, 419, 486, 624],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh bóng thoại 'Nhà mình ở xóm Thanh Bình.' (y=416) nằm sát chân nét chữ dòng trên (y=415), không có dải nền trắng ngăn cách."
+  },
+  "H6-hdtn-cd01-02": {
+    "pdf_page": 7,
+    "bbox": [72, 130, 475, 497]
+  },
+  "H6-hdtn-cd01-03": {
+    "pdf_page": 10,
+    "bbox": [74, 183, 488, 260]
+  },
+  "H6-hdtn-cd02-01": {
+    "pdf_page": 14,
+    "bbox": [222, 279, 491, 473],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Bóng thoại 'Mình thích đá cầu.' nhô sang trái ngang cột chữ Gợi ý và đỉnh bóng thoại 'Mình thích nấu ăn.' (y=276) sát chân dòng chữ phía trên (y=275)."
+  },
+  "H6-hdtn-cd02-02": {
+    "pdf_page": 14,
+    "bbox": [70, 566, 484, 694],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đáy ô 'Nấu ăn ngon' (y=697) ngang mức đỉnh dải sóng trang trí chân trang màu hồng ở góc dưới trái nên cạnh dưới đi qua dải sóng chân trang."
+  },
+  "H6-hdtn-cd02-03": {
+    "pdf_page": 16,
+    "bbox": [158, 88, 426, 297]
+  },
+  "H6-hdtn-cd03-01": {
+    "pdf_page": 17,
+    "bbox": [98, 566, 460, 673]
+  },
+  "H6-hdtn-cd03-02": {
+    "pdf_page": 18,
+    "bbox": [134, 208, 438, 336]
+  },
+  "H6-hdtn-cd03-03": {
+    "pdf_page": 19,
+    "bbox": [72, 49, 486, 524]
+  },
+  "H6-hdtn-cd03-04": {
+    "pdf_page": 20,
+    "bbox": [80, 395, 492, 562],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh bóng thoại 'Khi bị ngập lụt bạn cần làm gì?' (y=392) cao hơn đáy khung vàng HOẠT ĐỘNG 3 bên trái (y=394) nên cạnh trên đi qua mép dưới dải tiêu đề."
+  },
+  "H6-hdtn-cd04-01": {
+    "pdf_page": 22,
+    "bbox": [90, 522, 488, 690]
+  },
+  "H6-hdtn-cd04-02": {
+    "pdf_page": 24,
+    "bbox": [54, 42, 494, 298]
+  },
+  "H6-hdtn-cd04-03": {
+    "pdf_page": 24,
+    "bbox": [118, 530, 470, 665]
+  },
+  "H6-hdtn-cd04-04": {
+    "pdf_page": 26,
+    "bbox": [54, 48, 494, 365]
+  },
+  "H6-hdtn-cd05-01": {
+    "pdf_page": 28,
+    "bbox": [262, 550, 489, 692]
+  },
+  "H6-hdtn-cd05-02": {
+    "pdf_page": 29,
+    "bbox": [285, 93, 486, 188]
+  },
+  "H6-hdtn-cd05-03": {
+    "pdf_page": 30,
+    "bbox": [122, 321, 464, 426]
+  },
+  "H6-hdtn-cd05-04": {
+    "pdf_page": 31,
+    "bbox": [66, 402, 468, 530]
+  },
+  "H6-hdtn-cd05-05": {
+    "pdf_page": 32,
+    "bbox": [182, 46, 389, 196]
+  },
+  "H6-hdtn-cd06-01": {
+    "pdf_page": 33,
+    "bbox": [56, 545, 491, 680]
+  },
+  "H6-hdtn-cd06-02": {
+    "pdf_page": 34,
+    "bbox": [263, 394, 496, 512]
+  },
+  "H6-hdtn-cd06-03": {
+    "pdf_page": 36,
+    "bbox": [112, 296, 402, 424]
+  },
+  "H6-hdtn-cd07-01": {
+    "pdf_page": 38,
+    "bbox": [72, 409, 490, 692]
+  },
+  "H6-hdtn-cd07-02": {
+    "pdf_page": 39,
+    "bbox": [66, 49, 485, 348]
+  },
+  "H6-hdtn-cd07-03": {
+    "pdf_page": 40,
+    "bbox": [249, 544, 494, 692]
+  },
+  "H6-hdtn-cd07-04": {
+    "pdf_page": 41,
+    "bbox": [73, 312, 456, 540]
+  },
+  "H6-hdtn-cd07-05": {
+    "pdf_page": 42,
+    "bbox": [62, 215, 478, 363]
+  },
+  "H6-hdtn-cd08-01": {
+    "pdf_page": 44,
+    "bbox": [74, 405, 491, 606]
+  },
+  "H6-hdtn-cd08-02": {
+    "pdf_page": 45,
+    "bbox": [342, 115, 486, 242]
+  },
+  "H6-hdtn-cd08-03": {
+    "pdf_page": 46,
+    "bbox": [249, 577, 489, 693],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh bóng thoại bên phải (y=574) ngang mức chân chữ 'g' của tiêu đề Hoạt động 2 bên trái (y=574) nên cạnh trên đi qua 8 điểm nét chân chữ."
+  }
+}

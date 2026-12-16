@@ -1,0 +1,404 @@
+{
+  "H9-am_nhac-cd01-01": {
+    "pdf_page": 8,
+    "bbox": [48, 194, 504, 711]
+  },
+  "H9-am_nhac-cd01-02": {
+    "pdf_page": 9,
+    "bbox": [58, 368, 478, 520]
+  },
+  "H9-am_nhac-cd01-03": {
+    "pdf_page": 9,
+    "bbox": [58, 526, 478, 660]
+  },
+  "H9-am_nhac-cd01-04": {
+    "pdf_page": 10,
+    "bbox": [48, 102, 504, 378]
+  },
+  "H9-am_nhac-cd01-05": {
+    "pdf_page": 10,
+    "bbox": [48, 418, 504, 468]
+  },
+  "H9-am_nhac-cd01-06": {
+    "pdf_page": 10,
+    "bbox": [82, 496, 502, 556]
+  },
+  "H9-am_nhac-cd01-07": {
+    "pdf_page": 11,
+    "bbox": [72, 280, 496, 330]
+  },
+  "H9-am_nhac-cd01-08": {
+    "pdf_page": 11,
+    "bbox": [248, 340, 496, 438]
+  },
+  "H9-am_nhac-cd01-09": {
+    "pdf_page": 11,
+    "bbox": [72, 544, 492, 610]
+  },
+  "H9-am_nhac-cd01-10": {
+    "pdf_page": 11,
+    "bbox": [136, 636, 420, 704]
+  },
+  "H9-am_nhac-cd01-11": {
+    "pdf_page": 12,
+    "bbox": [146, 98, 426, 164]
+  },
+  "H9-am_nhac-cd01-12": {
+    "pdf_page": 12,
+    "bbox": [82, 268, 506, 314]
+  },
+  "H9-am_nhac-cd01-13": {
+    "pdf_page": 12,
+    "bbox": [96, 366, 490, 412]
+  },
+  "H9-am_nhac-cd01-14": {
+    "pdf_page": 12,
+    "bbox": [384, 540, 504, 698]
+  },
+  "H9-am_nhac-cd01-15": {
+    "pdf_page": 13,
+    "bbox": [42, 313, 500, 624]
+  },
+  "H9-am_nhac-cd01-16": {
+    "pdf_page": 14,
+    "bbox": [48, 166, 504, 490]
+  },
+  "H9-am_nhac-cd01-17": {
+    "pdf_page": 14,
+    "bbox": [48, 546, 504, 594]
+  },
+  "H9-am_nhac-cd02-01": {
+    "pdf_page": 16,
+    "bbox": [46, 208, 502, 676],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền minh hoạ bầu trời cầu vồng phủ kín nửa dưới trang bản nhạc"
+  },
+  "H9-am_nhac-cd02-02": {
+    "pdf_page": 17,
+    "bbox": [42, 342, 496, 584],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền minh hoạ cầu vồng phủ kín nửa dưới trang bản nhạc"
+  },
+  "H9-am_nhac-cd02-03": {
+    "pdf_page": 18,
+    "bbox": [48, 202, 504, 520]
+  },
+  "H9-am_nhac-cd02-04": {
+    "pdf_page": 18,
+    "bbox": [44, 562, 504, 702]
+  },
+  "H9-am_nhac-cd02-05": {
+    "pdf_page": 19,
+    "bbox": [56, 296, 496, 420]
+  },
+  "H9-am_nhac-cd02-06": {
+    "pdf_page": 19,
+    "bbox": [38, 458, 496, 706]
+  },
+  "H9-am_nhac-cd02-07": {
+    "pdf_page": 20,
+    "bbox": [46, 114, 504, 240]
+  },
+  "H9-am_nhac-cd02-08": {
+    "pdf_page": 20,
+    "bbox": [46, 252, 504, 522]
+  },
+  "H9-am_nhac-cd02-09": {
+    "pdf_page": 21,
+    "bbox": [96, 96, 436, 244]
+  },
+  "H9-am_nhac-cd02-10": {
+    "pdf_page": 21,
+    "bbox": [172, 462, 362, 612]
+  },
+  "H9-am_nhac-cd03-01": {
+    "pdf_page": 24,
+    "bbox": [44, 211, 502, 708]
+  },
+  "H9-am_nhac-cd03-02": {
+    "pdf_page": 25,
+    "bbox": [42, 54, 496, 262]
+  },
+  "H9-am_nhac-cd03-03": {
+    "pdf_page": 26,
+    "bbox": [104, 470, 464, 702]
+  },
+  "H9-am_nhac-cd03-04": {
+    "pdf_page": 27,
+    "bbox": [56, 334, 494, 612]
+  },
+  "H9-am_nhac-cd03-05": {
+    "pdf_page": 28,
+    "bbox": [80, 462, 502, 516]
+  },
+  "H9-am_nhac-cd03-06": {
+    "pdf_page": 28,
+    "bbox": [80, 540, 502, 592]
+  },
+  "H9-am_nhac-cd03-07": {
+    "pdf_page": 28,
+    "bbox": [80, 616, 502, 668]
+  },
+  "H9-am_nhac-cd03-08": {
+    "pdf_page": 29,
+    "bbox": [42, 102, 496, 296]
+  },
+  "H9-am_nhac-cd03-09": {
+    "pdf_page": 29,
+    "bbox": [42, 334, 496, 382]
+  },
+  "H9-am_nhac-cd03-10": {
+    "pdf_page": 29,
+    "bbox": [72, 412, 460, 499]
+  },
+  "H9-am_nhac-cd03-11": {
+    "pdf_page": 29,
+    "bbox": [58, 602, 494, 708]
+  },
+  "H9-am_nhac-cd03-12": {
+    "pdf_page": 30,
+    "bbox": [48, 200, 504, 520]
+  },
+  "H9-am_nhac-cd04-01": {
+    "pdf_page": 32,
+    "bbox": [48, 230, 502, 700]
+  },
+  "H9-am_nhac-cd04-02": {
+    "pdf_page": 33,
+    "bbox": [136, 206, 400, 242]
+  },
+  "H9-am_nhac-cd04-03": {
+    "pdf_page": 33,
+    "bbox": [34, 444, 496, 704]
+  },
+  "H9-am_nhac-cd04-04": {
+    "pdf_page": 34,
+    "bbox": [46, 180, 504, 434]
+  },
+  "H9-am_nhac-cd04-05": {
+    "pdf_page": 35,
+    "bbox": [82, 412, 468, 642]
+  },
+  "H9-am_nhac-cd04-06": {
+    "pdf_page": 36,
+    "bbox": [130, 176, 440, 400]
+  },
+  "H9-am_nhac-cd04-07": {
+    "pdf_page": 36,
+    "bbox": [48, 520, 504, 608]
+  },
+  "H9-am_nhac-cd04-08": {
+    "pdf_page": 37,
+    "bbox": [290, 126, 494, 242]
+  },
+  "H9-am_nhac-cd04-09": {
+    "pdf_page": 37,
+    "bbox": [42, 257, 496, 446]
+  },
+  "H9-am_nhac-cd04-10": {
+    "pdf_page": 37,
+    "bbox": [232, 518, 494, 586]
+  },
+  "H9-am_nhac-cd04-11": {
+    "pdf_page": 37,
+    "bbox": [72, 602, 424, 704]
+  },
+  "H9-am_nhac-cd04-12": {
+    "pdf_page": 38,
+    "bbox": [48, 67, 504, 282]
+  },
+  "H9-am_nhac-cd05-01": {
+    "pdf_page": 40,
+    "bbox": [48, 201, 504, 712],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đuôi dải ruy-băng mục HÁT ở cạnh trên và số trang 38 ở góc dưới trái nằm ngang mức tiêu đề/lời ca bản nhạc"
+  },
+  "H9-am_nhac-cd05-02": {
+    "pdf_page": 41,
+    "bbox": [116, 364, 396, 387]
+  },
+  "H9-am_nhac-cd05-03": {
+    "pdf_page": 41,
+    "bbox": [42, 546, 496, 672]
+  },
+  "H9-am_nhac-cd05-04": {
+    "pdf_page": 42,
+    "bbox": [46, 274, 504, 336]
+  },
+  "H9-am_nhac-cd05-05": {
+    "pdf_page": 42,
+    "bbox": [148, 496, 404, 542]
+  },
+  "H9-am_nhac-cd05-06": {
+    "pdf_page": 42,
+    "bbox": [154, 640, 414, 704]
+  },
+  "H9-am_nhac-cd05-07": {
+    "pdf_page": 43,
+    "bbox": [36, 102, 498, 466]
+  },
+  "H9-am_nhac-cd05-08": {
+    "pdf_page": 43,
+    "bbox": [42, 546, 496, 592]
+  },
+  "H9-am_nhac-cd05-09": {
+    "pdf_page": 43,
+    "bbox": [72, 640, 472, 702]
+  },
+  "H9-am_nhac-cd05-10": {
+    "pdf_page": 44,
+    "bbox": [66, 314, 504, 458]
+  },
+  "H9-am_nhac-cd06-01": {
+    "pdf_page": 46,
+    "bbox": [48, 218, 504, 708]
+  },
+  "H9-am_nhac-cd06-02": {
+    "pdf_page": 47,
+    "bbox": [42, 41, 496, 162]
+  },
+  "H9-am_nhac-cd06-03": {
+    "pdf_page": 47,
+    "bbox": [40, 522, 492, 652]
+  },
+  "H9-am_nhac-cd06-04": {
+    "pdf_page": 48,
+    "bbox": [48, 180, 504, 675]
+  },
+  "H9-am_nhac-cd06-05": {
+    "pdf_page": 49,
+    "bbox": [306, 240, 492, 360]
+  },
+  "H9-am_nhac-cd06-06": {
+    "pdf_page": 49,
+    "bbox": [42, 369, 496, 514]
+  },
+  "H9-am_nhac-cd06-07": {
+    "pdf_page": 49,
+    "bbox": [42, 598, 496, 704]
+  },
+  "H9-am_nhac-cd06-08": {
+    "pdf_page": 50,
+    "bbox": [48, 62, 504, 328]
+  },
+  "H9-am_nhac-cd06-09": {
+    "pdf_page": 50,
+    "bbox": [108, 532, 444, 702]
+  },
+  "H9-am_nhac-cd06-10": {
+    "pdf_page": 51,
+    "bbox": [316, 110, 492, 332]
+  },
+  "H9-am_nhac-cd06-11": {
+    "pdf_page": 51,
+    "bbox": [38, 340, 494, 622]
+  },
+  "H9-am_nhac-cd06-12": {
+    "pdf_page": 52,
+    "bbox": [48, 120, 504, 568]
+  },
+  "H9-am_nhac-cd07-01": {
+    "pdf_page": 54,
+    "bbox": [48, 221, 504, 720],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đuôi dải ruy-băng mục HÁT ở cạnh trên nằm sát dòng tiêu đề bản nhạc (không có dòng trắng ngăn cách)"
+  },
+  "H9-am_nhac-cd07-02": {
+    "pdf_page": 55,
+    "bbox": [96, 408, 436, 532]
+  },
+  "H9-am_nhac-cd07-03": {
+    "pdf_page": 55,
+    "bbox": [40, 542, 492, 632]
+  },
+  "H9-am_nhac-cd07-04": {
+    "pdf_page": 56,
+    "bbox": [348, 172, 504, 354]
+  },
+  "H9-am_nhac-cd07-05": {
+    "pdf_page": 57,
+    "bbox": [42, 138, 496, 474]
+  },
+  "H9-am_nhac-cd07-06": {
+    "pdf_page": 58,
+    "bbox": [140, 292, 414, 386]
+  },
+  "H9-am_nhac-cd07-07": {
+    "pdf_page": 58,
+    "bbox": [82, 462, 458, 525]
+  },
+  "H9-am_nhac-cd07-08": {
+    "pdf_page": 58,
+    "bbox": [82, 604, 458, 672]
+  },
+  "H9-am_nhac-cd07-09": {
+    "pdf_page": 59,
+    "bbox": [42, 102, 496, 330]
+  },
+  "H9-am_nhac-cd07-10": {
+    "pdf_page": 59,
+    "bbox": [28, 371, 494, 424]
+  },
+  "H9-am_nhac-cd07-11": {
+    "pdf_page": 59,
+    "bbox": [42, 453, 494, 494]
+  },
+  "H9-am_nhac-cd07-12": {
+    "pdf_page": 59,
+    "bbox": [72, 520, 496, 608]
+  },
+  "H9-am_nhac-cd08-01": {
+    "pdf_page": 62,
+    "bbox": [48, 226, 504, 668]
+  },
+  "H9-am_nhac-cd08-02": {
+    "pdf_page": 63,
+    "bbox": [42, 46, 496, 202]
+  },
+  "H9-am_nhac-cd08-03": {
+    "pdf_page": 63,
+    "bbox": [40, 522, 492, 624]
+  },
+  "H9-am_nhac-cd08-04": {
+    "pdf_page": 64,
+    "bbox": [48, 184, 504, 416]
+  },
+  "H9-am_nhac-cd08-05": {
+    "pdf_page": 65,
+    "bbox": [154, 246, 382, 292]
+  },
+  "H9-am_nhac-cd08-06": {
+    "pdf_page": 65,
+    "bbox": [42, 328, 492, 396]
+  },
+  "H9-am_nhac-cd08-07": {
+    "pdf_page": 65,
+    "bbox": [42, 426, 496, 666]
+  },
+  "H9-am_nhac-cd08-08": {
+    "pdf_page": 66,
+    "bbox": [66, 104, 504, 152]
+  },
+  "H9-am_nhac-cd08-09": {
+    "pdf_page": 66,
+    "bbox": [78, 206, 504, 290]
+  },
+  "H9-am_nhac-cd08-10": {
+    "pdf_page": 66,
+    "bbox": [48, 328, 504, 447]
+  },
+  "H9-am_nhac-cd08-11": {
+    "pdf_page": 66,
+    "bbox": [48, 474, 504, 592]
+  },
+  "H9-am_nhac-cd08-12": {
+    "pdf_page": 67,
+    "bbox": [36, 65, 496, 548],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền minh hoạ bầu trời và hoa phượng phủ kín phần dưới trang bản nhạc"
+  },
+  "H9-am_nhac-cd08-13": {
+    "pdf_page": 68,
+    "bbox": [62, 140, 504, 592]
+  }
+}

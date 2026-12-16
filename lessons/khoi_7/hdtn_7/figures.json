@@ -1,0 +1,110 @@
+{
+  "H7-hdtn-cd01-01": {
+    "pdf_page": 9,
+    "bbox": [108, 515, 416, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đáy hình minh hoạ (gấu váy học sinh) tiếp giáp trực tiếp với dải sóng trang trí màu xanh lá ở chân trang, không có khoảng trắng ngăn cách."
+  },
+  "H7-hdtn-cd01-02": {
+    "pdf_page": 10,
+    "bbox": [58, 324, 490, 568]
+  },
+  "H7-hdtn-cd02-01": {
+    "pdf_page": 14,
+    "bbox": [52, 450, 494, 656]
+  },
+  "H7-hdtn-cd02-02": {
+    "pdf_page": 15,
+    "bbox": [20, 48, 506, 408]
+  },
+  "H7-hdtn-cd02-03": {
+    "pdf_page": 16,
+    "bbox": [50, 70, 498, 294]
+  },
+  "H7-hdtn-cd02-04": {
+    "pdf_page": 18,
+    "bbox": [146, 183, 388, 404]
+  },
+  "H7-hdtn-cd02-05": {
+    "pdf_page": 18,
+    "bbox": [98, 530, 448, 688]
+  },
+  "H7-hdtn-cd03-01": {
+    "pdf_page": 22,
+    "bbox": [50, 206, 498, 480]
+  },
+  "H7-hdtn-cd03-02": {
+    "pdf_page": 24,
+    "bbox": [74, 78, 498, 262]
+  },
+  "H7-hdtn-cd03-03": {
+    "pdf_page": 24,
+    "bbox": [48, 365, 496, 431]
+  },
+  "H7-hdtn-cd04-01": {
+    "pdf_page": 28,
+    "bbox": [62, 234, 494, 484]
+  },
+  "H7-hdtn-cd04-02": {
+    "pdf_page": 31,
+    "bbox": [70, 484, 434, 696]
+  },
+  "H7-hdtn-cd04-03": {
+    "pdf_page": 32,
+    "bbox": [104, 304, 444, 508]
+  },
+  "H7-hdtn-cd05-01": {
+    "pdf_page": 35,
+    "bbox": [120, 437, 430, 566]
+  },
+  "H7-hdtn-cd05-02": {
+    "pdf_page": 37,
+    "bbox": [50, 60, 490, 330]
+  },
+  "H7-hdtn-cd05-03": {
+    "pdf_page": 38,
+    "bbox": [50, 520, 500, 702],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới trái khung chữ nhật của sơ đồ đi qua dải sóng trang trí màu xanh lá ở chân trang do đáy ô 'Lời nói.' ngang mức đỉnh dải sóng."
+  },
+  "H7-hdtn-cd06-01": {
+    "pdf_page": 42,
+    "bbox": [38, 198, 502, 545]
+  },
+  "H7-hdtn-cd06-02": {
+    "pdf_page": 43,
+    "bbox": [88, 48, 460, 298]
+  },
+  "H7-hdtn-cd06-03": {
+    "pdf_page": 46,
+    "bbox": [28, 54, 508, 360]
+  },
+  "H7-hdtn-cd07-01": {
+    "pdf_page": 49,
+    "bbox": [68, 362, 464, 524]
+  },
+  "H7-hdtn-cd07-02": {
+    "pdf_page": 50,
+    "bbox": [110, 484, 474, 692]
+  },
+  "H7-hdtn-cd07-03": {
+    "pdf_page": 52,
+    "bbox": [52, 204, 494, 448]
+  },
+  "H7-hdtn-cd08-01": {
+    "pdf_page": 55,
+    "bbox": [98, 188, 438, 660]
+  },
+  "H7-hdtn-cd08-02": {
+    "pdf_page": 56,
+    "bbox": [48, 290, 498, 674]
+  },
+  "H7-hdtn-cd08-03": {
+    "pdf_page": 58,
+    "bbox": [56, 302, 490, 542]
+  },
+  "H7-hdtn-cd08-04": {
+    "pdf_page": 59,
+    "bbox": [72, 222, 484, 452]
+  }
+}

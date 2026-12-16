@@ -1,0 +1,225 @@
+{
+  "unit": "hdtn_7",
+  "subject": "hdtn",
+  "subject_name": "Hoạt động trải nghiệm, hướng nghiệp",
+  "grade": 7,
+  "files": [
+    {
+      "file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "volume": null,
+      "page_count": 67,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Em với nhà trường",
+      "lesson_type": "ly_thuyet",
+      "file": "CD01-Em-voi-nha-truong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        11
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd02",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Khám phá bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD02-Kham-pha-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        12,
+        19
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd03",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Trách nhiệm với bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD03-Trach-nhiem-voi-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        20,
+        25
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd04",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Rèn luyện bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD04-Ren-luyen-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        26,
+        32
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Em với gia đình",
+      "lesson_type": "ly_thuyet",
+      "file": "CD05-Em-voi-gia-dinh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        33,
+        39
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd06",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Em với cộng đồng",
+      "lesson_type": "ly_thuyet",
+      "file": "CD06-Em-voi-cong-dong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        40,
+        46
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd07",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Em với thiên nhiên và môi trường",
+      "lesson_type": "ly_thuyet",
+      "file": "CD07-Em-voi-thien-nhien-va-moi-truong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        47,
+        52
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd08",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Khám phá thế giới nghề nghiệp",
+      "lesson_type": "ly_thuyet",
+      "file": "CD08-Kham-pha-the-gioi-nghe-nghiep.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        53,
+        59
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd09",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 9",
+      "number": 9,
+      "title": "Hiểu bản thân – Chọn đúng nghề",
+      "lesson_type": "ly_thuyet",
+      "file": "CD09-Hieu-ban-than-Chon-dung-nghe.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        60,
+        64
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 7 - KNTT.pdf",
+      "pdf_pages": [
+        65,
+        65
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục .. PDF 65 = trang in 64)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

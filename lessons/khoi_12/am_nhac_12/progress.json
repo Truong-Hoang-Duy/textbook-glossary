@@ -1,0 +1,290 @@
+{
+  "unit": "am_nhac_12",
+  "subject": "am_nhac",
+  "subject_name": "Âm nhạc",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Am nhac 12 - KNTT.pdf",
+      "volume": null,
+      "page_count": 83,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Am nhac 12 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Am nhac 12 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Am nhac 12 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần Kiến thức chung",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "cd01",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Sắc màu âm nhạc",
+          "lesson_type": "ly_thuyet",
+          "file": "CD01-Sac-mau-am-nhac.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            17
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd02",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Giai điệu bốn phương",
+          "lesson_type": "ly_thuyet",
+          "file": "CD02-Giai-dieu-bon-phuong.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            18,
+            29
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd03",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Về nguồn",
+          "lesson_type": "ly_thuyet",
+          "file": "CD03-Ve-nguon.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            40
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd04",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Khát vọng xanh",
+          "lesson_type": "ly_thuyet",
+          "file": "CD04-Khat-vong-xanh.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            41,
+            50
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02-a",
+      "role": "group",
+      "kind": "phuong_an",
+      "label": "Phần Lựa chọn – A",
+      "number": 1,
+      "title": "Hát",
+      "dir": "Phan-02-A-Hat",
+      "children": [
+        {
+          "id": "pa-a-b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Hát ca khúc thính phòng",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B01-Hat-ca-khuc-thinh-phong.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            51,
+            54
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Hát ca khúc nhạc pop",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B02-Hat-ca-khuc-nhac-pop.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            55,
+            59
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Hát ca khúc mang chất liệu dân gian",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B03-Hat-ca-khuc-mang-chat-lieu-dan-gian.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            60,
+            65
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Hát dân ca Việt Nam",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B04-Hat-dan-ca-Viet-Nam.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            66,
+            69
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02-b",
+      "role": "group",
+      "kind": "phuong_an",
+      "label": "Phần Lựa chọn – B",
+      "number": 2,
+      "title": "Nhạc cụ",
+      "dir": "Phan-02-B-Nhac-cu",
+      "children": [
+        {
+          "id": "pa-b-b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Thực hành một số tác phẩm độc tấu",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B01-Thuc-hanh-mot-so-tac-pham-doc-tau.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            70,
+            72
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Thực hành hoà tấu",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B02-Thuc-hanh-hoa-tau.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            73,
+            76
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Thực hành đệm tiết điệu Ballad",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B03-Thuc-hanh-dem-tiet-dieu-Ballad.md",
+          "source_file": "SGK Am nhac 12 - KNTT.pdf",
+          "pdf_pages": [
+            77,
+            80
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ",
+      "file": "Giai-thich-mot-so-thuat-ngu.md",
+      "source_file": "SGK Am nhac 12 - KNTT.pdf",
+      "pdf_pages": [
+        81,
+        81
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 81 = trang in 79)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

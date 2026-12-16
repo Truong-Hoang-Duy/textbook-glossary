@@ -1,0 +1,120 @@
+{
+  "H11-am_nhac-pa-b-b01-01": {
+    "pdf_page": 71,
+    "bbox": [54, 292, 486, 428]
+  },
+  "H11-am_nhac-pa-b-b01-02": {
+    "pdf_page": 71,
+    "bbox": [55, 584, 484, 713],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Số trang in 69 (y=715..723, x=468..479) nằm ngang tầm phần dưới dấu sắc thái cuối khuông nhạc (y=711..716) nên không có dòng trắng ngang ở cạnh dưới."
+  },
+  "H11-am_nhac-pa-b-b01-03": {
+    "pdf_page": 72,
+    "bbox": [56, 65, 488, 375]
+  },
+  "H11-am_nhac-pa-b-b01-04": {
+    "pdf_page": 73,
+    "bbox": [60, 105, 474, 428]
+  },
+  "H11-am_nhac-pa-b-b02-01": {
+    "pdf_page": 74,
+    "bbox": [57, 249, 487, 400]
+  },
+  "H11-am_nhac-pa-b-b02-02": {
+    "pdf_page": 74,
+    "bbox": [56, 568, 488, 636]
+  },
+  "H11-am_nhac-pa-b-b02-03": {
+    "pdf_page": 75,
+    "bbox": [54, 49, 485, 334]
+  },
+  "H11-am_nhac-pa-b-b02-04": {
+    "pdf_page": 75,
+    "bbox": [80, 543, 472, 709]
+  },
+  "H11-am_nhac-pa-b-b03-01": {
+    "pdf_page": 76,
+    "bbox": [55, 346, 488, 473]
+  },
+  "H11-am_nhac-pa-b-b03-02": {
+    "pdf_page": 76,
+    "bbox": [56, 496, 489, 710]
+  },
+  "H11-am_nhac-pa-b-b03-03": {
+    "pdf_page": 77,
+    "bbox": [67, 265, 469, 362]
+  },
+  "H11-am_nhac-pa-b-b04-01": {
+    "pdf_page": 77,
+    "bbox": [57, 576, 484, 694]
+  },
+  "H11-am_nhac-pa-b-b04-02": {
+    "pdf_page": 78,
+    "bbox": [55, 215, 488, 357]
+  },
+  "H11-am_nhac-pa-b-b04-03": {
+    "pdf_page": 78,
+    "bbox": [55, 383, 488, 506]
+  },
+  "H11-am_nhac-pa-b-b04-04": {
+    "pdf_page": 79,
+    "bbox": [62, 80, 474, 205]
+  },
+  "H11-am_nhac-pa-b-b05-01": {
+    "pdf_page": 79,
+    "bbox": [54, 588, 486, 643]
+  },
+  "H11-am_nhac-pa-b-b05-02": {
+    "pdf_page": 79,
+    "bbox": [54, 671, 486, 710]
+  },
+  "H11-am_nhac-pa-b-b05-03": {
+    "pdf_page": 80,
+    "bbox": [98, 145, 462, 322]
+  },
+  "H11-am_nhac-pa-b-b05-04": {
+    "pdf_page": 80,
+    "bbox": [58, 626, 488, 692]
+  },
+  "H11-am_nhac-pa-b-b05-05": {
+    "pdf_page": 81,
+    "bbox": [54, 66, 486, 675]
+  },
+  "H11-am_nhac-pa-b-b05-06": {
+    "pdf_page": 82,
+    "bbox": [60, 152, 495, 346]
+  },
+  "H11-am_nhac-pa-b-b05-07": {
+    "pdf_page": 83,
+    "bbox": [54, 273, 486, 400]
+  },
+  "H11-am_nhac-pa-b-b05-08": {
+    "pdf_page": 83,
+    "bbox": [54, 434, 488, 705]
+  },
+  "H11-am_nhac-pa-b-b05-09": {
+    "pdf_page": 84,
+    "bbox": [56, 48, 486, 660]
+  },
+  "H11-am_nhac-pa-b-b05-10": {
+    "pdf_page": 85,
+    "bbox": [66, 151, 469, 225]
+  },
+  "H11-am_nhac-pa-b-b05-11": {
+    "pdf_page": 85,
+    "bbox": [66, 434, 469, 478]
+  },
+  "H11-am_nhac-pa-b-b06-01": {
+    "pdf_page": 86,
+    "bbox": [54, 315, 488, 709]
+  },
+  "H11-am_nhac-pa-b-b06-02": {
+    "pdf_page": 87,
+    "bbox": [52, 48, 485, 388]
+  },
+  "H11-am_nhac-pa-b-b06-03": {
+    "pdf_page": 88,
+    "bbox": [76, 111, 474, 530]
+  }
+}

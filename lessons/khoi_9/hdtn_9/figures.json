@@ -1,0 +1,54 @@
+{
+  "H9-hdtn-cd03-01": {
+    "pdf_page": 19,
+    "bbox": [50, 82, 486, 268],
+    "allow_edge_ink": true,
+    "edge_ink_note": "chân chữ 'p' của dòng 'hợp sau:' ở y=78 sát đỉnh khung thoại ở y=79"
+  },
+  "H9-hdtn-cd03-02": {
+    "pdf_page": 19,
+    "bbox": [50, 281, 486, 481]
+  },
+  "H9-hdtn-cd03-03": {
+    "pdf_page": 19,
+    "bbox": [50, 496, 486, 696]
+  },
+  "H9-hdtn-cd05-01": {
+    "pdf_page": 31,
+    "bbox": [52, 64, 485, 296]
+  },
+  "H9-hdtn-cd06-01": {
+    "pdf_page": 36,
+    "bbox": [75, 469, 491, 601]
+  },
+  "H9-hdtn-cd07-01": {
+    "pdf_page": 43,
+    "bbox": [50, 513, 488, 687]
+  },
+  "H9-hdtn-cd07-02": {
+    "pdf_page": 47,
+    "bbox": [56, 163, 488, 487]
+  },
+  "H9-hdtn-cd08-01": {
+    "pdf_page": 50,
+    "bbox": [61, 473, 395, 633],
+    "allow_edge_ink": true,
+    "edge_ink_note": "chữ 'Gợi ý:' ở y=458..468 nằm ngang cao độ mép nền trời phía trên hình (y=466..469)"
+  },
+  "H9-hdtn-cd08-02": {
+    "pdf_page": 51,
+    "bbox": [50, 50, 486, 692]
+  },
+  "H9-hdtn-cd08-03": {
+    "pdf_page": 52,
+    "bbox": [133, 72, 422, 274]
+  },
+  "H9-hdtn-cd09-01": {
+    "pdf_page": 56,
+    "bbox": [104, 139, 440, 341]
+  },
+  "H9-hdtn-cd09-02": {
+    "pdf_page": 58,
+    "bbox": [144, 130, 491, 282]
+  }
+}

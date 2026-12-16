@@ -1,0 +1,241 @@
+{
+  "unit": "hdtn_11",
+  "subject": "hdtn",
+  "subject_name": "Hoạt động trải nghiệm, hướng nghiệp",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "volume": null,
+      "page_count": 76,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Xây dựng và phát triển nhà trường",
+      "lesson_type": "ly_thuyet",
+      "file": "CD01-Xay-dung-va-phat-trien-nha-truong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        14
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd02",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Khám phá bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD02-Kham-pha-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        15,
+        20
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd03",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Rèn luyện bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD03-Ren-luyen-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        21,
+        29
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd04",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Trách nhiệm với gia đình",
+      "lesson_type": "ly_thuyet",
+      "file": "CD04-Trach-nhiem-voi-gia-dinh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        30,
+        37
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Phát triển cộng đồng",
+      "lesson_type": "ly_thuyet",
+      "file": "CD05-Phat-trien-cong-dong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        38,
+        44
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd06",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Bảo tồn cảnh quan thiên nhiên",
+      "lesson_type": "ly_thuyet",
+      "file": "CD06-Bao-ton-canh-quan-thien-nhien.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        45,
+        50
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd07",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Bảo vệ môi trường",
+      "lesson_type": "ly_thuyet",
+      "file": "CD07-Bao-ve-moi-truong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        51,
+        56
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd08",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Các nhóm nghề cơ bản và yêu cầu của thị trường lao động",
+      "lesson_type": "ly_thuyet",
+      "file": "CD08-Cac-nhom-nghe-co-ban-va-yeu-cau-cua-thi-truong-lao.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        57,
+        63
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd09",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 9",
+      "number": 9,
+      "title": "Rèn luyện phẩm chất, năng lực phù hợp với nhóm nghề lựa chọn",
+      "lesson_type": "ly_thuyet",
+      "file": "CD09-Ren-luyen-pham-chat-nang-luc-phu-hop-voi-nhom-nghe.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        64,
+        68
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd10",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 10",
+      "number": 10,
+      "title": "Xây dựng và thực hiện kế hoạch học tập theo định hướng ngành, nghề lựa chọn",
+      "lesson_type": "ly_thuyet",
+      "file": "CD10-Xay-dung-va-thuc-hien-ke-hoach-hoc-tap-theo-dinh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        73
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 11 - KNTT.pdf",
+      "pdf_pages": [
+        74,
+        74
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 74 = trang in 72)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

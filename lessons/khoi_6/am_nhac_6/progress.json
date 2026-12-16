@@ -1,0 +1,241 @@
+{
+  "unit": "am_nhac_6",
+  "subject": "am_nhac",
+  "subject_name": "Âm nhạc",
+  "grade": 6,
+  "files": [
+    {
+      "file": "SGK Am nhac 6 - KNTT.pdf",
+      "volume": null,
+      "page_count": 70,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Tuổi học trò",
+      "lesson_type": "ly_thuyet",
+      "file": "CD01-Tuoi-hoc-tro.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        13
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd02",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Cuộc sống tươi đẹp",
+      "lesson_type": "ly_thuyet",
+      "file": "CD02-Cuoc-song-tuoi-dep.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        14,
+        21
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd03",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Nhớ ơn thầy cô",
+      "lesson_type": "ly_thuyet",
+      "file": "CD03-Nho-on-thay-co.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        22,
+        29
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd04",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Ước mơ hoà bình",
+      "lesson_type": "ly_thuyet",
+      "file": "CD04-Uoc-mo-hoa-binh.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        30,
+        36
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "on-tap-1",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Ôn tập học kì I",
+      "lesson_type": "on_tap",
+      "file": "On-tap-hoc-ki-I-on-tap-1.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        37,
+        37
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Giai điệu quê hương",
+      "lesson_type": "ly_thuyet",
+      "file": "CD05-Giai-dieu-que-huong.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        38,
+        45
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd06",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Mẹ trong trái tim em",
+      "lesson_type": "ly_thuyet",
+      "file": "CD06-Me-trong-trai-tim-em.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        46,
+        53
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd07",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Âm nhạc nước ngoài",
+      "lesson_type": "ly_thuyet",
+      "file": "CD07-Am-nhac-nuoc-ngoai.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        54,
+        59
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd08",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Bác Hồ với thiếu nhi",
+      "lesson_type": "ly_thuyet",
+      "file": "CD08-Bac-Ho-voi-thieu-nhi.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        60,
+        66
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "on-tap-2",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Ôn tập học kì II",
+      "lesson_type": "on_tap",
+      "file": "On-tap-hoc-ki-II-on-tap-2.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        67,
+        67
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ và khái niệm âm nhạc",
+      "file": "Giai-thich-mot-so-thuat-ngu-va-khai-niem-am-nhac.md",
+      "source_file": "SGK Am nhac 6 - KNTT.pdf",
+      "pdf_pages": [
+        68,
+        68
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục .. PDF 68 = trang in 67). Mỗi Chủ đề chứa đủ các mạch Hát, Nghe nhạc, Thường thức âm nhạc, Lí thuyết âm nhạc, Đọc nhạc, Nhạc cụ, Vận dụng – Sáng tạo; bản nhạc cắt thành hình 300 DPI."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

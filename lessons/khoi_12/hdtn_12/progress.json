@@ -1,0 +1,241 @@
+{
+  "unit": "hdtn_12",
+  "subject": "hdtn",
+  "subject_name": "Hoạt động trải nghiệm, hướng nghiệp",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "volume": null,
+      "page_count": 95,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Phát triển các mối quan hệ tốt đẹp với thầy cô và các bạn",
+      "lesson_type": "ly_thuyet",
+      "file": "CD01-Phat-trien-cac-moi-quan-he-tot-dep-voi-thay-co-va.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        15
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd02",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Tôi trưởng thành",
+      "lesson_type": "ly_thuyet",
+      "file": "CD02-Toi-truong-thanh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        16,
+        25
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd03",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Hoàn thiện bản thân",
+      "lesson_type": "ly_thuyet",
+      "file": "CD03-Hoan-thien-ban-than.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        26,
+        35
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd04",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Trách nhiệm với gia đình",
+      "lesson_type": "ly_thuyet",
+      "file": "CD04-Trach-nhiem-voi-gia-dinh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        36,
+        42
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Xây dựng cộng đồng",
+      "lesson_type": "ly_thuyet",
+      "file": "CD05-Xay-dung-cong-dong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        43,
+        52
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd06",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Chung tay gìn giữ, bảo tồn cảnh quan thiên nhiên",
+      "lesson_type": "ly_thuyet",
+      "file": "CD06-Chung-tay-gin-giu-bao-ton-canh-quan-thien-nhien.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        53,
+        59
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd07",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Bảo vệ thế giới tự nhiên",
+      "lesson_type": "ly_thuyet",
+      "file": "CD07-Bao-ve-the-gioi-tu-nhien.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        60,
+        67
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd08",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Nghề nghiệp và những yêu cầu với người lao động trong xã hội hiện đại",
+      "lesson_type": "ly_thuyet",
+      "file": "CD08-Nghe-nghiep-va-nhung-yeu-cau-voi-nguoi-lao-dong.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        68,
+        76
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd09",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 9",
+      "number": 9,
+      "title": "Rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp",
+      "lesson_type": "ly_thuyet",
+      "file": "CD09-Ren-luyen-pham-chat-nang-luc-phu-hop-voi-dinh.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        77,
+        84
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd10",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 10",
+      "number": 10,
+      "title": "Quyết định lựa chọn nghề phù hợp và chuẩn bị tâm lí thích ứng với môi trường mới",
+      "lesson_type": "ly_thuyet",
+      "file": "CD10-Quyet-dinh-lua-chon-nghe-phu-hop-va-chuan-bi-tam.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        85,
+        92
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Hoat dong trai nghiem huong nghiep 12 - KNTT.pdf",
+      "pdf_pages": [
+        93,
+        93
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 93 = trang in 91)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

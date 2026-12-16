@@ -1,0 +1,209 @@
+{
+  "unit": "am_nhac_9",
+  "subject": "am_nhac",
+  "subject_name": "Âm nhạc",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Am nhac 9 - KNTT.pdf",
+      "volume": null,
+      "page_count": 71,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Nối vòng tay lớn",
+      "lesson_type": "ly_thuyet",
+      "file": "CD01-Noi-vong-tay-lon.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        14
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd02",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Khát vọng tuổi trẻ",
+      "lesson_type": "ly_thuyet",
+      "file": "CD02-Khat-vong-tuoi-tre.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        15,
+        22
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd03",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Kỉ niệm dưới mái trường",
+      "lesson_type": "ly_thuyet",
+      "file": "CD03-Ki-niem-duoi-mai-truong.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        23,
+        30
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd04",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Giai điệu quê hương",
+      "lesson_type": "ly_thuyet",
+      "file": "CD04-Giai-dieu-que-huong.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        31,
+        38
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Trái Đất xanh",
+      "lesson_type": "ly_thuyet",
+      "file": "CD05-Trai-Dat-xanh.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        39,
+        44
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd06",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Tiếng hát hoà bình",
+      "lesson_type": "ly_thuyet",
+      "file": "CD06-Tieng-hat-hoa-binh.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        45,
+        52
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd07",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Âm nhạc nước ngoài",
+      "lesson_type": "ly_thuyet",
+      "file": "CD07-Am-nhac-nuoc-ngoai.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        53,
+        60
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd08",
+      "role": "lesson",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Một thời để nhớ",
+      "lesson_type": "ly_thuyet",
+      "file": "CD08-Mot-thoi-de-nho.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        61,
+        68
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ và khái niệm âm nhạc",
+      "file": "Giai-thich-mot-so-thuat-ngu-va-khai-niem-am-nhac.md",
+      "source_file": "SGK Am nhac 9 - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        69
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 69 = trang in 67)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}

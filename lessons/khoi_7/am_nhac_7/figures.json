@@ -1,0 +1,873 @@
+{
+  "H7-am_nhac-cd01-01": {
+    "pdf_page": 7,
+    "bbox": [
+      76,
+      108,
+      486,
+      602
+    ]
+  },
+  "H7-am_nhac-cd01-02": {
+    "pdf_page": 8,
+    "bbox": [
+      58,
+      125,
+      463,
+      268
+    ]
+  },
+  "H7-am_nhac-cd01-03": {
+    "pdf_page": 8,
+    "bbox": [
+      114,
+      418,
+      394,
+      623
+    ]
+  },
+  "H7-am_nhac-cd01-04": {
+    "pdf_page": 9,
+    "bbox": [
+      76,
+      232,
+      360,
+      355
+    ]
+  },
+  "H7-am_nhac-cd01-05": {
+    "pdf_page": 9,
+    "bbox": [
+      73,
+      487,
+      492,
+      601
+    ]
+  },
+  "H7-am_nhac-cd01-06": {
+    "pdf_page": 10,
+    "bbox": [
+      64,
+      161,
+      485,
+      312
+    ]
+  },
+  "H7-am_nhac-cd01-07": {
+    "pdf_page": 10,
+    "bbox": [
+      74,
+      347,
+      485,
+      386
+    ]
+  },
+  "H7-am_nhac-cd01-08": {
+    "pdf_page": 10,
+    "bbox": [
+      74,
+      424,
+      485,
+      462
+    ]
+  },
+  "H7-am_nhac-cd01-09": {
+    "pdf_page": 10,
+    "bbox": [
+      74,
+      501,
+      442,
+      528
+    ]
+  },
+  "H7-am_nhac-cd01-10": {
+    "pdf_page": 10,
+    "bbox": [
+      74,
+      620,
+      485,
+      670
+    ]
+  },
+  "H7-am_nhac-cd01-11": {
+    "pdf_page": 11,
+    "bbox": [
+      284,
+      212,
+      488,
+      360
+    ]
+  },
+  "H7-am_nhac-cd01-12": {
+    "pdf_page": 12,
+    "bbox": [
+      56,
+      50,
+      485,
+      599
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang màu xanh lam mây phủ kín toàn trang 12"
+  },
+  "H7-am_nhac-cd01-13": {
+    "pdf_page": 13,
+    "bbox": [
+      56,
+      169,
+      498,
+      314
+    ]
+  },
+  "H7-am_nhac-cd02-01": {
+    "pdf_page": 15,
+    "bbox": [
+      60,
+      115,
+      492,
+      598
+    ]
+  },
+  "H7-am_nhac-cd02-02": {
+    "pdf_page": 16,
+    "bbox": [
+      68,
+      117,
+      484,
+      246
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang trí mặt trời và tia sáng xanh ở góc phải trang 16"
+  },
+  "H7-am_nhac-cd02-03": {
+    "pdf_page": 16,
+    "bbox": [
+      64,
+      450,
+      484,
+      670
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang trí tia sáng xanh phủ phía phải trang 16"
+  },
+  "H7-am_nhac-cd02-04": {
+    "pdf_page": 17,
+    "bbox": [
+      62,
+      278,
+      492,
+      488
+    ]
+  },
+  "H7-am_nhac-cd02-05": {
+    "pdf_page": 18,
+    "bbox": [
+      142,
+      165,
+      396,
+      248
+    ]
+  },
+  "H7-am_nhac-cd02-06": {
+    "pdf_page": 18,
+    "bbox": [
+      53,
+      286,
+      485,
+      412
+    ]
+  },
+  "H7-am_nhac-cd02-07": {
+    "pdf_page": 18,
+    "bbox": [
+      66,
+      473,
+      485,
+      521
+    ]
+  },
+  "H7-am_nhac-cd02-08": {
+    "pdf_page": 18,
+    "bbox": [
+      51,
+      559,
+      486,
+      706
+    ]
+  },
+  "H7-am_nhac-cd02-09": {
+    "pdf_page": 19,
+    "bbox": [
+      338,
+      188,
+      490,
+      399
+    ]
+  },
+  "H7-am_nhac-cd02-10": {
+    "pdf_page": 20,
+    "bbox": [
+      51,
+      60,
+      486,
+      600
+    ]
+  },
+  "H7-am_nhac-cd02-11": {
+    "pdf_page": 21,
+    "bbox": [
+      132,
+      138,
+      422,
+      165
+    ]
+  },
+  "H7-am_nhac-cd02-12": {
+    "pdf_page": 21,
+    "bbox": [
+      154,
+      270,
+      362,
+      319
+    ]
+  },
+  "H7-am_nhac-cd03-01": {
+    "pdf_page": 23,
+    "bbox": [
+      56,
+      104,
+      486,
+      574
+    ]
+  },
+  "H7-am_nhac-cd03-02": {
+    "pdf_page": 24,
+    "bbox": [
+      48,
+      110,
+      488,
+      292
+    ]
+  },
+  "H7-am_nhac-cd03-03": {
+    "pdf_page": 24,
+    "bbox": [
+      70,
+      418,
+      428,
+      623
+    ]
+  },
+  "H7-am_nhac-cd03-04": {
+    "pdf_page": 25,
+    "bbox": [
+      54,
+      232,
+      492,
+      317
+    ]
+  },
+  "H7-am_nhac-cd03-05": {
+    "pdf_page": 25,
+    "bbox": [
+      54,
+      373,
+      492,
+      458
+    ]
+  },
+  "H7-am_nhac-cd03-06": {
+    "pdf_page": 25,
+    "bbox": [
+      54,
+      556,
+      466,
+      669
+    ]
+  },
+  "H7-am_nhac-cd03-07": {
+    "pdf_page": 26,
+    "bbox": [
+      60,
+      154,
+      488,
+      307
+    ]
+  },
+  "H7-am_nhac-cd03-08": {
+    "pdf_page": 26,
+    "bbox": [
+      72,
+      338,
+      488,
+      374
+    ]
+  },
+  "H7-am_nhac-cd03-09": {
+    "pdf_page": 26,
+    "bbox": [
+      76,
+      410,
+      276,
+      440
+    ]
+  },
+  "H7-am_nhac-cd03-10": {
+    "pdf_page": 26,
+    "bbox": [
+      66,
+      498,
+      488,
+      553
+    ]
+  },
+  "H7-am_nhac-cd03-11": {
+    "pdf_page": 29,
+    "bbox": [
+      56,
+      152,
+      492,
+      365
+    ]
+  },
+  "H7-am_nhac-cd04-01": {
+    "pdf_page": 31,
+    "bbox": [
+      54,
+      110,
+      492,
+      386
+    ]
+  },
+  "H7-am_nhac-cd04-02": {
+    "pdf_page": 32,
+    "bbox": [
+      58,
+      94,
+      484,
+      146
+    ]
+  },
+  "H7-am_nhac-cd04-03": {
+    "pdf_page": 32,
+    "bbox": [
+      50,
+      214,
+      486,
+      275
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang trí bãi biển và sóng nước phủ kín toàn trang 32"
+  },
+  "H7-am_nhac-cd04-04": {
+    "pdf_page": 32,
+    "bbox": [
+      52,
+      496,
+      486,
+      626
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang trí bãi biển và sóng nước phủ kín toàn trang 32"
+  },
+  "H7-am_nhac-cd04-05": {
+    "pdf_page": 35,
+    "bbox": [
+      58,
+      142,
+      490,
+      310
+    ]
+  },
+  "H7-am_nhac-cd04-06": {
+    "pdf_page": 35,
+    "bbox": [
+      84,
+      364,
+      492,
+      402
+    ]
+  },
+  "H7-am_nhac-cd04-07": {
+    "pdf_page": 35,
+    "bbox": [
+      84,
+      444,
+      466,
+      476
+    ]
+  },
+  "H7-am_nhac-cd04-08": {
+    "pdf_page": 36,
+    "bbox": [
+      300,
+      174,
+      476,
+      282
+    ]
+  },
+  "H7-am_nhac-cd04-09": {
+    "pdf_page": 36,
+    "bbox": [
+      48,
+      330,
+      486,
+      420
+    ]
+  },
+  "H7-am_nhac-cd04-10": {
+    "pdf_page": 36,
+    "bbox": [
+      48,
+      488,
+      486,
+      542
+    ]
+  },
+  "H7-am_nhac-cd04-11": {
+    "pdf_page": 36,
+    "bbox": [
+      48,
+      578,
+      486,
+      709
+    ]
+  },
+  "H7-am_nhac-cd04-12": {
+    "pdf_page": 37,
+    "bbox": [
+      56,
+      152,
+      492,
+      333
+    ]
+  },
+  "H7-am_nhac-cd05-01": {
+    "pdf_page": 39,
+    "bbox": [
+      58,
+      108,
+      493,
+      596
+    ]
+  },
+  "H7-am_nhac-cd05-02": {
+    "pdf_page": 40,
+    "bbox": [
+      46,
+      108,
+      488,
+      183
+    ]
+  },
+  "H7-am_nhac-cd05-03": {
+    "pdf_page": 40,
+    "bbox": [
+      52,
+      502,
+      488,
+      686
+    ]
+  },
+  "H7-am_nhac-cd05-04": {
+    "pdf_page": 41,
+    "bbox": [
+      75,
+      434,
+      444,
+      683
+    ]
+  },
+  "H7-am_nhac-cd05-05": {
+    "pdf_page": 42,
+    "bbox": [
+      45,
+      246,
+      484,
+      588
+    ]
+  },
+  "H7-am_nhac-cd05-06": {
+    "pdf_page": 43,
+    "bbox": [
+      76,
+      165,
+      420,
+      242
+    ]
+  },
+  "H7-am_nhac-cd05-07": {
+    "pdf_page": 43,
+    "bbox": [
+      84,
+      293,
+      492,
+      348
+    ]
+  },
+  "H7-am_nhac-cd05-08": {
+    "pdf_page": 43,
+    "bbox": [
+      84,
+      408,
+      340,
+      434
+    ]
+  },
+  "H7-am_nhac-cd05-09": {
+    "pdf_page": 43,
+    "bbox": [
+      84,
+      501,
+      372,
+      538
+    ]
+  },
+  "H7-am_nhac-cd05-10": {
+    "pdf_page": 43,
+    "bbox": [
+      261,
+      667,
+      420,
+      710
+    ]
+  },
+  "H7-am_nhac-cd05-11": {
+    "pdf_page": 44,
+    "bbox": [
+      58,
+      161,
+      490,
+      380
+    ]
+  },
+  "H7-am_nhac-cd05-12": {
+    "pdf_page": 44,
+    "bbox": [
+      70,
+      418,
+      488,
+      456
+    ]
+  },
+  "H7-am_nhac-cd05-13": {
+    "pdf_page": 44,
+    "bbox": [
+      72,
+      486,
+      478,
+      512
+    ]
+  },
+  "H7-am_nhac-cd05-14": {
+    "pdf_page": 44,
+    "bbox": [
+      54,
+      568,
+      488,
+      628
+    ]
+  },
+  "H7-am_nhac-cd06-01": {
+    "pdf_page": 47,
+    "bbox": [
+      54,
+      114,
+      492,
+      434
+    ]
+  },
+  "H7-am_nhac-cd06-02": {
+    "pdf_page": 48,
+    "bbox": [
+      64,
+      109,
+      486,
+      178
+    ]
+  },
+  "H7-am_nhac-cd06-03": {
+    "pdf_page": 48,
+    "bbox": [
+      48,
+      326,
+      486,
+      409
+    ]
+  },
+  "H7-am_nhac-cd06-04": {
+    "pdf_page": 48,
+    "bbox": [
+      46,
+      574,
+      483,
+      718
+    ]
+  },
+  "H7-am_nhac-cd06-05": {
+    "pdf_page": 49,
+    "bbox": [
+      74,
+      386,
+      492,
+      656
+    ]
+  },
+  "H7-am_nhac-cd06-06": {
+    "pdf_page": 50,
+    "bbox": [
+      270,
+      164,
+      446,
+      270
+    ]
+  },
+  "H7-am_nhac-cd06-07": {
+    "pdf_page": 50,
+    "bbox": [
+      48,
+      308,
+      486,
+      434
+    ]
+  },
+  "H7-am_nhac-cd06-08": {
+    "pdf_page": 50,
+    "bbox": [
+      64,
+      496,
+      454,
+      558
+    ]
+  },
+  "H7-am_nhac-cd06-09": {
+    "pdf_page": 50,
+    "bbox": [
+      48,
+      605,
+      486,
+      712
+    ]
+  },
+  "H7-am_nhac-cd06-10": {
+    "pdf_page": 51,
+    "bbox": [
+      55,
+      156,
+      491,
+      454
+    ]
+  },
+  "H7-am_nhac-cd06-11": {
+    "pdf_page": 51,
+    "bbox": [
+      254,
+      502,
+      491,
+      667
+    ]
+  },
+  "H7-am_nhac-cd06-12": {
+    "pdf_page": 52,
+    "bbox": [
+      240,
+      70,
+      464,
+      256
+    ]
+  },
+  "H7-am_nhac-cd06-13": {
+    "pdf_page": 52,
+    "bbox": [
+      48,
+      305,
+      284,
+      538
+    ]
+  },
+  "H7-am_nhac-cd06-14": {
+    "pdf_page": 53,
+    "bbox": [
+      70,
+      378,
+      472,
+      558
+    ]
+  },
+  "H7-am_nhac-cd07-01": {
+    "pdf_page": 55,
+    "bbox": [
+      72,
+      102,
+      480,
+      611
+    ]
+  },
+  "H7-am_nhac-cd07-02": {
+    "pdf_page": 56,
+    "bbox": [
+      48,
+      120,
+      486,
+      186
+    ]
+  },
+  "H7-am_nhac-cd07-03": {
+    "pdf_page": 56,
+    "bbox": [
+      64,
+      440,
+      472,
+      688
+    ]
+  },
+  "H7-am_nhac-cd07-04": {
+    "pdf_page": 57,
+    "bbox": [
+      328,
+      190,
+      491,
+      364
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nền toàn trang bầu trời và mặt hồ phủ kín trang 57"
+  },
+  "H7-am_nhac-cd07-05": {
+    "pdf_page": 58,
+    "bbox": [
+      50,
+      224,
+      486,
+      454
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nền toàn trang hồ nước và hàng cây phủ kín trang 58"
+  },
+  "H7-am_nhac-cd07-06": {
+    "pdf_page": 59,
+    "bbox": [
+      72,
+      146,
+      494,
+      342
+    ]
+  },
+  "H7-am_nhac-cd07-07": {
+    "pdf_page": 59,
+    "bbox": [
+      76,
+      381,
+      494,
+      421
+    ]
+  },
+  "H7-am_nhac-cd07-08": {
+    "pdf_page": 59,
+    "bbox": [
+      78,
+      464,
+      480,
+      496
+    ]
+  },
+  "H7-am_nhac-cd07-09": {
+    "pdf_page": 59,
+    "bbox": [
+      76,
+      568,
+      494,
+      626
+    ]
+  },
+  "H7-am_nhac-cd07-10": {
+    "pdf_page": 60,
+    "bbox": [
+      44,
+      208,
+      488,
+      326
+    ]
+  },
+  "H7-am_nhac-cd07-11": {
+    "pdf_page": 60,
+    "bbox": [
+      46,
+      368,
+      484,
+      694
+    ]
+  },
+  "H7-am_nhac-cd07-12": {
+    "pdf_page": 61,
+    "bbox": [
+      52,
+      78,
+      494,
+      294
+    ]
+  },
+  "H7-am_nhac-cd08-01": {
+    "pdf_page": 63,
+    "bbox": [
+      56,
+      114,
+      492,
+      588
+    ],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền trang trí nét mưa rơi xanh nhạt phủ phía trên trang 63"
+  },
+  "H7-am_nhac-cd08-02": {
+    "pdf_page": 64,
+    "bbox": [
+      94,
+      75,
+      450,
+      114
+    ]
+  },
+  "H7-am_nhac-cd08-03": {
+    "pdf_page": 64,
+    "bbox": [
+      48,
+      164,
+      482,
+      320
+    ]
+  },
+  "H7-am_nhac-cd08-04": {
+    "pdf_page": 64,
+    "bbox": [
+      56,
+      492,
+      472,
+      695
+    ]
+  },
+  "H7-am_nhac-cd08-05": {
+    "pdf_page": 65,
+    "bbox": [
+      56,
+      304,
+      492,
+      600
+    ]
+  },
+  "H7-am_nhac-cd08-06": {
+    "pdf_page": 66,
+    "bbox": [
+      48,
+      162,
+      484,
+      256
+    ]
+  },
+  "H7-am_nhac-cd08-07": {
+    "pdf_page": 66,
+    "bbox": [
+      54,
+      306,
+      476,
+      698
+    ]
+  }
+}

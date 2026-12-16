@@ -1,0 +1,370 @@
+{
+  "unit": "am_nhac_10",
+  "subject": "am_nhac",
+  "subject_name": "Âm nhạc",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Am nhac 10 - KNTT.pdf",
+      "volume": null,
+      "page_count": 96,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Am nhac 10 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Am nhac 10 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Am nhac 10 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "p01",
+      "role": "group",
+      "kind": "phan",
+      "label": "Phần một",
+      "number": 1,
+      "title": "Kiến thức chung",
+      "dir": "Phan-01-Kien-thuc-chung",
+      "children": [
+        {
+          "id": "cd01",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 1",
+          "number": 1,
+          "title": "Giai điệu quê hương",
+          "lesson_type": "ly_thuyet",
+          "file": "CD01-Giai-dieu-que-huong.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            8,
+            16
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd02",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 2",
+          "number": 2,
+          "title": "Cuộc sống mến thương",
+          "lesson_type": "ly_thuyet",
+          "file": "CD02-Cuoc-song-men-thuong.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            17,
+            26
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd03",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 3",
+          "number": 3,
+          "title": "Về miền kí ức",
+          "lesson_type": "ly_thuyet",
+          "file": "CD03-Ve-mien-ki-uc.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            27,
+            35
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "cd04",
+          "role": "lesson",
+          "kind": "chu_de",
+          "label": "Chủ đề 4",
+          "number": 4,
+          "title": "Giai điệu bốn phương",
+          "lesson_type": "ly_thuyet",
+          "file": "CD04-Giai-dieu-bon-phuong.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            36,
+            48
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02-a",
+      "role": "group",
+      "kind": "phuong_an",
+      "label": "Phần hai – A",
+      "number": 1,
+      "title": "Hát",
+      "dir": "Phan-02-A-Hat",
+      "children": [
+        {
+          "id": "pa-a-b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Tư thế hát và miệng hát",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B01-Tu-the-hat-va-mieng-hat.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            50,
+            54
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Làm chủ hơi thở",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B02-Lam-chu-hoi-tho.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            55,
+            58
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Phát âm rõ chữ",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B03-Phat-am-ro-chu.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            59,
+            62
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-a-b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Hát giọng chuyển",
+          "lesson_type": "ly_thuyet",
+          "file": "PA-A-B04-Hat-giong-chuyen.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            63,
+            66
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "p02-b",
+      "role": "group",
+      "kind": "phuong_an",
+      "label": "Phần hai – B",
+      "number": 2,
+      "title": "Nhạc cụ",
+      "dir": "Phan-02-B-Nhac-cu",
+      "children": [
+        {
+          "id": "pa-b-b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Giới thiệu đàn guitar và kĩ thuật bấm, gảy trên dây 5, dây 4",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B01-Gioi-thieu-dan-guitar-va-ki-thuat-bam-gay-tren-day.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            68,
+            71
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Kĩ thuật bấm, gảy trên dây 3, dây 2",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B02-Ki-thuat-bam-gay-tren-day-3-day-2.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            72,
+            73
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Kĩ thuật bấm, gảy trên dây 6, dây 1",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B03-Ki-thuat-bam-gay-tren-day-6-day-1.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            74,
+            75
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Kĩ thuật gảy quãng hoà âm",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B04-Ki-thuat-gay-quang-hoa-am.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            76,
+            77
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Cách đệm tiết điệu Waltz",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B05-Cach-dem-tiet-dieu-Waltz.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            78,
+            81
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Cách đệm tiết điệu Fox",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B06-Cach-dem-tiet-dieu-Fox.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            82,
+            85
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Hoà tấu tiểu phẩm âm nhạc Việt Nam",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B07-Hoa-tau-tieu-pham-am-nhac-Viet-Nam.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            86,
+            90
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "pa-b-b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Hoà tấu tiểu phẩm âm nhạc nước ngoài",
+          "lesson_type": "thuc_hanh",
+          "file": "PA-B-B08-Hoa-tau-tieu-pham-am-nhac-nuoc-ngoai.md",
+          "source_file": "SGK Am nhac 10 - KNTT.pdf",
+          "pdf_pages": [
+            91,
+            93
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Giải thích một số thuật ngữ",
+      "file": "Giai-thich-mot-so-thuat-ngu.md",
+      "source_file": "SGK Am nhac 10 - KNTT.pdf",
+      "pdf_pages": [
+        94,
+        94
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục .. PDF 94 = trang in 92)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục SGK chính thức KNTT."
+}
