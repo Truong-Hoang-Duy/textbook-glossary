@@ -1,0 +1,115 @@
+{
+  "unit": "mi_thuat_hoi_hoa_11",
+  "subject": "mi_thuat_hoi_hoa",
+  "subject_name": "Mĩ thuật – Hội hoạ",
+  "grade": 11,
+  "files": [
+    {
+      "file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "volume": null,
+      "page_count": 35,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Kĩ thuật vẽ màu nước",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Ki-thuat-ve-mau-nuoc.md",
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        20
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Tranh màu nước",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Tranh-mau-nuoc.md",
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        21,
+        32
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 11 Hoi hoa - KNTT.pdf",
+      "pdf_pages": [
+        33,
+        33
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục, PDF 7 = trang in 5 Bài 1 .. PDF 33 = trang in 31).",
+    "Trang in 31 (PDF 33) gồm cả Một số thuật ngữ dùng trong sách và Bảng tra cứu tên riêng nước ngoài trên cùng một trang.",
+    "Mục lục ghi 'Một số thuật ngữ sử dụng trong sách', tiêu đề in tại trang 31 là 'Một số thuật ngữ dùng trong sách'."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}
