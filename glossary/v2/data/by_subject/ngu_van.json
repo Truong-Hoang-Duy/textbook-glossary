@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Ngữ văn",
-    "generated_at": "2026-11-23T01:19:43Z",
+    "generated_at": "2026-12-09T08:39:45Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,18 +23,21 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 562,
+      "entries": 575,
       "by_origin_discipline": {
+        "Công nghệ": 2,
         "Giáo dục Kinh tế và Pháp luật": 1,
         "Hóa học": 10,
         "Lịch sử": 19,
+        "Mĩ thuật": 7,
         "Ngữ văn": 516,
         "Tin học": 1,
-        "Tiếng Anh": 11,
+        "Tiếng Anh": 12,
         "Toán học": 3,
-        "Vật lí": 1
+        "Vật lí": 1,
+        "Âm nhạc": 3
       },
-      "multi_context_entries": 556,
+      "multi_context_entries": 565,
       "alt_explanation_entries": 85
     }
   },
@@ -433,6 +442,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): tìm hiểu ảnh hưởng của các xu hướng nghệ thuật thế kỉ 19 đối với tư duy mĩ cảm của thời kì hiện đại.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 35, tham chiếu trang 21): giải thích khái niệm mĩ cảm là cảm nhận thẩm mĩ về vấn đề hay xu thế nghệ thuật của thời đại.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -471,6 +496,28 @@
           "printed_pages": [
             64
           ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, B2 (Mục Nhận biết), tr. 21",
+          "book": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, Một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
@@ -507,6 +554,47 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 12 (Mục Em có biết): tìm hiểu mối kết hợp giữa giá trị thẩm mĩ và công năng sử dụng trong hàng hoá tiêu dùng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bảng giải thích thuật ngữ (trang 68, tham chiếu trang 53): giải thích khái niệm giá trị thẩm mĩ theo phương diện chủ quan và khách quan.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): Phân tích giá trị thẩm mĩ của công trình kiến trúc qua ví dụ Chùa Một Cột (Hà Nội) và Trung tâm văn hoá Heydar Aliyev của kiến trúc sư Zaha Hadid.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): xác định giá trị thẩm mĩ là một trong bốn đối tượng nghiên cứu trọng tâm của lí luận mĩ thuật.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Em có biết): minh hoạ giá trị thẩm mĩ bên cạnh giá trị lịch sử và văn hoá qua tác phẩm sơn mài Kết nạp Đảng ở Điện Biên Phủ của Nguyễn Sáng.",
+          "disciplines": [
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -580,6 +668,62 @@
           "section": null,
           "printed_pages": [
             132
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 6, B12 (Mục Em có biết), tr. 53",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 6",
+          "lesson": "B12",
+          "section": "Em có biết",
+          "printed_pages": [
+            53
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 68",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            68
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Kiến trúc KNTT, B1 (Mục Em có biết), tr. 11–12",
+          "book": "SGK Mĩ thuật 10 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            11,
+            12
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT, B1 (Mục Nhận biết), tr. 7",
+          "book": "SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT, B1 (Mục Em có biết), tr. 8",
+          "book": "SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -1016,6 +1160,142 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "tieng-anh-animated-film",
+      "term_en": "animated film",
+      "term_vi": "phim hoạt hình",
+      "term_vi_display": "phim hoạt hình (điện ảnh)",
+      "aliases_vi": [
+        "điện ảnh"
+      ],
+      "origin_discipline": "Tiếng Anh",
+      "explanation_en": "(np) /ˈænɪmeɪtɪd fɪlm/ — A feature-length film created using drawings, models, or computer graphics that appear to move.",
+      "explanation_vi": "(cụm danh từ) Thể loại phim hoạt hình dài sử dụng kĩ thuật tạo hình chuyển động hoặc đồ họa máy tính để xây dựng câu chuyện điện ảnh.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Tiếng Anh lớp 6, Unit 7 (Television): dùng khi nói về sở thích xem phim hoạt hình điện ảnh (\"I like animated films like The Lion King\").",
+          "disciplines": [
+            "Tiếng Anh"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): xếp phim hoạt hình cùng phim truyện là hai thể loại điện ảnh đề cao vai trò sáng tạo của hoạ sĩ thiết kế mĩ thuật.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Khám phá và Mục Em có biết): định nghĩa phim hoạt hình và phân loại năm hình thức thể hiện phổ biến.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [
+        "Trong Unit 7, \"animated film\" thường chỉ phim hoạt hình điện ảnh dài (như The Lion King), được phân biệt với \"cartoon\" là phim hoạt hình ngắn nhiều tập phát trên truyền hình (như Tom and Jerry)."
+      ],
+      "sources": [
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6, 7",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 07, Unit 7",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 8",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 07, Unit 7",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Bảng giải thích thuật ngữ, tr. 70",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 07, Unit 7",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 7",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 07, Unit 7",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 6",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Khám phá), tr. 15",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Em có biết), tr. 16–17",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            16,
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Tieng-Anh.md"
+    },
+    {
       "id": "ngu-van-anonymity-literature",
       "term_en": "anonymity (literature)",
       "term_vi": "Tính vô danh",
@@ -1285,6 +1565,78 @@
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-architectural-restoration",
+      "term_en": "architectural restoration",
+      "term_vi": "Trùng tu",
+      "term_vi_display": "Trùng tu (Trùng tu di sản kiến trúc)",
+      "aliases_vi": [
+        "Trùng tu di sản kiến trúc"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A conservation method that repairs damaged parts of a monument and accurately re-establishes its original form as it existed at a specific historical time by removing inappropriate alterations or replacing missing elements. Proper restoration relies on careful surveys and prioritizes preserving original fabric, encompassing reinforcement, enhancement, relocation, infill, and reconstruction.",
+      "explanation_vi": "Phương pháp bảo tồn nhằm khôi phục những chỗ hư hỏng và tái lập chuẩn xác hình thức vốn có của di sản tại một thời điểm xác định trong quá khứ bằng cách loại bỏ các thay đổi không phù hợp hoặc bổ sung bộ phận đã mất. Trùng tu đúng nguyên tắc đòi hỏi khảo sát cẩn trọng, giữ gìn yếu tố nguyên gốc và có thể bao gồm gia cố, tôn tạo, tái định vị, bổ khuyết, phục dựng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá, Nhận biết, Em có biết) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 11): Tìm hiểu phương pháp trùng tu từng phần hoặc toàn phần qua các ví dụ tháp G Mỹ Sơn, đình Chu Quyến và đình Trùng Hạ.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Kiến trúc KNTT, B2 (Mục Khám phá), tr. 17",
+          "book": "SGK Mĩ thuật 12 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Kiến trúc KNTT, B2 (Mục Nhận biết), tr. 18",
+          "book": "SGK Mĩ thuật 12 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Kiến trúc KNTT, B2 (Mục Em có biết), tr. 20",
+          "book": "SGK Mĩ thuật 12 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Kiến trúc KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 12 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_12",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "hoa-hoc-arene",
@@ -2927,6 +3279,54 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "am-nhac-ballad-rhythm",
+      "term_en": "ballad rhythm",
+      "term_vi": "Tiết điệu Ballad",
+      "term_vi_display": "Tiết điệu Ballad",
+      "aliases_vi": [],
+      "origin_discipline": "Âm nhạc",
+      "explanation_en": "A gentle, lyrical accompaniment rhythm suited to slow-tempo melodies in 4/4 time. In guitar vocal accompaniment, ballad rhythm commonly combines right-hand string-plucking patterns with chord strumming using downstrokes (⊓) and upstrokes (∨).",
+      "explanation_vi": "Tiết điệu đệm mang tính chất nhẹ nhàng, trữ tình, thường phù hợp với các giai điệu ở nhịp độ chậm theo nhịp 4/4. Trong đệm hát bằng đàn guitar, tiết điệu này thường kết hợp kĩ thuật gảy móc dây với gảy hợp âm (strumming) gồm động tác gảy xuống (⊓) và gảy lên (∨).",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Âm nhạc lớp 12, Phần Lựa chọn – B, Bài 3 (Mục 1, 2.b): Tìm hiểu tính chất, âm hình cơ bản và cách đệm đàn guitar theo tiết điệu Ballad cho các ca khúc như Mong ước kỉ niệm xưa và Tình thơ.",
+          "disciplines": [
+            "Ngữ văn",
+            "Âm nhạc"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Phần Lựa chọn – B, B3 (Mục 1), tr. 75",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Phần Lựa chọn – B",
+          "lesson": "B3",
+          "section": "1",
+          "printed_pages": [
+            75
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Phần Lựa chọn – B, B3 (Mục 2.b), tr. 76",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Phần Lựa chọn – B",
+          "lesson": "B3",
+          "section": "2.b",
+          "printed_pages": [
+            76
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Am-nhac.md"
+    },
+    {
       "id": "ngu-van-book-introduction-text",
       "term_en": "book introduction text",
       "term_vi": "Văn bản giới thiệu một cuốn sách",
@@ -4416,6 +4816,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Âm nhạc lớp 12, Chủ đề 3, Bài 4 (Mục 1): Tìm hiểu đặc điểm không gian diễn xướng, làn điệu, lời ca và dàn nhạc của nghệ thuật chèo.",
+          "disciplines": [
+            "Âm nhạc"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [
@@ -4454,6 +4862,17 @@
           "section": null,
           "printed_pages": [
             126
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Chủ đề 3, B4 (Mục 1), tr. 37",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Chủ đề 3",
+          "lesson": "B4",
+          "section": "1",
+          "printed_pages": [
+            37
           ]
         }
       ],
@@ -4723,6 +5142,45 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "cong-nghe-classic-style-design",
+      "term_en": "classic style (design)",
+      "term_vi": "Phong cách cổ điển",
+      "term_vi_display": "Phong cách cổ điển",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A fashion style featuring a simple, serious, and polite appearance suitable for a wide range of wearers, commonly worn at school, workplaces, and formal events.",
+      "explanation_vi": "Phong cách thời trang có hình thức giản dị, nghiêm túc và lịch sự, phù hợp với nhiều đối tượng và thường sử dụng khi đi học, đi làm hoặc dự sự kiện trang trọng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 6, Bài 9 (Mục II): Một trong bốn phong cách thời trang phổ biến trong cuộc sống (phân biệt với phong cách cổ điển trong văn học).",
+          "disciplines": [
+            "Ngữ văn",
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [
+        "Cần phân biệt với khái niệm phong cách cổ điển (classical style) trong Ngữ văn."
+      ],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B9 (Mục II), tr. 52",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "II",
+          "printed_pages": [
+            52
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "ngu-van-classical-allusion",
       "term_en": "classical allusion",
       "term_vi": "Điển cố",
@@ -4801,6 +5259,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 7, Bài 1 (Mục Em có biết): nhận biết vai trò của điển tích thần thoại trong sự chuyển biến đề tài của mĩ thuật trung đại phương Đông.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 7, Bảng giải thích thuật ngữ (trang 71, tham chiếu trang 7): giải thích ngắn gọn nghĩa của thuật ngữ điển tích.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -4839,6 +5313,28 @@
           "section": null,
           "printed_pages": [
             12
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 7 KNTT, Chủ đề 1, B1 (Mục Em có biết), tr. 7",
+          "book": "SGK Mĩ thuật 7 KNTT",
+          "unit": "mi_thuat_7",
+          "group": "Chủ đề 1",
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK Mĩ thuật 7 KNTT",
+          "unit": "mi_thuat_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
           ]
         }
       ],
@@ -7836,6 +8332,38 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 4 (Mục 2) và Chủ đề 5 (Mục 3): tranh biện ủng hộ hoặc phản đối quan điểm về sắp xếp nơi ở và học sinh làm việc nhà.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ tranh biện dùng trong Chủ đề 4 và Chủ đề 5.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 3 (Mục 2): tranh biện về tính an toàn và rủi ro khi sử dụng mạng xã hội.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 2): tìm hiểu quy trình ba bước, lưu ý khi tranh biện và nhận diện, rèn luyện khả năng tranh biện của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 2"
         }
       ],
       "disambiguation_notes": [],
@@ -7871,6 +8399,63 @@
           "section": null,
           "printed_pages": [
             87
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 4, Mục 2, tr. 22",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 4",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 5, Mục 3, tr. 30",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 5",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 3, Mục 2, tr. 24",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 2, tr. 16–17, 19",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            16,
+            17,
+            19
           ]
         }
       ],
@@ -13083,6 +13668,77 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "mi-thuat-film-production-design",
+      "term_en": "film production design",
+      "term_vi": "Thiết kế mĩ thuật điện ảnh",
+      "term_vi_display": "Thiết kế mĩ thuật điện ảnh",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "The discipline of applying visual elements and design principles to create sets, spatial structures, character appearances, costumes, makeup, and props for every shot of a motion picture across genres ranging from realism and historical drama to action, horror, science fiction, and animation. Whether adapting outdoor locations or constructing studio sets from realistic to fantastical, it requires multidimensional forms accommodating diverse camera angles alongside modular disassembly, mobility, and reuse.",
+      "explanation_vi": "Hoạt động sử dụng các yếu tố và nguyên lí tạo hình để xây dựng bối cảnh, kết cấu không gian, hình dáng nhân vật, phục trang, hoá trang và đạo cụ trong mỗi cảnh quay của tác phẩm điện ảnh thuộc nhiều thể loại, nổi bật nhất ở phim truyện và phim hoạt hình. Dù cải tạo không gian ngoài trời hay dựng trong trường quay từ chân thực đến huyền ảo, lĩnh vực này luôn đòi hỏi khung cảnh có hình khối đa chiều phục vụ đa dạng góc máy quay cùng khả năng tháo lắp, di chuyển và tái sử dụng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): giới thiệu quá trình hình thành, phạm vi dàn dựng và vai trò quyết định của thiết kế mĩ thuật điện ảnh đối với thành công của bộ phim.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá và Mục Nhận biết): định nghĩa thiết kế mĩ thuật điện ảnh, hướng dẫn bốn bước thực hành từ kịch bản văn học và đối chiếu đặc trưng bối cảnh với thiết kế mĩ thuật sân khấu.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Em có biết), tr. 8",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 5–6",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Nhận biết), tr. 7–9, 13",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            7,
+            8,
+            9,
+            13
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "ngu-van-first-person-narrator",
       "term_en": "first-person narrator",
       "term_vi": "Người kể chuyện ngôi thứ nhất",
@@ -14233,6 +14889,73 @@
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-genre-art",
+      "term_en": "genre (art)",
+      "term_vi": "Thể loại",
+      "term_vi_display": "Thể loại",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A subdivision within a broader art form categorized according to distinctive modes of expression and artistic conventions. Examples include traditional sung theater and spoken drama within theatrical art, as well as feature, documentary, science, animated, action, detective, social-psychological, comedy, musical, sci-fi, and horror films within cinema.",
+      "explanation_vi": "Tên gọi của các thành phần nhỏ hơn trong một loại hình nghệ thuật được phân chia theo đặc điểm về cách thức thể hiện. Trong sân khấu có kịch hát sân khấu và kịch nói, còn trong điện ảnh có phim truyện, phim tài liệu, phim khoa học, phim hoạt hình, phim hành động, phim trinh thám, phim tâm lí xã hội, phim hài, phim ca nhạc, phim viễn tưởng và phim kinh dị.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): nêu các thể loại cơ bản của nghệ thuật điện ảnh như phim truyện, phim tài liệu, phim khoa học và phim hoạt hình.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết) và Bảng giải thích thuật ngữ (tr. 31, tham chiếu tr. 10): định nghĩa khái niệm thể loại và yêu cầu hoạ sĩ phục trang nắm vững đặc trưng từng thể loại sân khấu, điện ảnh.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 6",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Nhận biết), tr. 10",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "lich-su-great-proclamation-upon-the-pacification-of-the-wu",
@@ -15973,6 +16696,140 @@
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-illustration",
+      "term_en": "illustration",
+      "term_vi": "Tranh minh hoạ",
+      "term_vi_display": "Tranh minh hoạ (Minh hoạ)",
+      "aliases_vi": [
+        "Minh hoạ"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "One of the two main types of publication illustration, expressing content primarily through pictorial imagery paired with brief, concise text, commonly appearing in foreign-language books, specialized books, and comics. Depending on content, audience, and purpose, illustrative artworks range from detailed realistic depictions to highly simplified drawings.",
+      "explanation_vi": "Một trong hai dạng minh hoạ chính, biểu hiện nội dung chủ yếu bằng hình ảnh kèm phần chữ ngắn gọn, súc tích, thường xuất hiện trong sách ngoại ngữ, sách chuyên ngành và truyện tranh. Phong cách thể hiện đa dạng từ tả thực đầy đủ chi tiết đến hình vẽ đơn giản tuỳ theo nội dung, đối tượng sử dụng và mục đích minh hoạ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 9, Bài 6 (Mục Quan sát): phân loại tranh minh hoạ biểu hiện nội dung và chuyển thể hình tượng văn học sang hình tượng tạo hình.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): nhận biết tranh minh hoạ là một trong những dạng tranh thường được thể hiện bằng chất liệu màu bột.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 32, tham chiếu trang 18): định nghĩa khái niệm tranh minh hoạ trong sách, báo.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): phân biệt vai trò của hình ảnh minh hoạ trong so sánh giữa logo dạng chữ và các dạng logo khác.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 23): định nghĩa khái niệm minh hoạ.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): tìm hiểu các nguồn hình ảnh minh hoạ (ảnh chụp, vẽ tay, xử lí phần mềm) và yêu cầu lựa chọn phù hợp ý tưởng trong thiết kế xuất bản phẩm.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 3, B6 (Mục Quan sát), tr. 26",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 3",
+          "lesson": "B6",
+          "section": "Quan sát",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Hội hoạ KNTT, B2 (Mục Khám phá), tr. 18",
+          "book": "SGK Mĩ thuật 12 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Hội hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 32",
+          "book": "SGK Mĩ thuật 12 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B2 (Mục Nhận biết), tr. 23",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 8",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            8
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "ngu-van-imaginative-narrative",
@@ -19592,6 +20449,114 @@
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-literary-script",
+      "term_en": "literary script",
+      "term_vi": "Kịch bản văn học",
+      "term_vi_display": "Kịch bản văn học",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A written creative work authored by a writer or screenwriter that sets forth the entire narrative progression of a film or theatrical production. It serves as the foundational text that art and costume designers analyze to select scenes, conceive settings, and develop character imagery.",
+      "explanation_vi": "Sản phẩm sáng tạo của nhà văn và biên kịch dưới dạng văn bản chữ viết, thể hiện toàn bộ diễn biến của câu chuyện trong bộ phim hoặc tác phẩm sân khấu. Văn bản này là điểm xuất phát để hoạ sĩ thiết kế mĩ thuật và hoạ sĩ phục trang đọc hiểu, lựa chọn phân cảnh, dựng bối cảnh và sáng tạo hình tượng nhân vật.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): giới thiệu hai cấp độ kịch bản video clip và trích đoạn minh hoạ kịch bản văn học.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 và Bài 2 (Mục Nhận biết): hướng dẫn đọc kĩ kịch bản văn học ở bước đầu tiên khi thực hành thiết kế mĩ thuật điện ảnh và minh hoạ trích đoạn kịch bản Giải cứu cụ Rùa.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (tr. 35, tham chiếu tr. 8): định nghĩa khái niệm kịch bản văn học.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Thảo luận và Mục Vận dụng): sử dụng trích đoạn kịch bản văn học làm cơ sở phân tích nhân vật và thiết kế trang phục nghệ thuật.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 20",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Nhận biết), tr. 8",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Nhận biết), tr. 23",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, Một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Vận dụng), tr. 30",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Vận dụng",
+          "printed_pages": [
+            30
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "ngu-van-literary-structure",
@@ -28237,6 +29202,65 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "am-nhac-pop-music",
+      "term_en": "pop music",
+      "term_vi": "Nhạc pop",
+      "term_vi_display": "Nhạc pop (Pop)",
+      "aliases_vi": [
+        "Pop"
+      ],
+      "origin_discipline": "Âm nhạc",
+      "explanation_en": "A globally widespread mass-appeal music genre (abbreviated from English 'Popular', encompassing styles such as pop-ballad, dance-pop, and pop-rock) featuring concise, memorable, emotionally diverse melodies with repeated sections (especially choruses), varied rhythms, and lyrics praising nature, country, people, and social life. Accompaniment ensembles typically include two guitars, two keyboards, and a drum kit—expanding in larger bands with saxophone, trumpet, violin, and cello—while vocal performance highlights both voice technique and expressive stage style.",
+      "explanation_vi": "Thể loại âm nhạc mang tính đại chúng, phổ biến trên thế giới (viết tắt của từ tiếng Anh Popular, gồm nhiều phong cách như pop – ballad, dance – pop, pop – rock), có giai điệu ngắn gọn, dễ nhớ, đa dạng sắc thái với các đoạn lặp lại (đặc biệt là điệp khúc), tiết tấu linh hoạt và lời ca ca ngợi thiên nhiên, đất nước, con người, đời sống xã hội. Dàn nhạc đệm thường gồm 2 guitar, 2 keyboard và bộ trống (dàn nhạc lớn thêm saxophone, trumpet, violon, cello), còn người hát ngoài chất giọng và kĩ thuật rất coi trọng phong cách biểu diễn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Âm nhạc lớp 12, Chủ đề 1, Bài 4 (Mục 2.a): Tìm hiểu đặc điểm giai điệu, tiết tấu, lời ca và dàn nhạc của thể loại nhạc pop.",
+          "disciplines": [
+            "Âm nhạc"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Âm nhạc lớp 12, Phần Lựa chọn – A, Bài 2 (Mục 1): Tìm hiểu đặc trưng phong cách và cách hát ca khúc nhạc pop qua Mỗi ngày tôi chọn một niềm vui và Tình thơ.",
+          "disciplines": [
+            "Ngữ văn",
+            "Âm nhạc"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Chủ đề 1, B4 (Mục 2.a), tr. 14–15",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Chủ đề 1",
+          "lesson": "B4",
+          "section": "2.a",
+          "printed_pages": [
+            14,
+            15
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Phần Lựa chọn – A, B2 (Mục 1), tr. 53",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Phần Lựa chọn – A",
+          "lesson": "B2",
+          "section": "1",
+          "printed_pages": [
+            53
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Am-nhac.md"
+    },
+    {
       "id": "ngu-van-poster",
       "term_en": "poster",
       "term_vi": "Pô-xtơ",
@@ -28254,6 +29278,103 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 1 (Mục 2): lựa chọn áp phích làm hình thức thiết kế sản phẩm giới thiệu truyền thống nhà trường.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ áp phích dùng trong Chủ đề 1.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 1): thiết kế áp phích giới thiệu vẻ đẹp cảnh quan thiên nhiên và kêu gọi bảo tồn.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Vận dụng): vận dụng chất liệu màu bột để vẽ poster giới thiệu về một loại hình di sản văn hoá phi vật thể.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 32, tham chiếu trang 31): định nghĩa khái niệm Poster là ấn phẩm truyền tải thông tin qua chữ và hình ảnh.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): nhận diện áp phích là một trong các hình thức xuất bản phẩm phổ biến.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 5): định nghĩa áp phích (poster) là ấn phẩm tuyên truyền, cổ động truyền đạt thông tin chính về sản phẩm, sự kiện hoặc vấn đề.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Khám phá): giới thiệu nguồn gốc tên gọi, ngôn ngữ hình ảnh – chữ, mục đích truyền thông thị giác và phương pháp nhân bản tranh áp phích.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích hiệu quả truyền thông của tranh áp phích trong việc khái quát hình tượng, tạo cảm xúc thẩm mĩ và kêu gọi hành động.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Em có biết): tìm hiểu tính phổ thông, khả năng in hàng loạt và sự xuất hiện công khai của tranh áp phích trong đời sống.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): nhận diện giá trị tư liệu lịch sử và các hình thức trưng bày tranh áp phích trong nhà, ngoài trời và phiên bản điện tử.",
+          "disciplines": [
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Em có biết): so sánh sự khác biệt giữa tranh áp phích và tranh vẽ hội hoạ về lĩnh vực, phương pháp sản xuất, chi phí, vật liệu và thời gian sử dụng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -28289,6 +29410,140 @@
           "section": "2",
           "printed_pages": [
             115
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 1, Mục 2, tr. 10",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 1, tr. 50",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            50
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Hội hoạ KNTT, B2 (Mục Vận dụng), tr. 31",
+          "book": "SGK Mĩ thuật 12 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Vận dụng",
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Hội hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 32",
+          "book": "SGK Mĩ thuật 12 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 10",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Em có biết), tr. 11",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            11
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B2 (Mục Khám phá), tr. 15–16",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            15,
+            16
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B2 (Mục Em có biết), tr. 25",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            25
           ]
         }
       ],
@@ -31467,6 +32722,45 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "cong-nghe-romantic-style-design",
+      "term_en": "romantic style (design)",
+      "term_vi": "Phong cách lãng mạn",
+      "term_vi_display": "Phong cách lãng mạn",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A fashion style expressing gentleness and softness through curved and flowing lines, most commonly worn by women.",
+      "explanation_vi": "Phong cách thời trang thể hiện sự nhẹ nhàng, mềm mại thông qua các đường cong, đường uốn lượn, thường sử dụng cho phụ nữ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 6, Bài 9 (Mục II): Một trong bốn phong cách thời trang phổ biến trong cuộc sống (phân biệt với phong cách lãng mạn trong văn học).",
+          "disciplines": [
+            "Ngữ văn",
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [
+        "Cần phân biệt với khái niệm phong cách lãng mạn (romantic style) trong Ngữ văn."
+      ],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B9 (Mục II), tr. 52",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "II",
+          "printed_pages": [
+            52
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "ngu-van-romanticism",
       "term_en": "Romanticism",
       "term_vi": "Chủ nghĩa lãng mạn",
@@ -32999,6 +34293,46 @@
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-shooting-script",
+      "term_en": "shooting script",
+      "term_vi": "Kịch bản phân cảnh",
+      "term_vi_display": "Kịch bản phân cảnh (Kịch bản phân cảnh kĩ thuật; Kịch bản phân cảnh bằng bảng)",
+      "aliases_vi": [
+        "Kịch bản phân cảnh kĩ thuật",
+        "Kịch bản phân cảnh bằng bảng"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A technical breakdown adapted from a finalized literary script into a structured table of vertical columns and sequential horizontal rows from shot 1 to the end of a video clip, specifying shot order, shot size, duration, visual content, audio content, and production notes.",
+      "explanation_vi": "Kịch bản chuyển thể từ kịch bản văn học đã hoàn chỉnh sang dạng bảng gồm các cột dọc và ô ngang liên tiếp từ cảnh số 1 đến cảnh kết thúc video clip, ghi rõ thứ tự cảnh, cỡ cảnh, độ dài, nội dung hình ảnh, nội dung âm thanh và ghi chú thực hiện.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): phân biệt kịch bản văn học với kịch bản phân cảnh kĩ thuật bằng bảng và minh hoạ bảng trích đoạn kịch bản phân cảnh.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 21",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "ngu-van-short-book-presentation",
@@ -35469,6 +36803,63 @@
       "markdown_file": "Tu-dien-Ngu-van.md"
     },
     {
+      "id": "am-nhac-symphonic-poem",
+      "term_en": "symphonic poem",
+      "term_vi": "Giao hưởng thơ",
+      "term_vi_display": "Giao hưởng thơ",
+      "aliases_vi": [],
+      "origin_discipline": "Âm nhạc",
+      "explanation_en": "A single-movement symphonic genre born in the 19th-century Romantic period whose musical content is typically based on a literary plot or poem.",
+      "explanation_vi": "Thể loại giao hưởng chỉ gồm một chương, ra đời trong thời kì Lãng mạn thế kỉ XIX và có nội dung thường dựa trên cốt truyện văn học hoặc thơ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Âm nhạc lớp 10, Chủ đề 4 (Mục Thường thức âm nhạc – 7): sự ra đời của thể loại giao hưởng thơ trong âm nhạc thời kì Lãng mạn.",
+          "disciplines": [
+            "Ngữ văn",
+            "Âm nhạc"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 4"
+        },
+        {
+          "raw": "Âm nhạc lớp 10, Bảng giải thích thuật ngữ (trang 92, tham chiếu trang 44): định nghĩa thể loại giao hưởng thơ.",
+          "disciplines": [
+            "Ngữ văn",
+            "Âm nhạc"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Âm nhạc 10 KNTT, Phần một, Chủ đề 4, Mục Thường thức âm nhạc – 7, tr. 44",
+          "book": "SGK Âm nhạc 10 KNTT",
+          "unit": "am_nhac_10",
+          "group": "Phần một, Chủ đề 4",
+          "lesson": null,
+          "section": "Thường thức âm nhạc – 7",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 10 KNTT, Giải thích một số thuật ngữ, tr. 92",
+          "book": "SGK Âm nhạc 10 KNTT",
+          "unit": "am_nhac_10",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            92
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Am-nhac.md"
+    },
+    {
       "id": "ngu-van-syntactic-inversion",
       "term_en": "syntactic inversion",
       "term_vi": "Đảo ngữ",
@@ -37651,6 +39042,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Âm nhạc lớp 12, Chủ đề 3, Bài 4 (Mục 2): Tìm hiểu vùng phân bố, đặc trưng thẩm mĩ, lớp trò tiêu biểu và dàn nhạc của nghệ thuật tuồng (hát bội).",
+          "disciplines": [
+            "Âm nhạc"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [
@@ -37690,9 +39089,57 @@
           "printed_pages": [
             132
           ]
+        },
+        {
+          "raw": "SGK Âm nhạc 12 KNTT, Chủ đề 3, B4 (Mục 2), tr. 38",
+          "book": "SGK Âm nhạc 12 KNTT",
+          "unit": "am_nhac_12",
+          "group": "Chủ đề 3",
+          "lesson": "B4",
+          "section": "2",
+          "printed_pages": [
+            38
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Ngu-van.md"
+    },
+    {
+      "id": "mi-thuat-use-value-architecture",
+      "term_en": "use value (architecture)",
+      "term_vi": "Giá trị sử dụng",
+      "term_vi_display": "Giá trị sử dụng",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "The primary value of an architectural work lying in its ability to fulfill practical human needs—such as archiving books for research in a library, hosting athletic competitions in a stadium, or floating safely above floodwaters in a flood-adapted house.",
+      "explanation_vi": "Giá trị cơ bản đầu tiên của công trình kiến trúc, thể hiện ở khả năng giải quyết các nhu cầu sử dụng thực tế của con người như lưu trữ sách và tra cứu ở thư viện, thi đấu và luyện tập ở sân vận động hay nổi trên mặt nước mùa lũ ở nhà nổi.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): Phân tích giá trị sử dụng của công trình kiến trúc qua Thư viện Quốc gia Việt Nam, sân vận động Cần Thơ và dạng nhà nổi.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Kiến trúc KNTT, B1 (Mục Em có biết), tr. 11",
+          "book": "SGK Mĩ thuật 10 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            11
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "lich-su-vedas",

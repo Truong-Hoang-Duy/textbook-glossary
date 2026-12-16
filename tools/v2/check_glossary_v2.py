@@ -22,6 +22,12 @@ FILE_TO_DISCIPLINE = {
     "Tu-dien-GD-KT-va-PL.md": ("Giáo dục Kinh tế và Pháp luật", "gd_kt_va_pl"),
     "Tu-dien-Ngu-van.md": ("Ngữ văn", "ngu_van"),
     "Tu-dien-Tieng-Anh.md": ("Tiếng Anh", "tieng_anh"),
+    "Tu-dien-Cong-nghe.md": ("Công nghệ", "cong_nghe"),
+    "Tu-dien-GDQP-va-AN.md": ("Giáo dục Quốc phòng và An ninh", "gdqp_va_an"),
+    "Tu-dien-Am-nhac.md": ("Âm nhạc", "am_nhac"),
+    "Tu-dien-Mi-thuat.md": ("Mĩ thuật", "mi_thuat"),
+    "Tu-dien-GDTC.md": ("Giáo dục thể chất", "gdtc"),
+    "Tu-dien-HDTN-va-HN.md": ("Hoạt động trải nghiệm, hướng nghiệp", "hdtn_va_hn"),
 }
 
 VALID_DISCIPLINES = {v[0] for v in FILE_TO_DISCIPLINE.values()}
@@ -37,6 +43,44 @@ DISCIPLINE_KEYWORDS = {
     "Giáo dục Kinh tế và Pháp luật": ("kinh tế và pháp luật", "kt&pl", "giáo dục công dân", "gdcd", "pháp luật", "hiến pháp", "thị trường", "ngân sách", "đạo đức", "công dân"),
     "Ngữ văn": ("ngữ văn", "văn học", "thơ", "truyện", "tiểu thuyết", "nghị luận", "tu từ"),
     "Tiếng Anh": ("tiếng anh", "global success"),
+    "Công nghệ": (
+        "công nghệ lớp",
+        "công nghệ 6",
+        "công nghệ 7",
+        "công nghệ 8",
+        "công nghệ 9",
+        "công nghệ 10",
+        "công nghệ 11",
+        "công nghệ 12",
+        "thiết kế và công nghệ",
+        "công nghệ trồng trọt",
+        "công nghệ cơ khí",
+        "công nghệ chăn nuôi",
+        "công nghệ điện – điện tử",
+        "công nghệ điện - điện tử",
+        "công nghệ lâm nghiệp",
+        "lắp đặt mạng điện trong nhà",
+    ),
+    "Giáo dục Quốc phòng và An ninh": (
+        "giáo dục quốc phòng và an ninh",
+        "quốc phòng và an ninh",
+        "gdqp&an",
+        "gdqp-an",
+    ),
+    "Âm nhạc": ("âm nhạc lớp", "âm nhạc 6", "âm nhạc 7", "âm nhạc 8", "âm nhạc 9", "âm nhạc 10", "âm nhạc 11", "âm nhạc 12"),
+    "Mĩ thuật": (
+        "mĩ thuật lớp",
+        "mỹ thuật lớp",
+        "mĩ thuật 6",
+        "mĩ thuật 7",
+        "mĩ thuật 8",
+        "mĩ thuật 9",
+        "mĩ thuật 10",
+        "mĩ thuật 11",
+        "mĩ thuật 12",
+    ),
+    "Giáo dục thể chất": ("giáo dục thể chất", "gdtc "),
+    "Hoạt động trải nghiệm, hướng nghiệp": ("hoạt động trải nghiệm", "hđtn-hn", "hđtn, hn", "hđtn "),
 }
 
 FORBIDDEN_VI_STARTERS = (
@@ -63,7 +107,10 @@ PAGE_RE = re.compile(r"\btr\.\s*([0-9]+(?:\s*(?:,|–|-)\s*[0-9]+)*)\s*$")
 REDUNDANT_BAI_RE = re.compile(r"Bài\s+(\d+)\s*:\s*Bài\s+\1\b", re.IGNORECASE)
 HOMONYM_SUFFIX_RE = re.compile(
     r"\((?:mathematics|physics|chemistry|biology|molecular biology|ecology|statistics|botany|zoology|genetics|anatomy|"
-    r"computer science|informatics|geography|history|economics|law|literature|linguistics|English)\)$",
+    r"computer science|informatics|geography|history|economics|law|literature|linguistics|English|"
+    r"technology|engineering|electrical engineering|mechanical engineering|agriculture|forestry|aquaculture|culinary|"
+    r"defense|military|music|art|fine arts|architecture|sculpture|painting|design|"
+    r"physical education|sports|career guidance|life skills)\)$",
     re.IGNORECASE,
 )
 
@@ -131,7 +178,10 @@ def infer_context_metadata(raw_ctx: str, origin_discipline: str) -> dict:
     m_grade = re.search(r"\blớp\s*(6|7|8|9|10|11|12)\b|\b(6|7|8|9|10|11|12)\s*,\s*Bài\b", raw_ctx, re.IGNORECASE)
     if m_grade:
         grade = int(m_grade.group(1) or m_grade.group(2))
-    m_lesson = re.search(r"(Bài\s+\d+(?:\s*[–-]\s*\d+)?|Thuật ngữ dùng chung|Bảng giải thích thuật ngữ)", raw_ctx)
+    m_lesson = re.search(
+        r"(Bài\s+\d+(?:\s*[–-]\s*\d+)?|Chủ đề\s+\d+(?:\s*[–-]\s*\d+)?|Thuật ngữ dùng chung|Bảng giải thích thuật ngữ)",
+        raw_ctx,
+    )
     lesson_ref = m_lesson.group(1) if m_lesson else None
     return {
         "raw": raw_ctx.strip(),
@@ -171,7 +221,9 @@ def parse_source_segment(seg: str) -> tuple[dict | None, str | None]:
 
     unit = None
     m_sgk = re.match(
-        r"^SGK\s+(Sinh học|Hóa học|Hoá học|Vật lí|Toán|Khoa học tự nhiên|Tin học(?:\s+CS|\s+ICT)?|Địa lí|Lịch sử|Lịch sử và Địa lí|GD KT&PL|GDCD|Ngữ văn|Tiếng Anh)\s+(6|7|8|9|10|11|12)\b",
+        r"^SGK\s+(Sinh học|Hóa học|Hoá học|Vật lí|Toán|Khoa học tự nhiên|Tin học(?:\s+CS|\s+ICT)?|Địa lí|Lịch sử|Lịch sử và Địa lí|GD KT&PL|GDCD|Ngữ văn|Tiếng Anh|"
+        r"Công nghệ|GDQP&AN|GDQP-AN|Giáo dục quốc phòng và an ninh|Âm nhạc|Mĩ thuật|Mỹ thuật|GDTC|Giáo dục thể chất|HĐTN-HN|HĐTN|Hoạt động trải nghiệm và hướng nghiệp)\s+"
+        r"(6|7|8|9|10|11|12)(?:\s+(.+?))?(?:\s+KNTT)?$",
         book,
         re.IGNORECASE,
     )
@@ -193,8 +245,67 @@ def parse_source_segment(seg: str) -> tuple[dict | None, str | None]:
             "gdcd": "giao_duc_cong_dan",
             "ngữ văn": "ngu_van",
             "tiếng anh": "tieng_anh",
+            "công nghệ": "cong_nghe",
+            "gdqp&an": "gdqpan",
+            "gdqp-an": "gdqpan",
+            "giáo dục quốc phòng và an ninh": "gdqpan",
+            "âm nhạc": "am_nhac",
+            "mĩ thuật": "mi_thuat",
+            "mỹ thuật": "mi_thuat",
+            "gdtc": "gdtc",
+            "giáo dục thể chất": "gdtc",
+            "hđtn-hn": "hdtn",
+            "hđtn": "hdtn",
+            "hoạt động trải nghiệm và hướng nghiệp": "hdtn",
         }
-        unit = f"{subj_map[norm(m_sgk.group(1))]}_{m_sgk.group(2)}"
+        base_subj = subj_map[norm(m_sgk.group(1))]
+        grade_str = m_sgk.group(2)
+        track_raw = norm(m_sgk.group(3) or "").replace("thủy", "thuỷ").replace("–", "-")
+        track_map = {
+            # Công nghệ 9–12 tracks
+            "định hướng nghề nghiệp": "cong_nghe_dinh_huong",
+            "chế biến thực phẩm": "cong_nghe_che_bien_thuc_pham",
+            "lắp đặt mạng điện trong nhà": "cong_nghe_lap_dat_mang_dien",
+            "trồng cây ăn quả": "cong_nghe_trong_cay_an_qua",
+            "thiết kế và công nghệ": "cong_nghe_thiet_ke",
+            "công nghệ trồng trọt": "cong_nghe_trong_trot",
+            "công nghệ cơ khí": "cong_nghe_co_khi",
+            "công nghệ chăn nuôi": "cong_nghe_chan_nuoi",
+            "công nghệ điện - điện tử": "cong_nghe_dien_dien_tu",
+            "công nghệ điện – điện tử": "cong_nghe_dien_dien_tu",
+            "công nghệ lâm nghiệp - thuỷ sản": "cong_nghe_lam_nghiep_thuy_san",
+            "công nghệ lâm nghiệp – thuỷ sản": "cong_nghe_lam_nghiep_thuy_san",
+            # GDTC 10–12 tracks
+            "bóng chuyền": "gdtc_bong_chuyen",
+            "bóng đá": "gdtc_bong_da",
+            "bóng rổ": "gdtc_bong_ro",
+            "cầu lông": "gdtc_cau_long",
+            # Mĩ thuật 10–12 tracks
+            "điêu khắc": "mi_thuat_dieu_khac",
+            "đồ hoạ": "mi_thuat_do_hoa_tranh_in",
+            "đồ họa": "mi_thuat_do_hoa_tranh_in",
+            "đồ hoạ tranh in": "mi_thuat_do_hoa_tranh_in",
+            "đồ họa tranh in": "mi_thuat_do_hoa_tranh_in",
+            "đồ hoạ (tranh in)": "mi_thuat_do_hoa_tranh_in",
+            "đồ họa (tranh in)": "mi_thuat_do_hoa_tranh_in",
+            "hội hoạ": "mi_thuat_hoi_hoa",
+            "hội họa": "mi_thuat_hoi_hoa",
+            "kiến trúc": "mi_thuat_kien_truc",
+            "lí luận và lịch sử mĩ thuật": "mi_thuat_li_luan_lich_su",
+            "lý luận và lịch sử mĩ thuật": "mi_thuat_li_luan_lich_su",
+            "thiết kế công nghiệp": "mi_thuat_thiet_ke_cong_nghiep",
+            "thiết kế đồ hoạ": "mi_thuat_thiet_ke_do_hoa",
+            "thiết kế đồ họa": "mi_thuat_thiet_ke_do_hoa",
+            "thiết kế mĩ thuật đa phương tiện": "mi_thuat_da_phuong_tien",
+            "thiết kế mỹ thuật đa phương tiện": "mi_thuat_da_phuong_tien",
+            "thiết kế mĩ thuật sân khấu - điện ảnh": "mi_thuat_san_khau_dien_anh",
+            "thiết kế mỹ thuật sân khấu - điện ảnh": "mi_thuat_san_khau_dien_anh",
+            "thiết kế mĩ thuật sân khấu, điện ảnh": "mi_thuat_san_khau_dien_anh",
+            "thiết kế mĩ thuật sân khấu điện ảnh": "mi_thuat_san_khau_dien_anh",
+            "thiết kế thời trang": "mi_thuat_thoi_trang",
+        }
+        resolved_subj = track_map.get(track_raw, base_subj)
+        unit = f"{resolved_subj}_{grade_str}"
 
     group = None
     lesson = None
@@ -202,7 +313,7 @@ def parse_source_segment(seg: str) -> tuple[dict | None, str | None]:
     for p in parts[1:]:
         if re.match(r"^(Phần|Chương|Chủ đề|Unit|Tập)\b", p, re.IGNORECASE):
             group = p if group is None else f"{group}, {p}"
-        elif re.match(r"^(B\d+|Bài\s+\d+|Bảng\s+|Giải thích\s+|Sơ đồ\s+)", p, re.IGNORECASE):
+        elif re.match(r"^(B\d+|Bài\s+\d+|Bảng\s+|Giải thích\s+|Một số thuật ngữ|Sơ đồ\s+)", p, re.IGNORECASE):
             m_sec_in_lesson = re.match(r"^(.+?)\s*\(Mục\s+([^)]+)\)$", p, re.IGNORECASE)
             if m_sec_in_lesson:
                 lesson = m_sec_in_lesson.group(1).strip()

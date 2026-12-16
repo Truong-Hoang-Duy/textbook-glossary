@@ -310,9 +310,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A substance that stimulates the nervous system (such as nicotine in tobacco, ethanol in alcohol, or narcotics), altering normal body functions and causing dependence, cravings, and addiction to varying degrees.
 - **Giải thích (VI):** Chất kích thích thần kinh (như nicotine trong thuốc lá, ethanol trong rượu, các chất ma tuý) làm thay đổi chức năng bình thường của cơ thể, khiến cơ thể phụ thuộc và xuất hiện cảm giác thèm, nhớ, nghiện ở các mức độ khác nhau.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 37 (Mục I.2b): Tác hại của rượu, bia, thuốc lá và ma tuý đối với sức khoẻ hệ thần kinh.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.a), tr. 153; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.b), tr. 153; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục II), tr. 153
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 37 (Mục I.2b): Tác hại của rượu, bia, thuốc lá và ma tuý đối với sức khoẻ hệ thần kinh.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 3 (Mục I.1): phân loại thành phần của chất ma tuý và phân biệt với chất hướng thần.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.a), tr. 153; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.b), tr. 153; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục II), tr. 153; SGK GDQP&AN 10 KNTT, B3 (Mục I.1), tr. 16
 ### additive gene interaction
 - **Tiếng Việt:** Tương tác cộng gộp
 - **Chuyên ngành gốc:** Sinh học
@@ -378,9 +379,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A soilless cultivation method in which a nutrient solution containing dissolved minerals is misted directly onto plant roots using a pump system.
 - **Giải thích (VI):** Phương pháp trồng cây không cần đất, trong đó dung dịch dinh dưỡng chứa các chất khoáng hoà tan được cung cấp trực tiếp cho cây dưới dạng sương nhờ máy bơm.
-- **Bối cảnh:** Sinh học lớp 11, Bài 3 (Mục III.2): Phương pháp canh tác không cần đất cung cấp dung dịch khoáng dạng sương cho rễ cây.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B3 (Mục III.2.a), tr. 25
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 3 (Mục III.2): Phương pháp canh tác không cần đất cung cấp dung dịch khoáng dạng sương cho rễ cây.
+  - Công nghệ lớp 10, Bài 1 (Mục II.2): Giới thiệu thành tựu ứng dụng công nghệ thuỷ canh, khí canh cho phép trồng trọt ở nơi không có đất trồng hoặc thời tiết khắc nghiệt.
+  - Công nghệ lớp 10, Bài 25 (Mục II.2.a): Trình bày khái niệm, ưu điểm và nhược điểm của kĩ thuật khí canh.
+  - Công nghệ lớp 10, Bài 25 (Mục II.2.b): Mô tả cấu trúc cơ bản và nguyên lí hoạt động tự động, khép kín của hệ thống khí canh.
+  - Công nghệ lớp 10, Bài 25 (Mục II.2): Giới thiệu ứng dụng khí canh trong điều kiện nhân tạo hoàn toàn do NASA phát triển.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B3 (Mục III.2.a), tr. 25; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B1 (Mục II.2), tr. 10; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B25 (Mục II.2.a), tr. 128; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B25 (Mục II.2.b), tr. 129; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B25 (Mục II.2 – Thông tin bổ sung), tr. 130
 ### age pyramid
 - **Tiếng Việt:** Tháp tuổi
 - **Chuyên ngành gốc:** Sinh học
@@ -419,8 +424,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 11, Bài 25 (Mục I.2.b) và Bài 26 (Mục III.1.b): Kĩ thuật nhân giống phổ biến đối với các loài cây ăn quả thân gỗ lâu năm khó ra rễ khi giâm cành.
   - Khoa học tự nhiên lớp 7, Bài 39 (Mục II.4): Thường áp dụng cho cây ăn quả lâu năm như cam, hồng xiêm nhằm rút ngắn thời gian sinh trưởng và sớm cho thu hoạch.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B26 (Mục III.1.b), tr. 168; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 163
-
+  - Công nghệ lớp 7, Bài 5 (Mục II.3): nguyên lí kĩ thuật chiết cành trên cây mẹ.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 2 (Mục I.2 và II.2): khái niệm, thời vụ, ưu nhược điểm và quy trình 4 bước chiết cành cây ăn quả.
+  - Công nghệ lớp 10, Bài 13 (Mục II.2b): Trình bày cách tiến hành, ưu và nhược điểm của phương pháp chiết cành.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B26 (Mục III.1.b), tr. 168; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 163; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục II.3), tr. 22; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục I.2), tr. 13; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục II.2b), tr. 16; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B13 (Mục II.2b), tr. 68
 ### air sac
 - **Tiếng Việt:** Túi khí
 - **Chuyên ngành gốc:** Sinh học
@@ -573,9 +580,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The earliest terrestrial class of vertebrates, typically inhabiting moist environments, whose larvae develop in water and breathe through gills while adults live on land and breathe through both skin and lungs.
 - **Giải thích (VI):** Lớp động vật có xương sống ở cạn đầu tiên thường sống nơi ẩm ướt như bờ ao, đầm lầy; giai đoạn ấu trùng phát triển trong nước và hô hấp bằng mang, còn con trưởng thành sống trên cạn và hô hấp bằng da cùng phổi.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): nhận diện lớp động vật có xương sống qua các đại diện như cóc nhà, ếch đồng, ếch giun và cá cóc Tam Đảo.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128, 129
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): nhận diện lớp động vật có xương sống qua các đại diện như cóc nhà, ếch đồng, ếch giun và cá cóc Tam Đảo.
+  - Công nghệ lớp 12, Bài 9 (Mục I.2a): Mô tả đặc điểm sinh học của lưỡng cư trong phân loại thuỷ sản theo đặc điểm cấu tạo.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128, 129; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2a), tr. 47
 ### amylase
 - **Tiếng Việt:** Amylase
 - **Chuyên ngành gốc:** Sinh học
@@ -713,8 +721,15 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 11, Bài 8 (Mục I): Khái niệm khái quát về quá trình thu nhận và chuyển hoá thức ăn gồm bốn giai đoạn ở động vật và người.
   - Khoa học tự nhiên lớp 8, Bài 32 (Mục I): làm rõ mối quan hệ giữa hoạt động của hệ tiêu hoá và quá trình dinh dưỡng ở người.
   - *Lưu ý:* Trong Bài 8, thuật ngữ chỉ dinh dưỡng dị dưỡng qua thức ăn ở động vật và người; cần phân biệt với dinh dưỡng ở thực vật (Bài 2) là quá trình hấp thụ nước, chất khoáng và đồng hoá chúng thành chất sống.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B8 (Mục I), tr. 46; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.3), tr. 52; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32, tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục I), tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục II.1), tr. 129
-
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 1, Mục 2): xác định vai trò của dinh dưỡng đối với sức khoẻ, sự phát triển thể chất và hoạt động luyện tập.
+  - Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 1): tìm hiểu tầm quan trọng của dinh dưỡng kết hợp khoa học với luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): phân tích mối quan hệ giữa tiêu hao năng lượng và cung cấp dinh dưỡng trong hoạt động TDTT.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1, III.2): định nghĩa dinh dưỡng và phân tích vai trò của dinh dưỡng trong rèn luyện sức khoẻ, phát triển thể chất.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2): xác định tác dụng của dinh dưỡng và hai nguyên tắc chủ yếu trong tập luyện, thi đấu thể thao.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III): Tìm hiểu khái niệm và tầm quan trọng của dinh dưỡng trong rèn luyện sức khoẻ.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2): Tìm hiểu tác dụng và hai nguyên tắc chủ yếu về dinh dưỡng trong tập luyện, thi đấu thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2): Vận dụng dinh dưỡng trong rèn luyện sức khoẻ và hoạt động thể lực.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B8 (Mục I), tr. 46; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.3), tr. 52; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32, tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục I), tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục II.1), tr. 129; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 1, tr. 4; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5–6; SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 1, tr. 4; SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1–III.2, tr. 6, 9; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2, tr. 6, 8; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III, tr. 6; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2, tr. 6; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10
 ### Animalia
 - **Tiếng Việt:** Giới Động vật (Animalia)
 - **Chuyên ngành gốc:** Sinh học
@@ -944,8 +959,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 11, Bài 27 (Mục III.1.a): Biện pháp điều khiển sinh sản nâng cao hiệu quả thụ tinh và nhân giống vật nuôi, thuỷ sản.
   - Khoa học tự nhiên lớp 7, Bài 40 (Mục IV) và Bài 41 (Mục III.2): Biện pháp điều khiển sinh sản giúp tăng nhanh số lượng và chất lượng con giống trong chăn nuôi.
   - *Lưu ý:* Trong chăn nuôi ở cấp THCS, thuật ngữ này chỉ chung các kĩ thuật hỗ trợ thụ tinh có bàn tay con người (bao gồm gieo tinh nhân tạo và thụ tinh trong ống nghiệm).
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.1.a), tr. 178; SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.4), tr. 180; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục IV), tr. 168; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B41 (Mục III.2), tr. 171
-
+  - Công nghệ lớp 11, Bài 1 (Mục II.1): Thành tựu công nghệ thụ tinh nhân tạo trong công tác giống vật nuôi.
+  - Công nghệ lớp 11, Bài 6 (Mục I.2–II.2): Bước thụ tinh nhân tạo trong cấy truyền phôi và thụ tinh trong ống nghiệm.
+  - Công nghệ lớp 11, Bảng giải thích thuật ngữ: Định nghĩa thụ tinh nhân tạo trong chăn nuôi.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.1.a), tr. 178; SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.4), tr. 180; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục IV), tr. 168; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B41 (Mục III.2), tr. 171; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương I, B1 (Mục II.1), tr. 8; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B6 (Mục I.2–II.2), tr. 33–34; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 119
 ### artificial immunity
 - **Tiếng Việt:** Miễn dịch nhân tạo
 - **Chuyên ngành gốc:** Sinh học
@@ -1194,17 +1211,30 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A balanced dietary regimen that provides sufficient energy, water, and quantities of essential nutrients tailored to an individual's age, sex, physiological state, and activity level, while ensuring food hygiene and safety.
 - **Giải thích (VI):** Chế độ ăn uống cân đối, cung cấp đủ năng lượng, đủ nước và đủ khối lượng các chất dinh dưỡng mà cơ thể cần phù hợp với độ tuổi, giới tính, trạng thái sinh lí và mức độ lao động, đồng thời đảm bảo vệ sinh an toàn thực phẩm.
-- **Bối cảnh:** Sinh học lớp 11, Bài 8 (Mục II.1): Nguyên tắc dinh dưỡng giúp duy trì sức khoẻ và phòng tránh các bệnh béo phì, suy dinh dưỡng.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.1), tr. 50; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.1.b), tr. 51; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.3), tr. 52
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 8 (Mục II.1): Nguyên tắc dinh dưỡng giúp duy trì sức khoẻ và phòng tránh các bệnh béo phì, suy dinh dưỡng.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 3): vận dụng nguyên tắc dinh dưỡng và bù nước trong quá trình luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.2): tìm hiểu vai trò của chế độ dinh dưỡng hợp lí và tỉ lệ cân bằng năng lượng giữa các nhóm chất đối với lứa tuổi vị thành niên và hoạt động TDTT.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): xây dựng khẩu phần cân bằng năng lượng dựa trên nhu cầu dinh dưỡng hằng ngày và sử dụng dinh dưỡng trong hoạt động thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.4): ba tiêu chí về số lượng, chất lượng và thời điểm, số lần bữa ăn của chế độ dinh dưỡng hợp lí.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.a): khái niệm, lợi ích và tác dụng của chế độ dinh dưỡng hợp lí đối với sức khoẻ và hoạt động thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.2): Tìm hiểu tháp dinh dưỡng và nguyên tắc xây dựng chế độ dinh dưỡng hợp lí cho lứa tuổi vị thành niên và người tập thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Vận dụng tỉ lệ phân bổ các nhóm chất dinh dưỡng để rèn luyện sức khoẻ và phát triển thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.4): ba tiêu chí về số lượng, chất lượng và thời điểm của chế độ dinh dưỡng hợp lí trong thể dục thể thao.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.c): các yêu cầu sử dụng dinh dưỡng cân bằng năng lượng trong luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): xây dựng khẩu phần ăn cân bằng hỗ trợ rèn luyện sức khoẻ và hoạt động thể lực.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.1), tr. 50; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.1.b), tr. 51; SGK Sinh học 11 KNTT, Chương 01, B8 (Mục II.3), tr. 52; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 3, tr. 6; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.2, tr. 9; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 7, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.4, tr. 10; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.a, tr. 11; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.2, tr. 8–9; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.4, tr. 10; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.c, tr. 8; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 6; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### basal fertilization
 - **Tiếng Việt:** Bón lót
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** An agricultural practice of applying fertilizer to the soil prior to planting (typically mixing organic fertilizers such as manure or green manure along with mineral fertilizers evenly into the soil) to provide baseline nutrients and improve soil quality from the start of the crop.
 - **Giải thích (VI):** Biện pháp kĩ thuật bón phân vào đất trước khi gieo trồng (thường trộn đều vào đất các loại phân hữu cơ như phân chuồng, phân xanh cùng một phần phân khoáng) nhằm cung cấp nguồn dinh dưỡng nền và cải tạo đất cho cây ngay từ đầu vụ.
-- **Bối cảnh:** Sinh học lớp 11, Bài 2 (Mục V.2, Bảng 2.2): phương thức bón phân trước gieo trồng, đối lập về thời điểm với bón thúc.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B2 (Mục III.2), tr. 16; SGK Sinh học 11 KNTT, Chương 01, B2 (Mục V.2), tr. 20
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 2 (Mục V.2, Bảng 2.2): phương thức bón phân trước gieo trồng, đối lập về thời điểm với bón thúc.
+  - Công nghệ lớp 7, Bài 2 (Mục II.2): mục đích, loại phân và các cách bón phân lót trước khi gieo trồng.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 3 (Mục II.1c) và Bài 8 (Mục III.2b): trộn phân hữu cơ, supe lân, vôi bột bón lót hố trồng cây ăn quả.
+  - Công nghệ lớp 10, Bài 19 (Mục I.2.a): Trình bày mục đích và các cách bón phân lót trước khi gieo trồng.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B2 (Mục III.2), tr. 16; SGK Sinh học 11 KNTT, Chương 01, B2 (Mục V.2), tr. 20; SGK Công nghệ 7 KNTT, Chương I, B2 (Mục II.2), tr. 13; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B3 (Mục II.1c), tr. 22; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B8 (Mục III.2b), tr. 66; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VI, B19 (Mục I.2.a), tr. 97
 ### basic research
 - **Tiếng Việt:** Nghiên cứu cơ bản
 - **Chuyên ngành gốc:** Sinh học
@@ -1268,8 +1298,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 6, Bài 38 (Mục I, II): nhận thức vai trò của đa dạng sinh học trong tự nhiên, thực tiễn và sự cần thiết phải bảo vệ đa dạng sinh học.
   - Lịch sử và Địa lí lớp 6, Bài 24 (Mục 2): Giá trị sinh học cốt lõi cần được giữ gìn trong rừng nhiệt đới và các hệ sinh thái tự nhiên.
   - Lịch sử và Địa lí lớp 8, Bài 2 (Mục 3.b): yêu cầu bảo tồn sự phong phú của sinh vật và các hệ sinh thái trong quá trình khai thác kinh tế đồi núi, đồng bằng và biển đảo.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38, tr. 135; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38 (Mục I), tr. 135; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38 (Mục II.1), tr. 135; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192, 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B24 (Mục 2), tr. 174; SGK Lịch sử và Địa lí 8 KNTT, Bảng giải thích thuật ngữ, tr. 173; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B2 (Mục 3.b), tr. 108
-
+  - Công nghệ lớp 12, Bài 1 (Mục I.2): Nêu vai trò của rừng là nơi bảo tồn đa dạng sinh học.
+  - Công nghệ lớp 12, Bài 6 (Mục I): Trình bày ý nghĩa bảo vệ đa dạng sinh học của bảo vệ và khai thác rừng bền vững.
+  - Công nghệ lớp 12, Bài 7 (Mục I.5): Định nghĩa khái niệm đa dạng sinh học trong biện pháp xây dựng khu bảo tồn thiên nhiên.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38, tr. 135; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38 (Mục I), tr. 135; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B38 (Mục II.1), tr. 135; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192, 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B24 (Mục 2), tr. 174; SGK Lịch sử và Địa lí 8 KNTT, Bảng giải thích thuật ngữ, tr. 173; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B2 (Mục 3.b), tr. 108; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B6 (Mục I), tr. 32; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B7 (Mục I.5), tr. 37
 ### bioethics
 - **Tiếng Việt:** Đạo đức sinh học
 - **Chuyên ngành gốc:** Sinh học
@@ -1296,9 +1328,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A combustible biological gas generated when livestock waste collected in sealed digesters is decomposed by methanogenic Archaea, providing household fuel while treating waste pollution and leaving nutrient-rich organic fertilizer for crops.
 - **Giải thích (VI):** Nhiên liệu khí đốt sinh học được tạo ra khi chất thải chăn nuôi thu gom trong các bể kín được phân giải bởi các Archaea sinh methane, vừa cung cấp chất đốt cho gia đình, vừa xử lí chất thải chống ô nhiễm môi trường và tạo nguồn phân bón hữu cơ cho cây trồng.
-- **Bối cảnh:** Sinh học lớp 10, Bài 22 (Mục II.2.d): Ứng dụng nhóm Archaea sinh methane trong xử lí chất thải chăn nuôi và tái tạo năng lượng.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.d), tr. 134
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 22 (Mục II.2.d): Ứng dụng nhóm Archaea sinh methane trong xử lí chất thải chăn nuôi và tái tạo năng lượng.
+  - Công nghệ lớp 7, Bài 9 (Mục Thông tin bổ sung): giải thích khí sinh học tạo ra khi xử lí chất thải chăn nuôi bằng hầm biogas.
+  - Công nghệ lớp 11, Bài 22 (Mục I.1): Trình bày cơ chế tạo khí sinh học, mục đích sử dụng và phạm vi áp dụng trong xử lí chất thải chăn nuôi.
+  - Công nghệ lớp 11, Bài 1 (Mục II.3): Giới thiệu thành tựu ứng dụng công nghệ biogas xử lí chất thải chăn nuôi giảm ô nhiễm môi trường.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.d), tr. 134; SGK Công nghệ 7 KNTT, Chương III, B9 (Mục Thông tin bổ sung), tr. 45; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương VI, B22 (Mục I.1), tr. 113–114; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương I, B1 (Mục II.3), tr. 10
 ### biogeochemical cycle
 - **Tiếng Việt:** Chu trình sinh – địa – hoá
 - **Chuyên ngành gốc:** Sinh học
@@ -1490,8 +1525,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 11, Bài 25 (Mục II.1): Phân loại hoa dựa trên sự có mặt đồng thời của bộ nhị và bộ nhuỵ, đối lập với hoa đơn tính.
   - Khoa học tự nhiên lớp 7, Bài 40 (Mục II.1): Phân biệt với hoa đơn tính khi phân loại cấu tạo cơ quan sinh sản của thực vật có hoa.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục II.1), tr. 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.1), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.2), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.2), tr. 165, 166
-
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục II.4): cấu tạo hoa lưỡng tính và cơ sở điều khiển ra hoa, đậu quả.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục II.1), tr. 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.1), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.2), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B40 (Mục II.2), tr. 165, 166; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục II.4), tr. 8
 ### biuret reagent
 - **Tiếng Việt:** Chất thử Biuret
 - **Chuyên ngành gốc:** Sinh học
@@ -1765,9 +1800,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** An oxygen-free subgroup of carotenoid pigments producing yellow, red, and orange colors in plants (including major forms such as α-, β-, and γ-carotene), among which β-carotene serves as a key nutritional precursor yielding two vitamin A molecules upon hydrolysis.
 - **Giải thích (VI):** Phân nhóm sắc tố carotenoid không chứa oxygen tạo màu vàng, đỏ, da cam ở thực vật (gồm các dạng quan trọng như α-, β-, γ-carotene), trong đó β-carotene là tiền chất dinh dưỡng quan trọng tách thành hai phân tử vitamin A khi bị thuỷ phân.
-- **Bối cảnh:** Sinh học lớp 11, Bài 4 (Mục I.3.a, IV.2) và Bài 5 (Mục I): Phân nhóm carotenoid không chứa oxygen tham gia quang hợp và cung cấp nguồn tiền vitamin A.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B4 (Mục I.3.a), tr. 27; SGK Sinh học 11 KNTT, Chương 01, B4 (Mục IV.2), tr. 34; SGK Sinh học 11 KNTT, Chương 01, B5 (Mục I), tr. 35
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 4 (Mục I.3.a, IV.2) và Bài 5 (Mục I): Phân nhóm carotenoid không chứa oxygen tham gia quang hợp và cung cấp nguồn tiền vitamin A.
+  - Công nghệ lớp 9, Bài 1 (Mục II.1): Dạng tồn tại của vitamin A trong thực phẩm thực vật.
+  - Công nghệ lớp 9, Bài 2 (Mục I.4.a): Lựa chọn cà rốt giàu caroten để bổ sung vitamin A.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B4 (Mục I.3.a), tr. 27; SGK Sinh học 11 KNTT, Chương 01, B4 (Mục IV.2), tr. 34; SGK Sinh học 11 KNTT, Chương 01, B5 (Mục I), tr. 35; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục II.1), tr. 8; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục I.4.a), tr. 15
 ### carotenoid
 - **Tiếng Việt:** Carotenoid
 - **Chuyên ngành gốc:** Sinh học
@@ -1820,9 +1857,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** Complementary DNA synthesized from an RNA template (typically mature mRNA) by reverse transcriptase. Because it lacks introns, cDNA is commonly used in gene technology to transfer eukaryotic genes into bacterial cells.
 - **Giải thích (VI):** Phân tử DNA bổ sung được tổng hợp từ mạch khuôn RNA (thường là mRNA trưởng thành) nhờ enzyme phiên mã ngược. Do không còn chứa intron, cDNA thường được dùng trong công nghệ gene để chuyển gene của sinh vật nhân thực vào tế bào vi khuẩn.
-- **Bối cảnh:** Sinh học lớp 12, Bài 2 (Mục III.3): Phân tử DNA không chứa intron thu được nhờ phiên mã ngược từ mRNA trưởng thành.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.3), tr. 13; SGK Sinh học 12 KNTT, Bảng giải thích thuật ngữ, tr. 194
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 2 (Mục III.3): Phân tử DNA không chứa intron thu được nhờ phiên mã ngược từ mRNA trưởng thành.
+  - Công nghệ lớp 11, Bài 15 (Mục II): Tổng hợp cDNA từ khuôn RNA virus nhờ phiên mã ngược trước khi khuếch đại bằng phản ứng PCR.
+  - Công nghệ lớp 11, Bảng giải thích thuật ngữ: Giải thích khái niệm phân tử cDNA dùng trong sách giáo khoa.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.3), tr. 13; SGK Sinh học 12 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương IV, B15 (Mục II), tr. 75; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 118
 ### cell
 - **Tiếng Việt:** Tế bào
 - **Chuyên ngành gốc:** Sinh học
@@ -2315,8 +2354,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 11, Bài 10 (Mục I): Khái quát cấu tạo và chức năng hệ cơ quan vận chuyển ở động vật.
   - Khoa học tự nhiên lớp 7, Bài 31 (Mục III, IV.2): vai trò trung chuyển vật chất của hệ tuần hoàn và các biện pháp bảo vệ sức khoẻ tim mạch.
   - Khoa học tự nhiên lớp 8, Bài 33 (Mục II): phân tích cấu tạo tim mạch và đường đi của máu trong hai vòng tuần hoàn.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B1 (Mục II.1), tr. 6; SGK Sinh học 11 KNTT, Chương 01, B10 (Mục I), tr. 61; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục II), tr. 133; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục III), tr. 133; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục IV.2), tr. 135; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.3.a), tr. 137; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.3.b), tr. 137; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục II.1), tr. 137, 138
-
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): đặc điểm hoạt động và tác dụng tích cực của luyện tập bóng đá đối với hệ tuần hoàn học sinh THPT.
+  - Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1): tác dụng cải thiện hệ tuần hoàn và phòng ngừa bệnh lí tim mạch nhờ tập luyện bóng đá.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): thông số nhịp mạch và tác động tích cực của luyện tập cầu lông đến hệ tuần hoàn ở lứa tuổi THPT.
+  - Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1): tác dụng tăng cường sức khoẻ tim mạch và phòng ngừa bệnh lí tim mạch nhờ tập luyện cầu lông.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B1 (Mục II.1), tr. 6; SGK Sinh học 11 KNTT, Chương 01, B10 (Mục I), tr. 61; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục II), tr. 133; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục III), tr. 133; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B31 (Mục IV.2), tr. 135; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.3.a), tr. 137; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.3.b), tr. 137; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục II.1), tr. 137, 138; SGK GDTC 11 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 13; SGK GDTC 12 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 1), tr. 15; SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 11; SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 1), tr. 11
 ### classical conditioning
 - **Tiếng Việt:** Điều kiện hoá đáp ứng
 - **Chuyên ngành gốc:** Sinh học
@@ -2463,9 +2505,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A method of preserving agricultural produce and food at suitably low temperatures in refrigerators or cold rooms to reduce cellular respiration. Most fresh vegetables, tubers, and fruits are preserved this way at product-specific temperatures (for example, cabbage at 1 °C, potatoes at 4 °C, and oranges at 6 °C).
 - **Giải thích (VI):** Biện pháp bảo quản nông sản và thực phẩm ở điều kiện nhiệt độ thấp thích hợp trong tủ lạnh hoặc kho lạnh nhằm giảm cường độ hô hấp tế bào. Phần lớn các loại rau, củ, quả tươi được bảo quản theo cách này ở mức nhiệt độ riêng phù hợp với từng loại (chẳng hạn cải bắp ở 1 °C, khoai tây ở 4 °C, cam ở 6 °C).
-- **Bối cảnh:** Khoa học tự nhiên lớp 7, Bài 26 (Mục II.2b): ứng dụng ảnh hưởng của nhiệt độ đến hô hấp tế bào trong bảo quản thực phẩm, rau, củ, quả.
-- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B26 (Mục II.b), tr. 115; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B26 (Mục II.c), tr. 115
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 7, Bài 26 (Mục II.2b): ứng dụng ảnh hưởng của nhiệt độ đến hô hấp tế bào trong bảo quản thực phẩm, rau, củ, quả.
+  - Công nghệ lớp 10, Bài 20 (Mục II.2): Trình bày nguyên lí, phạm vi áp dụng và ưu nhược điểm của bảo quản trong kho lạnh.
+  - Công nghệ lớp 11, Bài 20 (Mục I.2): Giải thích nguyên lí và phân loại công nghệ bảo quản lạnh sản phẩm chăn nuôi.
+  - Công nghệ lớp 11, Bài 20 (Mục I.2): Trình bày khái niệm bảo quản lạnh và quy trình bảo quản lạnh, vận chuyển sữa tươi.
+  - Công nghệ lớp 12, Bài 22 (Mục I.1.a): Nguyên lí và điều kiện nhiệt độ của phương pháp bảo quản lạnh thuỷ sản.
+- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B26 (Mục II.b), tr. 115; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B26 (Mục II.c), tr. 115; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VI, B20 (Mục II.2), tr. 102–103; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương V, B20 (Mục I.2), tr. 98–99; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương V, B20 (Mục I.2), tr. 99; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương VIII, B22 (Mục I.1.a), tr. 108
 ### combinational variation
 - **Tiếng Việt:** Biến dị tổ hợp
 - **Chuyên ngành gốc:** Sinh học
@@ -2700,9 +2746,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** An agricultural preservation method that actively regulates the gas composition of the storage environment (especially O₂ and CO₂ levels, along with N₂) to control plant respiration rates and extend shelf life.
 - **Giải thích (VI):** Biện pháp bảo quản nông sản bằng cách chủ động điều chỉnh thành phần không khí trong môi trường bảo quản (đặc biệt là hàm lượng O₂ và CO₂, cùng N₂) nhằm khống chế cường độ hô hấp của thực vật và kéo dài thời gian bảo quản.
-- **Bối cảnh:** Sinh học lớp 11, Bài 6 (Mục IV.1.c): Biện pháp ứng dụng hiểu biết về hô hấp thực vật để kéo dài thời gian bảo quản nông sản.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B6 (Mục IV.1.c), tr. 42
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 6 (Mục IV.1.c): Biện pháp ứng dụng hiểu biết về hô hấp thực vật để kéo dài thời gian bảo quản nông sản.
+  - Công nghệ lớp 10, Bài 20 (Mục II.4): Trình bày nguyên lí, quy mô ứng dụng và ưu nhược điểm của bảo quản bằng khí quyển điều chỉnh.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B6 (Mục IV.1.c), tr. 42; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VI, B20 (Mục II.4), tr. 104
 ### cooperative interaction
 - **Tiếng Việt:** Quan hệ hỗ trợ
 - **Chuyên ngành gốc:** Sinh học
@@ -2809,9 +2856,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A plant population distinguishable from other plant populations by the expression of at least one heritable characteristic, morphologically uniform, stable across propagation cycles, and possessing value for cultivation and use.
 - **Giải thích (VI):** Quần thể cây trồng phân biệt được với quần thể cây trồng khác qua sự biểu hiện của ít nhất một đặc tính di truyền được cho đời sau, đồng nhất về hình thái, ổn định qua các chu kì nhân giống, có giá trị canh tác và giá trị sử dụng.
-- **Bối cảnh:** Sinh học lớp 12, Bài 16 (Mục II.1): khái niệm cơ sở trước khi tìm hiểu các phương pháp và thành tựu chọn, tạo giống cây trồng bằng lai hữu tính.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 16 (Mục II.1): khái niệm cơ sở trước khi tìm hiểu các phương pháp và thành tựu chọn, tạo giống cây trồng bằng lai hữu tính.
+  - Công nghệ lớp 10, Bài 2 (Mục II.1): Khẳng định giống cây trồng là yếu tố quan trọng nhất trong quy trình trồng trọt.
+  - Công nghệ lớp 10, Bài 11 (Mục I): Định nghĩa giống cây trồng theo Luật Trồng trọt 2018 và phân tích vai trò đối với sản xuất.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B2 (Mục II.1), tr. 15; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B11 (Mục I), tr. 57; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B11 (Mục II), tr. 58–59
 ### cross-pollination
 - **Tiếng Việt:** Thụ phấn chéo
 - **Chuyên ngành gốc:** Sinh học
@@ -2856,8 +2905,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 11, Bài 25 (Mục I.2.a) và Bài 26 (Mục III.1.b): Phương pháp nhân giống vô tính đơn giản, hệ số nhân cao trong trồng trọt.
   - Khoa học tự nhiên lớp 7, Bài 39 (Mục II.4): Ứng dụng nhân nhanh các cây trồng dễ ra rễ phụ như sắn, mía, hoa hồng, hoa cúc, dâu tằm.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.a), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B26 (Mục III.1.b), tr. 167; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 163
-
+  - Công nghệ lớp 7, Bài 5 (Mục II.1 và III.2): nguyên lí và quy trình 5 bước thực hành giâm cành.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 2 (Mục I.1 và II.1): khái niệm, thời vụ, ưu nhược điểm và kĩ thuật giâm cành cây ăn quả.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.a), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B26 (Mục III.1.b), tr. 167; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 163; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục II.1), tr. 21; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục III.2), tr. 22; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục I.1), tr. 13; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục II.1b), tr. 15
 ### cyclic fluctuation
 - **Tiếng Việt:** Biến động theo chu kì
 - **Chuyên ngành gốc:** Sinh học
@@ -2903,9 +2953,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** Growth-promoting plant hormone synthesized primarily in root apical meristems (as well as young leaves and fruits) and transported upward via the xylem. Cytokinin stimulates cell division, interacts with auxin to regulate shoot differentiation in tissue culture, reduces apical dominance to promote lateral bud growth, stimulates seed germination, and delays senescence.
 - **Giải thích (VI):** Hormone kích thích sinh trưởng ở thực vật được tổng hợp chủ yếu tại mô phân sinh đỉnh rễ (ngoài ra còn ở lá non, quả non) và vận chuyển lên các cơ quan khác theo mạch gỗ. Cytokinin kích thích phân chia tế bào, phối hợp với auxin điều khiển sự phân hoá chồi trong nuôi cấy mô, làm giảm ưu thế ngọn để phát triển chồi bên, kích thích hạt nảy mầm và làm chậm sự già hoá.
-- **Bối cảnh:** Sinh học lớp 11, Bài 20 (Mục III.2.a, III.3.b): Hormone kích thích phân bào và phân hoá chồi, ứng dụng trọng tâm trong nuôi cấy mô tế bào thực vật.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.2.a), tr. 134; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.2.a), tr. 135; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.3.b), tr. 136
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 20 (Mục III.2.a, III.3.b): Hormone kích thích phân bào và phân hoá chồi, ứng dụng trọng tâm trong nuôi cấy mô tế bào thực vật.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 7 (Mục III): sử dụng cytokinin nâng cao kích thước và chất lượng quả chuối sau khi trổ buồng.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.2.a), tr. 134; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.2.a), tr. 135; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục III.3.b), tr. 136; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B7 (Mục III), tr. 61
 ### cytoplasm
 - **Tiếng Việt:** Tế bào chất (chất tế bào)
 - **Chuyên ngành gốc:** Sinh học
@@ -3141,8 +3192,26 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III.1, III.2): vai trò của nguyên tố khoáng đối với cây trồng (cơ sở bón phân) và đối với cơ thể động vật.
   - *Lưu ý:* Chỉ nhóm chất vô cơ dinh dưỡng cần cho cơ thể sinh vật (dietary mineral), phân biệt với khoáng vật địa chất (mineral) cấu tạo nên đá và quặng.
   - *Lưu ý:* Chỉ các nguyên tố khoáng dinh dưỡng đối với thực vật và động vật trong sinh học, phân biệt với khoáng vật tự nhiên (mineral) trong địa chất.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125
-
+  - Công nghệ lớp 6, Bài 4 (Mục I.5): Vai trò chung và các loại chất khoáng chính trong thực phẩm.
+  - Công nghệ lớp 9, Bài 1 (Mục II.2): Phân loại chất khoáng đa lượng, vi lượng và nhu cầu thiết yếu của cơ thể.
+  - Công nghệ lớp 11, Bài 7 (Mục I.2–I.3): Chất khoáng thuộc nhóm chất vô cơ trong chất khô, tham gia cấu trúc xương và protein chức năng.
+  - Công nghệ lớp 11, Bài 7 (Mục III.2c): Phân loại khoáng đa lượng và khoáng vi lượng trong tiêu chuẩn ăn.
+  - Công nghệ lớp 11, Bảng giải thích thuật ngữ: Vai trò dinh dưỡng của khoáng chất và hậu quả khi thiếu hụt.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2, Mục 3): tìm hiểu vai trò, nguồn thực phẩm cung cấp khoáng chất và yêu cầu bù muối khoáng khi luyện tập.
+  - Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục II.3): nhận biết nước sạch là nguồn cung cấp chất khoáng có lợi cho cơ thể và sức khoẻ.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.d): tìm hiểu các khoáng chất thiết yếu và hậu quả bệnh lí khi cơ thể thiếu sắt, iodine, calcium.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.4): nêu số lượng và vai trò của khoáng chất đối với hoạt động thể thao.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại khoáng chất đa lượng, khoáng chất vi lượng và lưu ý tránh bổ sung dư thừa gây ngộ độc.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.d): các chất khoáng chủ yếu và vai trò đối với cơ thể.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò sinh lí và nhu cầu bổ sung chất khoáng qua thức ăn, nước uống.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): tình trạng mất chất khoáng qua mồ hôi và yêu cầu bù khoáng trong hoạt động thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.d): Tìm hiểu các khoáng chất thiết yếu và bệnh lí do thiếu khoáng chất.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.4): Tìm hiểu vai trò của khoáng chất đối với hoạt động thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1): Phân loại khoáng chất đa lượng, khoáng chất vi lượng và lưu ý bổ sung cân đối.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.d): các chất khoáng tiêu biểu và vai trò đối với xương, cơ, thần kinh và hồng cầu.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò của chất khoáng trong áp suất thẩm thấu, hoạt tính men và quá trình co cơ.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): phân nhóm khoáng chất đa lượng, vi lượng và vai trò chuyển hoá năng lượng trong hoạt động thể lực.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.5), tr. 24; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục II.2), tr. 9; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục I.2–I.3), tr. 40–41; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục III.2c), tr. 42; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 118; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 6; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 3, tr. 6; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3, tr. 6; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.d, tr. 7–8; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.4, tr. 7; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 8, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.d, tr. 8; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 8; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 14; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.d, tr. 7–8; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.4, tr. 7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 8; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.d, tr. 8; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 8; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### diffuse secondary growth
 - **Tiếng Việt:** Sinh trưởng thứ cấp phân tán
 - **Chuyên ngành gốc:** Sinh học
@@ -3779,8 +3848,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 10, Bài 39 (Mục 1.b, Em có biết?): Giải thích khái niệm ô nhiễm môi trường dựa trên sự biến đổi tính chất thành phần môi trường không phù hợp quy chuẩn.
   - Địa lí lớp 12, Bài 5 (Mục II.1): Phân tích hiện trạng và nguyên nhân ô nhiễm không khí, nước và đất ở Việt Nam.
   - Lịch sử và Địa lí lớp 6, Bài 28 (Mục 2): Phân tích tác động tiêu cực của sản xuất và sinh hoạt con người làm suy giảm chất lượng môi trường sống.
-- **Nguồn:** SGK GDCD 8 KNTT, B5, tr. 25; SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25, 26; SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109; SGK Địa lí 12 KNTT, Phần 1, B5, tr. 28; SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.2), tr. 30; SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.3), tr. 30; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái biến đổi xấu của các thành phần môi trường do tự nhiên và chủ yếu từ hoạt động con người.
+  - Công nghệ lớp 11, Bài 14 (Mục II.1): Định nghĩa ô nhiễm môi trường và phân loại yếu tố vật lí, hoá học, vi sinh vật.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): thiết kế công cụ, tiến hành khảo sát nguyên nhân gây ô nhiễm môi trường và tuyên truyền phòng chống ô nhiễm tại địa bàn sinh sống.
+- **Nguồn:** SGK GDCD 8 KNTT, B5, tr. 25; SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25, 26; SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109; SGK Địa lí 12 KNTT, Phần 1, B5, tr. 28; SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.2), tr. 30; SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.3), tr. 30; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186; SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B14 (Mục II.1), tr. 70; SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47
 ### environmental protection
 - **Tiếng Việt:** Bảo vệ môi trường
 - **Chuyên ngành gốc:** Sinh học
@@ -3794,8 +3865,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 10, Bài 26 (Mục 2.b): các biện pháp gìn giữ và phục hồi môi trường trong phát triển nông nghiệp xanh, giao thông vận tải và tăng trưởng bền vững.
   - Lịch sử và Địa lí lớp 6, Bài 29 (Mục 2): Hệ thống giải pháp tổng thể nhằm duy trì chất lượng môi trường sống của con người.
   - Lịch sử và Địa lí lớp 7, Bài 3 (Mục 1): cơ sở khái niệm cho việc triển khai các biện pháp bảo vệ môi trường không khí và môi trường nước ở châu Âu.
-- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục II.4), tr. 85; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục III), tr. 85; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục III), tr. 85, 86; SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 1.a), tr. 76; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 2.b), tr. 77; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 1.b), tr. 77; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192, 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177, 178; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 01, B3 (Mục 1.b), tr. 105
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.2a, Mục I.2b): khái niệm pháp lí và các lĩnh vực hoạt động bảo vệ môi trường.
+- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục II.4), tr. 85; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục III), tr. 85; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục III), tr. 85, 86; SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 1.a), tr. 76; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 2.b), tr. 77; SGK Địa lí 10 KNTT, Phần ba, B26 (Mục 1.b), tr. 77; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192; SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 192, 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177, 178; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 01, B3 (Mục 1.b), tr. 105; SGK GDQP&AN 11 KNTT, B4 (Mục I.2a), tr. 26; SGK GDQP&AN 11 KNTT, B4 (Mục I.2b), tr. 27
 ### enzyme
 - **Tiếng Việt:** Enzyme
 - **Chuyên ngành gốc:** Sinh học
@@ -4230,9 +4301,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A group of aquatic vertebrates adapted to swimming, breathing through gills, moving with fins, and commonly having a laterally compressed fusiform body. Fishes comprise two main classes: cartilaginous fishes and bony fishes.
 - **Giải thích (VI):** Nhóm động vật có xương sống thích nghi với đời sống bơi lội trong nước, hô hấp bằng mang, di chuyển bằng vây và phổ biến có thân hình thoi dẹp hai bên. Cá gồm hai lớp chính là lớp Cá sụn và lớp Cá xương.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): tìm hiểu đặc điểm chung và sự phân chia của nhóm cá trong ngành động vật có xương sống.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36, tr. 125; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục I), tr. 125; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II), tr. 126; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): tìm hiểu đặc điểm chung và sự phân chia của nhóm cá trong ngành động vật có xương sống.
+  - Công nghệ lớp 12, Bài 9 (Mục I.2a): Mô tả đặc điểm cấu tạo của nhóm cá khi phân loại thuỷ sản.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36, tr. 125; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục I), tr. 125; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II), tr. 126; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2a), tr. 47
 ### fitness
 - **Tiếng Việt:** Giá trị thích nghi
 - **Chuyên ngành gốc:** Sinh học
@@ -4309,9 +4381,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The application of proper selection, processing, and storage practices to keep food free from pathogenic microorganisms, chemical toxins, and spoilage.
 - **Giải thích (VI):** Việc thực hiện các biện pháp trong lựa chọn, chế biến và bảo quản nhằm giữ cho thực phẩm không bị nhiễm vi sinh vật gây bệnh, nhiễm chất độc hoá học hoặc bị biến chất, ôi thiu.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 32 (Mục V, VI.2): phòng chống ngộ độc thực phẩm và các bệnh lây truyền qua đường tiêu hoá.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục V), tr. 133; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục VI.1), tr. 133; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục VI.2.a), tr. 133
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 32 (Mục V, VI.2): phòng chống ngộ độc thực phẩm và các bệnh lây truyền qua đường tiêu hoá.
+  - Công nghệ lớp 6, Bài 5 (Mục I.2): Biện pháp cơ bản bảo đảm an toàn vệ sinh trong bảo quản và chế biến thực phẩm.
+  - Công nghệ lớp 9, Bài 4 (Mục II.1–II.2): Vai trò và các nhóm tác nhân gây mất an toàn vệ sinh thực phẩm.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục V), tr. 133; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục VI.1), tr. 133; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục VI.2.a), tr. 133; SGK Công nghệ 6 KNTT, Chương II, B5 (Mục I.2), tr. 26; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương II, B4 (Mục II.2), tr. 35–36
 ### food web
 - **Tiếng Việt:** Lưới thức ăn
 - **Chuyên ngành gốc:** Sinh học
@@ -4328,9 +4402,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A category of human food including meat, fish, eggs, milk, vegetables, tubers, and fruits that supplies energy and essential nutrients for bodily growth and function. Because it spoils easily in hot and humid conditions, proper preservation is required.
 - **Giải thích (VI):** Dạng thức ăn của con người như thịt, cá, trứng, sữa, rau, củ, quả cung cấp năng lượng và các chất dinh dưỡng cần thiết cho cơ thể phát triển, hoạt động. Nhóm thức ăn này dễ bị ôi thiu, hư hỏng trong môi trường nóng ẩm nên cần được bảo quản thích hợp.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 15 (Mục I): Nhóm thức ăn chế biến bữa ăn hằng ngày bên cạnh lương thực, đòi hỏi bảo quản an toàn vệ sinh.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15, tr. 52; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 52; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 52, 53
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 15 (Mục I): Nhóm thức ăn chế biến bữa ăn hằng ngày bên cạnh lương thực, đòi hỏi bảo quản an toàn vệ sinh.
+  - Công nghệ lớp 6, Bài 4 (Mục I): Vai trò dinh dưỡng và phân loại năm nhóm thực phẩm chính.
+  - Công nghệ lớp 9, Bài 1 (Mục I): Nguồn cung cấp các chất sinh năng lượng và vi chất cho cơ thể người.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15, tr. 52; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 52; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 52, 53; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I), tr. 22; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I), tr. 5
 ### foraging behavior
 - **Tiếng Việt:** Tập tính kiếm ăn
 - **Chuyên ngành gốc:** Sinh học
@@ -4699,8 +4775,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 12, Bài 5 (Mục Mở đầu): Khái niệm tổng quát bao trùm công nghệ DNA tái tổ hợp và công nghệ tạo sinh vật biến đổi gene.
   - Khoa học tự nhiên lớp 9, Bài 48 (Mục I–IV): ứng dụng trong tạo giống cây trồng biến đổi gene, vật nuôi chuyển gene, y tế, pháp y, xử lí ô nhiễm môi trường và an toàn sinh học.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B5 (Mục Mở đầu), tr. 27; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 224; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 224, 225; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 226; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48, tr. 207
-
+  - Công nghệ lớp 10, Bài 12 (Mục II.3a): Định nghĩa công nghệ gene và giới thiệu ứng dụng trong tạo giống cây trồng.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B5 (Mục Mở đầu), tr. 27; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 224; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 224, 225; SGK Khoa học tự nhiên 9 KNTT, Bảng giải thích thuật ngữ, tr. 226; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48, tr. 207; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B12 (Mục II.3a), tr. 65
 ### genetic linkage
 - **Tiếng Việt:** Di truyền liên kết (quy luật liên kết gene; liên kết gene)
 - **Chuyên ngành gốc:** Sinh học
@@ -4754,9 +4830,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A crop variety produced through genetic engineering by using a vector (such as a plasmid) to insert a target gene into the plant genome so that it expresses desired new traits (such as pest resistance or enhanced nutritional value).
 - **Giải thích (VI):** Giống cây trồng tạo ra bằng công nghệ di truyền thông qua việc dùng thể truyền (như plasmid) cài gene đích vào hệ gene của cây để biểu hiện tính trạng mới mong muốn (như kháng sâu bệnh hoặc tăng giá trị dinh dưỡng).
-- **Bối cảnh:** Khoa học tự nhiên lớp 9, Bài 48 (Mục I.1, IV): ứng dụng công nghệ di truyền trong nông nghiệp (ngô Bt, lúa vàng, đu đủ kháng virus) và đánh giá lợi ích, rủi ro sinh học.
-- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48, tr. 207; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48 (Mục I.1), tr. 207; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48 (Mục IV), tr. 210
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 9, Bài 48 (Mục I.1, IV): ứng dụng công nghệ di truyền trong nông nghiệp (ngô Bt, lúa vàng, đu đủ kháng virus) và đánh giá lợi ích, rủi ro sinh học.
+  - Công nghệ lớp 10, Bài 12 (Mục II.3): Định nghĩa cây trồng biến đổi gene và giới thiệu một số giống thành tựu.
+- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48, tr. 207; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48 (Mục I.1), tr. 207; SGK Khoa học tự nhiên 9 KNTT, Chương 13, B48 (Mục IV), tr. 210; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B12 (Mục II.3), tr. 65
 ### genetically modified organism
 - **Tiếng Việt:** Sinh vật biến đổi gene (GMO; sinh vật chuyển gene)
 - **Chuyên ngành gốc:** Sinh học
@@ -4921,9 +4998,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A highly branched polysaccharide composed of many glucose monomers that is more water-soluble than starch. It functions in energy storage in certain fungi and as a short-term energy reserve (synthesized mainly in the liver and muscles) in humans and animals.
 - **Giải thích (VI):** Loại đường đa gồm nhiều đơn phân glucose liên kết tạo thành cấu trúc phân nhánh rất mạnh và tan trong nước tốt hơn tinh bột. Phân tử này giữ chức năng dự trữ năng lượng ở một số loài nấm và dự trữ năng lượng ngắn hạn (chủ yếu tại gan và cơ) ở người cùng động vật.
-- **Bối cảnh:** Sinh học lớp 10, Bài 5 (Mục II.1.c): Đường đa dự trữ năng lượng ở động vật và nấm.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.1.c), tr. 30
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 5 (Mục II.1.c): Đường đa dự trữ năng lượng ở động vật và nấm.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.1, 2.2, 2.5): tìm hiểu vai trò dự trữ năng lượng của glycogen, tác dụng tăng cường dự trữ glycogen của chất đạm và nguyên tắc dinh dưỡng thể thao.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.5): Tìm hiểu vai trò dự trữ năng lượng của glycogen và nguyên tắc bổ sung đủ chất đường trong tập luyện thể thao.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.1.c), tr. 30; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 6–7; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.5, tr. 8; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 6; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.5, tr. 8
 ### glycolysis
 - **Tiếng Việt:** Đường phân
 - **Chuyên ngành gốc:** Sinh học
@@ -5016,8 +5095,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 11, Bài 25 (Mục I.2.c): Phương pháp nhân giống vô tính kết hợp ưu thế của hai cá thể thực vật cùng loài hoặc gần gũi về phân loại.
   - Khoa học tự nhiên lớp 7, Bài 39 (Mục II.4): Thực hiện dưới hai dạng ghép mắt và ghép cành để kết hợp phẩm chất tốt của cành ghép với sức chống chịu của gốc ghép.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.c), tr. 161; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục II.2), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 162
-
+  - Công nghệ lớp 7, Bài 5 (Mục II.2): cơ chế dinh dưỡng và đặc điểm của phương pháp ghép cây.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 2 (Mục I.3 và II.3): khái niệm, thời vụ, ưu nhược điểm và các hình thức ghép cây ăn quả.
+  - Công nghệ lớp 10, Bài 13 (Mục II.2c): Trình bày nguyên lí, năm bước tiến hành và ưu, nhược điểm của phương pháp ghép.
+  - Công nghệ lớp 10, Bài 14 (Mục 2): Thực hành nhân giống cây ăn quả bằng ghép đoạn cành và ghép chữ T.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.c), tr. 161; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục II.2), tr. 165; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 161, 162; SGK Khoa học tự nhiên 7 KNTT, Chương 10, B39 (Mục II.4), tr. 162; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục II.2), tr. 21; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục I.3), tr. 14; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục II.3a), tr. 17; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B13 (Mục II.2c), tr. 68–69; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B14 (Mục 2), tr. 71–73
 ### Gram staining
 - **Tiếng Việt:** Nhuộm Gram
 - **Chuyên ngành gốc:** Sinh học
@@ -5076,8 +5158,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 11, Bài 19 (Mục I.1, I.2): Khái niệm mở đầu về sinh trưởng và mối quan hệ mật thiết với quá trình phát triển ở sinh vật.
   - Khoa học tự nhiên lớp 7, Bài 36 (Mục I.1, I.2): Khái niệm sinh trưởng và mối quan hệ gắn bó, đan xen giữa sinh trưởng với phát triển trong vòng đời sinh vật.
   - *Lưu ý:* Chỉ sự lớn lên về kích thước và khối lượng của cơ thể sinh vật, phân biệt với tăng trưởng kinh tế hay gia tăng dân số.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B19 (Mục I.1), tr. 125; SGK Sinh học 11 KNTT, Chương 03, B19 (Mục I.2), tr. 125; SGK Sinh học 11 KNTT, Chương 03, B19 (Mục III.2), tr. 128; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.1), tr. 148, 149; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.2), tr. 149; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36, tr. 148; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.1), tr. 148
-
+  - Công nghệ lớp 11, Bài 4 (Mục II.3): Chỉ tiêu sinh trưởng và mối quan hệ với phát dục trong chọn giống vật nuôi.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B19 (Mục I.1), tr. 125; SGK Sinh học 11 KNTT, Chương 03, B19 (Mục I.2), tr. 125; SGK Sinh học 11 KNTT, Chương 03, B19 (Mục III.2), tr. 128; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.1), tr. 148, 149; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.2), tr. 149; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36, tr. 148; SGK Khoa học tự nhiên 7 KNTT, Chương 09, B36 (Mục I.1), tr. 148; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B4 (Mục II.3), tr. 25
 ### growth factor (microbiology)
 - **Tiếng Việt:** Nhân tố sinh trưởng
 - **Chuyên ngành gốc:** Sinh học
@@ -5234,9 +5316,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A thermoregulatory disorder that occurs when prolonged exposure to strong sunlight affects the body's thermoregulatory center at the nape of the neck.
 - **Giải thích (VI):** Tình trạng rối loạn điều hoà thân nhiệt xảy ra khi cơ thể ở ngoài trời nắng quá lâu làm trung tâm điều hoà thân nhiệt ở vùng gáy bị tác động.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 39 (Mục II.3.b): Nhận biết nguyên nhân và biện pháp phòng chống rối loạn thân nhiệt khi nắng nóng; phân biệt với cảm lạnh.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục II.3.b), tr. 164; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục II.3), tr. 164
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 39 (Mục II.3.b): Nhận biết nguyên nhân và biện pháp phòng chống rối loạn thân nhiệt khi nắng nóng; phân biệt với cảm lạnh.
+  - Giáo dục Quốc phòng và An ninh lớp 12, Bài 9 (Mục II.3): Nhận diện và xử lí cấp cứu ban đầu khi bị sốc nhiệt trong chạy vũ trang.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục II.3.b), tr. 164; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục II.3), tr. 164; SGK GDQP&AN 12 KNTT, B9 (Mục II.3), tr. 77
 ### heliophyte
 - **Tiếng Việt:** Cây ưa sáng
 - **Chuyên ngành gốc:** Sinh học
@@ -5246,8 +5329,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Khoa học tự nhiên lớp 7, Bài 23 (Mục I.1): phân loại thực vật theo nhu cầu ánh sáng khi xét ảnh hưởng của ánh sáng đến quang hợp, đối lập với cây ưa bóng.
   - Khoa học tự nhiên lớp 8, Bài 41 (Mục II.2.a): Minh hoạ sự thích nghi của thực vật với nhân tố ánh sáng; đối lập với cây ưa bóng.
-- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B23, tr. 104; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B23 (Mục I.1), tr. 104; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục II.2.a), tr. 172; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục II.2.b), tr. 172; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục III), tr. 172
-
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục III.3) và Bảng giải thích thuật ngữ: yêu cầu ánh sáng của cây ăn quả.
+  - Công nghệ lớp 12, Bài 4 (Mục II.3 – Thông tin bổ sung): So sánh đặc điểm sinh trưởng và tuổi thọ của cây ưa sáng với cây chịu bóng.
+- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B23, tr. 104; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B23 (Mục I.1), tr. 104; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục II.2.a), tr. 172; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục II.2.b), tr. 172; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B41 (Mục III), tr. 172; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục III.3), tr. 9; SGK Công nghệ 9 Trồng cây ăn quả KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B4 (Mục II.3 – Thông tin bổ sung), tr. 24
 ### helper T cell
 - **Tiếng Việt:** Tế bào T hỗ trợ
 - **Chuyên ngành gốc:** Sinh học
@@ -5331,9 +5415,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The phenomenon in which hybrid offspring produced by crossing distinct purebred lines, breeds, or varieties exhibit markedly higher yield and stress resistance than their parental stocks.
 - **Giải thích (VI):** Hiện tượng con lai thu được từ phép lai giữa các dòng hoặc giống thuần chủng khác nhau có năng suất và sức chống chịu cao hơn hẳn so với các dòng, giống bố mẹ.
-- **Bối cảnh:** Sinh học lớp 12, Bài 16 (Mục II.1): cơ sở sinh học của phép lai kinh tế nhằm khai thác con lai có năng suất và sức chống chịu vượt trội trong sản xuất nông nghiệp.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 16 (Mục II.1): cơ sở sinh học của phép lai kinh tế nhằm khai thác con lai có năng suất và sức chống chịu vượt trội trong sản xuất nông nghiệp.
+  - Công nghệ lớp 10, Bài 12 (Mục II.1b): Định nghĩa ưu thế lai và giới thiệu quy trình tạo giống ưu thế lai.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B12 (Mục II.1b), tr. 63
 ### heterotrophic microorganism
 - **Tiếng Việt:** Vi sinh vật dị dưỡng
 - **Chuyên ngành gốc:** Sinh học
@@ -5388,8 +5473,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 10, Bài 3 (Mục II.2): Biểu hiện của khả năng tự điều chỉnh ở cơ thể sống (như duy trì thân nhiệt, pH, đường huyết ở người).
   - Sinh học lớp 11, Bài 13 (Mục III.1): Trạng thái cân bằng động các chỉ số sinh lí – hoá sinh của nội môi ở người và động vật.
   - Khoa học tự nhiên lớp 8, Bài 36 (Mục II): Vai trò duy trì ổn định các chỉ số sinh hoá máu và nguy cơ bệnh lí khi mất cân bằng nội môi.
-- **Nguồn:** SGK Sinh học 10 KNTT, Phần Mở đầu, B3 (Mục II.2), tr. 20; SGK Sinh học 11 KNTT, Chương 01, B13 (Mục III.1), tr. 82; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36, tr. 150; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36 (Mục I), tr. 150; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36 (Mục II), tr. 150, 151
-
+  - Công nghệ lớp 9, Bài 1 (Mục I.1, I.3) và Bảng giải thích thuật ngữ: Trạng thái ổn định môi trường trong cơ thể được điều hoà nhờ protein và carbohydrate.
+- **Nguồn:** SGK Sinh học 10 KNTT, Phần Mở đầu, B3 (Mục II.2), tr. 20; SGK Sinh học 11 KNTT, Chương 01, B13 (Mục III.1), tr. 82; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36, tr. 150; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36 (Mục I), tr. 150; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B36 (Mục II), tr. 150, 151; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 6; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.3), tr. 8; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67
 ### homeostatic control system
 - **Tiếng Việt:** Hệ thống điều hoà cân bằng nội môi
 - **Chuyên ngành gốc:** Sinh học
@@ -5568,9 +5653,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A soilless cultivation method in which plants are anchored in an inert substrate (such as coco coir or expanded clay) held in net pots and absorb dissolved mineral nutrients directly from a nutrient solution.
 - **Giải thích (VI):** Phương pháp trồng cây không cần đất, trong đó cây được cố định vào giá thể trơ (như xơ dừa, đất sét nung) chứa trong rọ trồng cây và hấp thụ trực tiếp các chất khoáng hoà tan từ dung dịch dinh dưỡng.
-- **Bối cảnh:** Sinh học lớp 11, Bài 3 (Mục III.2) và Bài 4 (Mục IV.2.b): Phương pháp trồng cây trong dung dịch dinh dưỡng không dùng đất.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B3 (Mục III.2.a), tr. 25; SGK Sinh học 11 KNTT, Chương 01, B4 (Mục IV.2.b), tr. 33
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 3 (Mục III.2) và Bài 4 (Mục IV.2.b): Phương pháp trồng cây trong dung dịch dinh dưỡng không dùng đất.
+  - Công nghệ lớp 10, Bài 1 (Mục II.2): Giới thiệu thành tựu ứng dụng công nghệ thuỷ canh, khí canh ở Việt Nam giúp tiết kiệm không gian, nước và canh tác nơi không có đất.
+  - Công nghệ lớp 10, Bài 25 (Mục II.1.a): Trình bày khái niệm, ưu điểm và nhược điểm của kĩ thuật thuỷ canh.
+  - Công nghệ lớp 10, Bài 25 (Mục II.1.b): Phân tích cấu trúc cơ bản và nguyên lí hoạt động của các hệ thống thuỷ canh.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 01, B3 (Mục III.2.a), tr. 25; SGK Sinh học 11 KNTT, Chương 01, B4 (Mục IV.2.b), tr. 33; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B1 (Mục II.2), tr. 10; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B25 (Mục II.1.a), tr. 125–126; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B25 (Mục II.1.b), tr. 126–127
 ### hydrotropism
 - **Tiếng Việt:** Hướng nước
 - **Chuyên ngành gốc:** Sinh học
@@ -5697,8 +5785,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 11, Bài 27 (Mục III.3, III.4): Phương pháp hỗ trợ sinh sản điều trị hiếm muộn ở người và nhân giống ở động vật.
   - Khoa học tự nhiên lớp 8, Bài 40 (Mục IV.2): Ứng dụng y học hiện đại hỗ trợ điều trị hiếm muộn ở người.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.3), tr. 178; SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.4), tr. 180; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B40 (Mục IV.2), tr. 169
-
+  - Công nghệ lớp 11, Bài 6 (Mục II): Khái niệm, các bước thực hiện và ý nghĩa của thụ tinh trong ống nghiệm ở vật nuôi.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.3), tr. 178; SGK Sinh học 11 KNTT, Chương 04, B27 (Mục III.4), tr. 180; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B40 (Mục IV.2), tr. 169; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B6 (Mục II), tr. 34–35
 ### in vitro propagation
 - **Tiếng Việt:** Nhân giống in vitro (vi nhân giống)
 - **Chuyên ngành gốc:** Sinh học
@@ -6117,9 +6205,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** An immature developmental stage of animals whose development involves changes in form, structure, and physiology from birth or hatching to adulthood.
 - **Giải thích (VI):** Giai đoạn phát triển chưa trưởng thành của các loài động vật có quá trình phát triển trải qua sự thay đổi về hình dạng, cấu tạo và sinh lí từ khi sinh ra đến khi trưởng thành.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2, IV): mô tả giai đoạn phát triển ở nước của lưỡng cư và con đường lây nhiễm bệnh giun, sán kí sinh qua thức ăn chưa nấu kĩ.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.2), tr. 131; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục IV), tr. 131; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 193
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2, IV): mô tả giai đoạn phát triển ở nước của lưỡng cư và con đường lây nhiễm bệnh giun, sán kí sinh qua thức ăn chưa nấu kĩ.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 3 (Mục II.2d) và Bảng giải thích thuật ngữ: nhận diện giai đoạn sâu non gây hại trên cây ăn quả.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 128; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.2), tr. 131; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục IV), tr. 131; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 193; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B3 (Mục II.2d), tr. 24; SGK Công nghệ 9 Trồng cây ăn quả KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67
 ### late childbearing
 - **Tiếng Việt:** Đẻ muộn
 - **Chuyên ngành gốc:** Sinh học
@@ -6361,9 +6450,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A population of domesticated animals of the same species and origin sharing similar appearance and genetic structure, formed, consolidated, and developed through human intervention, with sufficient numbers for propagation and transmission of breed traits to subsequent generations.
 - **Giải thích (VI):** Quần thể vật nuôi cùng loài, cùng nguồn gốc, có ngoại hình và cấu trúc di truyền tương tự nhau, được hình thành, củng cố và phát triển dưới tác động của con người, có đủ số lượng để nhân giống và di truyền được các đặc điểm của giống cho thế hệ sau.
-- **Bối cảnh:** Sinh học lớp 12, Bài 16 (Mục II.1): khái niệm cơ sở trong chọn và nhân giống vật nuôi, phân biệt cấp độ quần thể giống với dòng vật nuôi nhỏ hơn bên trong giống.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 16 (Mục II.1): khái niệm cơ sở trong chọn và nhân giống vật nuôi, phân biệt cấp độ quần thể giống với dòng vật nuôi nhỏ hơn bên trong giống.
+  - Công nghệ lớp 11, Bài 3 (Mục I–II): Khái niệm, điều kiện công nhận và vai trò của giống vật nuôi trong chăn nuôi.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 03, B16 (Mục II.1), tr. 85; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B3 (Mục I–II), tr. 20–22
 ### living environment
 - **Tiếng Việt:** Môi trường sống
 - **Chuyên ngành gốc:** Sinh học
@@ -6679,8 +6769,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 10, Bài 13 (Mục I.3): Khái quát về bản chất các phản ứng sinh hoá bên trong tế bào gắn liền với sự chuyển đổi năng lượng.
   - Khoa học tự nhiên lớp 7, Bài 21 (Mục I, II): khái niệm nền tảng và vai trò của trao đổi chất đối với cơ thể sinh vật.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 04, B13 (Mục I.3), tr. 79, 80; SGK Sinh học 10 KNTT, Chương 04, B13 (Mục II.4), tr. 84; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21, tr. 99; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21 (Mục I), tr. 99; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21 (Mục II), tr. 99
-
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2): giải thích cơ chế tạo năng lượng từ chất dinh dưỡng trong tập luyện thể thao thông qua quá trình trao đổi chất.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2): Tìm hiểu vai trò của quá trình trao đổi chất trong cung cấp năng lượng cho tập luyện thể thao.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 04, B13 (Mục I.3), tr. 79, 80; SGK Sinh học 10 KNTT, Chương 04, B13 (Mục II.4), tr. 84; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21, tr. 99; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21 (Mục I), tr. 99; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B21 (Mục II), tr. 99; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2, tr. 6; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2, tr. 6
 ### metamorphosis
 - **Tiếng Việt:** Biến thái
 - **Chuyên ngành gốc:** Sinh học
@@ -6726,17 +6817,22 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** An agricultural fertilizer preparation produced from beneficial microorganisms capable of fixing atmospheric N₂ into NH₃, converting insoluble phosphorus into plant-available forms, mineralizing soil organic matter, or secreting growth-promoting substances, polysaccharides, and antibiotics. It significantly boosts crop yield, improves soil quality, and avoids environmental pollution caused by chemical fertilizers.
 - **Giải thích (VI):** Chế phẩm phân bón sản xuất từ các chủng vi sinh vật có khả năng cố định N₂ trong không khí thành NH₃, chuyển hoá lân khó tiêu thành lân dễ tiêu, phân giải mùn và chất hữu cơ thành chất khoáng vô cơ hoặc tiết chất kích thích tăng trưởng, polysaccharide, chất kháng sinh. Chế phẩm này giúp tăng năng suất cây trồng, cải tạo đất và không gây ô nhiễm môi trường như phân bón hoá học.
-- **Bối cảnh:** Sinh học lớp 10, Bài 22 (Mục II.2.a): Ứng dụng công nghệ vi sinh vật trong nông nghiệp cải tạo đất và tăng năng suất cây trồng.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.a), tr. 133
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 22 (Mục II.2.a): Ứng dụng công nghệ vi sinh vật trong nông nghiệp cải tạo đất và tăng năng suất cây trồng.
+  - Công nghệ lớp 10, Bài 7 (Mục II.3): Định nghĩa và trình bày đặc điểm cơ bản của phân bón vi sinh.
+  - Công nghệ lớp 10, Bài 8 (Mục III): Nêu cách bón và điều kiện bảo quản phân bón vi sinh.
+  - Công nghệ lớp 10, Bài 9 (Mục I): Trình bày nguyên lí sản xuất phân bón vi sinh bằng công nghệ vi sinh.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.a), tr. 133; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.3), tr. 43; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục III), tr. 47; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B9 (Mục I), tr. 48
 ### microbial biopesticide
 - **Tiếng Việt:** Thuốc trừ sâu vi sinh
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A plant-protection product manufactured from microorganisms capable of inhibiting the development of crop pests and pathogens to replace chemical pesticides, effectively controlling pests and diseases without harming the environment or leaving toxic chemical residues dangerous to humans and livestock.
 - **Giải thích (VI):** Chế phẩm bảo vệ thực vật được sản xuất từ các vi sinh vật có khả năng ức chế sự phát triển của sâu, bệnh gây hại cây trồng nhằm thay thế thuốc trừ sâu hoá học, vừa diệt trừ sâu bệnh hiệu quả vừa không gây hại môi trường và tránh tồn dư hoá chất gây độc cho người, vật nuôi.
-- **Bối cảnh:** Sinh học lớp 10, Bài 22 (Mục II.2.a): Ứng dụng công nghệ vi sinh vật trong phòng trừ sâu bệnh hại cây trồng thân thiện với môi trường.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.a), tr. 133
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 22 (Mục II.2.a): Ứng dụng công nghệ vi sinh vật trong phòng trừ sâu bệnh hại cây trồng thân thiện với môi trường.
+  - Công nghệ lớp 10, Bài 18 (Mục III.3): Tổng hợp ưu điểm và hạn chế chung của các chế phẩm vi sinh vật phòng trừ sâu, bệnh hại.
+  - Công nghệ lớp 10, Bài 26 (Mục IV): Khuyến khích sử dụng thuốc bảo vệ thực vật sinh học thay thế dần thuốc hoá học để bảo vệ môi trường.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.a), tr. 133; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B18 (Mục III.3 – Thông tin bổ sung), tr. 94; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VIII, B26 (Mục IV), tr. 136
 ### microbial biotechnology
 - **Tiếng Việt:** Công nghệ vi sinh vật
 - **Chuyên ngành gốc:** Sinh học
@@ -6932,17 +7028,21 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A specific nucleotide sequence tightly linked on the same chromosome to a gene governing a desirable trait, used in plant and animal breeding to assist in screening and selecting individuals carrying target phenotypes.
 - **Giải thích (VI):** Đoạn trình tự nucleotide xác định liên kết chặt trên cùng nhiễm sắc thể với gene quy định tính trạng mong muốn, được sử dụng trong chọn và tạo giống để hỗ trợ sàng lọc, lựa chọn sớm các cá thể vật nuôi hoặc cây trồng mang kiểu hình mục tiêu.
-- **Bối cảnh:** Sinh học lớp 12, Bài 11 (Mục I.2): Ứng dụng hiện tượng liên kết gene chặt trong công tác chọn, tạo giống vật nuôi và cây trồng.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 02, B11 (Mục I.2), tr. 55
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 11 (Mục I.2): Ứng dụng hiện tượng liên kết gene chặt trong công tác chọn, tạo giống vật nuôi và cây trồng.
+  - Công nghệ lớp 11, Bài 6 (Mục IV): Khái niệm, cơ chế ứng dụng và thành tựu chọn giống vật nuôi bằng chỉ thị phân tử.
+  - Công nghệ lớp 12, Bài 15 (Mục I): Phân tích vai trò và thành tựu ứng dụng chỉ thị phân tử trong chọn giống thuỷ sản.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 02, B11 (Mục I.2), tr. 55; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B6 (Mục IV), tr. 36; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương VI, B15 (Mục I), tr. 76
 ### mollusk
 - **Tiếng Việt:** Thân mềm (ngành Thân mềm)
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A phylum of invertebrates with very soft bodies usually enclosed in a hard outer shell—though the shell is reduced or absent in some species—distributed mainly in aquatic environments with some terrestrial species.
 - **Giải thích (VI):** Ngành động vật không xương sống có cơ thể rất mềm, thường có lớp vỏ cứng bao bọc bên ngoài nhưng ở một số loài vỏ tiêu giảm hoặc không có vỏ, phân bố chủ yếu ở môi trường nước và một số ít sống trên cạn.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 36 (Mục II.1): phân biệt ngành Thân mềm với các ngành động vật không xương sống khác qua các đại diện như trai, ốc, mực và bạch tuộc.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.1), tr. 127
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 36 (Mục II.1): phân biệt ngành Thân mềm với các ngành động vật không xương sống khác qua các đại diện như trai, ốc, mực và bạch tuộc.
+  - Công nghệ lớp 9, Bài 1 (Mục II.2) và Bảng giải thích thuật ngữ: Nhóm thực phẩm động vật thân mềm cung cấp kẽm.
+  - Công nghệ lớp 12, Bài 9 (Mục I.2a): Mô tả đặc điểm cấu tạo của nhóm động vật thân mềm.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.1), tr. 127; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục II.2), tr. 9; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2a), tr. 47
 ### Monera
 - **Tiếng Việt:** Giới Khởi sinh (Monera)
 - **Chuyên ngành gốc:** Sinh học
@@ -7038,9 +7138,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The human organ system composed of the skeleton and the muscular system. It functions to maintain body shape, protect internal organs, and enable locomotion and movement.
 - **Giải thích (VI):** Hệ cơ quan ở người cấu tạo gồm bộ xương và hệ cơ. Hệ vận động thực hiện chức năng định hình cơ thể, bảo vệ các nội quan và giúp cơ thể di chuyển, vận động.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 31 (Mục I): tìm hiểu cấu tạo và chức năng phối hợp giữa xương và cơ trong hoạt động vận động.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31, tr. 125; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31 (Mục I.1), tr. 125; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31 (Mục I.2), tr. 125
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 31 (Mục I): tìm hiểu cấu tạo và chức năng phối hợp giữa xương và cơ trong hoạt động vận động.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): tác động của luyện tập bóng đá đối với hệ xương và hệ cơ trong hệ vận động.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): tác động tích cực của luyện tập cầu lông đến hệ xương và hệ cơ.
+  - Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1): tác dụng tăng cường sức mạnh cơ bắp và độ bền vững hệ thống vận động.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31, tr. 125; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31 (Mục I.1), tr. 125; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B31 (Mục I.2), tr. 125; SGK GDTC 11 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 12; SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 11; SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 1), tr. 12
 ### mutagen
 - **Tiếng Việt:** Tác nhân đột biến
 - **Chuyên ngành gốc:** Sinh học
@@ -7145,9 +7248,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** Naturally occurring organisms capable of suppressing pests or pathogens through biological control, used in agriculture as an alternative to chemical pesticides to protect crops and maintain ecological balance.
 - **Giải thích (VI):** Các loài sinh vật tự nhiên có khả năng kìm hãm sinh vật gây hại hoặc tác nhân gây bệnh dựa trên hiện tượng khống chế sinh học, được sử dụng trong nông nghiệp thay cho thuốc hoá học để bảo vệ mùa màng và duy trì cân bằng tự nhiên.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 46 (Mục I.2): Biện pháp sinh học ứng dụng hiện tượng khống chế sinh học để bảo vệ mùa màng.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.2), tr. 189; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189, 190
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 46 (Mục I.2): Biện pháp sinh học ứng dụng hiện tượng khống chế sinh học để bảo vệ mùa màng.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 3 (Mục II.2d) và Bài 6 (Mục II.2d): bảo vệ và phát triển quần thể thiên địch phòng trừ sâu hại cây ăn quả.
+  - Công nghệ lớp 10, Bài 15 (Mục IV): Giới thiệu các loài sinh vật có ích làm kẻ thù tự nhiên của sâu, bệnh hại trong trồng trọt.
+  - Công nghệ lớp 10, Bài 16 (Mục I.2.c): Ứng dụng kẻ thù tự nhiên như vịt, cá rô phi và bọ xít mù xanh để phòng trừ rầy nâu hại lúa.
+  - Công nghệ lớp 10, Bài 26 (Mục IV): Đề xuất sử dụng thiên địch thay thế dần thuốc hoá học nhằm hạn chế ô nhiễm môi trường.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.2), tr. 189; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189, 190; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B3 (Mục II.2d), tr. 25; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B6 (Mục II.2d), tr. 51; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B15 (Mục IV – Thông tin bổ sung), tr. 79; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B16 (Mục I.2.c), tr. 82; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VIII, B26 (Mục IV), tr. 136
 ### natural killer cell
 - **Tiếng Việt:** Tế bào giết tự nhiên
 - **Chuyên ngành gốc:** Sinh học
@@ -7223,9 +7330,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A tubular organ system in humans consisting of the central division (brain and spinal cord, which plays the dominant role) and the peripheral division (nerves and ganglia). The nervous system controls, regulates, and coordinates the activities of organs and organ systems into an integrated whole.
 - **Giải thích (VI):** Hệ cơ quan dạng hình ống ở người gồm bộ phận trung ương (não và tuỷ sống, giữ vai trò chủ đạo) và bộ phận ngoại biên (các dây thần kinh và hạch thần kinh). Hệ thần kinh có chức năng điều khiển, điều hoà và phối hợp hoạt động của các cơ quan, hệ cơ quan trong cơ thể thành một thể thống nhất.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 37 (Mục I.1): Cấu tạo giải phẫu và chức năng điều khiển, phối hợp hoạt động sống của cơ thể người.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37, tr. 152; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.1), tr. 152; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.a), tr. 153
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 37 (Mục I.1): Cấu tạo giải phẫu và chức năng điều khiển, phối hợp hoạt động sống của cơ thể người.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): tác dụng hình thành phản xạ có điều kiện và thói quen vận động đối với hệ thần kinh khi tập bóng đá.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.c): rối loạn hoạt động thần kinh khi áp suất không khí giảm.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a): ảnh hưởng của nhiệt độ không khí cao đến hệ thần kinh trung ương và bộ máy thần kinh – cơ.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): tác dụng của luyện tập cầu lông đối với việc hình thành phản xạ có điều kiện và thói quen vận động.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37, tr. 152; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.1), tr. 152; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B37 (Mục I.2.a), tr. 153; SGK GDTC 11 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 13; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.c, tr. 5; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 4; SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 12
 ### neuron
 - **Tiếng Việt:** Tế bào thần kinh (neuron)
 - **Chuyên ngành gốc:** Sinh học
@@ -7421,8 +7532,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III): vai trò chung và phân nhóm các chất dinh dưỡng thiết yếu ở thực vật và động vật.
   - Khoa học tự nhiên lớp 8, Bài 32 (Mục I): phân biệt chất dinh dưỡng với quá trình dinh dưỡng và xây dựng chế độ ăn cân đối.
-- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục II), tr. 123; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III), tr. 123, 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32, tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục I), tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục II.1), tr. 129
-
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1): định nghĩa dưỡng chất và giới thiệu các nhóm chất dinh dưỡng thiết yếu cho lứa tuổi vị thành niên.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1): hệ thống hoá bốn nhóm chất dinh dưỡng trong thực phẩm phục vụ rèn luyện sức khoẻ.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III): Phân biệt khái niệm dinh dưỡng, dưỡng chất và các nhóm chất dinh dưỡng thiết yếu.
+- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục II), tr. 123; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III), tr. 123, 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32, tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục I), tr. 128; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B32 (Mục II.1), tr. 129; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1, tr. 6; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III, tr. 6
 ### nutrient absorption
 - **Tiếng Việt:** Hấp thụ (hấp thụ chất dinh dưỡng)
 - **Chuyên ngành gốc:** Sinh học
@@ -8033,9 +8146,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** Relative duration of light (day) and darkness (night) within a daily cycle that governs flowering and development in many plant species. Based on their flowering response to photoperiod, flowering plants are classified into short-day plants, long-day plants, and day-neutral plants.
 - **Giải thích (VI):** Tương quan độ dài giữa thời gian chiếu sáng (ngày) và thời gian tối (đêm) trong ngày chi phối sự ra hoa và phát triển của nhiều loài thực vật. Dựa vào phản ứng ra hoa đối với quang chu kì, thực vật có hoa được chia thành ba nhóm là thực vật đêm dài, thực vật đêm ngắn và thực vật trung tính.
-- **Bối cảnh:** Sinh học lớp 11, Bài 20 (Mục IV.2.b, V): Nhân tố ánh sáng chi phối sự ra hoa, ứng dụng chiếu sáng nhân tạo hoặc che tối để điều khiển ra hoa trái vụ.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B20 (Mục IV.2.b), tr. 138; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục V), tr. 139
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 20 (Mục IV.2.b, V): Nhân tố ánh sáng chi phối sự ra hoa, ứng dụng chiếu sáng nhân tạo hoặc che tối để điều khiển ra hoa trái vụ.
+  - Công nghệ lớp 10, Bài 2 (Mục II.2): Nêu ảnh hưởng của độ dài chiếu sáng trong ngày đến khả năng ra hoa của cây trồng.
+  - Công nghệ lớp 10, Bảng giải thích thuật ngữ: Định nghĩa quang chu kì và các tác động sinh lí ở cây.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 03, B20 (Mục IV.2.b), tr. 138; SGK Sinh học 11 KNTT, Chương 03, B20 (Mục V), tr. 139; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B2 (Mục II.2), tr. 16; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 143
 ### photoreduction
 - **Tiếng Việt:** Quang khử (quang hợp không tạo O₂)
 - **Chuyên ngành gốc:** Sinh học
@@ -8227,9 +8342,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A technique in which specialized plant tissues are isolated and cultured under sterile conditions in media containing complete nutrients and appropriate ratios of plant hormones to dedifferentiate cells into callus, which then divides to form roots, stems, leaves, and complete plantlets. This method enables rapid mass propagation of slow-growing rare species and disease-resistant plants.
 - **Giải thích (VI):** Kĩ thuật tách các mô tế bào thực vật chuyên hoá đem nuôi cấy vô trùng trong môi trường đủ dinh dưỡng và hormone thực vật theo tỉ lệ thích hợp để đưa tế bào về trạng thái chưa phân hoá tạo mô sẹo, rồi kích thích phân chia hình thành rễ, thân, lá và cây con hoàn chỉnh. Phương pháp này giúp nhân nhanh với số lượng lớn các giống cây quý hiếm sinh trưởng chậm hoặc cây kháng bệnh.
-- **Bối cảnh:** Sinh học lớp 10, Bài 19 (Mục II.3.a): Một trong ba kĩ thuật chủ yếu của công nghệ tế bào thực vật.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 05, B19 (Mục II.3), tr. 113; SGK Sinh học 10 KNTT, Chương 05, B19 (Mục II.3.a), tr. 113
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 19 (Mục II.3.a): Một trong ba kĩ thuật chủ yếu của công nghệ tế bào thực vật.
+  - Công nghệ lớp 7, Bài 5 (Mục Thông tin bổ sung): giới thiệu phương pháp nhân giống hiện đại bằng nuôi cấy mô tế bào.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 2 (Mục Thông tin bổ sung): ưu điểm và ứng dụng nuôi cấy mô tế bào trong nhân giống cây ăn quả.
+  - Công nghệ lớp 10, Bài 13 (Mục II.2d): Mô tả quy trình năm bước, ví dụ nhân giống chuối và ưu, nhược điểm của nuôi cấy mô tế bào.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 05, B19 (Mục II.3), tr. 113; SGK Sinh học 10 KNTT, Chương 05, B19 (Mục II.3.a), tr. 113; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục Thông tin bổ sung), tr. 22; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục Thông tin bổ sung), tr. 14; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B13 (Mục II.2d), tr. 69–70
 ### Plantae
 - **Tiếng Việt:** Giới Thực vật (Plantae)
 - **Chuyên ngành gốc:** Sinh học
@@ -8404,9 +8522,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A molecular biology technique that simulates DNA replication under artificial conditions to produce a large number of copies of a specific DNA segment.
 - **Giải thích (VI):** Kĩ thuật sinh học phân tử mô phỏng quá trình tái bản DNA trong điều kiện nhân tạo, cho phép tạo ra số lượng lớn bản sao của một đoạn DNA xác định.
-- **Bối cảnh:** Khoa học tự nhiên lớp 9, Bài 39 (Mục II): kiến thức mở rộng về ứng dụng cơ chế tái bản DNA trong nông nghiệp, y tế và pháp y.
-- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 11, B39 (Mục II), tr. 172
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 9, Bài 39 (Mục II): kiến thức mở rộng về ứng dụng cơ chế tái bản DNA trong nông nghiệp, y tế và pháp y.
+  - Công nghệ lớp 11, Bài 15 (Mục II): Nêu bước khuếch đại cDNA bằng phản ứng PCR khi phát hiện sớm virus gây bệnh ở vật nuôi và virus H5N1.
+  - Công nghệ lớp 12, Bài 25 (Mục I.1): Quy trình chẩn đoán sớm virus gây bệnh thuỷ sản bằng kĩ thuật PCR.
+- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 11, B39 (Mục II), tr. 172; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương IV, B15 (Mục II), tr. 75–76; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IX, B25 (Mục I.1), tr. 128–129
 ### polypeptide chain
 - **Tiếng Việt:** Chuỗi polypeptide
 - **Chuyên ngành gốc:** Sinh học
@@ -8645,9 +8765,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A group of beneficial live microorganisms that, when introduced into the body in appropriate quantities, confer health benefits such as supporting digestion and enhancing resistance against pathogens; applied as valuable biopreparations in medicine and healthcare.
 - **Giải thích (VI):** Nhóm các vi sinh vật sống có lợi mà khi đưa vào cơ thể với số lượng phù hợp sẽ mang lại lợi ích cho sức khoẻ (như hỗ trợ tiêu hoá, nâng cao khả năng kháng bệnh); được ứng dụng làm chế phẩm sinh học có giá trị trong y dược và chăm sóc sức khoẻ.
-- **Bối cảnh:** Sinh học lớp 10, Bài 22 (Mục II.2.c) và Bảng giải thích thuật ngữ: Ứng dụng vi sinh vật có lợi trong y dược và chăm sóc sức khoẻ.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.c), tr. 134; SGK Sinh học 10 KNTT, Bảng giải thích thuật ngữ, tr. 159
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 22 (Mục II.2.c) và Bảng giải thích thuật ngữ: Ứng dụng vi sinh vật có lợi trong y dược và chăm sóc sức khoẻ.
+  - Công nghệ lớp 11, Bài 22 (Mục II.1): Giải thích cơ chế giảm chất thải và nitrogen phát thải nhờ bổ sung chế phẩm vi sinh (probiotics) cho vật nuôi.
+  - Công nghệ lớp 11, Bài 20 (Mục II.1): Nêu ví dụ hoạt chất sinh học probiotics trong sữa chua giúp tăng sức khoẻ con người.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.c), tr. 134; SGK Sinh học 10 KNTT, Bảng giải thích thuật ngữ, tr. 159; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương VI, B22 (Mục II.1), tr. 116; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương V, B20 (Mục II.1), tr. 101
 ### producer
 - **Tiếng Việt:** Sinh vật sản xuất
 - **Chuyên ngành gốc:** Sinh học
@@ -8861,8 +8983,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Sinh học lớp 12, Bài 8 (Mục II.1): Bước chuẩn bị vật liệu khởi đầu thế hệ P trong quy trình thí nghiệm lai của Mendel.
   - Khoa học tự nhiên lớp 9, Bài 36 (Mục III.1): sử dụng trong nghiên cứu di truyền và chọn giống để duy trì tính trạng ổn định qua các thế hệ.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 02, B8 (Mục II.1), tr. 41; SGK Sinh học 12 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 9 KNTT, Chương 11, B36 (Mục III.1), tr. 161; SGK Khoa học tự nhiên 9 KNTT, Chương 11, B36 (Mục III.2), tr. 161
-
+  - Công nghệ lớp 10, Bài 12 (Mục II.1a): Định nghĩa giống thuần chủng và giới thiệu quy trình tạo giống thuần chủng bằng lai đơn.
+  - Công nghệ lớp 11, Bài 5 (Mục I.1): Khái niệm giống thuần chủng làm cơ sở cho nhân giống thuần chủng.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 02, B8 (Mục II.1), tr. 41; SGK Sinh học 12 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 9 KNTT, Chương 11, B36 (Mục III.1), tr. 161; SGK Khoa học tự nhiên 9 KNTT, Chương 11, B36 (Mục III.2), tr. 161; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B12 (Mục II.1a), tr. 62; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B5 (Mục I.1), tr. 28
 ### purebred organism
 - **Tiếng Việt:** Cơ thể thuần chủng (thuần chủng)
 - **Chuyên ngành gốc:** Sinh học
@@ -9210,9 +9333,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A class of vertebrates adapted to terrestrial life that breathe with lungs, have bodies covered with horny scales, and mostly possess four limbs (except limb-reduced species such as pythons and snakes).
 - **Giải thích (VI):** Lớp động vật có xương sống thích nghi với đời sống ở cạn, hô hấp bằng phổi, cơ thể có vảy sừng che phủ và hầu hết có bốn chân (trừ một số loài chân đã tiêu biến như trăn, rắn).
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): nhận diện lớp động vật có xương sống thích nghi trên cạn qua các đại diện như rùa, thằn lằn, rắn và cá sấu.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 129; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.1), tr. 129; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.1), tr. 129, 130
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 36 (Mục II.2): nhận diện lớp động vật có xương sống thích nghi trên cạn qua các đại diện như rùa, thằn lằn, rắn và cá sấu.
+  - Công nghệ lớp 12, Bài 9 (Mục I.2a): Mô tả đặc điểm sinh học của bò sát trong phân loại thuỷ sản theo đặc điểm cấu tạo.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục II.2), tr. 129; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.1), tr. 129; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B36 (Mục III.1), tr. 129, 130; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2a), tr. 47
 ### reservoir
 - **Tiếng Việt:** Ổ chứa
 - **Chuyên ngành gốc:** Sinh học
@@ -9254,8 +9378,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Khoa học tự nhiên lớp 7, Bài 28 (Mục III.2): cấu trúc tổng thể và cơ chế trao đổi khí của hệ hô hấp ở người.
   - Khoa học tự nhiên lớp 8, Bài 34 (Mục I.1, I.2): phân tích cấu tạo thích nghi của đường dẫn khí và các phế nang trong trao đổi khí.
-- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.1), tr. 120; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.2), tr. 120; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.2), tr. 120, 121; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34, tr. 142; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34 (Mục I.1), tr. 142; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34 (Mục I.2), tr. 143
-
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): đặc điểm hoạt động và cải thiện chức năng hệ hô hấp nhờ luyện tập bóng đá.
+  - Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1): tác dụng nâng cao chất lượng nhịp thở và hệ hô hấp của môn Bóng đá.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 2.c): thông số tần số hô hấp ở lứa tuổi THPT và tác dụng của tập luyện cầu lông đối với hệ hô hấp.
+- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.1), tr. 120; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.2), tr. 120; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B28 (Mục III.2), tr. 120, 121; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34, tr. 142; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34 (Mục I.1), tr. 142; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B34 (Mục I.2), tr. 143; SGK GDTC 11 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 13; SGK GDTC 12 Bóng đá KNTT, Phần hai, Chủ đề 1, B1 (Mục 1), tr. 15; SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B1 (Mục 2.c), tr. 12
 ### respiratory tract infection
 - **Tiếng Việt:** Viêm đường hô hấp
 - **Chuyên ngành gốc:** Sinh học
@@ -9298,9 +9424,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The process of synthesizing a DNA strand from an RNA template via complementary base pairing, catalyzed by reverse transcriptase. It occurs in certain RNA viruses (such as HIV), during chromosome-end elongation by telomerase, and in biotechnology to synthesize cDNA.
 - **Giải thích (VI):** Quá trình tổng hợp mạch DNA dựa trên mạch khuôn là RNA theo nguyên tắc bổ sung dưới sự xúc tác của enzyme phiên mã ngược. Quá trình này gặp ở một số virus có vật chất di truyền là RNA (như HIV), ở hoạt động kéo dài đầu mút nhiễm sắc thể của enzyme telomerase và trong ứng dụng tổng hợp cDNA.
-- **Bối cảnh:** Sinh học lớp 12, Bài 2 (Mục III.3, III.4): Chiều truyền thông tin di truyền đặc biệt từ RNA sang DNA, ngược với phiên mã thông thường.
-- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.3), tr. 13; SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.4), tr. 16
-
+- **Bối cảnh:**
+  - Sinh học lớp 12, Bài 2 (Mục III.3, III.4): Chiều truyền thông tin di truyền đặc biệt từ RNA sang DNA, ngược với phiên mã thông thường.
+  - Công nghệ lớp 11, Bài 15 (Mục II): Xác định bước tổng hợp cDNA từ RNA trong sơ đồ phát hiện sớm virus gây bệnh ở vật nuôi.
+- **Nguồn:** SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.3), tr. 13; SGK Sinh học 12 KNTT, Chương 01, B2 (Mục III.4), tr. 16; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương IV, B15 (Mục II), tr. 75
 ### Rhizobium bacteria
 - **Tiếng Việt:** Vi khuẩn Rhizobium
 - **Chuyên ngành gốc:** Sinh học
@@ -9628,9 +9755,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A stem segment at an intermediate stage of maturity (neither overly woody nor overly tender) with fully developed physiological functions on the parent plant. Owing to its strong capacity for shoot and root regeneration, it is commonly selected as propagation material for cutting and air layering.
 - **Giải thích (VI):** Đoạn cành ở độ tuổi trưởng thành vừa phải (không quá già, không quá non) và đã hoàn thiện về chức năng sinh lí trên cây mẹ. Nhờ khả năng tái sinh chồi và ra rễ tốt, loại cành này thường được chọn làm vật liệu nhân giống vô tính trong kĩ thuật giâm cành và chiết cành.
-- **Bối cảnh:** Sinh học lớp 11, Bài 25 (Mục I.2.a, I.2.b) và Bảng giải thích thuật ngữ: Tiêu chuẩn chọn vật liệu cành trong nhân giống vô tính cây trồng.
-- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.a), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Bảng giải thích thuật ngữ, tr. 187
-
+- **Bối cảnh:**
+  - Sinh học lớp 11, Bài 25 (Mục I.2.a, I.2.b) và Bảng giải thích thuật ngữ: Tiêu chuẩn chọn vật liệu cành trong nhân giống vô tính cây trồng.
+  - Công nghệ lớp 7, Bài 5 (Mục II.1 và III.2): tiêu chuẩn chọn cành bánh tẻ khi thực hành giâm cành.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 2 (Mục II.1a và II.3a): chọn cành bánh tẻ để giâm cành và lấy mắt ghép cây ăn quả.
+  - Công nghệ lớp 10, Bài 13 (Mục II.2a): Mô tả tiêu chuẩn chọn cành bánh tẻ trong giâm cành.
+  - Công nghệ lớp 10, Bài 14 (Mục 2a): Chọn cành bánh tẻ có đường kính tương đương gốc ghép để thực hành ghép đoạn cành.
+- **Nguồn:** SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.a), tr. 160; SGK Sinh học 11 KNTT, Chương 04, B25 (Mục I.2.b), tr. 160; SGK Sinh học 11 KNTT, Bảng giải thích thuật ngữ, tr. 187; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục II.1), tr. 21; SGK Công nghệ 7 KNTT, Chương I, B5 (Mục III.2), tr. 22; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục II.1a), tr. 14; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B2 (Mục II.3a), tr. 17; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B13 (Mục II.2a), tr. 68; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương IV, B14 (Mục 2a), tr. 71
 ### sense
 - **Tiếng Việt:** Giác quan
 - **Chuyên ngành gốc:** Sinh học
@@ -10270,8 +10401,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử và Địa lí lớp 9, Bài 13 (Mục 5): Định hướng kết hợp hài hoà giữa tăng trưởng kinh tế với bảo vệ tài nguyên, môi trường trong phát triển các vùng kinh tế và biển, đảo.
   - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 1 (Mục 3): mục tiêu phát triển tổng thể gắn kết tăng trưởng kinh tế với công bằng xã hội và bảo vệ môi trường.
   - *Lưu ý:* Trong phạm vi Bài 15, thuật ngữ tập trung vào phương thức khai thác hợp lí và bảo vệ các nguồn tài nguyên thiên nhiên (đất, nước, rừng, khoáng sản) ở Bắc Mỹ.
-- **Nguồn:** SGK Sinh học 10 KNTT, Phần Mở đầu, B1 (Mục III.1), tr. 9; SGK Sinh học 10 KNTT, Phần Mở đầu, B1 (Mục III.2), tr. 9; SGK Địa lí 10 KNTT, Phần ba, B40, tr. 111; SGK Địa lí 10 KNTT, Phần ba, B40 (Mục 1.a), tr. 111; SGK Địa lí 10 KNTT, Phần ba, B40 (Mục 1.b), tr. 111; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29, tr. 187; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29 (Mục 1), tr. 187; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29 (Mục 2), tr. 187; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 3), tr. 147, 148; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 3), tr. 148; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 237; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 03, B13 (Mục 5.b), tr. 174; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1, tr. 6; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1 (Mục 3), tr. 15; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1 (Mục 3), tr. 16
-
+  - Công nghệ lớp 10, Bài 19 (Mục I.6): Định nghĩa phát triển bền vững và yêu cầu bảo vệ môi trường trong thiết kế kĩ thuật.
+- **Nguồn:** SGK Sinh học 10 KNTT, Phần Mở đầu, B1 (Mục III.1), tr. 9; SGK Sinh học 10 KNTT, Phần Mở đầu, B1 (Mục III.2), tr. 9; SGK Địa lí 10 KNTT, Phần ba, B40, tr. 111; SGK Địa lí 10 KNTT, Phần ba, B40 (Mục 1.a), tr. 111; SGK Địa lí 10 KNTT, Phần ba, B40 (Mục 1.b), tr. 111; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29, tr. 187; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29 (Mục 1), tr. 187; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B29 (Mục 2), tr. 187; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 3), tr. 147, 148; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 04, B15 (Mục 3), tr. 148; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 237; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 03, B13 (Mục 5.b), tr. 174; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1, tr. 6; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1 (Mục 3), tr. 15; SGK GD KT&PL 12 KNTT, Chủ đề 01, B1 (Mục 3), tr. 16; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.6), tr. 112
 ### symbiosis
 - **Tiếng Việt:** Cộng sinh
 - **Chuyên ngành gốc:** Sinh học
@@ -10570,9 +10701,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** The physiological process of maintaining body temperature stable around a set value so that life processes proceed normally. This process is directed primarily by the nervous system, with the skin playing the most important role through vasodilation or vasoconstriction, sweating, and piloerection, alongside shivering in cold conditions.
 - **Giải thích (VI):** Quá trình duy trì thân nhiệt ổn định quanh một giá trị nhất định để các hoạt động sống trong cơ thể diễn ra bình thường. Hoạt động này do hệ thần kinh giữ vai trò chủ đạo và da giữ vai trò quan trọng nhất thông qua sự co dãn mạch máu dưới da, tiết mồ hôi, co dãn cơ chân lông kết hợp với phản xạ run khi trời lạnh.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 39 (Mục II.2): Cơ chế phối hợp giữa hệ thần kinh và da nhằm giữ ổn định nhiệt độ cơ thể khi môi trường thay đổi.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.1.b), tr. 161; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.2.b), tr. 162; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.3), tr. 162
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 39 (Mục II.2): Cơ chế phối hợp giữa hệ thần kinh và da nhằm giữ ổn định nhiệt độ cơ thể khi môi trường thay đổi.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết vai trò điều hoà thân nhiệt của nước đối với cơ thể.
+  - Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục II.1, II.3): phân tích tác động của nhiệt độ, độ ẩm, gió và nước đến quá trình toả nhiệt và ổn định thân nhiệt khi tập luyện.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 1.1, 2.5): giải thích cơ chế sản sinh – mất nhiệt khi tập luyện trong môi trường nắng nóng và vai trò của nước trong chức năng điều nhiệt.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.1, 2.5): Tìm hiểu cơ chế điều hoà thân nhiệt và vai trò của bù nước trong đảm bảo chức năng điều nhiệt khi tập luyện.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.1.b), tr. 161; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.2.b), tr. 162; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B39 (Mục I.3), tr. 162; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 6; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.1, tr. 5–6; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3, tr. 6; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1.1, tr. 5; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.5, tr. 8; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 1.1, tr. 5; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.5, tr. 7–8
 ### thigmotropism
 - **Tiếng Việt:** Hướng tiếp xúc (Cảm ứng hướng tiếp xúc; tính hướng tiếp xúc)
 - **Chuyên ngành gốc:** Sinh học
@@ -11015,8 +11150,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Sinh học lớp 11, Bài 12 (Mục IV.4): Ứng dụng cơ chế trí nhớ miễn dịch để chủ động phòng các bệnh truyền nhiễm do virus và vi khuẩn.
   - Khoa học tự nhiên lớp 6, Bài 29 (Mục IV.2): Biện pháp chủ động và hữu hiệu nhất để phòng ngừa các bệnh truyền nhiễm do virus và vi khuẩn.
   - Khoa học tự nhiên lớp 8, Bài 33 (Mục I.2b): giải thích cơ chế tác dụng và ý nghĩa của tiêm phòng vaccine.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 07, B25 (Mục II.2.c), tr. 150; SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.1), tr. 152; SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.3), tr. 154; SGK Sinh học 11 KNTT, Chương 01, B12 (Mục IV.4), tr. 77; SGK Sinh học 11 KNTT, Chương 01, B12 (Mục V.3), tr. 79; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B29 (Mục III), tr. 99; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B29 (Mục IV.2), tr. 101; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.2.a), tr. 136; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.2.b), tr. 136; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 196
-
+  - Công nghệ lớp 7, Bài 11 (Mục I và Thông tin bổ sung): bản chất và cơ chế tạo miễn dịch của vaccine trong phòng bệnh vật nuôi.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 07, B25 (Mục II.2.c), tr. 150; SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.1), tr. 152; SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.3), tr. 154; SGK Sinh học 11 KNTT, Chương 01, B12 (Mục IV.4), tr. 77; SGK Sinh học 11 KNTT, Chương 01, B12 (Mục V.3), tr. 79; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B29 (Mục III), tr. 99; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B29 (Mục IV.2), tr. 101; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.2.a), tr. 136; SGK Khoa học tự nhiên 8 KNTT, Chương 07, B33 (Mục I.2.b), tr. 136; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 196; SGK Công nghệ 7 KNTT, Chương III, B11 (Mục I), tr. 53; SGK Công nghệ 7 KNTT, Chương III, B11 (Mục Thông tin bổ sung), tr. 55
 ### vacuole
 - **Tiếng Việt:** Không bào
 - **Chuyên ngành gốc:** Sinh học
@@ -11187,9 +11322,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Sinh học
 - **Giải thích (EN):** A biological preparation produced by infecting and culturing viral strains capable of attacking and killing plant-damaging insects. Acting specifically against target insect pests without harming beneficial insects, it offers a clear advantage over chemical insecticides.
 - **Giải thích (VI):** Chế phẩm sinh học được sản xuất bằng cách gây nhiễm và nhân nuôi các chủng virus có khả năng tấn công, tiêu diệt côn trùng gây hại thực vật. Loại chế phẩm này tác động đặc hiệu lên loài sâu hại mục tiêu mà không tiêu diệt các loài côn trùng có ích nên ưu việt hơn thuốc trừ sâu hoá học.
-- **Bối cảnh:** Sinh học lớp 10, Bài 25 (Mục III.2): Ứng dụng tính kí sinh đặc hiệu của virus trong nông nghiệp để phòng trừ sâu hại an toàn, bảo vệ côn trùng có lợi.
-- **Nguồn:** SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.2), tr. 152
-
+- **Bối cảnh:**
+  - Sinh học lớp 10, Bài 25 (Mục III.2): Ứng dụng tính kí sinh đặc hiệu của virus trong nông nghiệp để phòng trừ sâu hại an toàn, bảo vệ côn trùng có lợi.
+  - Công nghệ lớp 10, Bài 18 (Mục II.1–II.2): Trình bày khái niệm và quy trình sáu bước sản xuất chế phẩm virus trừ sâu.
+  - Công nghệ lớp 10, Bài 18 (Mục II.3): Tìm hiểu cơ chế tác dụng và cách sử dụng chế phẩm virus trừ sâu.
+- **Nguồn:** SGK Sinh học 10 KNTT, Chương 07, B25 (Mục III.2), tr. 152; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B18 (Mục II.1–II.2), tr. 91; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B18 (Mục II.3), tr. 92
 ### viral envelope
 - **Tiếng Việt:** Lớp vỏ ngoài (vỏ ngoài)
 - **Chuyên ngành gốc:** Sinh học
@@ -11254,8 +11391,24 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Khoa học tự nhiên lớp 6, Bài 15 (Mục II.2.c): Vi chất dinh dưỡng trong rau quả và thực phẩm giúp phòng ngừa các bệnh thiếu hụt như quáng gà, còi xương.
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III.2) và Bài 31 (Mục IV.1): vai trò thiết yếu của vitamin và phòng tránh các bệnh do thiếu hụt vi chất dinh dưỡng.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126
-
+  - Công nghệ lớp 6, Bài 4 (Mục I.4): Vai trò và nguồn cung cấp các nhóm vitamin chính trong thực phẩm.
+  - Công nghệ lớp 9, Bài 1 (Mục II.1): Phân loại vitamin tan trong chất béo, tan trong nước và nhu cầu vitamin thiết yếu.
+  - Công nghệ lớp 11, Bài 7 (Mục I.3): Vai trò tăng sức đề kháng và điều hoà trao đổi chất của nhóm thức ăn giàu vitamin.
+  - Công nghệ lớp 11, Bài 7 (Mục III.2d): Vai trò và đơn vị biểu thị nhu cầu vitamin trong tiêu chuẩn ăn.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết các loại vitamin thiết yếu, vai trò của nhóm vitamin B, PP và nguồn thực phẩm giàu từng loại vitamin.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.d): tìm hiểu vai trò của các loại vitamin tiêu biểu (A, C, E, K) trong nhóm vi chất dinh dưỡng.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.4): nêu số lượng, nguồn thực phẩm tự nhiên và vai trò của vitamin trong dinh dưỡng tập luyện.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại vitamin tan trong chất béo và vitamin tan trong nước cùng vai trò trong hoạt động thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.d): các nhóm vitamin chính và vai trò đối với cơ thể.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò sinh hoá và yêu cầu lựa chọn, chế biến thực phẩm giữ vitamin.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): sự khác biệt nhu cầu vitamin theo đặc thù từng môn thể thao.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.d): Tìm hiểu vai trò của các loại vitamin trong nhóm vi chất dinh dưỡng.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.4): Tìm hiểu nguồn cung cấp tự nhiên và nhu cầu vitamin trong tập luyện thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1): Phân loại vitamin tan trong chất béo và vitamin tan trong nước.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.d): các nhóm vitamin phổ biến và vai trò đối với các hệ cơ quan, sức đề kháng.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò sinh hoá và yêu cầu lựa chọn, chế biến thực phẩm giữ vitamin.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): phân loại vitamin tan trong chất béo, tan trong nước và tác hại của thiếu hoặc dư thừa vitamin.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.4), tr. 24; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục II.1), tr. 8; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục I.3), tr. 41; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục III.2d), tr. 43; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5–6; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.d, tr. 7–8; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.4, tr. 7–8; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 8, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.d, tr. 8; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7–8; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.d, tr. 7–8; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.4, tr. 7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 8; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.d, tr. 8; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 8; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### viviparity
 - **Tiếng Việt:** Đẻ con (thai sinh)
 - **Chuyên ngành gốc:** Sinh học

@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Vật lí",
-    "generated_at": "2026-11-23T01:19:46Z",
+    "generated_at": "2026-12-09T08:39:48Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,19 +23,20 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 992,
+      "entries": 1007,
       "by_origin_discipline": {
+        "Công nghệ": 13,
         "Hóa học": 33,
         "Lịch sử": 2,
-        "Sinh học": 13,
-        "Tin học": 14,
+        "Sinh học": 14,
+        "Tin học": 15,
         "Tiếng Anh": 3,
         "Toán học": 13,
         "Vật lí": 905,
         "Địa lí": 9
       },
-      "multi_context_entries": 917,
-      "alt_explanation_entries": 159
+      "multi_context_entries": 924,
+      "alt_explanation_entries": 160
     }
   },
   "entries": [
@@ -937,6 +944,30 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.c, Mục I.4): tác động của sự thay đổi áp suất không khí đến thể lực và việc luyện tập ở vùng núi cao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.c, I.4): tác động của áp suất không khí giảm đến hoạt động thể lực và ứng dụng luyện tập ở vùng núi cao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a): căn cứ lựa chọn và xây dựng chế độ vận động hợp lí nhằm nâng cao sức khoẻ.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -972,6 +1003,61 @@
           "section": "II.2.a",
           "printed_pages": [
             70
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.c, tr. 5",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "I.1.c",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.4, tr. 6",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "I.4",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.c, tr. 5",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.1.c",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.4, tr. 6",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.4",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 5",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            5
           ]
         }
       ],
@@ -1476,6 +1562,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục I.2, II.5b): Đại lượng điện đo bằng ampe kìm và đồng hồ vạn năng trong thực hành đo điện cơ bản.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bảng giải thích thuật ngữ: Định nghĩa chuẩn của dòng điện xoay chiều dùng trong lắp đặt mạng điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -1545,6 +1647,39 @@
           "printed_pages": [
             70,
             71
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.2), tr. 10",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục II.5b), tr. 13",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "II.5b",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 43",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            43
           ]
         }
       ],
@@ -3317,6 +3452,24 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.5): Khái niệm công nghệ trí tuệ nhân tạo (AI) và ứng dụng trong đời sống, sản xuất.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của trí tuệ nhân tạo trong xử lí dữ liệu và gia công thông minh thời kì Công nghiệp 4.0.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -3508,6 +3661,39 @@
           "printed_pages": [
             112,
             113
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.5), tr. 27",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.5",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
           ]
         }
       ],
@@ -6209,6 +6395,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 15 (Mục II.3): Thông số đặc trưng cơ bản ghi trên thân tụ điện và kiểm tra bằng đồng hồ vạn năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -6245,6 +6439,17 @@
           "printed_pages": [
             86
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "II.3",
+          "printed_pages": [
+            79
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
@@ -6267,6 +6472,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 15 (Mục II): Công dụng, phân loại, kí hiệu, đọc thông số kĩ thuật và kiểm tra tụ điện bằng đồng hồ vạn năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -6303,6 +6516,39 @@
           "printed_pages": [
             83,
             84
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.1), tr. 78",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "II.1",
+          "printed_pages": [
+            78
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.2), tr. 78",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "II.2",
+          "printed_pages": [
+            78
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "II.3",
+          "printed_pages": [
+            79
           ]
         }
       ],
@@ -6967,6 +7213,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 52): định nghĩa trọng tâm và vận dụng hạ thấp trọng tâm khi chạy đà, giậm nhảy và tiếp đất đập bóng.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 2, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 22): vận dụng hạ thấp trọng tâm khi thực hiện kĩ thuật chuyền bóng cao tay sau đầu.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 2"
         }
       ],
       "disambiguation_notes": [],
@@ -7002,6 +7264,51 @@
           "section": "I.1",
           "printed_pages": [
             69
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 52, 54",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 3",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            52,
+            54
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 66",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            66
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 2, B2 (Mục Kiến thức mới), tr. 22",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần hai, Chủ đề 2",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            54
           ]
         }
       ],
@@ -8073,6 +8380,30 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.3): Chức năng, cấu tạo ba bộ phận (cần đóng cắt, vỏ, cực nối điện) và đọc thông số kĩ thuật của aptomat một pha.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.3, II.2b): Thông số kĩ thuật, yêu cầu tính chọn lọc và cách tính dòng định mức aptomat cho hệ thống điện gia đình.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 11 (Mục II.1): Hai loại aptomat bảo vệ quá tải/ngắn mạch và bảo vệ chống giật do dòng rò trong an toàn điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 11"
         }
       ],
       "disambiguation_notes": [],
@@ -8109,6 +8440,52 @@
           "printed_pages": [
             93,
             94
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.3), tr. 6–7",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "I.3",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.3), tr. 44–45",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "I.3",
+          "printed_pages": [
+            44,
+            45
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục II.2b), tr. 48",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "II.2b",
+          "printed_pages": [
+            48
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IV, B11 (Mục II.1), tr. 56",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IV",
+          "lesson": "B11",
+          "section": "II.1",
+          "printed_pages": [
+            56
           ]
         }
       ],
@@ -8514,6 +8891,15 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.3): Giới thiệu điện toán đám mây và vai trò trong điều khiển sản xuất thông minh.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -8604,6 +8990,28 @@
           "section": null,
           "printed_pages": [
             83
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.3), tr. 67",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.3",
+          "printed_pages": [
+            67
           ]
         }
       ],
@@ -11086,6 +11494,46 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-cyber-physical-system",
+      "term_en": "cyber-physical system",
+      "term_vi": "Hệ thống vật lí không gian mạng",
+      "term_vi_display": "Hệ thống vật lí không gian mạng (CPS)",
+      "aliases_vi": [
+        "CPS"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The core architecture underlying smart machining that pairs each physical manufacturing object with a synchronized virtual simulation model linked via IoT sensors, Big Data analytics, and AI predictive models.",
+      "explanation_vi": "Hệ thống nền tảng của gia công thông minh gắn kết mỗi đối tượng vật lí với một mô hình ảo tương ứng thông qua cảm biến IoT, phân tích dữ liệu lớn và mô hình dự báo trí tuệ nhân tạo.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục II.1): Ba đặc điểm cơ bản của hệ thống vật lí không gian mạng (CPS).",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65–66",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65,
+            66
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-damped-oscillation",
       "term_en": "damped oscillation",
       "term_vi": "Dao động tắt dần",
@@ -11626,6 +12074,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục IV.5): Phương pháp xác định khối lượng riêng để nhận biết kim loại và hợp kim.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 5 (Mục IV.2): Khoảng giá trị khối lượng riêng của vật liệu phi kim loại.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 5"
         }
       ],
       "disambiguation_notes": [],
@@ -11695,6 +12159,28 @@
           "printed_pages": [
             57,
             58
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục IV.5), tr. 24",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "IV.5",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục IV.2), tr. 28",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B5",
+          "section": "IV.2",
+          "printed_pages": [
+            28
           ]
         }
       ],
@@ -12449,6 +12935,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 16 (Mục I, IV.2a): Công dụng, cấu tạo P–N, kí hiệu, thông số kĩ thuật và kiểm tra diode bằng đồng hồ vạn năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 16"
         }
       ],
       "disambiguation_notes": [],
@@ -12485,6 +12979,39 @@
           "printed_pages": [
             195,
             196
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.1), tr. 85",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "I.1",
+          "printed_pages": [
+            85
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.2), tr. 85",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "I.2",
+          "printed_pages": [
+            85
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.3), tr. 85",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "I.3",
+          "printed_pages": [
+            85
           ]
         }
       ],
@@ -14973,6 +15500,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 14 (Mục I): Cấu trúc ba khối, vai trò từng phần tử và bảng kí hiệu quy ước sơ đồ mạch điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 14"
         }
       ],
       "disambiguation_notes": [],
@@ -15009,6 +15544,18 @@
           "printed_pages": [
             91,
             92
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục I), tr. 72–73",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "I",
+          "printed_pages": [
+            72,
+            73
           ]
         }
       ],
@@ -15749,6 +16296,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 18"
+        },
+        {
+          "raw": "Âm nhạc lớp 8, Bài 8 (Mục Thường thức âm nhạc): tìm hiểu đặc điểm cấu tạo, cách chơi và khả năng biểu cảm của guitar điện.",
+          "disciplines": [
+            "Âm nhạc"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 8"
         }
       ],
       "disambiguation_notes": [],
@@ -15785,6 +16340,17 @@
           "printed_pages": [
             79,
             80
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 8 KNTT, Chủ đề 4, B8 (Mục Thường thức âm nhạc), tr. 30",
+          "book": "SGK Âm nhạc 8 KNTT",
+          "unit": "am_nhac_8",
+          "group": "Chủ đề 4",
+          "lesson": "B8",
+          "section": "Thường thức âm nhạc",
+          "printed_pages": [
+            30
           ]
         }
       ],
@@ -16220,6 +16786,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 14 (Mục I, II): Chức năng của khối nguồn điện trong mạch điện và mạch điện điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.1): Thành phần đầu tiên trong sơ đồ cấu trúc chung của hệ thống điện quốc gia.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -16288,6 +16870,39 @@
           "section": "I.2",
           "printed_pages": [
             88
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục I), tr. 73",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "I",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục II), tr. 73",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "II",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.1), tr. 23",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.1",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -17181,6 +17796,30 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục I.3): Chức năng và cấu tạo ba bộ phận cơ bản của công tơ điện một pha kĩ thuật số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 8 (Mục I): Vai trò đo đếm điện năng trong tủ điện ngoài trời của hệ thống điện gia đình.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.1): Chức năng và bốn thông số kĩ thuật cơ bản của công tơ điện một pha.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
         }
       ],
       "disambiguation_notes": [],
@@ -17228,6 +17867,40 @@
           "section": "III",
           "printed_pages": [
             66
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.3), tr. 10–11",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.3",
+          "printed_pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B8 (Mục I), tr. 39",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.1), tr. 44",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "I.1",
+          "printed_pages": [
+            44
           ]
         }
       ],
@@ -19209,6 +19882,287 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "sinh-hoc-environmental-pollution",
+      "term_en": "environmental pollution",
+      "term_vi": "Ô nhiễm môi trường",
+      "term_vi_display": "Ô nhiễm môi trường",
+      "aliases_vi": [],
+      "origin_discipline": "Sinh học",
+      "explanation_en": "A condition in which air, water sources, and soil are contaminated with fine particulate matter or toxic wastes and emissions such as CO and NO₂, severely harming human health—increasing risks of acute lower respiratory infections, stroke, heart disease, lung cancer, and digestive illnesses—while degrading agricultural production, produce quality, and animal life through the food chain.",
+      "explanation_vi": "Tình trạng không khí, nguồn nước và đất bị nhiễm bụi mịn hoặc các chất thải, khí thải chứa thành phần độc hại như CO, NO₂, gây ảnh hưởng nghiêm trọng tới sức khoẻ con người (tăng nguy cơ nhiễm khuẩn đường hô hấp dưới, đột quỵ, đau tim, ung thư phổi, bệnh đường tiêu hoá) đồng thời tác động xấu đến sản xuất nông nghiệp, chất lượng nông sản và động vật qua chuỗi thức ăn.",
+      "alt_explanations": [
+        {
+          "source_label": "SGK Khoa học tự nhiên 8",
+          "explanation_en": "The alteration of the physical, chemical, or biological properties of environmental components in violation of technical environmental regulations and standards, causing adverse effects on human health, living organisms, and nature.",
+          "explanation_vi": "Sự biến đổi tính chất vật lí, hoá học, sinh học của thành phần môi trường không phù hợp với quy chuẩn kĩ thuật môi trường và tiêu chuẩn môi trường, gây ảnh hưởng xấu đến sức khoẻ con người, sinh vật và tự nhiên."
+        },
+        {
+          "source_label": "SGK Địa lí 12",
+          "explanation_en": "The adverse alteration of living-environment quality caused by waste accumulation across air, water, and soil media. In Vietnam, pollution is increasingly acute in the air (particularly fine particulate matter in major cities and industrial zones) and in water bodies (across certain river sections, groundwater, and marine waters).",
+          "explanation_vi": "Tình trạng biến đổi bất lợi chất lượng không gian sống do tác động của các chất thải đối với môi trường không khí, nước và đất. Tại Việt Nam, mức độ ô nhiễm ngày càng gia tăng ở một số khu vực, đáng chú ý nhất là ô nhiễm không khí (đặc biệt là bụi mịn tại các thành phố lớn, khu công nghiệp) và ô nhiễm nước (ở một số đoạn sông, nước ngầm, nước biển)."
+        },
+        {
+          "source_label": "SGK Lịch sử và Địa lí 6",
+          "explanation_en": "An adverse alteration in the properties of the natural environment (air, water, and soil) that violates environmental standards, typically resulting from the release of dust, emissions, liquid effluents, and solid waste.",
+          "explanation_vi": "Sự biến đổi tính chất của môi trường tự nhiên (khí quyển, nước, đất) theo hướng xấu đi và vi phạm các tiêu chuẩn môi trường, thường phát sinh khi bụi, khí thải, chất thải lỏng và chất thải rắn bị xả vào tự nhiên."
+        }
+      ],
+      "contexts": [
+        {
+          "raw": "Giáo dục Kinh tế và Pháp luật lớp 8, Bài 5 (Mục 1.a): phân tích thực trạng và hệ luỵ nghiêm trọng của ô nhiễm không khí, nước, đất để thấy tính cấp bách của việc bảo vệ môi trường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Khoa học tự nhiên lớp 8, Bài 47 (Mục II.1): Sự suy giảm chất lượng môi trường sống do chất thải, hoá chất bảo vệ thực vật, chất phóng xạ và vi sinh vật gây bệnh.",
+          "disciplines": [
+            "Sinh học"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 47"
+        },
+        {
+          "raw": "Địa lí lớp 10, Bài 39 (Mục 1.b, Em có biết?): Giải thích khái niệm ô nhiễm môi trường dựa trên sự biến đổi tính chất thành phần môi trường không phù hợp quy chuẩn.",
+          "disciplines": [
+            "Địa lí"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 39"
+        },
+        {
+          "raw": "Địa lí lớp 12, Bài 5 (Mục II.1): Phân tích hiện trạng và nguyên nhân ô nhiễm không khí, nước và đất ở Việt Nam.",
+          "disciplines": [
+            "Địa lí"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Lịch sử và Địa lí lớp 6, Bài 28 (Mục 2): Phân tích tác động tiêu cực của sản xuất và sinh hoạt con người làm suy giảm chất lượng môi trường sống.",
+          "disciplines": [
+            "Địa lí",
+            "Lịch sử"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 28"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái biến đổi xấu của các thành phần môi trường do tự nhiên và chủ yếu từ hoạt động con người.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 14 (Mục II.1): Định nghĩa ô nhiễm môi trường và phân loại yếu tố vật lí, hoá học, vi sinh vật.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): thiết kế công cụ, tiến hành khảo sát nguyên nhân gây ô nhiễm môi trường và tuyên truyền phòng chống ô nhiễm tại địa bàn sinh sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDCD 8 KNTT, B5, tr. 25",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": null,
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25, 26",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": "1.a",
+          "printed_pages": [
+            25,
+            26
+          ]
+        },
+        {
+          "raw": "SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": "1.a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "II.1",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "II.2.a",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "I.3",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109",
+          "book": "SGK Địa lí 10 KNTT",
+          "unit": "dia_10",
+          "group": "Phần ba",
+          "lesson": "B39",
+          "section": "1.b",
+          "printed_pages": [
+            109
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109",
+          "book": "SGK Địa lí 10 KNTT",
+          "unit": "dia_10",
+          "group": "Phần ba",
+          "lesson": "B39",
+          "section": "2.a",
+          "printed_pages": [
+            109
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5, tr. 28",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": null,
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.2), tr. 30",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": "I.2",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.3), tr. 30",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": "I.3",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193",
+          "book": "SGK Lịch sử và Địa lí 6 KNTT",
+          "unit": "ls_va_dl_6",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            193
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186",
+          "book": "SGK Lịch sử và Địa lí 6 KNTT",
+          "unit": "ls_va_dl_6",
+          "group": "Phần Địa lí, Chương 07",
+          "lesson": "B28",
+          "section": "2",
+          "printed_pages": [
+            186
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B14 (Mục II.1), tr. 70",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B14",
+          "section": "II.1",
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Sinh-hoc.md"
+    },
+    {
       "id": "vat-li-equation-of-harmonic-oscillation",
       "term_en": "equation of harmonic oscillation",
       "term_vi": "Phương trình của dao động điều hoà",
@@ -20510,6 +21464,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-feed-chopping",
+      "term_en": "feed chopping",
+      "term_vi": "Cắt ngắn thức ăn",
+      "term_vi_display": "Cắt ngắn thức ăn",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A physical feed processing method in which natural green grasses and crop byproducts are harvested and cut into lengths suited to different livestock species. Typical target lengths are approximately 3 to 5 cm for buffalo, cattle, and horses, and 1.5 to 2 cm for sheep.",
+      "explanation_vi": "Phương pháp chế biến vật lí thu gom các loại cỏ xanh tự nhiên và phế phụ phẩm cây trồng rồi cắt thành đoạn ngắn phù hợp với từng loài vật nuôi. Độ dài cắt thông thường khoảng 3 đến 5 cm đối với trâu, bò, ngựa và 1,5 đến 2 cm đối với cừu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 8 (Mục II.1a): Chế biến thức ăn chăn nuôi bằng phương pháp vật lí cắt ngắn.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B8 (Mục II.1a), tr. 47",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "II.1a",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-fiber-optic-cable",
@@ -22701,6 +23692,30 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.2a): Vai trò bảo vệ mạch điện khi kết hợp cầu dao với cầu chì.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 6 (Mục II–IV): Lắp đặt cầu chì mắc nối tiếp để bảo vệ mạch bảng điện, mạch đèn cầu thang và mạch hai đèn sáng luân phiên.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.2a): Chức năng bảo vệ quá tải và ngắn mạch khi mắc thêm cầu chì với cầu dao điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
         }
       ],
       "disambiguation_notes": [],
@@ -22737,6 +23752,39 @@
           "printed_pages": [
             93,
             94
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.2a), tr. 6",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "I.2a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B6 (Mục III), tr. 32",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B6",
+          "section": "III",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.2a), tr. 44",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "I.2a",
+          "printed_pages": [
+            44
           ]
         }
       ],
@@ -24292,6 +25340,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 35"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): tìm hiểu ảnh hưởng của hiệu ứng nhà kính đến sự sống trên Trái Đất và thực hiện chiến dịch truyền thông giảm thiểu.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [
@@ -24431,6 +25487,18 @@
           "printed_pages": [
             157,
             158
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 49–50",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            49,
+            50
           ]
         }
       ],
@@ -25384,6 +26452,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -25419,6 +26495,17 @@
           "section": "II",
           "printed_pages": [
             80
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.2a",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -26419,6 +27506,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 28"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 54): định nghĩa xung lực và kĩ thuật tiếp đất giảm xung lực sau đập bóng.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 33): vận dụng tiếp đất khuỵu gối hạ trọng tâm để giảm xung lực khi đập bóng xoay người.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -26454,6 +27557,50 @@
           "section": "II.2",
           "printed_pages": [
             112
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 54",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 3",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            54
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 66",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            66
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 33",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần hai, Chủ đề 3",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            33
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            54
           ]
         }
       ],
@@ -28882,6 +30029,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 17 (Mục I–III): Khái niệm, phân loại và cấu tạo chung gồm hai cơ cấu và các hệ thống chính của động cơ đốt trong.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 17"
         }
       ],
       "disambiguation_notes": [
@@ -28943,6 +30098,40 @@
           "printed_pages": [
             58,
             59
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục I), tr. 84",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "I",
+          "printed_pages": [
+            84
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục II), tr. 85",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "II",
+          "printed_pages": [
+            85
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục III), tr. 85–86",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "III",
+          "printed_pages": [
+            85,
+            86
           ]
         }
       ],
@@ -29378,6 +30567,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-ionizing-radiation",
+      "term_en": "ionizing radiation",
+      "term_vi": "Phóng xạ ion hoá",
+      "term_vi_display": "Phóng xạ ion hoá",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A physical food preservation agent that disrupts the biological properties of bacterial cells and eliminates their reproductive ability, although irradiated foods often exhibit sensory and compositional changes.",
+      "explanation_vi": "Tác nhân vật lí bảo quản thực phẩm làm rối loạn các tính chất sinh vật của tế bào vi khuẩn và khiến vi khuẩn mất khả năng sinh sản, tuy nhiên thực phẩm xử lí theo phương pháp này thường biến đổi về cảm quan và thành phần cấu tạo.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục II.1.h): Tác nhân chiếu xạ trong nhóm bảo quản thực phẩm bằng tác nhân vật lí.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 21",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1.h",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-isobar",
@@ -32444,6 +33670,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 23"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 11 (Mục Giải nghĩa thuật ngữ): Giải nghĩa linh kiện phát sáng cốt lõi của bóng đèn LED.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 11"
         }
       ],
       "disambiguation_notes": [],
@@ -32513,6 +33747,17 @@
           "section": "IV",
           "printed_pages": [
             98
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B11 (Mục Giải nghĩa thuật ngữ), tr. 62",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B11",
+          "section": "Giải nghĩa thuật ngữ",
+          "printed_pages": [
+            62
           ]
         }
       ],
@@ -33607,6 +34852,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -33642,6 +34895,17 @@
           "section": "II",
           "printed_pages": [
             80
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.2a",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -36148,6 +37412,43 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-mechanical-and-physical-control",
+      "term_en": "mechanical and physical control",
+      "term_vi": "Biện pháp cơ giới, vật lí",
+      "term_vi_display": "Biện pháp cơ giới, vật lí",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A pest and disease control method that uses human labor, tools, machinery, and traps to block, catch, destroy, or remove pests and diseased material. It is easy to carry out, provides immediate effects, and causes no environmental pollution, though it is labor-intensive and costly at large scale.",
+      "explanation_vi": "Biện pháp dùng sức người, dụng cụ, máy móc và bẫy để ngăn chặn, bắt, tiêu diệt hoặc loại bỏ sâu, bệnh hại cây trồng. Biện pháp này dễ thực hiện, mang lại hiệu quả ngay và không gây ô nhiễm môi trường nhưng tốn nhiều công lao động và tốn kém khi áp dụng trên diện rộng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 15 (Mục III.2): Tìm hiểu khái niệm, ưu điểm và nhược điểm của biện pháp cơ giới, vật lí.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 15"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B15 (Mục III.2), tr. 78",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương V",
+          "lesson": "B15",
+          "section": "III.2",
+          "printed_pages": [
+            78
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-mechanical-energy",
       "term_en": "mechanical energy",
       "term_vi": "Cơ năng",
@@ -36300,6 +37601,122 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-mechanical-engineer",
+      "term_en": "mechanical engineer",
+      "term_vi": "Kĩ sư cơ khí",
+      "term_vi_display": "Kĩ sư cơ khí (Kĩ sư chế tạo máy; Kĩ sư cơ học – cơ khí)",
+      "aliases_vi": [
+        "Kĩ sư chế tạo máy",
+        "Kĩ sư cơ học – cơ khí"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An engineering professional who conducts research, consulting, design, manufacturing, installation, operation supervision, maintenance, and repair of machines, tools, industrial systems, vehicles, ships, aircraft, and non-electrical precision mechanical components.",
+      "explanation_vi": "Kĩ sư thực hiện nghiên cứu, tư vấn, thiết kế, chế tạo, lắp đặt, chỉ đạo vận hành, bảo trì và sửa chữa máy móc, công cụ, hệ thống công nghiệp, tàu thuỷ, máy bay cũng như các bộ phận cơ học chính xác trong nhiều lĩnh vực kinh tế – xã hội.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 8, Bài 9 (Mục 1): Đặc điểm ngành nghề kĩ sư cơ khí trong lĩnh vực cơ khí.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 18 (Mục II): Nhiệm vụ thiết kế máy móc và chi tiết cơ học của kĩ sư cơ học, cơ khí.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 18"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 1 (Mục I.2): Kết nối nghề nghiệp giới thiệu công việc của kĩ sư chế tạo máy (kĩ sư cơ khí).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B9 (Mục 1), tr. 53",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B9",
+          "section": "1",
+          "printed_pages": [
+            53
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương V, B18 (Mục II), tr. 95",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương V",
+          "lesson": "B18",
+          "section": "II",
+          "printed_pages": [
+            95
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương I, B1 (Mục I.2), tr. 8",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            8
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
+      "id": "cong-nghe-mechanical-filtration-tank",
+      "term_en": "mechanical filtration tank",
+      "term_vi": "Bể lọc cơ học",
+      "term_vi_display": "Bể lọc cơ học",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A treatment component in a recirculating aquaculture system (RAS) equipped with a drum filter that traps and removes most solid wastes from culture-tank wastewater before directing the filtered water to the intermediate holding tank.",
+      "explanation_vi": "Một trong năm loại bể cơ bản của hệ thống nuôi thuỷ sản tuần hoàn (RAS), sử dụng trống lọc để giữ lại và loại bỏ phần lớn chất thải rắn từ nước thải bể nuôi trước khi đưa sang bể chứa trung gian.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục I.3): Cấu tạo và chức năng lọc chất thải rắn của bể lọc cơ học trong hệ thống RAS.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương VIII, B21 (Mục I.3), tr. 105–106",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "I.3",
+          "printed_pages": [
+            105,
+            106
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-mechanical-oscillation",
@@ -36584,6 +38001,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -36619,6 +38044,17 @@
           "section": "II",
           "printed_pages": [
             80
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.2a",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -38300,6 +39736,38 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục I.1, II.5a): Chức năng, cấu tạo cơ bản và quy trình thực hành đo điện áp, điện trở bằng đồng hồ vạn năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 4 (Mục III.2a): Sử dụng đồng hồ vạn năng kiểm tra điện áp và phát hiện đứt dây, chập mạch (khi đã ngắt điện).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 15 (Mục IV.2, IV.3): Ứng dụng đồng hồ vạn năng đo kiểm tra điện trở, tụ điện và cuộn cảm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 16 (Mục IV.2): Sử dụng chế độ đo diode và đo thông mạch để kiểm tra diode, transistor và IC.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 16"
         }
       ],
       "disambiguation_notes": [],
@@ -38369,6 +39837,64 @@
           "section": "I.2.b",
           "printed_pages": [
             7
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.1), tr. 9",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục II.5a), tr. 12–13",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "II.5a",
+          "printed_pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B4 (Mục III.2a), tr. 22",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B4",
+          "section": "III.2a",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục IV.2), tr. 82–83",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "IV.2",
+          "printed_pages": [
+            82,
+            83
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục IV.2), tr. 89–90",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "IV.2",
+          "printed_pages": [
+            89,
+            90
           ]
         }
       ],
@@ -38489,6 +40015,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.1): Bản chất kích thước nano và ứng dụng của công nghệ nano.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [
@@ -38527,6 +40061,18 @@
           "section": "2.b",
           "printed_pages": [
             72
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.1), tr. 23–24",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.1",
+          "printed_pages": [
+            23,
+            24
           ]
         }
       ],
@@ -38742,6 +40288,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 1 (Mục I.1): Vai trò và các lĩnh vực cấu thành khoa học tự nhiên.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -38778,6 +40332,17 @@
           "printed_pages": [
             194,
             195
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.1), tr. 7",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            7
           ]
         }
       ],
@@ -40101,6 +41666,65 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-non-ferrous-metal",
+      "term_en": "non-ferrous metal",
+      "term_vi": "Kim loại màu",
+      "term_vi_display": "Kim loại màu (Kim loại và hợp kim màu)",
+      "aliases_vi": [
+        "Kim loại và hợp kim màu"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Metals other than iron and steel—such as aluminium (Al), copper (Cu), nickel (Ni), zinc (Zn), and chromium (Cr)—typically used as alloys valued for high ductility, strength, corrosion resistance, conductivity, and decorative appeal.",
+      "explanation_vi": "Các kim loại ngoài sắt và hợp kim của sắt như nhôm (Al), đồng (Cu), nickel (Ni), kẽm (Zn), chromium (Cr) và hợp kim của chúng, thường có độ dẻo cao, chống ăn mòn tốt, ít bị oxi hoá và mang giá trị trang trí cao.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Khái niệm kim loại màu và ứng dụng dạng hợp kim.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục I, II): Đặc tính cơ học, hoá học và công nghệ của kim loại và hợp kim màu.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục I), tr. 21",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "I",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-non-renewable-energy",
       "term_en": "non-renewable energy",
       "term_vi": "Năng lượng không tái tạo",
@@ -41165,6 +42789,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 5 (Mục II.3): Nguyên lí hoạt động, ưu điểm và nhược điểm của nhà máy điện hạt nhân.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 5"
         }
       ],
       "disambiguation_notes": [],
@@ -41201,6 +42834,18 @@
           "printed_pages": [
             114,
             115
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B5 (Mục II.3), tr. 28–29",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B5",
+          "section": "II.3",
+          "printed_pages": [
+            28,
+            29
           ]
         }
       ],
@@ -44254,6 +45899,44 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-physical-food-preservation",
+      "term_en": "physical food preservation",
+      "term_vi": "Bảo quản thực phẩm bằng tác nhân vật lí",
+      "term_vi_display": "Bảo quản thực phẩm bằng tác nhân vật lí",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Food preservation methods employing physical agents—specifically ultraviolet (UV) radiation, ultrasound, or ionizing radiation—to destroy spoilage microorganisms and extend shelf life.",
+      "explanation_vi": "Nhóm phương pháp sử dụng các tác nhân vật lí như tia tử ngoại (UV), sóng siêu âm hoặc phóng xạ ion hoá để tiêu diệt vi sinh vật gây hư hỏng và kéo dài thời hạn sử dụng thực phẩm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục II.1.h): Ứng dụng các tác nhân vật lí trong bảo quản thực phẩm công nghiệp.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 20–21",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1.h",
+          "printed_pages": [
+            20,
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-physical-model",
       "term_en": "physical model",
       "term_vi": "Mô hình vật chất",
@@ -44972,6 +46655,82 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-plankton",
+      "term_en": "plankton",
+      "term_vi": "Sinh vật phù du",
+      "term_vi_display": "Sinh vật phù du",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Aquatic animals and plants drifting freely in water that form a key link in aquatic food webs and serve as the primary natural food for aquatic species, observable under an optical microscope at 40x to 1,000x magnification. Phytoplankton additionally stabilizes pond ecosystems, produces dissolved oxygen, lowers toxic substances, and suppresses filamentous algae.",
+      "explanation_vi": "Những động vật và thực vật sống trôi nổi trong nước, giữ vai trò quan trọng trong lưới thức ăn dưới nước, là nguồn thức ăn tự nhiên chính cho thuỷ sản và có thể quan sát trên kính hiển vi quang học ở độ phóng đại 40–1 000 lần. Riêng thực vật phù du còn ổn định hệ sinh thái ao nuôi, cung cấp oxygen hoà tan, giảm chất độc hại và ngăn chặn sự phát triển của tảo sợi.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 10 (Mục I.3b): Định nghĩa sinh vật phù du và nêu vai trò của thực vật phù du trong môi trường nuôi.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 11 (Mục III.2): Hướng dẫn thực hành làm tiêu bản và quan sát sinh vật phù du bằng kính hiển vi quang học.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 12 (Mục I.1): Nêu mục đích bón phân gây màu để phát triển sinh vật phù du trước khi nuôi.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 12"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương V, B10 (Mục I.3b), tr. 55",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương V",
+          "lesson": "B10",
+          "section": "I.3b",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương V, B11 (Mục III.2), tr. 61",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương V",
+          "lesson": "B11",
+          "section": "III.2",
+          "printed_pages": [
+            61
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương V, B12 (Mục I.1), tr. 62",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương V",
+          "lesson": "B12",
+          "section": "I.1",
+          "printed_pages": [
+            62
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-plasma",
@@ -46202,6 +47961,45 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-power-stroke",
+      "term_en": "power stroke",
+      "term_vi": "Kì nổ",
+      "term_vi_display": "Kì nổ (Quá trình cháy và giãn nở sinh công)",
+      "aliases_vi": [
+        "Quá trình cháy và giãn nở sinh công"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The third, work-producing stroke of a four-stroke engine ($360^\\circ$–$540^\\circ$ crank angle) with both valves closed, in which burning gas expands rapidly at high pressure and temperature to drive the piston from TDC to BDC and turn the crankshaft.",
+      "explanation_vi": "Hành trình sinh công duy nhất trong động cơ 4 kì ($360^\\circ$–$540^\\circ$ góc quay trục khuỷu) khi hai xu páp vẫn đóng, hoà khí cháy giãn nở tạo áp suất và nhiệt độ cao đẩy pít tông từ ĐCT xuống ĐCD làm quay trục khuỷu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 18 (Mục II.1.c): Quá trình cháy giãn nở sinh công cơ học trong động cơ 4 kì.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 18"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B18 (Mục II.1), tr. 89",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B18",
+          "section": "II.1",
+          "printed_pages": [
+            89
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-prediction-skill",
       "term_en": "prediction skill",
       "term_vi": "Kĩ năng dự báo",
@@ -47116,6 +48914,155 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 4 (Mục I.2): Vai trò cấu trúc cơ thể và nguồn thực phẩm giàu chất đạm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.1): Thành phần cấu tạo, phân loại nguồn gốc, vai trò sinh lí và nhu cầu khuyến nghị của protein.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 7 (Mục III.2b): Vai trò và đơn vị tính của chỉ số protein trong tiêu chuẩn ăn.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết nhóm chất đạm và phân biệt nguồn cung cấp đạm động vật, đạm thực vật.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 2, 3, 4c): xác định tỉ lệ năng lượng từ protein trong khẩu phần chung và nhu cầu phát triển cơ khi tập sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): xác định định mức protein theo cân nặng và tổng năng lượng cho luyện tập sức nhanh và sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.c): tìm hiểu vai trò cấu tạo cơ xương, kháng thể, nguồn thực phẩm và nhu cầu chất đạm cho học sinh vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.2): phân tích tác dụng phục hồi cơ, dự trữ glycogen và cách chọn nguồn protein ít chất béo bão hoà trong dinh dưỡng thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại đạm động vật, đạm thực vật, tính nhu cầu năng lượng và bổ sung chất đạm sau tập luyện.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.a, Mục II.2.a): phân loại, vai trò và ảnh hưởng của việc thừa, thiếu chất đạm.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo tế bào, miễn dịch và sinh năng lượng của protein đối với người tập thể thao.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): tác dụng phát triển cơ bắp và phục hồi mô cơ của protein trong các môn thể thao sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.c): Tìm hiểu vai trò cấu trúc, miễn dịch, nguồn thực phẩm và nhu cầu chất đạm tuổi vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.2): Tìm hiểu vai trò phục hồi cơ của chất đạm và lưu ý chọn thực phẩm ít chất béo bão hoà.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Phân loại đạm động vật, đạm thực vật và bổ sung chất đạm sau tập luyện sức mạnh.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.a, II.2.a): phân loại đạm động vật, đạm thực vật, vai trò tăng trưởng và hậu quả thừa, thiếu chất đạm.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò cấu tạo, miễn dịch và cung cấp năng lượng dự phòng của chất đạm trong tập luyện thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): mức năng lượng 4 kcal/g, nhu cầu theo cân nặng và bổ sung chất đạm sau tập luyện hỗ trợ phát triển cơ bắp.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -47308,6 +49255,255 @@
           "printed_pages": [
             125,
             126
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.2), tr. 23",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "I.2",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 5–6",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục III.2b), tr. 42",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "III.2b",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 2–4, tr. 5, 7–8",
+          "book": "SGK GDTC 8 KNTT",
+          "unit": "gdtc_8",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2–4",
+          "printed_pages": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8–9",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.2",
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.c",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.2, tr. 7",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 8, 10",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1–2.2",
+          "printed_pages": [
+            8,
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.a, tr. 7",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.1.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.a, tr. 8",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.2.a",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7",
+          "book": "SGK GDTC 10 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.c",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 6–7",
+          "book": "SGK GDTC 11 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 8",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.a, tr. 7",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.a, tr. 8",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.2.a",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 6",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7–8",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -49146,6 +51342,22 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 25"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 10 (Mục II): Một trong hai đại lượng điện định mức chung ghi trên đồ dùng điện gia đình.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 15 (Mục I.3): Một trong hai thông số kĩ thuật cơ bản của điện trở bên cạnh giá trị điện trở.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -49170,6 +51382,28 @@
           "section": "III.2",
           "printed_pages": [
             109
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B10 (Mục II), tr. 56",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B10",
+          "section": "II",
+          "printed_pages": [
+            56
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục I.3), tr. 76",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "I.3",
+          "printed_pages": [
+            76
           ]
         }
       ],
@@ -49207,6 +51441,46 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 10 (Mục II): Một trong hai đại lượng điện định mức chung ghi trên đồ dùng điện gia đình.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 4 (Mục II.1): Một trong hai tiêu chí chính để lựa chọn thiết bị đóng cắt và lấy điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 7 (Mục II): Thông số điện áp định mức 380/220 V của mạng điện hạ áp sinh hoạt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.1–I.6): Thông số điện áp định mức của công tơ, cầu dao, aptomat, ổ cắm, công tắc và dây dẫn điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 15 (Mục II.3): Trị số điện áp lớn nhất cho phép đặt lên hai cực tụ điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -49265,6 +51539,72 @@
           "printed_pages": [
             65,
             66
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B10 (Mục II), tr. 56",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B10",
+          "section": "II",
+          "printed_pages": [
+            56
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B4 (Mục II.1), tr. 20",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B4",
+          "section": "II.1",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B7 (Mục II), tr. 36",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B7",
+          "section": "II",
+          "printed_pages": [
+            36
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.1b), tr. 44",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "I.1b",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.6b), tr. 46",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "I.6b",
+          "printed_pages": [
+            46
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B15",
+          "section": "II.3",
+          "printed_pages": [
+            79
           ]
         }
       ],
@@ -50679,6 +53019,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 31"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 14 (Mục Thông tin bổ trợ): Biện pháp phát triển năng lượng bền vững trong dự án tiết kiệm điện năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 19 (Mục I.4): Hướng ưu tiên sử dụng năng lượng tái tạo thay cho năng lượng hoá thạch trong thiết kế kĩ thuật.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 19"
         }
       ],
       "disambiguation_notes": [],
@@ -50792,6 +53148,28 @@
           "section": "1",
           "printed_pages": [
             89
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B14 (Mục Thông tin bổ trợ), tr. 73",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "Thông tin bổ trợ",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.4), tr. 111",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương III",
+          "lesson": "B19",
+          "section": "I.4",
+          "printed_pages": [
+            111
           ]
         }
       ],
@@ -51737,6 +54115,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục I.2b): Cấu tạo và nguyên lí tạo sức điện động ba pha của máy phát điện xoay chiều ba pha.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [
@@ -51774,6 +54160,17 @@
           "section": "III.1",
           "printed_pages": [
             74
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B3 (Mục I.2b), tr. 19",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.2b",
+          "printed_pages": [
+            19
           ]
         }
       ],
@@ -52675,6 +55072,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 14 (Mục II): Nhiệm vụ của cảm biến trong mạch điện điều khiển đơn giản.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 15 (Mục I): Định nghĩa và phân loại một số cảm biến thông dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -52688,6 +55101,28 @@
           "section": "4",
           "printed_pages": [
             43
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục II), tr. 73",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "II",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B15 (Mục I), tr. 75",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B15",
+          "section": "I",
+          "printed_pages": [
+            75
           ]
         }
       ],
@@ -52906,6 +55341,30 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.3a): Sự cố mạch điện kích hoạt chức năng tự động cắt bảo vệ của aptomat.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 6 (Mục I.1): Kiểm tra đảm bảo mạch lắp đặt không xảy ra đứt mạch hay ngắn mạch trước khi đóng điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bảng giải thích thuật ngữ: Định nghĩa ngắn mạch (đoản mạch).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -52930,6 +55389,39 @@
           "section": "II.3",
           "printed_pages": [
             105
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.3a), tr. 6",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "I.3a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B6 (Mục I.1), tr. 30",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B6",
+          "section": "I.1",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 43",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            43
           ]
         }
       ],
@@ -53135,6 +55627,98 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "tin-hoc-simulation",
+      "term_en": "simulation",
+      "term_vi": "Kĩ thuật mô phỏng",
+      "term_vi_display": "Kĩ thuật mô phỏng (mô phỏng)",
+      "aliases_vi": [
+        "mô phỏng"
+      ],
+      "origin_discipline": "Tin học",
+      "explanation_en": "A technique for recreating real-world objects, events, processes, or systems under experimental conditions by constructing a virtual model for research or training. This method enables investigating, interacting with, and predicting system behavior under specific conditions without direct execution on the physical system, thereby saving costs and minimizing risks.",
+      "explanation_vi": "Kĩ thuật tái tạo các sự vật, sự kiện, quy trình hay hệ thống thực tế trong điều kiện thử nghiệm thông qua việc xây dựng mô hình ảo để phục vụ nghiên cứu hoặc đào tạo. Phương pháp này cho phép khảo sát, tương tác và dự đoán cách thức hoạt động của hệ thống trong những điều kiện cụ thể mà không cần thực hiện trực tiếp trên hệ thống thực, qua đó tiết kiệm chi phí và giảm thiểu rủi ro.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Tin học lớp 12, Bài 29 (Mục 1): Phương pháp ứng dụng công nghệ thông tin để giải quyết vấn đề, kiểm chứng giả thuyết và hỗ trợ đào tạo.",
+          "disciplines": [
+            "Tin học"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của công nghệ mô phỏng trong hệ thống vật lí không gian mạng.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Tin học CS 12 KNTT, Chủ đề 07, B29, tr. 155",
+          "book": "SGK Tin học CS 12 KNTT",
+          "unit": "tin_hoc_khmt_12",
+          "group": "Chủ đề 07",
+          "lesson": "B29",
+          "section": null,
+          "printed_pages": [
+            155
+          ]
+        },
+        {
+          "raw": "SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155",
+          "book": "SGK Tin học CS 12 KNTT",
+          "unit": "tin_hoc_khmt_12",
+          "group": "Chủ đề 07",
+          "lesson": "B29",
+          "section": "1",
+          "printed_pages": [
+            155
+          ]
+        },
+        {
+          "raw": "SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155, 156",
+          "book": "SGK Tin học CS 12 KNTT",
+          "unit": "tin_hoc_khmt_12",
+          "group": "Chủ đề 07",
+          "lesson": "B29",
+          "section": "1",
+          "printed_pages": [
+            155,
+            156
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
       "id": "vat-li-sine-wave",
@@ -53568,6 +56152,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-smart-machining",
+      "term_en": "smart machining",
+      "term_vi": "Gia công thông minh",
+      "term_vi_display": "Gia công thông minh",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An Industry 4.0 manufacturing capability built on Cyber-Physical Systems (CPS) in which every physical machine has a virtual counterpart continuously updated via IoT and Big Data so AI models can simulate, predict equipment health and quality, and guide decisions.",
+      "explanation_vi": "Phương thức gia công dựa trên hệ thống vật lí không gian mạng (CPS), trong đó mỗi đối tượng vật lí có đối tượng ảo tương ứng được cập nhật trạng thái qua IoT và dữ liệu lớn để mô phỏng, dự báo tình trạng thiết bị, chất lượng sản xuất và hỗ trợ ra quyết định bằng AI.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục II.1): Đặc điểm gia công thông minh và nguyên lí máy gia công vật lí không gian mạng.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65–66",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65,
+            66
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-solar-cell",
@@ -56441,6 +59063,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục I.2b): Cấu tạo phần tĩnh trong nguyên lí tạo dòng điện xoay chiều ba pha.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -56476,6 +59106,17 @@
           "section": "III.1",
           "printed_pages": [
             74
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B3 (Mục I.2b), tr. 19",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.2b",
+          "printed_pages": [
+            19
           ]
         }
       ],
@@ -56526,6 +59167,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Phân biệt thép với gang theo tỉ lệ carbon, đặc điểm và ứng dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục II.4): Tính công nghệ đặc trưng của thép trong gia công cơ khí.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [
@@ -56618,6 +59275,28 @@
           "section": "II.2",
           "printed_pages": [
             97
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục II.4), tr. 22",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "II.4",
+          "printed_pages": [
+            22
           ]
         }
       ],
@@ -59810,6 +62489,64 @@
       "markdown_file": "Tu-dien-Vat-li.md"
     },
     {
+      "id": "cong-nghe-thermoplastic",
+      "term_en": "thermoplastic",
+      "term_vi": "Nhựa nhiệt dẻo",
+      "term_vi_display": "Nhựa nhiệt dẻo (Chất dẻo nhiệt)",
+      "aliases_vi": [
+        "Chất dẻo nhiệt"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A polymeric plastic composed of repeating molecular units that softens and melts into a liquid under high heat and re-solidifies upon cooling, making it recyclable and reprocessable. Lightweight, electrically insulating, chemically resistant, and easily colored, it is used for household goods, plastic gears, plain bearings, and fasteners.",
+      "explanation_vi": "Hợp chất cao phân tử chảy mềm thành chất lỏng khi chịu nhiệt độ cao và đóng rắn lại khi làm nguội, có nhiệt độ nóng chảy thấp, nhẹ, cách điện, khó bị oxi hoá, dễ gia công và có khả năng tái chế. Vật liệu này dùng làm đồ gia dụng, bánh răng, ổ trượt, bu lông và ốc vít nhựa.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.2): Đặc điểm và ứng dụng của chất dẻo nhiệt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 5 (Mục III.1, IV.1): Cấu trúc cao phân tử, tính chất quang học và ứng dụng cơ khí của nhựa nhiệt dẻo.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 5"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.2), tr. 36",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.2",
+          "printed_pages": [
+            36
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục III.1), tr. 26",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B5",
+          "section": "III.1",
+          "printed_pages": [
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "vat-li-thick-edged-lens",
       "term_en": "thick-edged lens",
       "term_vi": "Thấu kính rìa dày",
@@ -61297,6 +64034,15 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục II.1.h) và Bảng giải thích thuật ngữ: Ứng dụng sóng siêu âm trong bảo quản thực phẩm bằng tác nhân vật lí.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -61322,6 +64068,28 @@
           "printed_pages": [
             71
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 21",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1.h",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
@@ -61345,6 +64113,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 2 (Mục II.1.h) và Bảng giải thích thuật ngữ: Chiếu tia UV khử khuẩn thực phẩm và dụng cụ trong bảo quản.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -61380,6 +64156,28 @@
           "section": "II.2",
           "printed_pages": [
             45
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 20",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1.h",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            67
           ]
         }
       ],
@@ -62394,6 +65192,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 27"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 18 (Mục III.1): Thông số kĩ thuật công suất có ích của động cơ đốt trong.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 18"
         }
       ],
       "disambiguation_notes": [],
@@ -62429,6 +65235,17 @@
           "section": "II",
           "printed_pages": [
             106
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B18 (Mục III.1), tr. 92",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B18",
+          "section": "III.1",
+          "printed_pages": [
+            92
           ]
         }
       ],
@@ -62755,6 +65572,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 16 (Mục II.2.a): Sử dụng biến trở tinh chỉnh trên mô đun cảm biến ánh sáng XH M131.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bảng giải thích thuật ngữ: Giải thích thuật ngữ biến trở (trang 80).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -62791,6 +65624,28 @@
           "printed_pages": [
             195,
             196
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B16 (Mục II.2), tr. 80",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B16",
+          "section": "II.2",
+          "printed_pages": [
+            80
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 107",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            107
           ]
         }
       ],
@@ -65703,6 +68558,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-wireless-communication-technology",
+      "term_en": "wireless communication technology",
+      "term_vi": "Công nghệ truyền thông không dây",
+      "term_vi_display": "Công nghệ truyền thông không dây",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Technology that transmits information over a distance without physical wire conductors by propagating electromagnetic waves across specified frequency bands and fixed-bandwidth channels, including Wi-Fi, Bluetooth, and cellular mobile networks.",
+      "explanation_vi": "Công nghệ cho phép truyền tải thông tin qua khoảng cách mà không cần dây dẫn bằng cách sử dụng sóng điện từ trong không gian trên các băng tần và kênh băng thông xác định, gồm Wi-Fi, Bluetooth và mạng di động.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 3 (Mục II.5): Nguyên lí sóng điện từ và ba loại truyền thông không dây phổ biến.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B3 (Mục II.5), tr. 22",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "II.5",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-work-done-by-an-electric-force",

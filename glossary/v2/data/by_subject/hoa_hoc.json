@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Hóa học",
-    "generated_at": "2026-11-23T01:19:42Z",
+    "generated_at": "2026-12-09T08:39:44Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,18 +23,22 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 748,
+      "entries": 768,
       "by_origin_discipline": {
+        "Công nghệ": 10,
+        "Giáo dục Quốc phòng và An ninh": 3,
+        "Giáo dục thể chất": 1,
         "Hóa học": 676,
-        "Sinh học": 28,
+        "Mĩ thuật": 3,
+        "Sinh học": 31,
         "Tin học": 2,
         "Tiếng Anh": 9,
         "Toán học": 1,
         "Vật lí": 27,
         "Địa lí": 5
       },
-      "multi_context_entries": 707,
-      "alt_explanation_entries": 129
+      "multi_context_entries": 722,
+      "alt_explanation_entries": 130
     }
   },
   "entries": [
@@ -2878,6 +2888,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục I): Định nghĩa hợp kim khi phân loại vật liệu kim loại và hợp kim.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bảng giải thích thuật ngữ: Giải thích thuật ngữ hợp kim (trang 8).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -2946,6 +2972,28 @@
           "section": "II.2",
           "printed_pages": [
             97
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục I), tr. 21",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "I",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 139",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            139
           ]
         }
       ],
@@ -3137,6 +3185,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.1): Thành phần cấu tạo và giá trị dinh dưỡng của protein động vật và thực vật.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -3195,6 +3252,17 @@
           "section": "II.3.b",
           "printed_pages": [
             35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 5",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            5
           ]
         }
       ],
@@ -7469,6 +7537,142 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 4 (Mục I.1): Nhóm thực phẩm giàu chất tinh bột, chất đường và chất xơ cùng vai trò đối với cơ thể.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.3): Nguồn thực phẩm, vai trò sinh lí và nhu cầu khuyến nghị của carbohydrate.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết nhóm chất dinh dưỡng thiết yếu và nguồn thực phẩm giàu chất bột đường.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 1–4): xác định vai trò dự trữ năng lượng và tỉ lệ carbohydrate trong khẩu phần luyện tập thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): xác định tỉ lệ carbohydrate cho luyện tập sức nhanh, sức mạnh và nhận diện nhóm thực phẩm giàu carbohydrate tốt cho sức khoẻ.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.a): tìm hiểu vai trò cung cấp năng lượng, nguồn thực phẩm và nhu cầu chất bột đường hằng ngày cho học sinh vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.1): phân tích tác dụng tích trữ, vận chuyển năng lượng của chất đường (glucide) và nguyên tắc bổ sung đủ chất đường trong thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại carbohydrate đơn giản và phức hợp, xác định tỉ lệ năng lượng trong khẩu phần ăn và cách bổ sung trước, sau khi tập luyện.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.b, Mục II.2.b): nguồn thực phẩm, vai trò cung cấp năng lượng và hậu quả thừa, thiếu chất bột đường.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo mô, duy trì hoạt động não bộ và sinh năng lượng nhanh của carbohydrate.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): vai trò dự trữ glycogen và bổ sung carbohydrate trong các môn thể thao cường độ cực đại.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.a): Tìm hiểu vai trò, nguồn thực phẩm và nhu cầu chất bột đường cho lứa tuổi vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.1): Tìm hiểu vai trò của chất đường (glucide) trong tích trữ, vận chuyển năng lượng cho vận động thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Phân loại carbohydrate và vận dụng bổ sung chất bột đường trước, sau tập luyện thể lực.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.b, II.2.b): nguồn thực phẩm, vai trò cung cấp năng lượng và hậu quả thừa, thiếu chất bột đường.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): ưu thế sinh năng lượng nhanh, tiêu hao ít oxygen của chất bột đường trong luyện tập thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): phân loại, giá trị năng lượng, tỉ lệ khẩu phần và cách bổ sung chất bột đường trước và sau tập luyện.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -7627,6 +7831,247 @@
           "section": "III.2",
           "printed_pages": [
             126
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.1), tr. 23",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "I.1",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.3), tr. 7–8",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.3",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 1–4, tr. 4–5, 7–8",
+          "book": "SGK GDTC 8 KNTT",
+          "unit": "gdtc_8",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1–4",
+          "printed_pages": [
+            4,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8–9",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.2",
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.a, tr. 6",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1, tr. 6, 8",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            6,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 7, 10",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1–2.2",
+          "printed_pages": [
+            7,
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.b, tr. 7–8",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.1.b",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.b, tr. 9",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.2.b",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 12–13",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.a, tr. 6",
+          "book": "SGK GDTC 10 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 6",
+          "book": "SGK GDTC 11 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.b, tr. 7–8",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.b",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.b, tr. 9",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.2.b",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -8074,6 +8519,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Tỉ lệ carbon, đặc điểm và ứng dụng của gang.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục III.1): Thành phần, tính chất cơ – lí – hoá – công nghệ và ứng dụng của gang.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [
@@ -8166,6 +8627,28 @@
           "section": "II.2",
           "printed_pages": [
             97
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục III.1), tr. 22",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "III.1",
+          "printed_pages": [
+            22
           ]
         }
       ],
@@ -8616,6 +9099,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 34"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 2 (Mục I): Ứng dụng của xi măng và tác động môi trường của sản xuất xi măng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -8651,6 +9142,17 @@
           "section": "II.2",
           "printed_pages": [
             151
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương I, B2 (Mục I), tr. 13",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I",
+          "printed_pages": [
+            13
           ]
         }
       ],
@@ -9640,6 +10142,33 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1): Định nghĩa và phân tích đặc điểm của phân bón hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục I): Nêu cách sử dụng và bốn nguyên tắc bảo quản phân bón hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành nhận biết một số loại phân bón hoá học dựa vào độ tan, đốt nóng và thuốc thử.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 10"
         }
       ],
       "disambiguation_notes": [],
@@ -9677,9 +10206,99 @@
             53,
             54
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I), tr. 44–45",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I",
+          "printed_pages": [
+            44,
+            45
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B10",
+          "section": "2",
+          "printed_pages": [
+            53
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-chemical-fiber-fabric",
+      "term_en": "chemical fiber fabric",
+      "term_vi": "Vải sợi hoá học",
+      "term_vi_display": "Vải sợi hoá học",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A major fabric category produced from manufactured chemical fibers, divided into two groups: regenerated (artificial) fiber fabrics and synthetic fiber fabrics.",
+      "explanation_vi": "Nhóm vải dệt từ các loại sợi hoá học, bao gồm hai phân nhóm là vải sợi nhân tạo và vải sợi tổng hợp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 6, Bài 7 (Mục IV): Phân loại vải thông dụng để may trang phục theo nguồn gốc sợi dệt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): phân loại chất liệu vải sợi hoá học và hai nhóm sợi cấu thành trong thiết kế trang phục.",
+          "disciplines": [
+            "Hóa học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B7 (Mục IV), tr. 43",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "IV",
+          "printed_pages": [
+            43
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-chemical-formula",
@@ -9857,6 +10476,74 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-chemical-pest-control",
+      "term_en": "chemical pest control",
+      "term_vi": "Biện pháp hoá học",
+      "term_vi_display": "Biện pháp hoá học",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A pest and disease control method using chemical pesticides applied by spraying or broadcasting, offering rapid knockdown with low labor. Because it can pollute the environment and harm humans, livestock, and ecosystems, it requires strict adherence to correct product, dosage, timing, pre-harvest intervals, and protective safety practices.",
+      "explanation_vi": "Biện pháp sử dụng thuốc bảo vệ thực vật hoá học (phun hoặc rắc) để diệt sâu, bệnh nhanh và ít tốn công nhưng dễ gây ô nhiễm môi trường, ảnh hưởng xấu đến sức khoẻ con người, vật nuôi và hệ sinh thái. Khi áp dụng cần dùng đúng thuốc, đúng nồng độ, liều lượng, đảm bảo thời gian cách li, an toàn lao động và vệ sinh môi trường.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 7, Bài 3 (Mục III.2c và Thông tin bổ sung): đặc điểm và các yêu cầu an toàn khi áp dụng biện pháp hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 15 (Mục III.4): Tìm hiểu khái niệm, ưu điểm và tác động bất lợi của biện pháp hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 15"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương I, B3 (Mục III.2c), tr. 17",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "III.2c",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương I, B3 (Mục Thông tin bổ sung), tr. 18",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B15 (Mục III.4), tr. 78",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương V",
+          "lesson": "B15",
+          "section": "III.4",
+          "printed_pages": [
+            78
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-chemical-property",
@@ -10095,6 +10782,102 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "gdqp-va-an-chemical-warfare-agent",
+      "term_en": "chemical warfare agent",
+      "term_vi": "Chất độc quân sự",
+      "term_vi_display": "Chất độc quân sự",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A highly toxic chemical substance used in military operations to inflict casualties on personnel or contaminate enemy environments, equipment, and supplies.",
+      "explanation_vi": "Chất độc hoá học có độc tính cao, dùng trong quân sự để sát thương sinh lực hoặc làm nhiễm độc môi trường, trang bị và vật chất của đối phương.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục I.1) và Bảng giải thích một số thuật ngữ: tác nhân sát thương cốt lõi tạo nên vũ khí hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục I.1), tr. 37",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, Bảng giải thích một số thuật ngữ, tr. 83",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            83
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-chemical-weapon",
+      "term_en": "chemical weapon",
+      "term_vi": "Vũ khí hoá học",
+      "term_vi_display": "Vũ khí hoá học",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A type of weapon of mass destruction whose lethal effect relies on the toxicity of chemical warfare agents to poison humans and living organisms and destroy ecological environments. Its development, production, stockpiling, and use are banned under the 1993 International Convention to which Vietnam is a party.",
+      "explanation_vi": "Loại vũ khí huỷ diệt lớn có tác dụng sát thương trên cơ sở sử dụng độc tính của các chất độc quân sự để gây độc đối với người, sinh vật và phá huỷ môi trường sinh thái. Việt Nam đã tham gia Công ước Quốc tế năm 1993 về cấm phát triển, sản xuất, tàng trữ, sử dụng vũ khí hoá học và tiêu huỷ chúng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục I.1, Mục I.2): tác hại và điều ước quốc tế cấm sử dụng vũ khí hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục I.1), tr. 37",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục I.2), tr. 38",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.2",
+          "printed_pages": [
+            38
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "dia-li-chemical-weathering",
@@ -11581,6 +12364,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 32"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 6 (Mục II.2): Cấu tạo gồm vật liệu cốt – vật liệu nền, tính chất và ứng dụng của vật liệu composite.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -11660,6 +12451,17 @@
           "section": "IV.1",
           "printed_pages": [
             144
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B6 (Mục II.2), tr. 30",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B6",
+          "section": "II.2",
+          "printed_pages": [
+            30
           ]
         }
       ],
@@ -12694,6 +13496,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "mi-thuat-cultural-studies",
+      "term_en": "cultural studies",
+      "term_vi": "Văn hoá học",
+      "term_vi_display": "Văn hoá học",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "An interdisciplinary approach in art-historical research that examines visual art as a component of culture shaped by two-way interactions between society and art. It interprets artists, styles, and artworks through cultural values, community or regional identity, and socio-cultural causes to assess an artwork's historical place.",
+      "explanation_vi": "Cách tiếp cận trong nghiên cứu lịch sử mĩ thuật xem mĩ thuật là một thành tố của văn hoá vận động theo các quy luật tương tác hai chiều giữa xã hội và nghệ thuật. Hướng tiếp cận này đánh giá tác giả, phong cách và vị trí tác phẩm dựa trên giá trị văn hoá, bản sắc cộng đồng, vùng miền theo quan niệm \"xã hội nào, nghệ thuật ấy\".",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): tìm hiểu cách tiếp cận mĩ thuật trên cơ sở văn hoá học trong nghiên cứu lịch sử mĩ thuật.",
+          "disciplines": [
+            "Hóa học",
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, B1 (Mục Nhận biết), tr. 9",
+          "book": "SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            9
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "hoa-hoc-decantation",
@@ -14629,6 +15469,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 3 (Mục III.1b): Mô tả cấu tạo lớp điện kép trên bề mặt nhân keo đất.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -14653,6 +15501,17 @@
           "section": "II.3.a",
           "printed_pages": [
             71
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B3 (Mục III.1b), tr. 21",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "III.1b",
+          "printed_pages": [
+            21
           ]
         }
       ],
@@ -16568,6 +17427,287 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "sinh-hoc-environmental-pollution",
+      "term_en": "environmental pollution",
+      "term_vi": "Ô nhiễm môi trường",
+      "term_vi_display": "Ô nhiễm môi trường",
+      "aliases_vi": [],
+      "origin_discipline": "Sinh học",
+      "explanation_en": "A condition in which air, water sources, and soil are contaminated with fine particulate matter or toxic wastes and emissions such as CO and NO₂, severely harming human health—increasing risks of acute lower respiratory infections, stroke, heart disease, lung cancer, and digestive illnesses—while degrading agricultural production, produce quality, and animal life through the food chain.",
+      "explanation_vi": "Tình trạng không khí, nguồn nước và đất bị nhiễm bụi mịn hoặc các chất thải, khí thải chứa thành phần độc hại như CO, NO₂, gây ảnh hưởng nghiêm trọng tới sức khoẻ con người (tăng nguy cơ nhiễm khuẩn đường hô hấp dưới, đột quỵ, đau tim, ung thư phổi, bệnh đường tiêu hoá) đồng thời tác động xấu đến sản xuất nông nghiệp, chất lượng nông sản và động vật qua chuỗi thức ăn.",
+      "alt_explanations": [
+        {
+          "source_label": "SGK Khoa học tự nhiên 8",
+          "explanation_en": "The alteration of the physical, chemical, or biological properties of environmental components in violation of technical environmental regulations and standards, causing adverse effects on human health, living organisms, and nature.",
+          "explanation_vi": "Sự biến đổi tính chất vật lí, hoá học, sinh học của thành phần môi trường không phù hợp với quy chuẩn kĩ thuật môi trường và tiêu chuẩn môi trường, gây ảnh hưởng xấu đến sức khoẻ con người, sinh vật và tự nhiên."
+        },
+        {
+          "source_label": "SGK Địa lí 12",
+          "explanation_en": "The adverse alteration of living-environment quality caused by waste accumulation across air, water, and soil media. In Vietnam, pollution is increasingly acute in the air (particularly fine particulate matter in major cities and industrial zones) and in water bodies (across certain river sections, groundwater, and marine waters).",
+          "explanation_vi": "Tình trạng biến đổi bất lợi chất lượng không gian sống do tác động của các chất thải đối với môi trường không khí, nước và đất. Tại Việt Nam, mức độ ô nhiễm ngày càng gia tăng ở một số khu vực, đáng chú ý nhất là ô nhiễm không khí (đặc biệt là bụi mịn tại các thành phố lớn, khu công nghiệp) và ô nhiễm nước (ở một số đoạn sông, nước ngầm, nước biển)."
+        },
+        {
+          "source_label": "SGK Lịch sử và Địa lí 6",
+          "explanation_en": "An adverse alteration in the properties of the natural environment (air, water, and soil) that violates environmental standards, typically resulting from the release of dust, emissions, liquid effluents, and solid waste.",
+          "explanation_vi": "Sự biến đổi tính chất của môi trường tự nhiên (khí quyển, nước, đất) theo hướng xấu đi và vi phạm các tiêu chuẩn môi trường, thường phát sinh khi bụi, khí thải, chất thải lỏng và chất thải rắn bị xả vào tự nhiên."
+        }
+      ],
+      "contexts": [
+        {
+          "raw": "Giáo dục Kinh tế và Pháp luật lớp 8, Bài 5 (Mục 1.a): phân tích thực trạng và hệ luỵ nghiêm trọng của ô nhiễm không khí, nước, đất để thấy tính cấp bách của việc bảo vệ môi trường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Khoa học tự nhiên lớp 8, Bài 47 (Mục II.1): Sự suy giảm chất lượng môi trường sống do chất thải, hoá chất bảo vệ thực vật, chất phóng xạ và vi sinh vật gây bệnh.",
+          "disciplines": [
+            "Sinh học"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 47"
+        },
+        {
+          "raw": "Địa lí lớp 10, Bài 39 (Mục 1.b, Em có biết?): Giải thích khái niệm ô nhiễm môi trường dựa trên sự biến đổi tính chất thành phần môi trường không phù hợp quy chuẩn.",
+          "disciplines": [
+            "Địa lí"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 39"
+        },
+        {
+          "raw": "Địa lí lớp 12, Bài 5 (Mục II.1): Phân tích hiện trạng và nguyên nhân ô nhiễm không khí, nước và đất ở Việt Nam.",
+          "disciplines": [
+            "Địa lí"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Lịch sử và Địa lí lớp 6, Bài 28 (Mục 2): Phân tích tác động tiêu cực của sản xuất và sinh hoạt con người làm suy giảm chất lượng môi trường sống.",
+          "disciplines": [
+            "Địa lí",
+            "Lịch sử"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 28"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái biến đổi xấu của các thành phần môi trường do tự nhiên và chủ yếu từ hoạt động con người.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 14 (Mục II.1): Định nghĩa ô nhiễm môi trường và phân loại yếu tố vật lí, hoá học, vi sinh vật.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): thiết kế công cụ, tiến hành khảo sát nguyên nhân gây ô nhiễm môi trường và tuyên truyền phòng chống ô nhiễm tại địa bàn sinh sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDCD 8 KNTT, B5, tr. 25",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": null,
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25, 26",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": "1.a",
+          "printed_pages": [
+            25,
+            26
+          ]
+        },
+        {
+          "raw": "SGK GDCD 8 KNTT, B5 (Mục 1.a), tr. 25",
+          "book": "SGK GDCD 8 KNTT",
+          "unit": "giao_duc_cong_dan_8",
+          "group": null,
+          "lesson": "B5",
+          "section": "1.a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "II.1",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "II.2.a",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B47",
+          "section": "I.3",
+          "printed_pages": [
+            192
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109",
+          "book": "SGK Địa lí 10 KNTT",
+          "unit": "dia_10",
+          "group": "Phần ba",
+          "lesson": "B39",
+          "section": "1.b",
+          "printed_pages": [
+            109
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109",
+          "book": "SGK Địa lí 10 KNTT",
+          "unit": "dia_10",
+          "group": "Phần ba",
+          "lesson": "B39",
+          "section": "2.a",
+          "printed_pages": [
+            109
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5, tr. 28",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": null,
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.2), tr. 30",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": "I.2",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Địa lí 12 KNTT, Phần 1, B5 (Mục I.3), tr. 30",
+          "book": "SGK Địa lí 12 KNTT",
+          "unit": "dia_12",
+          "group": "Phần 1",
+          "lesson": "B5",
+          "section": "I.3",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193",
+          "book": "SGK Lịch sử và Địa lí 6 KNTT",
+          "unit": "ls_va_dl_6",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            193
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 07, B28 (Mục 2), tr. 186",
+          "book": "SGK Lịch sử và Địa lí 6 KNTT",
+          "unit": "ls_va_dl_6",
+          "group": "Phần Địa lí, Chương 07",
+          "lesson": "B28",
+          "section": "2",
+          "printed_pages": [
+            186
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B14 (Mục II.1), tr. 70",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B14",
+          "section": "II.1",
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Sinh-hoc.md"
+    },
+    {
       "id": "sinh-hoc-enzyme",
       "term_en": "enzyme",
       "term_vi": "Enzyme",
@@ -18286,6 +19426,64 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-ferrous-metal",
+      "term_en": "ferrous metal",
+      "term_vi": "Kim loại đen",
+      "term_vi_display": "Kim loại đen (Sắt và hợp kim của sắt)",
+      "aliases_vi": [
+        "Sắt và hợp kim của sắt"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Iron (Fe) and iron-carbon alloys divided by carbon content into steel (≤ 2.14% C) and cast iron (> 2.14% C). Used extensively in mechanical engineering because of lower cost than non-ferrous metals, though susceptible to oxidation and corrosion.",
+      "explanation_vi": "Sắt (Fe) và các hợp kim chủ yếu của sắt với carbon, chia theo tỉ lệ carbon thành thép (≤ 2,14% C) và gang (> 2,14% C). Nhóm vật liệu này được dùng phổ biến nhất trong cơ khí do giá thành rẻ hơn kim loại màu nhưng dễ bị oxi hoá và ăn mòn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Phân biệt kim loại đen thành gang và thép dựa vào tỉ lệ carbon.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục I, II.3): Phân loại sắt và hợp kim của sắt cùng tính chất hoá học đặc trưng.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục I), tr. 21",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "I",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-fibre",
@@ -20344,6 +21542,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 4a): nhận biết vai trò phân giải đường glucose trong cung cấp năng lượng cho vận động tốc độ.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): vận dụng bổ sung đường glucose nhằm duy trì năng lực vận động và phục hồi trong luyện tập sức nhanh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -20434,6 +21648,28 @@
           "section": "II.2.a",
           "printed_pages": [
             133
+          ]
+        },
+        {
+          "raw": "SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 4a, tr. 7",
+          "book": "SGK GDTC 8 KNTT",
+          "unit": "gdtc_8",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "4a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.2",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -25719,6 +26955,145 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 4 (Mục I.3): Vai trò và nguồn cung cấp chính của nhóm thực phẩm giàu chất béo.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.2): Vai trò sinh lí, ứng dụng chế biến và nhu cầu khuyến nghị của lipid.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết chất béo là chất dinh dưỡng thiết yếu và các nguồn thực phẩm cung cấp chất béo.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 2, 3, 4b): xác định vai trò và tỉ lệ lipid trong khẩu phần luyện tập TDTT và luyện tập sức bền.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): phân tích vai trò nguồn lipid dự trữ và tác hại của chế độ ăn quá nhiều lipid đối với sức bền.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.b): tìm hiểu vai trò sinh lí, nguồn thực phẩm động vật – thực vật và nhu cầu chất béo hằng ngày của lứa tuổi vị thành niên.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.3): phân biệt chất béo không bão hoà và chất béo bão hoà cùng tỉ lệ khuyến nghị trong dinh dưỡng thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại ba nhóm chất béo, tính nhu cầu theo trọng lượng cơ thể và vai trò năng lượng dự trữ khi hoạt động thể lực kéo dài.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.c, Mục II.2.c): nguồn thực phẩm, vai trò và hậu quả thừa, thiếu chất béo.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo tế bào, hoà tan vitamin và cung cấp năng lượng kéo dài của lipid.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): vai trò dự trữ năng lượng ưa khí và tác hại của chế độ ăn nhiều lipid đối với sức bền.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.b): Tìm hiểu vai trò, nguồn thực phẩm và nhu cầu chất béo cho tuổi vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.3): Phân biệt chất béo không bão hoà và chất béo bão hoà trong dinh dưỡng thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Tìm hiểu ba loại chất béo, giá trị năng lượng và vai trò dự trữ năng lượng trong hoạt động thể lực.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.c, II.2.c): nguồn thực phẩm, vai trò tích trữ năng lượng, bảo vệ cơ thể và ảnh hưởng của thừa, thiếu chất béo.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò cấu tạo tế bào, dung môi hoà tan vitamin và cung cấp năng lượng cho môn thể thao kéo dài.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): ba nhóm chất béo, mức năng lượng 9 kcal/g và tỉ lệ chất béo hợp lí trong khẩu phần.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -25879,6 +27254,241 @@
           "section": "III.2",
           "printed_pages": [
             126
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.3), tr. 23",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "I.3",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.2), tr. 6–7",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 2–4, tr. 5, 7",
+          "book": "SGK GDTC 8 KNTT",
+          "unit": "gdtc_8",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2–4",
+          "printed_pages": [
+            5,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 9",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.2",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.b, tr. 7",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.b",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.3, tr. 7",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.3",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 7, 10",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1–2.2",
+          "printed_pages": [
+            7,
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.c, tr. 8",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.1.c",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.c, tr. 9",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.2.c",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.b, tr. 7",
+          "book": "SGK GDTC 10 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.b",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.3, tr. 7",
+          "book": "SGK GDTC 11 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.3",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7–8",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.c, tr. 8",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.c",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.c, tr. 9",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.2.c",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -28283,6 +29893,83 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "sinh-hoc-microbial-biopesticide",
+      "term_en": "microbial biopesticide",
+      "term_vi": "Thuốc trừ sâu vi sinh",
+      "term_vi_display": "Thuốc trừ sâu vi sinh",
+      "aliases_vi": [],
+      "origin_discipline": "Sinh học",
+      "explanation_en": "A plant-protection product manufactured from microorganisms capable of inhibiting the development of crop pests and pathogens to replace chemical pesticides, effectively controlling pests and diseases without harming the environment or leaving toxic chemical residues dangerous to humans and livestock.",
+      "explanation_vi": "Chế phẩm bảo vệ thực vật được sản xuất từ các vi sinh vật có khả năng ức chế sự phát triển của sâu, bệnh gây hại cây trồng nhằm thay thế thuốc trừ sâu hoá học, vừa diệt trừ sâu bệnh hiệu quả vừa không gây hại môi trường và tránh tồn dư hoá chất gây độc cho người, vật nuôi.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Sinh học lớp 10, Bài 22 (Mục II.2.a): Ứng dụng công nghệ vi sinh vật trong phòng trừ sâu bệnh hại cây trồng thân thiện với môi trường.",
+          "disciplines": [
+            "Sinh học"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 18 (Mục III.3): Tổng hợp ưu điểm và hạn chế chung của các chế phẩm vi sinh vật phòng trừ sâu, bệnh hại.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 18"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 26 (Mục IV): Khuyến khích sử dụng thuốc bảo vệ thực vật sinh học thay thế dần thuốc hoá học để bảo vệ môi trường.",
+          "disciplines": [
+            "Hóa học",
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 26"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Sinh học 10 KNTT, Chương 06, B22 (Mục II.2.a), tr. 133",
+          "book": "SGK Sinh học 10 KNTT",
+          "unit": "sinh_10",
+          "group": "Chương 06",
+          "lesson": "B22",
+          "section": "II.2.a",
+          "printed_pages": [
+            133
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B18 (Mục III.3 – Thông tin bổ sung), tr. 94",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương V",
+          "lesson": "B18",
+          "section": "III.3 – Thông tin bổ sung",
+          "printed_pages": [
+            94
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VIII, B26 (Mục IV), tr. 136",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương VIII",
+          "lesson": "B26",
+          "section": "IV",
+          "printed_pages": [
+            136
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Sinh-hoc.md"
+    },
+    {
       "id": "hoa-hoc-micronutrient-element",
       "term_en": "micronutrient element",
       "term_vi": "Nguyên tố vi lượng",
@@ -28344,6 +30031,43 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "cong-nghe-micronutrient-fertilizer",
+      "term_en": "micronutrient fertilizer",
+      "term_vi": "Phân vi lượng",
+      "term_vi_display": "Phân vi lượng",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A category of chemical fertilizer containing trace nutrient elements required by crops. It belongs to the main group of industrially manufactured chemical fertilizers.",
+      "explanation_vi": "Loại phân bón hoá học có chứa các nguyên tố vi lượng cần thiết cho sự sinh trưởng và phát triển của cây trồng. Đây là một trong các loại chính thuộc nhóm phân bón hoá học sản xuất theo quy trình công nghiệp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1a): Giới thiệu phân vi lượng trong phân loại phân bón hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1a), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1a",
+          "printed_pages": [
+            42
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "hoa-hoc-mineral",
       "term_en": "mineral",
       "term_vi": "Khoáng chất",
@@ -28394,6 +30118,64 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-mixed-fertilizer",
+      "term_en": "mixed fertilizer",
+      "term_vi": "Phân hỗn hợp",
+      "term_vi_display": "Phân hỗn hợp (phân hỗn hợp NPK)",
+      "aliases_vi": [
+        "phân hỗn hợp NPK"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A chemical fertilizer containing two or more plant nutrient elements, exemplified by mixed NPK fertilizer. It can be applied either for basal fertilization or for top-dressing.",
+      "explanation_vi": "Loại phân bón hoá học có chứa hai hoặc nhiều nguyên tố dinh dưỡng, tiêu biểu là phân hỗn hợp NPK. Loại phân này có thể sử dụng để bón lót hoặc bón thúc cho cây trồng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1a): Xác định phân hỗn hợp trong nhóm phân bón hoá học phổ biến.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục I.1): Nêu cách sử dụng phân hỗn hợp NPK trong trồng trọt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1a), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1a",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I.1",
+          "printed_pages": [
+            44
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-mixture",
@@ -29959,6 +31741,153 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "sinh-hoc-natural-enemy",
+      "term_en": "natural enemy",
+      "term_vi": "Thiên địch",
+      "term_vi_display": "Thiên địch",
+      "aliases_vi": [],
+      "origin_discipline": "Sinh học",
+      "explanation_en": "Naturally occurring organisms capable of suppressing pests or pathogens through biological control, used in agriculture as an alternative to chemical pesticides to protect crops and maintain ecological balance.",
+      "explanation_vi": "Các loài sinh vật tự nhiên có khả năng kìm hãm sinh vật gây hại hoặc tác nhân gây bệnh dựa trên hiện tượng khống chế sinh học, được sử dụng trong nông nghiệp thay cho thuốc hoá học để bảo vệ mùa màng và duy trì cân bằng tự nhiên.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Khoa học tự nhiên lớp 8, Bài 46 (Mục I.2): Biện pháp sinh học ứng dụng hiện tượng khống chế sinh học để bảo vệ mùa màng.",
+          "disciplines": [
+            "Sinh học"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 46"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 3 (Mục II.2d) và Bài 6 (Mục II.2d): bảo vệ và phát triển quần thể thiên địch phòng trừ sâu hại cây ăn quả.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 15 (Mục IV): Giới thiệu các loài sinh vật có ích làm kẻ thù tự nhiên của sâu, bệnh hại trong trồng trọt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 16 (Mục I.2.c): Ứng dụng kẻ thù tự nhiên như vịt, cá rô phi và bọ xít mù xanh để phòng trừ rầy nâu hại lúa.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 26 (Mục IV): Đề xuất sử dụng thiên địch thay thế dần thuốc hoá học nhằm hạn chế ô nhiễm môi trường.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 26"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.2), tr. 189",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B46",
+          "section": "I.2",
+          "printed_pages": [
+            189
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B46",
+          "section": "I.3",
+          "printed_pages": [
+            189
+          ]
+        },
+        {
+          "raw": "SGK Khoa học tự nhiên 8 KNTT, Chương 08, B46 (Mục I.3), tr. 189, 190",
+          "book": "SGK Khoa học tự nhiên 8 KNTT",
+          "unit": "khtn_8",
+          "group": "Chương 08",
+          "lesson": "B46",
+          "section": "I.3",
+          "printed_pages": [
+            189,
+            190
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B3 (Mục II.2d), tr. 25",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "II.2d",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B6 (Mục II.2d), tr. 51",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B6",
+          "section": "II.2d",
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B15 (Mục IV – Thông tin bổ sung), tr. 79",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương V",
+          "lesson": "B15",
+          "section": "IV – Thông tin bổ sung",
+          "printed_pages": [
+            79
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương V, B16 (Mục I.2.c), tr. 82",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương V",
+          "lesson": "B16",
+          "section": "I.2.c",
+          "printed_pages": [
+            82
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VIII, B26 (Mục IV), tr. 136",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương VIII",
+          "lesson": "B26",
+          "section": "IV",
+          "printed_pages": [
+            136
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Sinh-hoc.md"
+    },
+    {
       "id": "hoa-hoc-natural-fiber",
       "term_en": "natural fiber",
       "term_vi": "Tơ thiên nhiên",
@@ -31321,6 +33250,38 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục Thông tin bổ sung): vai trò sinh lí và thời điểm ưu tiên bón phân đạm cho cây ăn quả.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1): Nêu đặc điểm hàm lượng dinh dưỡng và độ hoà tan của phân đạm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục I.1): Hướng dẫn sử dụng phân đạm chủ yếu để bón thúc.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành nhận biết phân đạm bằng độ tan, đốt trên đèn cồn và thuốc thử.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 10"
         }
       ],
       "disambiguation_notes": [],
@@ -31355,6 +33316,51 @@
           "lesson": "B12",
           "section": "II.2",
           "printed_pages": [
+            54
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục Thông tin bổ sung), tr. 9",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I.1",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53–54",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B10",
+          "section": "2",
+          "printed_pages": [
+            53,
             54
           ]
         }
@@ -31680,6 +33686,65 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-non-ferrous-metal",
+      "term_en": "non-ferrous metal",
+      "term_vi": "Kim loại màu",
+      "term_vi_display": "Kim loại màu (Kim loại và hợp kim màu)",
+      "aliases_vi": [
+        "Kim loại và hợp kim màu"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Metals other than iron and steel—such as aluminium (Al), copper (Cu), nickel (Ni), zinc (Zn), and chromium (Cr)—typically used as alloys valued for high ductility, strength, corrosion resistance, conductivity, and decorative appeal.",
+      "explanation_vi": "Các kim loại ngoài sắt và hợp kim của sắt như nhôm (Al), đồng (Cu), nickel (Ni), kẽm (Zn), chromium (Cr) và hợp kim của chúng, thường có độ dẻo cao, chống ăn mòn tốt, ít bị oxi hoá và mang giá trị trang trí cao.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Khái niệm kim loại màu và ứng dụng dạng hợp kim.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục I, II): Đặc tính cơ học, hoá học và công nghệ của kim loại và hợp kim màu.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục I), tr. 21",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "I",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-non-metal",
@@ -33445,6 +35510,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.2): Định nghĩa, liệt kê các loại phổ biến và phân tích đặc điểm phân bón hữu cơ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục II): Trình bày cách sử dụng và các phương pháp ủ bảo quản phân bón hữu cơ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
         }
       ],
       "disambiguation_notes": [],
@@ -33458,6 +35539,29 @@
           "section": "III",
           "printed_pages": [
             55
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.2), tr. 42–43",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.2",
+          "printed_pages": [
+            42,
+            43
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục II), tr. 46",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "II",
+          "printed_pages": [
+            46
           ]
         }
       ],
@@ -35845,6 +37949,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 6 (Mục I.1a): Hướng dẫn chuẩn bị và sử dụng máy đo pH trong thực hành xác định độ chua của đất.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -35891,6 +38003,28 @@
           "section": "III.2",
           "printed_pages": [
             8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B6 (Mục I.1a), tr. 33",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "I.1a",
+          "printed_pages": [
+            33
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B6 (Mục I.2), tr. 34",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "I.2",
+          "printed_pages": [
+            34
           ]
         }
       ],
@@ -36211,6 +38345,30 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1): Nêu đặc điểm khó hoà tan và hàm lượng dinh dưỡng của phân lân.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục I.1): Hướng dẫn bón lót phân lân và ủ cùng phân bón hữu cơ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 10 (Mục 2a): Phân biệt phân lân dựa vào đặc điểm hoà tan rất ít hoặc không tan trong nước.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 10"
         }
       ],
       "disambiguation_notes": [],
@@ -36246,6 +38404,50 @@
           "section": "II.2",
           "printed_pages": [
             54
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I.1",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục II.1), tr. 46",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "II.1",
+          "printed_pages": [
+            46
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2a), tr. 53",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B10",
+          "section": "2a",
+          "printed_pages": [
+            53
           ]
         }
       ],
@@ -36760,6 +38962,43 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-physiologically-acidic-fertilizer",
+      "term_en": "physiologically acidic fertilizer",
+      "term_vi": "Phân hoá học chua sinh lí",
+      "term_vi_display": "Phân hoá học chua sinh lí",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A group of chemical fertilizers such as ammonium sulfate and potassium chloride whose cations (NH₄⁺, K⁺) are adsorbed by soil colloids and absorbed by crops while leaving behind acidic anions (SO₄²⁻, Cl⁻). These residual anions form H₂SO₄ and HCl in soil, causing soil acidification.",
+      "explanation_vi": "Nhóm phân bón hoá học như ammonium sulfate, potassium chloride mà khi bón vào đất, các cation NH₄⁺, K⁺ được keo đất và cây trồng hấp phụ, để lại gốc SO₄²⁻ và Cl⁻. Các gốc acid này tạo thành H₂SO₄ và HCl trong đất, là một nguyên nhân gây chua đất.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.1a): Giải thích cơ chế gây chua đất của phân hoá học chua sinh lí.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B4 (Mục II.1a), tr. 24",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.1a",
+          "printed_pages": [
+            24
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "hoa-hoc-pi-bond",
       "term_en": "pi bond",
       "term_vi": "Liên kết $\\pi$",
@@ -37064,6 +39303,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 32"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.2): Nguồn gốc tổng hợp và phân loại chất dẻo trong vật liệu cơ khí.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -37177,6 +39424,17 @@
           "section": "I.3",
           "printed_pages": [
             142
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.2), tr. 36",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.2",
+          "printed_pages": [
+            36
           ]
         }
       ],
@@ -38291,6 +40549,38 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục Thông tin bổ sung): vai trò và thời điểm tăng cường bón phân kali cho cây ăn quả.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục II.1): Giới thiệu đặc điểm hàm lượng dinh dưỡng của phân kali.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 8 (Mục I.1): Nêu cách bón thúc phân kali và yêu cầu bón vôi khi bón liên tục nhiều năm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành phân biệt phân kali qua độ tan, ngọn lửa đèn cồn và thuốc thử BaCl₂.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 10"
         }
       ],
       "disambiguation_notes": [],
@@ -38327,9 +40617,110 @@
           "printed_pages": [
             54
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục Thông tin bổ sung), tr. 9",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "II.1",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B8",
+          "section": "I.1",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53–54",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B10",
+          "section": "2",
+          "printed_pages": [
+            53,
+            54
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "cong-nghe-pre-harvest-interval",
+      "term_en": "pre-harvest interval",
+      "term_vi": "Thời gian cách li",
+      "term_vi_display": "Thời gian cách li",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The mandatory waiting period between the final spraying or broadcasting of chemical pesticides and crop harvest to ensure produce safety.",
+      "explanation_vi": "Khoảng thời gian bắt buộc phải ngừng phun, rắc thuốc bảo vệ thực vật tính từ lần sử dụng thuốc cuối cùng cho đến khi thu hoạch nông sản nhằm đảm bảo an toàn thực phẩm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 7, Bài 3 (Mục Thông tin bổ sung): yêu cầu đảm bảo thời gian cách li khi sử dụng thuốc hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 6 (Mục II.2d): dừng phun thuốc đảm bảo cách li an toàn trước khi thu hoạch sầu riêng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 6"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương I, B3 (Mục Thông tin bổ sung), tr. 18",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B6 (Mục II.2d), tr. 52",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B6",
+          "section": "II.2d",
+          "printed_pages": [
+            52
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "sinh-hoc-prebiotic-evolution",
@@ -39016,6 +41407,155 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 4 (Mục I.2): Vai trò cấu trúc cơ thể và nguồn thực phẩm giàu chất đạm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 1 (Mục I.1): Thành phần cấu tạo, phân loại nguồn gốc, vai trò sinh lí và nhu cầu khuyến nghị của protein.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 7 (Mục III.2b): Vai trò và đơn vị tính của chỉ số protein trong tiêu chuẩn ăn.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết nhóm chất đạm và phân biệt nguồn cung cấp đạm động vật, đạm thực vật.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 2, 3, 4c): xác định tỉ lệ năng lượng từ protein trong khẩu phần chung và nhu cầu phát triển cơ khi tập sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): xác định định mức protein theo cân nặng và tổng năng lượng cho luyện tập sức nhanh và sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.c): tìm hiểu vai trò cấu tạo cơ xương, kháng thể, nguồn thực phẩm và nhu cầu chất đạm cho học sinh vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.2): phân tích tác dụng phục hồi cơ, dự trữ glycogen và cách chọn nguồn protein ít chất béo bão hoà trong dinh dưỡng thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại đạm động vật, đạm thực vật, tính nhu cầu năng lượng và bổ sung chất đạm sau tập luyện.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.a, Mục II.2.a): phân loại, vai trò và ảnh hưởng của việc thừa, thiếu chất đạm.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo tế bào, miễn dịch và sinh năng lượng của protein đối với người tập thể thao.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): tác dụng phát triển cơ bắp và phục hồi mô cơ của protein trong các môn thể thao sức mạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.c): Tìm hiểu vai trò cấu trúc, miễn dịch, nguồn thực phẩm và nhu cầu chất đạm tuổi vị thành niên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.2): Tìm hiểu vai trò phục hồi cơ của chất đạm và lưu ý chọn thực phẩm ít chất béo bão hoà.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Phân loại đạm động vật, đạm thực vật và bổ sung chất đạm sau tập luyện sức mạnh.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.a, II.2.a): phân loại đạm động vật, đạm thực vật, vai trò tăng trưởng và hậu quả thừa, thiếu chất đạm.",
+          "disciplines": [
+            "Sinh học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò cấu tạo, miễn dịch và cung cấp năng lượng dự phòng của chất đạm trong tập luyện thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): mức năng lượng 4 kcal/g, nhu cầu theo cân nặng và bổ sung chất đạm sau tập luyện hỗ trợ phát triển cơ bắp.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -39208,6 +41748,255 @@
           "printed_pages": [
             125,
             126
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.2), tr. 23",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "I.2",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 5–6",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục III.2b), tr. 42",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "III.2b",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 2–4, tr. 5, 7–8",
+          "book": "SGK GDTC 8 KNTT",
+          "unit": "gdtc_8",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2–4",
+          "printed_pages": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8–9",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.2",
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.c",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.2, tr. 7",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 8, 10",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1–2.2",
+          "printed_pages": [
+            8,
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.a, tr. 7",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.1.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.a, tr. 8",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.2.a",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7",
+          "book": "SGK GDTC 10 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "III.1.c",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 6–7",
+          "book": "SGK GDTC 11 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 8",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.a, tr. 7",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.a, tr. 8",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.2.a",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 6",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7–8",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -40121,6 +42910,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bảng giải thích thuật ngữ: Giải thích thuật ngữ nguyên liệu thô gắn với phân tích vòng đời sản phẩm (trang 112).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -40156,6 +42953,17 @@
           "section": "II",
           "printed_pages": [
             46
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 135",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            135
           ]
         }
       ],
@@ -40944,6 +43752,80 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "mi-thuat-regenerated-fiber",
+      "term_en": "regenerated fiber",
+      "term_vi": "Sợi vải nhân tạo",
+      "term_vi_display": "Sợi vải nhân tạo",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "One of the two categories of chemical textile fibers, derived from natural plant raw materials such as bamboo, wood, and thin-walled bamboo (nứa).",
+      "explanation_vi": "Một trong hai nhóm thuộc chất liệu vải sợi hoá học, có nguồn gốc chế biến từ các nguyên liệu tự nhiên như tre, gỗ và nứa.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): phân biệt sợi vải nhân tạo với sợi vải tổng hợp trong nhóm chất liệu vải sợi hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
+      "id": "cong-nghe-regenerated-fiber-fabric",
+      "term_en": "regenerated fiber fabric",
+      "term_vi": "Vải sợi nhân tạo",
+      "term_vi_display": "Vải sợi nhân tạo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A chemical fiber fabric woven from fibers derived from natural woody materials such as wood, bamboo, and reeds (including viscose and acetate), characterized by high moisture absorption, cool breathability, and low wrinkling.",
+      "explanation_vi": "Loại vải sợi hoá học dệt từ sợi có nguồn gốc gỗ, tre, nứa (như sợi viscose, sợi acetate), có độ hút ẩm cao, mặc thoáng mát và ít bị nhàu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 6, Bài 7 (Mục IV): Đặc điểm của vải sợi nhân tạo trong nhóm vải sợi hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B7 (Mục IV), tr. 43",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "IV",
+          "printed_pages": [
+            43
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "hoa-hoc-reinforcement",
       "term_en": "reinforcement",
       "term_vi": "Vật liệu cốt",
@@ -41582,6 +44464,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 32"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.2): Đặc điểm và ứng dụng của cao su trong cơ khí.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 5 (Mục III.3): Phân loại nguồn gốc, thông số đàn hồi và công dụng cơ khí của cao su.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 5"
         }
       ],
       "disambiguation_notes": [],
@@ -41683,6 +44581,28 @@
           "section": "I.3",
           "printed_pages": [
             142
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.2), tr. 36",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.2",
+          "printed_pages": [
+            36
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục III.3), tr. 27",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B5",
+          "section": "III.3",
+          "printed_pages": [
+            27
           ]
         }
       ],
@@ -44974,6 +47894,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Giới thiệu thành phần cấu tạo của inox (thép không gỉ).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -45009,6 +47937,17 @@
           "section": "II.2",
           "printed_pages": [
             97
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
           ]
         }
       ],
@@ -45997,6 +48936,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 20"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 6 (Mục II.1): Phân biệt thép với gang theo tỉ lệ carbon, đặc điểm và ứng dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục II.4): Tính công nghệ đặc trưng của thép trong gia công cơ khí.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [
@@ -46089,6 +49044,28 @@
           "section": "II.2",
           "printed_pages": [
             97
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương II",
+          "lesson": "B6",
+          "section": "II.1",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục II.4), tr. 22",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "II.4",
+          "printed_pages": [
+            22
           ]
         }
       ],
@@ -48011,6 +50988,101 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "mi-thuat-synthetic-fiber",
+      "term_en": "synthetic fiber",
+      "term_vi": "Sợi vải tổng hợp",
+      "term_vi_display": "Sợi vải tổng hợp (Sợi tổng hợp)",
+      "aliases_vi": [
+        "Sợi tổng hợp"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "One of the two categories of chemical textile fibers, synthesized from petroleum and coal. Woven into tightly structured, lightweight, durable, water-resistant fabrics, it is widely used in functional fashion accessories such as backpacks, handbags, and shoes as well as blended apparel textiles.",
+      "explanation_vi": "Một trong hai nhóm thuộc chất liệu vải sợi hoá học, có nguồn gốc tổng hợp từ dầu mỏ và than đá. Sợi tổng hợp thường dùng dệt các loại vải xốp nhẹ, đan khít, bền chắc và chống thấm nước tốt cho phụ kiện có công năng cao như ba lô, túi xách, giày dép hoặc pha trộn trong vải may mặc.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Khám phá): nêu vai trò của sợi tổng hợp nhân tạo trong cấu tạo vải may phụ kiện có độ bền và khả năng chống thấm cao.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): xác định nguồn gốc dầu mỏ, than đá của sợi vải tổng hợp trong nhóm chất liệu vải sợi hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế thời trang KNTT, B2 (Mục Khám phá), tr. 22",
+          "book": "SGK Mĩ thuật 11 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
+      "id": "cong-nghe-synthetic-fiber-fabric",
+      "term_en": "synthetic fiber fabric",
+      "term_vi": "Vải sợi tổng hợp",
+      "term_vi_display": "Vải sợi tổng hợp",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A chemical fiber fabric woven from fibers derived from coal or petroleum (such as nylon and polyester), characterized by durability, attractive appearance, quick drying, and crease resistance, but low moisture absorbency and poor breathability.",
+      "explanation_vi": "Loại vải sợi hoá học dệt từ sợi có nguồn gốc than đá hoặc dầu mỏ (như sợi nylon, sợi polyester), có đặc điểm bền, đẹp, giặt nhanh khô, không nhàu nhưng độ hút ẩm thấp và mặc không thoáng mát.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 6, Bài 7 (Mục IV): Đặc điểm của vải sợi tổng hợp trong nhóm vải sợi hoá học.",
+          "disciplines": [
+            "Hóa học",
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B7 (Mục IV), tr. 43",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "IV",
+          "printed_pages": [
+            43
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "hoa-hoc-synthetic-fibre",
@@ -50819,6 +53891,285 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "gdtc-water-physical-education",
+      "term_en": "water (physical education)",
+      "term_vi": "Nước",
+      "term_vi_display": "Nước (Nước uống)",
+      "aliases_vi": [
+        "Nước uống"
+      ],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The primary constituent of the human body that regulates body temperature, supplies beneficial minerals when clean, participates in cellular nutrient metabolism, eliminates toxins, and facilitates heat exchange with the environment. In physical education, adequate clean water intake prevents dehydration, cramps, and exhaustion, while safe water environments support shallow-water drills, swimming, and diving to develop strength, endurance, and respiratory capacity.",
+      "explanation_vi": "Thành phần chủ yếu của cơ thể có vai trò điều hoà thân nhiệt, cung cấp khoáng chất có lợi (khi là nước sạch), tham gia chuyển hoá chất dinh dưỡng cho tế bào, đào thải độc tố và trao đổi nhiệt với môi trường. Trong giáo dục thể chất, uống đủ nước sạch giúp bù mồ hôi phòng tránh chuột rút và kiệt sức, đồng thời môi trường nước an toàn hỗ trợ tập luyện dưới nước cạn và bơi, lặn phát triển sức mạnh, sức bền và hô hấp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2, Mục 3): tìm hiểu vai trò sinh lí của nước và tầm quan trọng của việc uống đủ nước khi tập luyện.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục I, II.3): phân tích các yếu tố của môi trường nước, lợi ích của việc tập luyện trong nước và điều kiện bảo đảm an toàn.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 7,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.5): trình bày vai trò sinh lí của nước và nguyên tắc uống đủ nước để điều nhiệt, bù nước khi tập luyện thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 1.1, 2.2): hướng dẫn bù nước khi vận động dưới nắng và trước, trong, sau khi tập luyện, thi đấu.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.e, Mục II.2.d, Mục II.3.b): vai trò sinh lí của nước, tác hại mất nước và cách uống nước khi luyện tập TDTT.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò của nước trong chuyển hoá hoá học và duy trì hiệu quả vận động.",
+          "disciplines": [
+            "Hóa học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): yêu cầu bù đủ nước trong luyện tập thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.e, II.3.b): vai trò sinh lí của nước và phương pháp bổ sung nước trong luyện tập, thi đấu cầu lông.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò của nước uống đối với quá trình tiêu hoá, trao đổi chất và duy trì bài tập vận động.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.b): khuyến nghị uống đủ nước trước, trong và sau tập luyện để phòng tránh mất nước.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [
+        "Cần phân biệt với động từ water (tưới nước) trong Tiếng Anh."
+      ],
+      "sources": [
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 6",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 3, tr. 6",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục I, tr. 4",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3, tr. 6–7",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.3",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.5, tr. 8",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.5",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1.1, tr. 6",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.1",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.2",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.e, tr. 8",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.1.e",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.d, tr. 9",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.2.d",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.3.b, tr. 9",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "II.3.b",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 8",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 14",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.e, tr. 8",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.e",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.3.b, tr. 9",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.3.b",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            10
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "hoa-hoc-water-softening",
       "term_en": "water softening",
       "term_vi": "Làm mềm nước cứng",
@@ -50994,6 +54345,55 @@
         }
       ],
       "markdown_file": "Tu-dien-Hoa-hoc.md"
+    },
+    {
+      "id": "gdqp-va-an-weapon-of-mass-destruction",
+      "term_en": "weapon of mass destruction",
+      "term_vi": "Vũ khí huỷ diệt lớn",
+      "term_vi_display": "Vũ khí huỷ diệt lớn",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A category of weaponry capable of inflicting massive losses on an adversary's forces, war materiel, socio-economic infrastructure, and ecological environment, including chemical weapons and biological weapons.",
+      "explanation_vi": "Loại vũ khí có khả năng gây cho đối phương tổn thất lớn về lực lượng, phương tiện chiến tranh, cơ sở kinh tế – xã hội và môi trường sinh thái, bao gồm vũ khí hoá học và vũ khí sinh học.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục I.1) và Bảng giải thích một số thuật ngữ: khái niệm bao quát vũ khí hoá học và vũ khí sinh học.",
+          "disciplines": [
+            "Hóa học",
+            "Sinh học",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục I.1), tr. 37",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, Bảng giải thích một số thuật ngữ, tr. 83",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            83
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "hoa-hoc-wire-gauze",

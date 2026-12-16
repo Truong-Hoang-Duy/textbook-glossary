@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Toán học",
-    "generated_at": "2026-11-23T01:19:46Z",
+    "generated_at": "2026-12-09T08:39:48Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,11 +23,14 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 1555,
+      "entries": 1571,
       "by_origin_discipline": {
+        "Công nghệ": 8,
         "Giáo dục Kinh tế và Pháp luật": 35,
+        "Giáo dục thể chất": 1,
         "Hóa học": 20,
         "Lịch sử": 2,
+        "Mĩ thuật": 7,
         "Sinh học": 11,
         "Tin học": 91,
         "Tiếng Anh": 7,
@@ -29,7 +38,7 @@
         "Vật lí": 60,
         "Địa lí": 4
       },
-      "multi_context_entries": 1416,
+      "multi_context_entries": 1426,
       "alt_explanation_entries": 191
     }
   },
@@ -6284,6 +6293,143 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "gdtc-basal-metabolic-rate",
+      "term_en": "basal metabolic rate",
+      "term_vi": "Chuyển hoá cơ bản",
+      "term_vi_display": "Chuyển hoá cơ bản (BMR; năng lượng tiêu hao cho chuyển hoá cơ sở; Nhu cầu năng lượng cho chuyển hoá cơ bản)",
+      "aliases_vi": [
+        "BMR",
+        "năng lượng tiêu hao cho chuyển hoá cơ sở",
+        "Nhu cầu năng lượng cho chuyển hoá cơ bản"
+      ],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The energy required to sustain cellular life, muscle tone, and vital organ functions at complete muscular rest, varying by age, sex, body weight, height, and ambient temperature. It is calculated as $\\text{BMR} = (13.397 \\times N) + (4.799 \\times C) - (5.677 \\times T) + 88.362$ for males and $\\text{BMR} = (9.247 \\times N) + (3.098 \\times C) - (4.330 \\times T) + 447.593$ for females, where $N$ is weight (kg), $C$ is height (cm), and $T$ is age (years).",
+      "explanation_vi": "Năng lượng cần thiết cho sự sống của tế bào, duy trì trương lực cơ và hoạt động của các cơ quan chức năng ở trạng thái hoàn toàn không vận động cơ bắp, phụ thuộc vào lứa tuổi, giới tính, trọng lượng, cấu trúc cơ thể và nhiệt độ môi trường. Chỉ số này được tính theo công thức $\\text{BMR} = (13,397 \\times N) + (4,799 \\times C) - (5,677 \\times T) + 88,362$ với nam và $\\text{BMR} = (9,247 \\times N) + (3,098 \\times C) - (4,330 \\times T) + 447,593$ với nữ ($N$: cân nặng kg, $C$: chiều cao cm, $T$: tuổi năm).",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1): tính toán chỉ số chuyển hoá cơ bản (BMR) theo cân nặng, chiều cao, tuổi và giới tính để xác định nhu cầu dinh dưỡng hằng ngày.",
+          "disciplines": [
+            "Toán học",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.b): định nghĩa năng lượng tiêu hao cho chuyển hoá cơ sở trong cấu thành nhu cầu dinh dưỡng.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): công thức tính BMR theo cân nặng, chiều cao, độ tuổi và giới tính để xác định nhu cầu năng lượng hằng ngày.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1): Tính chỉ số BMR làm cơ sở xác định tổng nhu cầu năng lượng tiêu hao hằng ngày của bản thân.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.b): phân biệt năng lượng tiêu hao cho chuyển hoá cơ sở và năng lượng cho hoạt động thể lực.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a): công thức tính chỉ số BMR theo giới tính, cân nặng, chiều cao và tuổi để xác định tổng nhu cầu năng lượng hằng ngày.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1, tr. 9",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.b, tr. 8",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 12",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 9",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.1",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 7–8",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.b",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 9",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "2.a",
+          "printed_pages": [
+            9
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "toan-hoc-base-of-a-cone",
       "term_en": "base of a cone",
       "term_vi": "Đáy của hình nón",
@@ -8171,6 +8317,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục II): Nền tảng toán học mô tả chức năng các cổng logic cơ bản trong điện tử số.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [],
@@ -8206,6 +8361,17 @@
           "section": "1.a",
           "printed_pages": [
             24
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 114",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "II",
+          "printed_pages": [
+            114
           ]
         }
       ],
@@ -9745,6 +9911,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2a): Vai trò trung tâm của CPU trong sơ đồ khối chức năng của vi điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
         }
       ],
       "disambiguation_notes": [],
@@ -9791,6 +9965,17 @@
           "section": null,
           "printed_pages": [
             21
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2a), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2a",
+          "printed_pages": [
+            131
           ]
         }
       ],
@@ -10400,6 +10585,74 @@
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
+    },
+    {
+      "id": "mi-thuat-character-analysis-chart",
+      "term_en": "character analysis chart",
+      "term_vi": "Bảng phân tích nhân vật",
+      "term_vi_display": "Bảng phân tích nhân vật",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A structured pre-production table used in costume design to catalog and categorize all characters in a script (lead, supporting, minor, and background extras) by historical setting, age, occupation, social status, living conditions, personality, and visual or clothing traits. It serves as the systematic foundation for developing historically accurate and character-specific costume concepts.",
+      "explanation_vi": "Bảng thống kê và tổng hợp có hệ thống các nhân vật trong kịch bản theo phân loại (chính, thứ, phụ, quần chúng), bối cảnh lịch sử, tuổi tác, nghề nghiệp, địa vị xã hội, hoàn cảnh sống, tính cách và đặc điểm ngoại hình, trang phục. Tài liệu này làm cơ sở trực tiếp để hoạ sĩ phục trang hình thành ý tưởng thiết kế trang phục nghệ thuật phù hợp cho từng nhân vật và nhóm nhân vật.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Em có biết và Mục Nhận biết): minh hoạ bảng phân tích, tổng hợp đặc điểm nhân vật trong kịch bản phim Chí Phèo và hướng dẫn thống kê, phân loại nhân vật theo giai tầng.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): đưa lập bảng phân tích nhân vật vào bước 3 của quy trình thiết kế trang phục và minh hoạ qua kịch bản chuyển thể Vợ nhặt.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Em có biết), tr. 15",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Nhận biết), tr. 16",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Nhận biết), tr. 23, 26",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            23,
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "toan-hoc-chart",
@@ -12264,6 +12517,83 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "cong-nghe-clock-signal",
+      "term_en": "clock signal",
+      "term_vi": "Xung nhịp",
+      "term_vi_display": "Xung nhịp (xung đồng hồ)",
+      "aliases_vi": [
+        "xung đồng hồ"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A periodic electrical pulse signal alternating strictly between two amplitude states, HIGH and LOW, used to coordinate and synchronize the exact sequence of data processing in digital circuits—especially synchronous sequential circuits—and microcontroller CPUs.",
+      "explanation_vi": "Tín hiệu xung điện chỉ có hai trạng thái biên độ là CAO và THẤP, được dùng làm tín hiệu tạo nhịp nhằm phối hợp chính xác và đồng bộ thứ tự xử lí dữ liệu trong các mạch điện tử số (đặc biệt là mạch điện tử số đồng bộ) và bộ xử lí trung tâm của vi điều khiển.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 22 (Mục II.2b): Xung đồng hồ điều khiển chuyển trạng thái các Flip-Flop trong bộ đếm nhị phân.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2a): Tín hiệu đồng bộ mọi hoạt động tính toán và truyền dữ liệu của CPU trong vi điều khiển.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bảng giải thích thuật ngữ: Định nghĩa khái niệm xung nhịp trong điện tử số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B22 (Mục II.2b), tr. 121",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B22",
+          "section": "II.2b",
+          "printed_pages": [
+            121
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2a), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2a",
+          "printed_pages": [
+            131
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 144",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            144
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "toan-hoc-closed-interval",
       "term_en": "closed interval",
       "term_vi": "Đoạn",
@@ -12408,6 +12738,15 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.3): Giới thiệu điện toán đám mây và vai trò trong điều khiển sản xuất thông minh.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -12498,6 +12837,28 @@
           "section": null,
           "printed_pages": [
             83
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.3), tr. 67",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.3",
+          "printed_pages": [
+            67
           ]
         }
       ],
@@ -19717,6 +20078,65 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "mi-thuat-costume-measurements",
+      "term_en": "costume measurements",
+      "term_vi": "Số đo diễn viên",
+      "term_vi_display": "Số đo diễn viên (Chỉ số đo trang phục)",
+      "aliases_vi": [
+        "Chỉ số đo trang phục"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A standardized set of fifteen physical body metrics taken from an actor—covering garment length, neck, chest, waist, hip, shoulder width, sleeve length, back waist drop, armhole, upper arm, elbow, wrist opening, head circumference (when making headwear such as a traditional wrapped turban), height, and weight—used to adjust costume designs for pattern construction. Accurate measurements ensure that performance garments fit comfortably for stage or camera movement while maintaining visual appeal, and in classroom practice may be scaled to peers or improvised mannequins.",
+      "explanation_vi": "Hệ thống 15 thông số cơ thể thực tế của diễn viên—gồm chiều dài áo, vòng cổ, vòng ngực, eo áo, vòng mông, ngang vai, dài tay áo, hạ eo sau, vòng nách, bắp tay trên, khuỷu tay, cửa tay, vòng đầu (khi làm khăn đóng), chiều cao và cân nặng—được tính toán để điều chỉnh bản vẽ sang dựng mẫu trang phục. Những chỉ số này giúp trang phục biểu diễn vừa vặn, thoải mái trong diễn xuất và bảo đảm thẩm mĩ, đồng thời trong học tập có thể lấy theo người mẫu trong nhóm hoặc tính tỉ lệ theo ma-nơ-canh.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): cung cấp bảng 15 chỉ số đo diễn viên kèm hướng dẫn đo và giải thích vai trò của việc lấy số đo thực tế khi dựng mẫu trang phục.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Vận dụng): hướng dẫn lấy số đo trên bạn cùng nhóm hoặc tính toán theo đúng tỉ lệ của mẫu ma-nơ-canh tự tạo.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Nhận biết), tr. 14, 17",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            14,
+            17
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Vận dụng), tr. 30",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Vận dụng",
+          "printed_pages": [
+            30
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "toan-hoc-cotangent-function",
       "term_en": "cotangent function",
       "term_vi": "Hàm số côtang",
@@ -23414,6 +23834,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 4 (Mục IV.5): Phương pháp xác định khối lượng riêng để nhận biết kim loại và hợp kim.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 5 (Mục IV.2): Khoảng giá trị khối lượng riêng của vật liệu phi kim loại.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 5"
         }
       ],
       "disambiguation_notes": [],
@@ -23483,6 +23919,28 @@
           "printed_pages": [
             57,
             58
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục IV.5), tr. 24",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B4",
+          "section": "IV.5",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục IV.2), tr. 28",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương II",
+          "lesson": "B5",
+          "section": "IV.2",
+          "printed_pages": [
+            28
           ]
         }
       ],
@@ -28767,6 +29225,63 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-electrical-conduit",
+      "term_en": "electrical conduit",
+      "term_vi": "Ống luồn dây điện",
+      "term_vi_display": "Ống luồn dây điện",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An electrical insulating material, typically made of PVC plastic, used to enclose, route, and mechanically protect electrical wires in household networks. The selected conduit must have a cross-sectional area larger than the combined cross-sectional area of all wires placed inside it.",
+      "explanation_vi": "Vật liệu cách điện thường làm bằng nhựa PVC dùng để bảo vệ và dẫn hướng các dây dẫn điện trong mạng điện trong nhà. Khi lựa chọn cần đảm bảo tiết diện ống lớn hơn tổng tiết diện các dây dẫn điện đi bên trong và đáp ứng khả năng chịu nhiệt, chống ẩm, độ bền cơ học cao.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9, Bài 4 (Mục I.2b): Lựa chọn vật liệu cách điện gồm băng dính cách điện và ống luồn dây cho mạng điện trong nhà.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 5 (Mục II.4): Tính toán kích thước và chi phí ống nhựa PVC luồn dây trong thực hành dự toán.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 5"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B4 (Mục I.2b), tr. 19–20",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.2b",
+          "printed_pages": [
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B5 (Mục II.4), tr. 26",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B5",
+          "section": "II.4",
+          "printed_pages": [
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "vat-li-electrical-energy",
@@ -38191,6 +38706,43 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "mi-thuat-geometric-textile-pattern",
+      "term_en": "geometric textile pattern",
+      "term_vi": "Hoa văn dạng hình học",
+      "term_vi_display": "Hoa văn dạng hình học",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A category of fabric pattern constructed by purposefully combining basic geometric motifs and their variations. Textile designers repeat a shape continuously while altering its scale and orientation across the fabric surface without leaving empty gaps to achieve fresh geometric effects.",
+      "explanation_vi": "Dạng hoa văn trên vải tạo nên bằng cách kết hợp có ý đồ các mô típ hình học cơ bản cùng các biến thể của chúng. Nhà thiết kế lặp lại liên tục một hình và thay đổi tỉ lệ, chiều hướng trải kín bề mặt vải không để lại khoảng trống nhằm tạo nên các mẫu vải hoạ tiết hình học mới lạ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá – Em có biết): giới thiệu nguyên tắc cấu trúc và minh hoạ hoa văn dạng hình học trên vải.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT, B2 (Mục Khám phá – Em có biết), tr. 21",
+          "book": "SGK Mĩ thuật 12 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá – Em có biết",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "toan-hoc-global-maximum",
       "term_en": "global maximum",
       "term_vi": "Giá trị lớn nhất của hàm số",
@@ -38367,6 +38919,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): trình bày công thức xác định và ứng dụng bố cục tỉ lệ vàng trong thiết kế mĩ thuật giao diện website.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -38391,6 +38951,17 @@
           "section": null,
           "printed_pages": [
             26
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 17",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            17
           ]
         }
       ],
@@ -40789,6 +41360,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "cong-nghe-household-electrical-installation-cost",
+      "term_en": "household electrical installation cost",
+      "term_vi": "Chi phí lắp đặt mạng điện trong nhà",
+      "term_vi_display": "Chi phí lắp đặt mạng điện trong nhà",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The total investment expense for electrical materials (conductors and insulating materials), electrical devices, and tools required to install a domestic electrical network. It is calculated in three steps: studying the wiring diagram, tabulating material and device quantities, and computing total cost from reference unit prices.",
+      "explanation_vi": "Tổng chi phí đầu tư cho vật liệu điện (dây dẫn và vật liệu cách điện), thiết bị điện và dụng cụ điện khi lắp đặt mạng điện trong nhà. Chi phí được tính qua ba bước: nghiên cứu sơ đồ lắp đặt, lập bảng kê số lượng vật liệu và thiết bị, và lập bảng tính toán tổng chi phí theo đơn giá tham khảo.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9, Bài 5 (Mục I): Quy trình ba bước lập dự toán chi phí lắp đặt một mạng điện trong nhà đơn giản.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 5"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B5 (Mục I), tr. 24–25",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B5",
+          "section": "I",
+          "printed_pages": [
+            24,
+            25
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "sinh-hoc-human-genome",
@@ -45318,6 +45927,44 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-inverting-summing-amplifier",
+      "term_en": "inverting summing amplifier",
+      "term_vi": "Mạch cộng đảo",
+      "term_vi_display": "Mạch cộng đảo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that adds multiple input voltages at the inverting input with individual weights determined by the ratio of feedback resistor $R_f$ to each input resistor: $U_{\\text{out}} = -\\left(\\frac{R_f}{R_1}U_{\\text{in}1} + \\frac{R_f}{R_2}U_{\\text{in}2}\\right)$.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán thực hiện cộng đảo các tín hiệu tại lối vào đảo với trọng số xác định bởi tỉ số giữa điện trở $R_f$ với các điện trở đầu vào tương ứng: $U_{\\text{ra}} = -\\left(\\frac{R_f}{R_1}U_{\\text{vào}1} + \\frac{R_f}{R_2}U_{\\text{vào}2}\\right)$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.3): Ứng dụng khuếch đại thuật toán để cộng đảo hai tín hiệu điện áp theo trọng số.",
+          "disciplines": [
+            "Toán học",
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.3), tr. 104",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.3",
+          "printed_pages": [
+            104
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "gd-kt-va-pl-investment",
       "term_en": "investment",
       "term_vi": "Đầu tư",
@@ -48222,6 +48869,43 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "cong-nghe-line-current",
+      "term_en": "line current",
+      "term_vi": "Dòng điện dây",
+      "term_vi_display": "Dòng điện dây",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The electric current flowing through each phase transmission conductor (line wire) in a three-phase electrical circuit, denoted by $I_d$.",
+      "explanation_vi": "Dòng điện chạy trong dây pha của mạch điện xoay chiều ba pha, kí hiệu là $I_d$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục III.1): Đại lượng dòng điện cơ bản dùng để phân tích và tính toán mạch điện ba pha.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B3 (Mục III.1), tr. 20",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "III.1",
+          "printed_pages": [
+            20
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "toan-hoc-line-graph",
       "term_en": "line graph",
       "term_vi": "Biểu đồ đoạn thẳng",
@@ -50025,6 +50709,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục II, III): Khái niệm chung và năm cổng logic cơ bản trong điện tử số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [],
@@ -50071,6 +50763,17 @@
           "section": "2.a",
           "printed_pages": [
             25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 113",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "II",
+          "printed_pages": [
+            113
           ]
         }
       ],
@@ -52125,6 +52828,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-meal-cost-calculation",
+      "term_en": "meal cost calculation",
+      "term_vi": "Tính toán chi phí bữa ăn theo thực đơn",
+      "term_vi_display": "Tính toán chi phí bữa ăn theo thực đơn",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A three-step meal budgeting procedure comprising determining required quantities of each food ingredient from a menu, checking current market unit prices, and summing estimated ingredient costs while ensuring consistent measurement units between quantity and price.",
+      "explanation_vi": "Quy trình ba bước dự tính kinh phí cho một thực đơn cho trước: xác định khối lượng từng loại thực phẩm cần dùng, xác định đơn giá thị trường hiện tại và tính tổng chi phí với đơn vị đo khối lượng, giá tiền thống nhất.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9, Bài 5 (Mục II): Tiến trình thực hiện dự án tính toán chi phí bữa ăn gia đình và bữa tiệc.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 5"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương II, B5 (Mục II), tr. 40–41",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương II",
+          "lesson": "B5",
+          "section": "II",
+          "printed_pages": [
+            40,
+            41
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "toan-hoc-mean-formula-from-a-frequency-table",
@@ -56464,6 +57205,44 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "cong-nghe-non-inverting-summing-amplifier",
+      "term_en": "non-inverting summing amplifier",
+      "term_vi": "Mạch cộng không đảo",
+      "term_vi_display": "Mạch cộng không đảo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that sums two input voltages applied to the non-inverting input without phase inversion, using resistor-defined weights: $U_{\\text{out}} = \\left(1 + \\frac{R_f}{R_g}\\right)\\left(\\frac{R_2}{R_1 + R_2}U_{\\text{in}1} + \\frac{R_1}{R_1 + R_2}U_{\\text{in}2}\\right)$.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán thực hiện cộng không đảo hai tín hiệu $U_{\\text{vào}1}$ và $U_{\\text{vào}2}$ tại lối vào không đảo với trọng số xác định bởi các điện trở trong mạch theo công thức $U_{\\text{ra}} = \\left(1 + \\frac{R_f}{R_g}\\right)\\left(\\frac{R_2}{R_1 + R_2}U_{\\text{vào}1} + \\frac{R_1}{R_1 + R_2}U_{\\text{vào}2}\\right)$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.4): Ứng dụng khuếch đại thuật toán để cộng cùng pha hai tín hiệu điện áp theo trọng số.",
+          "disciplines": [
+            "Toán học",
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.4), tr. 104",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.4",
+          "printed_pages": [
+            104
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "toan-hoc-non-numerical-data",
       "term_en": "non-numerical data",
       "term_vi": "Dữ liệu không là số",
@@ -59214,6 +59993,54 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "cong-nghe-orchard-establishment-stage",
+      "term_en": "orchard establishment stage",
+      "term_vi": "Thời kì kiến thiết cơ bản",
+      "term_vi_display": "Thời kì kiến thiết cơ bản",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The juvenile developmental phase of a perennial fruit tree from planting until its first flowering and fruiting season, during which fertilization, regular irrigation, and canopy pruning focus on building vigorous growth and a well-balanced branch framework.",
+      "explanation_vi": "Giai đoạn từ sau khi trồng cây ăn quả cho đến khi cây ra hoa, kết trái vụ đầu tiên, trong đó chăm sóc, bón phân, tưới nước và cắt tỉa tập trung giúp cây sinh trưởng khoẻ và tạo bộ khung tán cân đối.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 3 (Mục II.2b) và Bảng giải thích thuật ngữ: phân chia chế độ bón phân, tưới nước, tạo tán và hạch toán chi phí thời kì kiến thiết cơ bản.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B3 (Mục II.2b), tr. 23",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "II.2b",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "toan-hoc-order-in-the-set-of-rational-numbers",
       "term_en": "order in the set of rational numbers",
       "term_vi": "Thứ tự trong tập hợp các số hữu tỉ",
@@ -59810,6 +60637,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục I.1): Hình thành khái niệm phép chiếu vuông góc và hình chiếu vuông góc của điểm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [
@@ -59849,6 +60684,17 @@
           "printed_pages": [
             38
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục I.1), tr. 10",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            10
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
@@ -59873,6 +60719,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục I.1, III): Khái niệm hình chiếu vuông góc và số lượng hình chiếu cần thiết để biểu diễn vật thể.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [
@@ -59922,6 +60776,28 @@
           "section": "1",
           "printed_pages": [
             39
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục I.1), tr. 10",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III), tr. 17",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III",
+          "printed_pages": [
+            17
           ]
         }
       ],
@@ -63183,6 +64059,83 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "mi-thuat-perspective-art",
+      "term_en": "perspective (art)",
+      "term_vi": "Phối cảnh",
+      "term_vi_display": "Phối cảnh (quy luật phối cảnh)",
+      "aliases_vi": [
+        "quy luật phối cảnh"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A visual drawing method that approximates three-dimensional objects and space on a two-dimensional surface (such as paper or canvas) using geometric rules based on projection lines and at least one vanishing point on the horizon line. Under these rules, nearer objects appear larger and clearer while objects of equal size diminish progressively as they recede toward the vanishing point.",
+      "explanation_vi": "Phương pháp vẽ trong hội hoạ và tạo hình nhằm thể hiện gần đúng hình ảnh ba chiều trên bề mặt hai chiều (giấy, vải) dựa trên các quy tắc hình học chặt chẽ với các đường hình chiếu và ít nhất một điểm tụ trên đường chân trời. Theo quy luật này, sự vật ở gần hiện rõ và to hơn sự vật ở sau, đồng thời kích thước biểu kiến giảm dần khi thay đổi khoảng cách hướng về điểm tụ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Em có biết): tìm hiểu tương quan kích thước và độ rõ gần – xa theo quy luật phối cảnh trong tranh chất liệu chì, than.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): tìm hiểu khái niệm phối cảnh dựa trên quy tắc hình học và điểm tụ khi vẽ tranh màu nước.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 24): định nghĩa khái niệm phối cảnh thể hiện hình ảnh ba chiều trên bề mặt hai chiều.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Hội hoạ KNTT, B2 (Mục Em có biết), tr. 26",
+          "book": "SGK Mĩ thuật 10 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Hội hoạ KNTT, B2 (Mục Nhận biết), tr. 24",
+          "book": "SGK Mĩ thuật 11 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Hội hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 11 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "hoa-hoc-ph",
@@ -69170,6 +70123,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích mục tiêu đảm bảo tối ưu chi phí sản xuất trong thiết kế sản phẩm tạo dáng công nghiệp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -69195,6 +70156,17 @@
           "printed_pages": [
             152,
             153
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 9",
+          "book": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -74856,6 +75828,15 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 36"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục II.1, II.2): Đặc điểm hình học và các hình chiếu vuông góc của hình hộp chữ nhật.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -74936,6 +75917,17 @@
           "printed_pages": [
             86,
             87
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1",
+          "printed_pages": [
+            12
           ]
         }
       ],
@@ -75504,6 +76496,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 25"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục II.1, II.3): Khái niệm hình lăng trụ đều và hình chiếu vuông góc của hình lăng trụ tam giác đều.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -75540,6 +76540,17 @@
           "printed_pages": [
             49
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1",
+          "printed_pages": [
+            12
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
@@ -75562,6 +76573,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 25"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục II.1, II.4): Khái niệm hình chóp đều và hình chiếu vuông góc của hình chóp tứ giác đều.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -75598,6 +76617,17 @@
           "section": "6",
           "printed_pages": [
             51
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.1",
+          "printed_pages": [
+            12
           ]
         }
       ],
@@ -77296,6 +78326,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 31"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục III.1, III.3): Cách tạo thành hình nón và các hình chiếu vuông góc của hình nón.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -77332,6 +78370,17 @@
           "printed_pages": [
             97
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III.1",
+          "printed_pages": [
+            15
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
@@ -77354,6 +78403,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 31"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục III.1, III.2): Cách tạo thành hình trụ và các hình chiếu vuông góc của hình trụ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -77390,6 +78447,17 @@
           "printed_pages": [
             94,
             95
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III.1",
+          "printed_pages": [
+            15
           ]
         }
       ],
@@ -80832,6 +81900,64 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "mi-thuat-selection-criteria-art",
+      "term_en": "selection criteria (art)",
+      "term_vi": "Tiêu chí lựa chọn",
+      "term_vi_display": "Tiêu chí lựa chọn (tiêu chí tuyển chọn tác phẩm triển lãm)",
+      "aliases_vi": [
+        "tiêu chí tuyển chọn tác phẩm triển lãm"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "The standards established by exhibition organizers that artworks and art products must satisfy to be selected for display. In school art exhibitions, these criteria cover conveyed content (theme and concept), formal expression (aesthetic quality, visual elements, originality, and creativity), and accompanying presentation notes (artist background and creative inspiration).",
+      "explanation_vi": "Những yêu cầu do ban tổ chức đặt ra mà tác phẩm, sản phẩm mĩ thuật cần đạt được để chọn đưa vào trưng bày triển lãm. Các tiêu chí cơ bản gồm nội dung truyền tải (chủ đề, ý tưởng), hình thức biểu đạt (tính thẩm mĩ, yếu tố tạo hình, sự độc đáo, sáng tạo) và nội dung giới thiệu tác phẩm (tiểu sử, nguồn cảm hứng sáng tác).",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): xác định các tiêu chí lựa chọn và hạng mục thống kê sản phẩm, tác phẩm mĩ thuật trưng bày triển lãm.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 19): định nghĩa khái niệm tiêu chí lựa chọn của ban tổ chức triển lãm.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Lí luận và lịch sử mĩ thuật KNTT, B2 (Mục Nhận biết), tr. 19",
+          "book": "SGK Mĩ thuật 12 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            19
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Lí luận và lịch sử mĩ thuật KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 12 Lí luận và lịch sử mĩ thuật KNTT",
+          "unit": "mi_thuat_li_luan_lich_su_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "toan-hoc-semicircle",
       "term_en": "semicircle",
       "term_vi": "Nửa đường tròn",
@@ -81869,6 +82995,142 @@
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
+    },
+    {
+      "id": "mi-thuat-shape-art",
+      "term_en": "shape (art)",
+      "term_vi": "Hình",
+      "term_vi_display": "Hình (hình mảng; Mảng)",
+      "aliases_vi": [
+        "hình mảng",
+        "Mảng"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A core graphic design element formed by a closed outline enclosing the perimeter of an object, encompassing both geometric forms (such as circles, squares, triangles, and rectangles) and natural forms (such as grass, trees, flowers, leaves, clouds, and water). Using geometric shapes of varying sizes and colors as the dominant visual motif is also a widely favored and adaptable approach in book cover design.",
+      "explanation_vi": "Yếu tố tạo hình cơ bản được tạo thành từ nét khép kín chu vi của vật thể, bao gồm các hình dạng hình học quen thuộc (hình tròn, hình vuông, hình tam giác, hình chữ nhật) và các hình dạng tự nhiên (cỏ, cây, hoa, lá, mây, nước). Trong thiết kế đồ hoạ và bìa sách, việc khai thác các hình dạng hình học với kích thước và màu sắc đa dạng làm chủ đạo là xu hướng phổ biến và thuận tiện xử lí hình ảnh chính.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): tìm hiểu vai trò của hình mảng kết hợp với đường nét trong việc tạo nhịp điệu và kết nối đối tượng trong tranh.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 5): định nghĩa khái niệm hình theo cảm thụ thị giác và ranh giới khép kín trong không gian.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): phân tích vai trò của mảng và sự kết hợp nét – mảng trong tạo hình kiểu dáng đồ chơi.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): phân tích tác dụng tạo tỉ lệ, điểm nhấn và hiệu ứng thị giác của mảng trong thiết kế phụ kiện thời trang.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): định nghĩa yếu tố hình cùng hai nhóm hình dạng hình học và hình dạng tự nhiên trong thiết kế đồ hoạ.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): tìm hiểu thủ pháp sử dụng các hình dạng hình học làm chủ đạo trong thiết kế bìa sách.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Hội hoạ KNTT, B1 (Mục Nhận biết), tr. 12",
+          "book": "SGK Mĩ thuật 10 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Hội hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Hội hoạ KNTT",
+          "unit": "mi_thuat_hoi_hoa_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT, B2 (Mục Nhận biết), tr. 20",
+          "book": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế thời trang KNTT, B2 (Mục Nhận biết), tr. 27",
+          "book": "SGK Mĩ thuật 11 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 10",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B2 (Mục Nhận biết), tr. 28",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            28
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "tin-hoc-shape-object",
@@ -84254,6 +85516,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục III.1): Nhận biết các khối tròn xoay thường gặp và cách tạo thành chúng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -84291,6 +85561,17 @@
             24,
             25
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III.1",
+          "printed_pages": [
+            15
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Toan-hoc.md"
@@ -84313,6 +85594,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 32"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 2 (Mục III.1, III.4): Cách tạo thành hình cầu và đặc điểm các hình chiếu vuông góc của hình cầu.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -84349,6 +85638,17 @@
           "printed_pages": [
             101,
             102
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III.1",
+          "printed_pages": [
+            15
           ]
         }
       ],
@@ -90470,6 +91770,81 @@
         }
       ],
       "markdown_file": "Tu-dien-Vat-li.md"
+    },
+    {
+      "id": "mi-thuat-symbolic-representation",
+      "term_en": "symbolic representation",
+      "term_vi": "Tính tượng trưng",
+      "term_vi_display": "Tính tượng trưng",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A visual property of an image possessing a conventionalized, non-realistic character rather than literal depiction, as seen in geometric textile motifs of ethnic minority groups. In fashion design, communicative imagery with symbolic representation conveys information about a product or event through clear, concise illustrations, high-contrast color areas, and brief text.",
+      "explanation_vi": "Đặc tính của hình ảnh mang tính ước lệ, không mô tả nguyên xi thực tế, tiêu biểu ở các hoa văn cách điệu từ hình học trên vải của đồng bào dân tộc thiểu số. Trong thiết kế thời trang, hình ảnh truyền thông mang tính tượng trưng nhằm truyền đạt thông tin về sản phẩm hoặc sự kiện bằng hình minh hoạ sắc nét, cô đọng, màu sắc tương phản mạnh theo mảng và chữ ngắn gọn, súc tích.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 4 (Mục Quan sát): nhận biết tính tượng trưng ở các hoa văn hình học trên vải dân tộc Pu Pèo, Lô Lô Hoa, Chăm.",
+          "disciplines": [
+            "Toán học",
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 12 (Mục Em có biết): đặc điểm tạo hình của hình ảnh truyền thông mang tính tượng trưng trong thiết kế áo phông và thời trang.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 12"
+        },
+        {
+          "raw": "Mĩ thuật lớp 8, Bảng giải thích thuật ngữ (trang 71, tham chiếu trang 17): định nghĩa khái niệm tính tượng trưng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 2, B4 (Mục Quan sát), tr. 18",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 2",
+          "lesson": "B4",
+          "section": "Quan sát",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 6, B12 (Mục Em có biết), tr. 52",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 6",
+          "lesson": "B12",
+          "section": "Em có biết",
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "toan-hoc-symmetric-equations-of-a-line",

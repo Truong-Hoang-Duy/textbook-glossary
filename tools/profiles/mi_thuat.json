@@ -1,0 +1,58 @@
+{
+  "status": "da_kiem_chung",
+  "verified_on": "mi_thuat_6, mi_thuat_7, mi_thuat_8, mi_thuat_9, mi_thuat_hoi_hoa_10, mi_thuat_li_luan_lich_su_10, mi_thuat_thiet_ke_do_hoa_11, mi_thuat_hoi_hoa_12, 2026-12-09",
+  "profile": "mi_thuat",
+  "subjects": [
+    "mi_thuat",
+    "mi_thuat_da_phuong_tien",
+    "mi_thuat_dieu_khac",
+    "mi_thuat_do_hoa_tranh_in",
+    "mi_thuat_hoi_hoa",
+    "mi_thuat_kien_truc",
+    "mi_thuat_li_luan_lich_su",
+    "mi_thuat_san_khau_dien_anh",
+    "mi_thuat_thiet_ke_cong_nghiep",
+    "mi_thuat_thiet_ke_do_hoa",
+    "mi_thuat_thoi_trang"
+  ],
+  "section_levels": [
+    {
+      "prefix": "## ",
+      "regex": "^([IVX]+|\\d+)(?:\\.| ?–) ",
+      "example": "## 1. Khái quát về nghệ thuật hội hoạ"
+    },
+    {
+      "prefix": "### ",
+      "regex": "^(\\d+|[a-z])[.)] ",
+      "example": "### 1. Các thể loại tranh"
+    },
+    {
+      "prefix": "**",
+      "regex": "^([a-z])\\) ",
+      "example": "**a) Tranh sơn dầu**"
+    }
+  ],
+  "extra_headings": [
+    "^(?:QUAN SÁT|Quan sát).*",
+    "^(?:KHÁM PHÁ|Khám phá).*",
+    "^(?:NHẬN BIẾT|Nhận biết).*",
+    "^(?:THỂ HIỆN|Thể hiện).*",
+    "^(?:THẢO LUẬN|Thảo luận).*",
+    "^(?:VẬN DỤNG|Vận dụng).*",
+    "^(?:Yêu cầu cần đạt|YÊU CẦU CẦN ĐẠT).*",
+    "^(?:Tìm hiểu|TÌM HIỂU|Gợi ý|GỢI Ý|Thực hành|THỰC HÀNH|Em có biết|EM CÓ BIẾT|Ghi nhớ|GHI NHỚ).*",
+    "^(?:Một số thuật ngữ|MỘT SỐ THUẬT NGỮ|Bảng phiên âm|BẢNG PHIÊN ÂM|Bảng tra cứu|BẢNG TRA CỨU).*",
+    "^🚀\\s*.*"
+  ],
+  "formula": "none",
+  "audit_focus": [
+    "mo_ta",
+    "hinh"
+  ],
+  "conventions": [
+    "SGK Mĩ thuật THCS (6–9) KNTT tổ chức theo 8 Chủ đề (16 bài) với 4 hoạt động: Quan sát – Thể hiện – Thảo luận – Vận dụng, kèm Kiểm tra trưng bày và Bảng thuật ngữ cuối sách. SGK Mĩ thuật THPT (10–12) KNTT gồm 10 cuốn chuyên đề (Hội hoạ, Đồ hoạ tranh in, Điêu khắc, Kiến trúc, Lí luận và lịch sử mĩ thuật, Thiết kế công nghiệp, Thiết kế đồ hoạ, Thiết kế mĩ thuật đa phương tiện, Thiết kế mĩ thuật sân khấu – điện ảnh, Thiết kế thời trang), mỗi cuốn 2–3 bài theo 4 hoạt động: Khám phá – Nhận biết – Thảo luận – Vận dụng, kèm Bảng thuật ngữ cuối sách.",
+    "Tác phẩm mĩ thuật tiêu biểu, sơ đồ bố cục, vòng tròn màu sắc, hình minh hoạ kĩ thuật và quy trình thực hành được cắt ở độ phân giải 300 DPI (img/H...png), giữ nguyên tên tác giả, tên tác phẩm, năm sáng tác, chất liệu, kích thước ở chú thích.",
+    "Thuật ngữ mĩ thuật (nguyên lí tạo hình, yếu tố tạo hình, chất liệu, thể loại, trường phái, kĩ thuật, thiết kế, kiến trúc, điêu khắc, đồ hoạ) in đậm (**...**) tại câu định nghĩa hoặc Bảng thuật ngữ cuối sách và gắn nhãn <!-- term: ... --> tại đoạn mô tả."
+  ],
+  "open_questions": []
+}

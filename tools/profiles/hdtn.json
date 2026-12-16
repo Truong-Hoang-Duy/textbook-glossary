@@ -1,0 +1,44 @@
+{
+  "status": "da_kiem_chung",
+  "verified_on": "hdtn_6, hdtn_7, hdtn_8, hdtn_9, hdtn_10, hdtn_11, hdtn_12, 2026-12-09",
+  "profile": "hdtn",
+  "subjects": [
+    "hdtn"
+  ],
+  "section_levels": [
+    {
+      "prefix": "## ",
+      "regex": "^(?:Hoạt động\\s+|Nhiệm vụ\\s+|Tuần\\s+)?([IVX]+|\\d+)[.:] ",
+      "example": "## Hoạt động 1: Tìm hiểu nội quy của trường, lớp"
+    },
+    {
+      "prefix": "### ",
+      "regex": "^(?:Hoạt động\\s+|Nhiệm vụ\\s+)?(\\d+|[a-z])[.)/:] ",
+      "example": "### 1. Tìm hiểu nội quy của trường, lớp"
+    },
+    {
+      "prefix": "**",
+      "regex": "^([a-z])[)/] ",
+      "example": "**a) Nội quy của trường, lớp**"
+    }
+  ],
+  "extra_headings": [
+    "^(?:Định hướng nội dung|ĐỊNH HƯỚNG NỘI DUNG).*",
+    "^(?:Sinh hoạt dưới cờ|SINH HOẠT DƯỚI CỜ|Sinh hoạt lớp|SINH HOẠT LỚP).*",
+    "^(?:Hoạt động giáo dục theo chủ đề|HOẠT ĐỘNG GIÁO DỤC THEO CHỦ ĐỀ).*",
+    "^(?:Hoạt động|HOẠT ĐỘNG|Nhiệm vụ|NHIỆM VỤ|Tuần|TUẦN).*",
+    "^(?:Khám phá|KHÁM PHÁ|Thực hành|THỰC HÀNH|Rèn luyện|RÈN LUYỆN|Vận dụng|VẬN DỤNG|Mở rộng|MỞ RỘNG).*",
+    "^(?:Đánh giá|ĐÁNH GIÁ|Tự đánh giá|TỰ ĐÁNH GIÁ|Mục tiêu|MỤC TIÊU).*",
+    "^🚀\\s*.*"
+  ],
+  "formula": "none",
+  "audit_focus": [
+    "mo_ta",
+    "hinh"
+  ],
+  "conventions": [
+    "SGK Hoạt động trải nghiệm, hướng nghiệp KNTT tổ chức theo Chủ đề (mỗi Chủ đề gồm Mục tiêu / Định hướng nội dung, các Hoạt động hoặc Nhiệm vụ theo mạch Khám phá – Kết nối, Thực hành, Vận dụng và Đánh giá cuối chủ đề).",
+    "Thuật ngữ tâm lí – giáo dục, kĩ năng sống, quản lí tài chính cá nhân, giao tiếp, hướng nghiệp và thị trường lao động in đậm (**...**) tại câu định nghĩa hoặc mục Một số thuật ngữ dùng trong sách, và gắn nhãn <!-- term: ... --> tại đoạn mô tả."
+  ],
+  "open_questions": []
+}

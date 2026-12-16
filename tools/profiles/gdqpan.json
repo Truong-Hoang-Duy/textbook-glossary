@@ -1,0 +1,43 @@
+{
+  "status": "da_kiem_chung",
+  "verified_on": "gdqpan_10, 2026-12-09",
+  "profile": "gdqpan",
+  "subjects": [
+    "gdqpan"
+  ],
+  "section_levels": [
+    {
+      "prefix": "## ",
+      "regex": "^([IVX]+)\\. ",
+      "example": "## I. LỊCH SỬ, BẢN CHẤT, TRUYỀN THỐNG CỦA QUÂN ĐỘI NHÂN DÂN VIỆT NAM"
+    },
+    {
+      "prefix": "### ",
+      "regex": "^(\\d+)\\. ",
+      "example": "### 1. Lịch sử Quân đội nhân dân Việt Nam"
+    },
+    {
+      "prefix": "**",
+      "regex": "^([a-z])\\) ",
+      "example": "**a) Thời kì hình thành**"
+    }
+  ],
+  "extra_headings": [
+    "^🚀\\s*(?:VẬN DỤNG|Vận dụng).*",
+    "^(?:VẬN DỤNG|Vận dụng).*",
+    "^(?:KHÁM PHÁ|Khám phá).*",
+    "^(?:MỞ ĐẦU|Mở đầu).*",
+    "^(?:LUYỆN TẬP|Luyện tập).*"
+  ],
+  "formula": "latex",
+  "audit_focus": [
+    "mo_ta",
+    "hinh"
+  ],
+  "conventions": [
+    "SGK GDQP&AN KNTT dùng khung 🎯 Yêu cầu cần đạt đối với học sinh, 🔴 MỞ ĐẦU, KHÁM PHÁ (mục I., II. → 1., 2. → a), b)), hộp câu hỏi ❓, hộp tóm tắt 📌, 💡 Em có biết?, ✏️ LUYỆN TẬP và 🚀 VẬN DỤNG.",
+    "Tên văn bản pháp luật (Luật Quốc phòng, Luật Nghĩa vụ quân sự, Luật Dân quân tự vệ, Luật An ninh quốc gia, Luật An ninh mạng, Bộ luật Hình sự...), ngày truyền thống, phiên hiệu đơn vị và khí tài viết nguyên văn theo sách.",
+    "Thuật ngữ quân sự, quốc phòng, an ninh và phòng thủ dân sự được in đậm (**...**) tại câu định nghĩa và gắn nhãn <!-- term: ... --> tại đoạn mô tả."
+  ],
+  "open_questions": []
+}

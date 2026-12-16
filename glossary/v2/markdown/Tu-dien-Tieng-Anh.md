@@ -528,8 +528,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tiếng Anh lớp 6, Unit 7 (Television): dùng khi nói về sở thích xem phim hoạt hình điện ảnh ("I like animated films like The Lion King").
   - *Lưu ý:* Trong Unit 7, "animated film" thường chỉ phim hoạt hình điện ảnh dài (như The Lion King), được phân biệt với "cartoon" là phim hoạt hình ngắn nhiều tập phát trên truyền hình (như Tom and Jerry).
-- **Nguồn:** SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6, 7; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 8; SGK Tiếng Anh 6 Global Success Tập 2, Bảng giải thích thuật ngữ, tr. 70; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 7
-
+  - Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): xếp phim hoạt hình cùng phim truyện là hai thể loại điện ảnh đề cao vai trò sáng tạo của hoạ sĩ thiết kế mĩ thuật.
+  - Mĩ thuật lớp 11, Bài 2 (Mục Khám phá và Mục Em có biết): định nghĩa phim hoạt hình và phân loại năm hình thức thể hiện phổ biến.
+- **Nguồn:** SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6, 7; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 8; SGK Tiếng Anh 6 Global Success Tập 2, Bảng giải thích thuật ngữ, tr. 70; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 6; SGK Tiếng Anh 6 Global Success Tập 2, Unit 07, Unit 7, tr. 7; SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 6; SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Khám phá), tr. 15; SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Em có biết), tr. 16–17
 ### anniversary
 - **Tiếng Việt:** ngày kỉ niệm; lễ kỉ niệm
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -2215,9 +2216,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˌkærəktəˈrɪstɪk/ — A typical quality or feature that belongs to and identifies a particular person, generation, or group.
 - **Giải thích (VI):** (danh từ) Phẩm chất hoặc nét đặc trưng tiêu biểu giúp nhận diện và phân biệt một cá nhân, một thế hệ hay một nhóm sự vật.
-- **Bối cảnh:** Tiếng Anh lớp 11, Unit 2 (The generation gap): thường dùng ở số nhiều "characteristics" để mô tả nét tính cách tiêu biểu của từng thế hệ chịu tác động bởi hoàn cảnh lịch sử, kinh tế, xã hội.
-- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 2 (Mục II), tr. 20, 21; SGK Tiếng Anh 11 Global Success, Unit 2 (Mục III), tr. 21; SGK Tiếng Anh 11 Global Success, Bảng giải thích thuật ngữ, tr. 125; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục II), tr. 20; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục II), tr. 20, 21; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục III), tr. 21
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 11, Unit 2 (The generation gap): thường dùng ở số nhiều "characteristics" để mô tả nét tính cách tiêu biểu của từng thế hệ chịu tác động bởi hoàn cảnh lịch sử, kinh tế, xã hội.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 2 (Mục 2): tìm hiểu và giới thiệu đức tính đặc trưng của bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ đặc trưng dùng trong Chủ đề 2.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 1): nhận diện và giới thiệu những nét đặc trưng trong tính cách của bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ đặc trưng dùng trong Chủ đề 2.
+- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 2 (Mục II), tr. 20, 21; SGK Tiếng Anh 11 Global Success, Unit 2 (Mục III), tr. 21; SGK Tiếng Anh 11 Global Success, Bảng giải thích thuật ngữ, tr. 125; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục II), tr. 20; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục II), tr. 20, 21; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục III), tr. 21; SGK HĐTN-HN 6 KNTT, Chủ đề 2, Mục 2, tr. 12; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51; SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 1, tr. 14; SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71
 ### charge
 - **Tiếng Việt:** sạc pin; nạp điện (nạp; sạc; pin)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -2734,9 +2739,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (np) /kəˈmjuːnəti dɪˈveləpmənt/ — Organised efforts and activities aimed at improving the living conditions, social welfare, and well-being of people in a local area.
 - **Giải thích (VI):** (cụm danh từ) Quá trình và các hoạt động chung tay nâng cao chất lượng đời sống, cơ sở vật chất và phúc lợi xã hội cho người dân trong cộng đồng địa phương.
-- **Bối cảnh:** Tiếng Anh lớp 10, Unit 4 (For a better community): cụm danh từ chủ điểm của toàn bài, xuất hiện trong tên tổ chức và các dự án tình nguyện địa phương (local centre for community development, community development projects).
-- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục II), tr. 44; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục VI), tr. 48; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 10, Unit 4 (For a better community): cụm danh từ chủ điểm của toàn bài, xuất hiện trong tên tổ chức và các dự án tình nguyện địa phương (local centre for community development, community development projects).
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 6 (Hoạt động 1, Hoạt động 7): liệt kê các hoạt động cộng đồng và đánh giá kết quả tham gia phát triển cộng đồng của bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 37, 38, 42): định nghĩa khái niệm phát triển cộng đồng.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 5 (Hoạt động 1, Hoạt động 5): tìm hiểu biện pháp xây dựng, lập kế hoạch và quản lí hoạt động phát triển cộng đồng.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 5 (Hoạt động 9): đánh giá ý nghĩa của hoạt động xã hội đối với sự phát triển của cá nhân, gia đình và cộng đồng.
+- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục II), tr. 44; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục VI), tr. 48; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42; SGK HĐTN-HN 10 KNTT, Chủ đề 6, tr. 39, 42; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73; SGK HĐTN-HN 11 KNTT, Chủ đề 5, tr. 38, 40–41; SGK HĐTN-HN 12 KNTT, Chủ đề 5, tr. 49
 ### community helper
 - **Tiếng Việt:** người phục vụ cộng đồng
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -2754,8 +2763,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tiếng Anh lớp 10, Unit 4: dùng trong hội thoại mở đầu khẳng định giá trị kép của công tác xã hội ('Community service not only benefits the local area, but can also boost our confidence').
   - Tiếng Anh lớp 7, Unit 3 (Community service): nhan đề của Unit 3 và xuất hiện trong bài đọc 'a good way for students to develop themselves is through community service' (tr. 28, 34).
-- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 10 Global Success, Bảng giải thích thuật ngữ, tr. 126; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 7 Global Success, Unit 3, tr. 28; SGK Tiếng Anh 7 Global Success, Unit 3, tr. 34; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 34
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 1 (Mục 3): tham gia lao động công ích nhằm kết nối nhà trường với cộng đồng và xây dựng truyền thống nhà trường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 1 (Mục 3): xác định mục tiêu, xây dựng kế hoạch và thực hiện các buổi lao động công ích ở trường và địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Bảng giải thích thuật ngữ: giải thích thuật ngữ lao động công ích dùng trong Chủ đề 1.
+- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 10 Global Success, Bảng giải thích thuật ngữ, tr. 126; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42; SGK Tiếng Anh 10 Global Success, Unit 04, Unit 4 (Mục I), tr. 42, 43; SGK Tiếng Anh 7 Global Success, Unit 3, tr. 28; SGK Tiếng Anh 7 Global Success, Unit 3, tr. 34; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 34; SGK HĐTN-HN 8 KNTT, Chủ đề 1, Mục 3, tr. 10; SGK HĐTN-HN 9 KNTT, Chủ đề 1, Mục 3, tr. 8–10; SGK HĐTN-HN 9 KNTT, Một số thuật ngữ dùng trong sách, tr. 61
 ### Comparative adjectives
 - **Tiếng Việt:** tính từ so sánh hơn
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -3207,8 +3218,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tiếng Anh lớp 10, Unit 8: dùng trong chủ đề phương pháp học tập kết hợp với cụm từ cố định have/give more control over our own learning (giúp học sinh chủ động kiểm soát việc học của bản thân).
   - Tiếng Anh lớp 7, Unit 4 (Music and arts): dùng trong bài đọc về kĩ thuật múa rối nước 'They used strings under the water to control the puppets and make them move on the water!'.
-- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8, tr. 86; SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8 (Mục I), tr. 86; SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8 (Mục I), tr. 86, 87; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 46; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 47; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 1 (Hoạt động 2): thảo luận cách làm chủ và kiểm soát các mối quan hệ với bạn bè ở trường và qua mạng xã hội.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 3 (Hoạt động 10): nhận diện thói quen không kiểm soát chi tiêu là trở ngại khi thực hiện kế hoạch tài chính cá nhân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Bảng giải thích thuật ngữ (mục giải thích cho tr. 5–8, 12, 26): định nghĩa khái niệm kiểm soát.
+- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8, tr. 86; SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8 (Mục I), tr. 86; SGK Tiếng Anh 10 Global Success, Unit 08, Unit 8 (Mục I), tr. 86, 87; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 46; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 47; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137; SGK HĐTN-HN 11 KNTT, Chủ đề 1, tr. 7; SGK HĐTN-HN 11 KNTT, Chủ đề 3, tr. 26; SGK HĐTN-HN 11 KNTT, Một số thuật ngữ dùng trong sách, tr. 72
 ### convenience store
 - **Tiếng Việt:** cửa hàng tiện lợi; cửa hàng tiện ích
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -4708,9 +4721,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (np) /ˈɜːθ aʊə/ — An annual global event organised by the World Wide Fund for Nature encouraging people and businesses to turn off non-essential lights for one hour on the last Saturday of March.
 - **Giải thích (VI):** (cụm danh từ) Sự kiện toàn cầu thường niên do Quỹ Quốc tế Bảo vệ Thiên nhiên (WWF) tổ chức vào tối thứ Bảy cuối cùng của tháng Ba, khuyến khích tắt đèn và thiết bị điện không cần thiết trong một giờ để ủng hộ bảo vệ môi trường.
-- **Bối cảnh:** Tiếng Anh lớp 10, Unit 9: dùng làm chủ đề bài đọc mục CLIL giới thiệu lịch sử hình thành từ Sydney năm 2007 và ý nghĩa kêu gọi hành động vì khí hậu của Giờ Trái Đất.
-- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9, tr. 100; SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9 (Mục VII), tr. 108; SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9 (Mục VIII), tr. 108
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 10, Unit 9: dùng làm chủ đề bài đọc mục CLIL giới thiệu lịch sử hình thành từ Sydney năm 2007 và ý nghĩa kêu gọi hành động vì khí hậu của Giờ Trái Đất.
+  - Công nghệ lớp 6, Bài 11 (Mục Thông tin bổ sung): Hoạt động nâng cao ý thức tiết kiệm điện năng chiếu sáng.
+- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9, tr. 100; SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9 (Mục VII), tr. 108; SGK Tiếng Anh 10 Global Success, Unit 09, Unit 9 (Mục VIII), tr. 108; SGK Công nghệ 6 KNTT, Chương IV, B11 (Mục Thông tin bổ sung), tr. 63
 ### earthquake (English)
 - **Tiếng Việt:** trận động đất
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -4961,9 +4975,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ɪˌlekˈtrɪʃn/ — A person whose job is to connect, repair, and maintain electrical equipment and wiring.
 - **Giải thích (VI):** (danh từ) Người thợ chuyên lắp đặt, kiểm tra và sửa chữa hệ thống dây dẫn cùng các thiết bị điện.
-- **Bối cảnh:** Tiếng Anh lớp 9, Unit 1 (Local community): dùng trong chủ đề người phục vụ cộng đồng (the electrical wires broke down, so we had to call an electrician).
-- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 1, tr. 10; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136, 137
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 9, Unit 1 (Local community): dùng trong chủ đề người phục vụ cộng đồng (the electrical wires broke down, so we had to call an electrician).
+  - Công nghệ lớp 9, Bài 7 (Mục I.3, III): Nhiệm vụ cụ thể và yêu cầu năng lực của thợ điện trong lắp đặt mạng điện trong nhà.
+  - Công nghệ lớp 12, Bài 2 (Mục II, III, V): Vị trí thợ điện trong sản xuất thiết bị điện, lắp đặt điện và bảo dưỡng, sửa chữa điện.
+- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 1, tr. 10; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136, 137; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B7 (Mục I.3), tr. 37; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B7 (Mục III), tr. 39; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương I, B2 (Mục III), tr. 12; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương I, B2 (Mục V), tr. 13
 ### electricity
 - **Tiếng Việt:** điện năng; điện
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -5150,9 +5166,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˌepɪˈdemɪk/ — A large number of cases of a particular infectious disease happening at the same time in a community or region.
 - **Giải thích (VI):** (danh từ) Đợt bùng phát và lây lan nhanh chóng của một căn bệnh truyền nhiễm trên diện rộng trong cộng đồng.
-- **Bối cảnh:** Tiếng Anh lớp 8, Unit 11 (Science and technology): dùng khi nêu bối cảnh lớp học trực tuyến phát huy sự tiện lợi (during bad weather or epidemics).
-- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114, 115; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 8, Unit 11 (Science and technology): dùng khi nêu bối cảnh lớp học trực tuyến phát huy sự tiện lợi (during bad weather or epidemics).
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục II.2, Mục Ghi nhớ): khái niệm dịch bệnh và các biện pháp phòng, chống khi dịch bùng phát.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một vấn đề toàn cầu chịu tác động từ biến đổi khí hậu, ô nhiễm và suy thoái môi trường.
+- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114, 115; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114; SGK GDQP&AN 10 KNTT, B7 (Mục II.2), tr. 39; SGK GDQP&AN 10 KNTT, B7 (Mục Ghi nhớ), tr. 39; SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26
 ### equal
 - **Tiếng Việt:** bình đẳng; ngang bằng
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -5763,9 +5781,14 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n phr) /ˈfæʃn dɪˈzaɪnə/ — A person whose profession is to sketch, create, and develop original clothing and accessory designs.
 - **Giải thích (VI):** (cụm danh từ) Người làm nghề nghiên cứu xu hướng, phác thảo mẫu và sáng tạo trang phục, phụ kiện thời trang.
-- **Bối cảnh:** Tiếng Anh lớp 9, Unit 12 (Career choices): dùng trong chủ đề mơ ước và định hướng công việc thuộc lĩnh vực nghệ thuật, may mặc của học sinh.
-- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124, 125, 128; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124, 125; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 125
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 9, Unit 12 (Career choices): dùng trong chủ đề mơ ước và định hướng công việc thuộc lĩnh vực nghệ thuật, may mặc của học sinh.
+  - Công nghệ lớp 6, Bài 9 (Mục Kết nối nghề nghiệp): Giới thiệu nghề nghiệp sáng tạo trong ngành thời trang.
+  - Công nghệ lớp 10, Bài 17 (Mục III.2): Nội dung công việc và cơ hội việc làm của nhà thiết kế thời trang.
+  - Mĩ thuật lớp 7, Bài 10 (Mục Em có biết): tìm hiểu vai trò nghiên cứu và sáng tạo của nhà thiết kế, tạo mẫu thời trang.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Thảo luận): phân tích phẩm chất, kiến thức và công việc của nhà thiết kế thời trang trong đời sống.
+  - Mĩ thuật lớp 10, Bài 2 (Mục Vận dụng – Em có biết): định nghĩa thuật ngữ Fashion Designer trong bảng thuật ngữ ngành Thiết kế thời trang.
+- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124, 125, 128; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 124, 125; SGK Tiếng Anh 9 Global Success, Unit 12, tr. 125; SGK Công nghệ 6 KNTT, Chương III, B9 (Mục Kết nối nghề nghiệp), tr. 52; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B17 (Mục III.2), tr. 104; SGK Mĩ thuật 7 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 44; SGK Mĩ thuật 10 Thiết kế thời trang KNTT, B1 (Mục Thảo luận), tr. 10–11; SGK Mĩ thuật 10 Thiết kế thời trang KNTT, B2 (Mục Vận dụng – Em có biết), tr. 29
 ### fast food chains
 - **Tiếng Việt:** các chuỗi cửa hàng đồ ăn nhanh
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -5873,9 +5896,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈfɜːtəlaɪzə/ — A natural or chemical substance added to soil to make plants grow more successfully.
 - **Giải thích (VI):** (danh từ) Chất hữu cơ tự nhiên hoặc hợp chất hoá học bổ sung dinh dưỡng cho đất để giúp cây trồng sinh trưởng tốt.
-- **Bối cảnh:** Tiếng Anh lớp 9, Unit 10 (Planet Earth): dùng khi giải thích chu trình dinh dưỡng trong tự nhiên (their droppings become fertilizers for plants).
-- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 10, tr. 109, 110; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 9 Global Success, Unit 10 (Mục COMMUNICATION), tr. 109; SGK Tiếng Anh 9 Global Success, Unit 10, tr. 109
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 9, Unit 10 (Planet Earth): dùng khi giải thích chu trình dinh dưỡng trong tự nhiên (their droppings become fertilizers for plants).
+  - Công nghệ lớp 10, Bài 7 (Mục I): Trình bày khái niệm, thành phần dinh dưỡng chính và vai trò của phân bón trong trồng trọt.
+- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 10, tr. 109, 110; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 9 Global Success, Unit 10 (Mục COMMUNICATION), tr. 109; SGK Tiếng Anh 9 Global Success, Unit 10, tr. 109; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục I), tr. 41
 ### festival goer
 - **Tiếng Việt:** người đi xem lễ hội
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -5973,8 +5997,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tiếng Anh lớp 10, Unit 6 (Gender equality): dùng trong chủ đề lựa chọn nghề nghiệp và xóa bỏ định kiến giới (Men traditionally work as firefighters).
   - Tiếng Anh lớp 9, Unit 1 (Local community): dùng trong chủ đề người phục vụ cộng đồng (a firefighter puts out fires and saves people from dangerous fires).
-- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục III), tr. 70; SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục IV), tr. 70; SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục IV), tr. 70, 71; SGK Tiếng Anh 9 Global Success, Unit 1, tr. 10, 16; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136, 137
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 8: tìm hiểu hồ sơ đặc trưng nghề cảnh sát cứu hoả (theo Sách tra cứu nghề ILO 2020) và tự đánh giá sự phù hợp của bản thân.
+- **Nguồn:** SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục III), tr. 70; SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục IV), tr. 70; SGK Tiếng Anh 10 Global Success, Unit 06, Unit 6 (Mục IV), tr. 70, 71; SGK Tiếng Anh 9 Global Success, Unit 1, tr. 10, 16; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 136, 137; SGK HĐTN-HN 9 KNTT, Chủ đề 8, tr. 50–51
 ### firework
 - **Tiếng Việt:** pháo hoa
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -7387,9 +7411,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /helθ/ — The general condition of a person's body and mind, or the state of being free from illness.
 - **Giải thích (VI):** (danh từ) Trạng thái thể chất và tinh thần của con người, đặc biệt là tình trạng cơ thể khoẻ mạnh, không bệnh tật.
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 2 (Healthy living): từ vựng trung tâm xuất hiện trong các cụm 'health problems', 'health tips' và 'Outdoor activities are good for our health.' (tr. 18, 20, 22, 26).
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 2, tr. 18; SGK Tiếng Anh 7 Global Success, Unit 2, tr. 20; SGK Tiếng Anh 7 Global Success, Unit 2, tr. 26; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 18; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 18, 19; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 19
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 2 (Healthy living): từ vựng trung tâm xuất hiện trong các cụm 'health problems', 'health tips' và 'Outdoor activities are good for our health.' (tr. 18, 20, 22, 26).
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục I): tìm hiểu khái niệm sức khoẻ theo WHO, ba thành tố sức khoẻ và các điều kiện để có sức khoẻ tốt.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I): Tìm hiểu khái niệm sức khoẻ theo WHO và các yếu tố cấu thành sức khoẻ.
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 2, tr. 18; SGK Tiếng Anh 7 Global Success, Unit 2, tr. 20; SGK Tiếng Anh 7 Global Success, Unit 2, tr. 26; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 18; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 18, 19; SGK Tiếng Anh 7 Global Success, Unit 02, Unit 2, tr. 19; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục I, tr. 4; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục I, tr. 4
 ### healthy
 - **Tiếng Việt:** khoẻ mạnh; lành mạnh
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -7562,9 +7588,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˌhaɪər edʒuˈkeɪʃn/ — Advanced education and academic training provided at colleges and universities after secondary school.
 - **Giải thích (VI):** (danh từ) Bậc giáo dục trình độ cao tại các trường cao đẳng và đại học dành cho học sinh sau khi tốt nghiệp trung học phổ thông.
-- **Bối cảnh:** Tiếng Anh lớp 11, Unit 7: dùng trong chủ đề lựa chọn con đường học lên đại học (pursue higher education, higher education institutions).
-- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78, 79; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục III), tr. 79
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 11, Unit 7: dùng trong chủ đề lựa chọn con đường học lên đại học (pursue higher education, higher education institutions).
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục I): các trình độ đào tạo và thời lượng của giáo dục đại học.
+- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78, 79; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục III), tr. 79; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục I), tr. 10
 ### highland
 - **Tiếng Việt:** vùng cao nguyên; vùng núi cao
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -7673,9 +7700,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈhəʊmsteɪ/ — Accommodation provided for tourists or students in the home of a local family in exchange for payment.
 - **Giải thích (VI):** (danh từ) Hình thức nhà trọ lưu trú có trả phí tại nhà của một gia đình người dân địa phương dành cho khách du lịch.
-- **Bối cảnh:** Tiếng Anh lớp 9, Unit 8 (Tourism): dùng khi nói về lựa chọn lưu trú tiết kiệm và gần gũi đời sống bản địa ('We rented a homestay by the sea.', 'hunt for tickets and accommodation, usually homestay').
-- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 8, tr. 84; SGK Tiếng Anh 9 Global Success, Unit 8, tr. 87; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 138; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8, tr. 84; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8 (Mục COMMUNICATION), tr. 86; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8, tr. 87
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 9, Unit 8 (Tourism): dùng khi nói về lựa chọn lưu trú tiết kiệm và gần gũi đời sống bản địa ('We rented a homestay by the sea.', 'hunt for tickets and accommodation, usually homestay').
+  - Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): Giải thích khái niệm Homestay khi nghiên cứu quy trình thiết kế công trình nhà cộng đồng và Homestay Nậm Đăm.
+- **Nguồn:** SGK Tiếng Anh 9 Global Success, Unit 8, tr. 84; SGK Tiếng Anh 9 Global Success, Unit 8, tr. 87; SGK Tiếng Anh 9 Global Success, Bảng giải thích thuật ngữ, tr. 138; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8, tr. 84; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8 (Mục COMMUNICATION), tr. 86; SGK Tiếng Anh 9 Global Success, Unit 08, Unit 8, tr. 87; SGK Mĩ thuật 10 Kiến trúc KNTT, B2 (Mục Nhận biết), tr. 20
 ### homophone (English)
 - **Tiếng Việt:** từ đồng âm (khác chữ viết và nghĩa)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -7689,9 +7717,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈɒnəsti/ — The quality of being truthful, sincere, and upright in speech and behaviour.
 - **Giải thích (VI):** (danh từ) Đức tính trung thực, ngay thẳng, luôn tôn trọng sự thật và không gian dối (chữ "h" đầu từ là âm câm khi phát âm).
-- **Bối cảnh:** Tiếng Anh lớp 11, Unit 2 (The generation gap): xuất hiện trong bài đọc Culture về hệ giá trị xã hội phương Tây ("accept American values such as individualism, freedom, honesty, and competition").
-- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 2 (Mục VII), tr. 25, 26; SGK Tiếng Anh 11 Global Success, Bảng giải thích thuật ngữ, tr. 125; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 25; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 25, 26; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 26
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 11, Unit 2 (The generation gap): xuất hiện trong bài đọc Culture về hệ giá trị xã hội phương Tây ("accept American values such as individualism, freedom, honesty, and competition").
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 2 (Mục 2): nhận diện trung thực là một đức tính đặc trưng và giá trị của con người.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 2 (Mục 1): ví dụ điểm mạnh về tính trung thực trong học tập.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 9: tự đánh giá mức độ biểu hiện phẩm chất trung thực gắn với hoạt động nghề nghiệp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 3 (Hoạt động 1, Hoạt động 5): xác định các biểu hiện của sự trung thực và thể hiện qua kịch tương tác trong tình huống đời sống.
+- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 2 (Mục VII), tr. 25, 26; SGK Tiếng Anh 11 Global Success, Bảng giải thích thuật ngữ, tr. 125; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 25; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 25, 26; SGK Tiếng Anh 11 Global Success, Unit 02, Unit 2 (Mục VII), tr. 26; SGK HĐTN-HN 6 KNTT, Chủ đề 2, Mục 2, tr. 12; SGK HĐTN-HN 7 KNTT, Chủ đề 2, Mục 1, tr. 13; SGK HĐTN-HN 7 KNTT, Chủ đề 9, tr. 62; SGK HĐTN-HN 12 KNTT, Chủ đề 3, tr. 26–27, 29–30
 ### honour
 - **Tiếng Việt:** thể hiện sự kính trọng; tôn vinh (động từ)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -11007,9 +11039,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈpæʃn/ — A very strong feeling of love, enthusiasm, or interest in an activity or subject.
 - **Giải thích (VI):** (danh từ) Niềm yêu thích, sự say mê và nhiệt huyết mãnh liệt dành cho một công việc hoặc lĩnh vực nào đó.
-- **Bối cảnh:** Tiếng Anh lớp 12, Unit 9: dùng trong chủ đề định hướng nghề nghiệp (Career paths), thường kết hợp với giới từ for trong các cụm develop one's passion for hoặc have a passion for teaching children.
-- **Nguồn:** SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục II), tr. 118; SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục II), tr. 118, 119; SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục III), tr. 120
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 12, Unit 9: dùng trong chủ đề định hướng nghề nghiệp (Career paths), thường kết hợp với giới từ for trong các cụm develop one's passion for hoặc have a passion for teaching children.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 2 (Hoạt động 2, Hoạt động 6): nhận diện biểu hiện của sự đam mê và giới thiệu quá trình theo đuổi đam mê của bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 10 (Hoạt động 3, Hoạt động 7): tìm hiểu và thể hiện bản lĩnh thực hiện đam mê theo đuổi nghề yêu thích.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Bảng giải thích thuật ngữ (mục giải thích cho tr. 14–17, 19–23, 83–84, 86–87, 89–90): định nghĩa khái niệm đam mê.
+- **Nguồn:** SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục II), tr. 118; SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục II), tr. 118, 119; SGK Tiếng Anh 12 Global Success, Unit 09, Unit 9 (Mục III), tr. 120; SGK HĐTN-HN 12 KNTT, Chủ đề 2, tr. 17, 19–20; SGK HĐTN-HN 12 KNTT, Chủ đề 10, tr. 86–87, 89; SGK HĐTN-HN 12 KNTT, Một số thuật ngữ dùng trong sách, tr. 91
 ### passionate
 - **Tiếng Việt:** đam mê; nhiệt huyết
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -11348,9 +11383,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /fəˈtɒɡrəfi/ — The art, process, or job of taking photographs or filming.
 - **Giải thích (VI):** (danh từ) Nghệ thuật, kĩ thuật chụp ảnh hoặc quay hình trong mỹ thuật và điện ảnh.
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 4 (Music and arts): dùng để nhận xét về chất lượng ghi hình của bộ phim tài liệu trong câu 'Did you see the film Amazon Jungle on TV last night? The photography was excellent'.
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 4 (Music and arts): dùng để nhận xét về chất lượng ghi hình của bộ phim tài liệu trong câu 'Did you see the film Amazon Jungle on TV last night? The photography was excellent'.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Khám phá; Mục Em có biết; Mục Thảo luận): định nghĩa nhiếp ảnh, điểm lại các dấu mốc phát triển trên thế giới và ở Việt Nam, đồng thời phân tích vai trò của nhiếp ảnh trong đời sống.
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137; SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Khám phá), tr. 5–7; SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Em có biết), tr. 7; SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Thảo luận), tr. 15
 ### physical
 - **Tiếng Việt:** thuộc thể chất (thuộc về thể chất, thân thể; (thuộc) cơ thể; (thuộc) thể chất)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -13186,9 +13222,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ruːf/ — The top outer structure that covers a vehicle or a building.
 - **Giải thích (VI):** (danh từ) Phần che phủ phía trên cùng của một chiếc xe ô tô (nóc xe) hoặc một ngôi nhà, công trình kiến trúc (mái nhà).
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 7 (Traffic): dùng trong phần Communication đọc về những luật giao thông kỳ lạ trên thế giới (drive with a dog on the roof of your car).
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 7 (Mục COMMUNICATION), tr. 77; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 138; SGK Tiếng Anh 7 Global Success, Unit 07, Unit 7 (Mục COMMUNICATION), tr. 77
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 7 (Traffic): dùng trong phần Communication đọc về những luật giao thông kỳ lạ trên thế giới (drive with a dog on the roof of your car).
+  - Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): Tìm hiểu chức năng che chắn và các hình thức mái phổ biến trong các bộ phận chính của công trình kiến trúc.
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 7 (Mục COMMUNICATION), tr. 77; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 138; SGK Tiếng Anh 7 Global Success, Unit 07, Unit 7 (Mục COMMUNICATION), tr. 77; SGK Mĩ thuật 10 Kiến trúc KNTT, B2 (Mục Nhận biết), tr. 17
 ### roof garden
 - **Tiếng Việt:** vườn trên sân thượng; vườn trên mái
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -13489,9 +13526,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈsaɪəns/ — Knowledge about the structure and behaviour of the natural and physical world, based on facts that can be proved through experiments.
 - **Giải thích (VI):** (danh từ) Hệ thống tri thức nghiên cứu về quy luật của thế giới tự nhiên thông qua quan sát và thực nghiệm, hoặc môn Khoa học trong nhà trường.
-- **Bối cảnh:** Tiếng Anh lớp 8, Unit 11 (Science and technology): từ khóa chủ đề của bài học, đồng thời dùng trước danh từ khác như science subject, science club, science competition.
-- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114, 115; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 117; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 8, Unit 11 (Science and technology): từ khóa chủ đề của bài học, đồng thời dùng trước danh từ khác như science subject, science club, science competition.
+  - Công nghệ lớp 10, Bài 1 (Mục I.1, I.4): Khái niệm khoa học và mối liên hệ giữa khoa học, kĩ thuật, công nghệ.
+- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114, 115; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 117; SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.1), tr. 7; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.4), tr. 9
 ### science fiction (English)
 - **Tiếng Việt:** thể loại phim khoa học viễn tưởng (khoa học viễn tưởng)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -13551,9 +13589,16 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈskʌlptʃə/ — A work of art that is a solid figure or object made by carving or shaping stone, wood, clay, or metal, or the art of making such objects.
 - **Giải thích (VI):** (danh từ) Nghệ thuật điêu khắc hoặc bức tượng, tác phẩm tạo hình khối được tạc từ đá, gỗ, đất sét hay kim loại.
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 4 (Music and arts): dùng để kể tên các loại hình tác phẩm trưng bày trong bảo tàng mỹ thuật 'It exhibits sculptures, objects of art, paintings, drawings...'.
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4 (Mục LOOKING BACK), tr. 48; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 4 (Music and arts): dùng để kể tên các loại hình tác phẩm trưng bày trong bảo tàng mỹ thuật 'It exhibits sculptures, objects of art, paintings, drawings...'.
+  - Mĩ thuật lớp 6, Bài 1 (Mục Quan sát): tìm hiểu đặc điểm tạo hình khối và lớp không gian của điêu khắc qua phù điêu gò đồng Những người khởi nghĩa và tượng đá Bà cháu.
+  - Mĩ thuật lớp 6, Bài 9 (Mục Em có biết): nhận biết biểu hiện của nguyên lí cân bằng trên – dưới, trái – phải trong điêu khắc.
+  - Mĩ thuật lớp 8, Bài 1 (Mục Quan sát): sự đa dạng phong cách và chất liệu khi thể hiện hình tượng con người trong điêu khắc.
+  - Mĩ thuật lớp 8, Bài 15 (Mục Quan sát): các chất liệu cơ bản của ngành Điêu khắc trong lĩnh vực mĩ thuật tạo hình.
+  - Mĩ thuật lớp 9, Bài 10 (Mục Quan sát, Em có biết): ngôn ngữ tạo hình, hình thức diễn đạt, chất liệu và không gian ba chiều của tác phẩm điêu khắc.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Khám phá và Mục Nhận biết – Em có biết): giới thiệu khái niệm, nguồn gốc lịch sử, chức năng và đặc trưng tạo hình của nghệ thuật điêu khắc.
+  - Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (tr. 31, tham chiếu tr. 5): định nghĩa điêu khắc theo không gian ba chiều, hai chiều cùng kĩ thuật loại bỏ và bổ sung vật liệu.
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4 (Mục LOOKING BACK), tr. 48; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137; SGK Mĩ thuật 6 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6; SGK Mĩ thuật 6 KNTT, Chủ đề 5, B9 (Mục Em có biết), tr. 41; SGK Mĩ thuật 8 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6; SGK Mĩ thuật 8 KNTT, Chủ đề 8, B15 (Mục Quan sát), tr. 63; SGK Mĩ thuật 9 KNTT, Chủ đề 5, B10 (Mục Quan sát), tr. 43; SGK Mĩ thuật 9 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 44; SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Khám phá), tr. 5; SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Nhận biết – Em có biết), tr. 15; SGK Mĩ thuật 10 Điêu khắc KNTT, Một số thuật ngữ dùng trong sách, tr. 31
 ### sea level
 - **Tiếng Việt:** mực nước biển
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -14065,9 +14110,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /skɪl/ — An ability to do an activity or job well, especially because you have practised it.
 - **Giải thích (VI):** (danh từ) Khả năng thực hiện tốt một công việc hay hoạt động nhờ quá trình học tập và rèn luyện thực tế.
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 3 (Community service): dùng để nói về lợi ích của hoạt động tình nguyện giúp học sinh tích lũy kĩ năng thực tế như 'We also had a lot of fun and learnt some skills'.
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 28, 29; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 35; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 28
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 3 (Community service): dùng để nói về lợi ích của hoạt động tình nguyện giúp học sinh tích lũy kĩ năng thực tế như 'We also had a lot of fun and learnt some skills'.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ kĩ năng dùng xuyên suốt sách (dẫn chiếu trang 3).
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 28, 29; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 35; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 136; SGK Tiếng Anh 7 Global Success, Unit 03, Unit 3, tr. 28; SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64
 ### skin condition
 - **Tiếng Việt:** tình trạng da; bệnh lí về da
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -14704,9 +14750,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈstætʃuː/ — A figure of a person or animal carved from wood or stone, or shaped from metal.
 - **Giải thích (VI):** (danh từ) Hình tượng người hoặc con vật được đẽo gọt, điêu khắc bằng gỗ, đá hay đúc kim loại để trang trí hoặc phục vụ tín ngưỡng.
-- **Bối cảnh:** Tiếng Anh lớp 8, Unit 4 (Ethnic groups of Viet Nam): dùng trong chủ đề nghệ thuật điêu khắc dân gian Tây Nguyên (ví dụ: wooden statue, decorate houses for the dead with wood statues).
-- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 8 Global Success, Unit 04, Unit 4 (Mục COMMUNICATION), tr. 44; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 137
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 8, Unit 4 (Ethnic groups of Viet Nam): dùng trong chủ đề nghệ thuật điêu khắc dân gian Tây Nguyên (ví dụ: wooden statue, decorate houses for the dead with wood statues).
+  - Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): định nghĩa tượng là một trong ba thể loại chính của nghệ thuật điêu khắc.
+  - Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (tr. 31, tham chiếu tr. 5): định nghĩa đặc trưng không gian ba chiều của tượng.
+- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 04, Unit 4, tr. 42; SGK Tiếng Anh 8 Global Success, Unit 04, Unit 4 (Mục COMMUNICATION), tr. 44; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 137; SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Nhận biết), tr. 14; SGK Mĩ thuật 10 Điêu khắc KNTT, Một số thuật ngữ dùng trong sách, tr. 31
 ### stay in shape
 - **Tiếng Việt:** giữ dáng; duy trì vóc dáng
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -15760,9 +15808,16 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /trəˈdɪʃn/ — A belief, custom, or way of doing something that has existed for a long time and is passed down from generation to generation.
 - **Giải thích (VI):** (danh từ) Truyền thống văn hóa, tín ngưỡng hoặc thói quen tốt đẹp tồn tại lâu đời và được trao truyền nối tiếp từ thế hệ này sang thế hệ khác.
-- **Bối cảnh:** Tiếng Anh lớp 8, Unit 5 (Our customs and traditions): từ khóa chủ điểm toàn bài về giữ gìn bản sắc văn hóa dân tộc và nếp nhà (Tet tradition, have a tradition of holding a family reunion, keep village traditions alive).
-- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 50; SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 50, 51; SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 51
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 8, Unit 5 (Our customs and traditions): từ khóa chủ điểm toàn bài về giữ gìn bản sắc văn hóa dân tộc và nếp nhà (Tet tradition, have a tradition of holding a family reunion, keep village traditions alive).
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 1 (Mục 2) và Chủ đề 6 (Mục 4): tìm hiểu, giới thiệu và góp phần xây dựng truyền thống nhà trường, lễ hội, phong tục địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ truyền thống dùng trong Chủ đề 1 và Chủ đề 6.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 1 (Mục 2) và Chủ đề 6 (Mục 3): thiết kế sản phẩm giới thiệu nét nổi bật của truyền thống nhà trường và quê hương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 1 (Mục 3) và lớp 9, Chủ đề 1 (Mục 3): thực hiện việc làm và sáng tạo sản phẩm đóng góp xây dựng truyền thống nhà trường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 1 (Hoạt động 2, Hoạt động 4): tìm hiểu và lập kế hoạch giáo dục truyền thống nhà trường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 5–6, 8–11, 34, 36): định nghĩa khái niệm truyền thống.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 1 (Hoạt động 6) và lớp 12, Chủ đề 1 (Hoạt động 6): đánh giá hiệu quả và ý nghĩa của hoạt động xây dựng, phát huy truyền thống nhà trường đối với cá nhân và tập thể.
+- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 50; SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 50, 51; SGK Tiếng Anh 8 Global Success, Unit 05, Unit 5, tr. 51; SGK HĐTN-HN 6 KNTT, Chủ đề 1, Mục 2, tr. 7; SGK HĐTN-HN 6 KNTT, Chủ đề 6, Mục 4, tr. 35–36; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51; SGK HĐTN-HN 7 KNTT, Chủ đề 1, Mục 2, tr. 9–10; SGK HĐTN-HN 7 KNTT, Chủ đề 6, Mục 3, tr. 44; SGK HĐTN-HN 8 KNTT, Chủ đề 1, Mục 3, tr. 10–11; SGK HĐTN-HN 9 KNTT, Chủ đề 1, Mục 3, tr. 8–9; SGK HĐTN-HN 10 KNTT, Chủ đề 1, tr. 8–9; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 74; SGK HĐTN-HN 11 KNTT, Chủ đề 1, tr. 10; SGK HĐTN-HN 12 KNTT, Chủ đề 1, tr. 11
 ### traditional
 - **Tiếng Việt:** truyền thống
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -16433,9 +16488,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈviːnəs/ — The second planet from the sun and the hottest planet in our solar system, often shining brightly in the early morning sky.
 - **Giải thích (VI):** (danh từ) Hành tinh gần Mặt Trời thứ hai và nóng nhất trong hệ Mặt Trời, có kích thước gần bằng Trái Đất và thường sáng rõ vào sáng sớm nên còn gọi là sao Mai.
-- **Bối cảnh:** Tiếng Anh lớp 8, Unit 12 (Life on other planets): dùng khi tìm hiểu đặc điểm các hành tinh vòng trong của hệ Mặt Trời (Venus – the morning star).
-- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126, 128, 129, 134; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126, 127; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 128
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 8, Unit 12 (Life on other planets): dùng khi tìm hiểu đặc điểm các hành tinh vòng trong của hệ Mặt Trời (Venus – the morning star).
+  - Giáo dục Quốc phòng và An ninh lớp 12, Bài 7 (Mục I.2d): Cách xác định hướng đông và hướng tây vào lúc bình minh và hoàng hôn dựa vào sao Kim.
+- **Nguồn:** SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126, 128, 129, 134; SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 139; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 126, 127; SGK Tiếng Anh 8 Global Success, Unit 12, tr. 128; SGK GDQP&AN 12 KNTT, B7 (Mục I.2d), tr. 64
 ### verbal
 - **Tiếng Việt:** bằng lời nói
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -16602,9 +16658,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (np) /vəʊˈkeɪʃənl ˌedʒuˈkeɪʃn/ — Education and training that prepares learners for work in a specific trade, craft, or technical occupation.
 - **Giải thích (VI):** (cụm danh từ) Hệ đào tạo tập trung trang bị kiến thức thực tiễn và tay nghề chuyên môn để người học hành nghề trong một lĩnh vực kĩ thuật, dịch vụ cụ thể.
-- **Bối cảnh:** Tiếng Anh lớp 11, Unit 7: dùng trong chủ đề so sánh lợi ích giữa đào tạo nghề với giáo dục học thuật đại học (vocational education vs higher education).
-- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78, 79; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục III), tr. 79
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 11, Unit 7: dùng trong chủ đề so sánh lợi ích giữa đào tạo nghề với giáo dục học thuật đại học (vocational education vs higher education).
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục I): ba trình độ đào tạo và thời gian học của giáo dục nghề nghiệp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 9 (Mục 1): tìm hiểu hệ thống cơ sở, đối tượng tuyển sinh, văn bằng, chứng chỉ và cơ hội việc làm của giáo dục nghề nghiệp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Bảng giải thích thuật ngữ: giải thích thuật ngữ giáo dục nghề nghiệp theo Luật Giáo dục nghề nghiệp 2014.
+- **Nguồn:** SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục II), tr. 78, 79; SGK Tiếng Anh 11 Global Success, Unit 07, Unit 7 (Mục III), tr. 79; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục I), tr. 10; SGK HĐTN-HN 9 KNTT, Chủ đề 9, Mục 1, tr. 53–55, 60; SGK HĐTN-HN 9 KNTT, Một số thuật ngữ dùng trong sách, tr. 61
 ### vocational school
 - **Tiếng Việt:** trường dạy nghề
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -16660,9 +16719,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈvɒlibɔːl/ — A team sport in which two teams of six players use their hands to hit a large ball back and forth over a high net.
 - **Giải thích (VI):** (danh từ) Môn thể thao đồng đội trong đó hai đội dùng tay đánh bóng qua lại trên một tấm lưới cao mà không để bóng chạm đất bên sân mình.
-- **Bối cảnh:** Tiếng Anh lớp 6, Unit 8 (Sports and games): dùng với động từ 'play' trong nhóm các môn thể thao đồng đội như 'Khang played volleyball last Saturday.'.
-- **Nguồn:** SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8, tr. 17; SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8 (Mục LOOKING BACK), tr. 24
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 6, Unit 8 (Sports and games): dùng với động từ 'play' trong nhóm các môn thể thao đồng đội như 'Khang played volleyball last Saturday.'.
+  - Giáo dục thể chất lớp 10, Chủ đề 1, Bài 1–2 (Mục I, II, Kiến thức mới): tìm hiểu lịch sử hình thành, phát triển trên thế giới và Việt Nam cùng bản chất luật chơi của môn Bóng chuyền.
+  - Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 1, 2): phân tích vai trò và tác dụng của bóng chuyền đối với các hệ cơ quan và phát triển thể chất toàn diện.
+  - Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1, 2): trình bày vai trò, ảnh hưởng của bóng chuyền đối với sức khoẻ, giáo dục, văn hoá, du lịch và kinh tế – xã hội.
+- **Nguồn:** SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8, tr. 17; SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8 (Mục LOOKING BACK), tr. 24; SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục I–II), tr. 10–13; SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B2 (Mục Kiến thức mới), tr. 14; SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 9–11; SGK GDTC 12 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 12–14
 ### volunteer
 - **Tiếng Việt:** tình nguyện viên (danh từ); làm tình nguyện (động từ; tình nguyện (động từ); tình nguyện viên; danh từ)
 - **Chuyên ngành gốc:** Tiếng Anh
@@ -16824,9 +16886,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tiếng Anh
 - **Giải thích (EN):** (n) /ˈwɔːtə ˈpʌpɪtri/ — A traditional Vietnamese art form in which wooden puppets are controlled to perform on the surface of water.
 - **Giải thích (VI):** (danh từ) Nghệ thuật múa rối nước truyền thống của Việt Nam dùng con rối gỗ biểu diễn trên mặt nước để tái hiện sinh hoạt làng quê.
-- **Bối cảnh:** Tiếng Anh lớp 7, Unit 4 (Music and arts): chủ đề bài đọc phần Skills 1 giới thiệu loại hình nghệ thuật truyền thống 'Water puppetry is a special traditional art form'.
-- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4 (Mục COMMUNICATION), tr. 45; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 46; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137
-
+- **Bối cảnh:**
+  - Tiếng Anh lớp 7, Unit 4 (Music and arts): chủ đề bài đọc phần Skills 1 giới thiệu loại hình nghệ thuật truyền thống 'Water puppetry is a special traditional art form'.
+  - Mĩ thuật lớp 9, Bài 12 (Mục Quan sát, Em có biết): cấu tạo con rối, sân khấu thuỷ đình, nguồn gốc văn hoá lúa nước và giá trị độc đáo của múa rối nước Việt Nam.
+- **Nguồn:** SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4 (Mục COMMUNICATION), tr. 45; SGK Tiếng Anh 7 Global Success, Unit 04, Unit 4, tr. 46; SGK Tiếng Anh 7 Global Success, Bảng giải thích thuật ngữ, tr. 137; SGK Mĩ thuật 9 KNTT, Chủ đề 6, B12 (Mục Quan sát), tr. 51; SGK Mĩ thuật 9 KNTT, Chủ đề 6, B12 (Mục Em có biết), tr. 52
 ### waterfall
 - **Tiếng Việt:** thác nước
 - **Chuyên ngành gốc:** Tiếng Anh

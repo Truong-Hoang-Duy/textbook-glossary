@@ -966,9 +966,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A branch of mathematical logic established by George Boole that studies variables and operations over the two truth values 'True' and 'False' (commonly denoted as $1$ and $0$), serving as the mathematical foundation for digital computer circuit design.
 - **Giải thích (VI):** Ngành đại số trong lôgic toán do nhà toán học George Boole xây dựng, nghiên cứu các đại lượng và phép toán trên hai giá trị chân lí 'Đúng' và 'Sai' (thường kí hiệu là $1$ và $0$), làm cơ sở toán học cho việc thiết kế mạch điện tử của máy tính.
-- **Bối cảnh:** Tin học lớp 10, Bài 5 (Khởi động): Cơ sở toán học của dữ liệu lôgic và thiết kế mạch điện tử trong máy tính.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B5, tr. 24; SGK Tin học 10 KNTT, Chủ đề 01, B5 (Mục 1), tr. 24; SGK Tin học 10 KNTT, Chủ đề 01, B5 (Mục 1.a), tr. 24
-
+- **Bối cảnh:**
+  - Tin học lớp 10, Bài 5 (Khởi động): Cơ sở toán học của dữ liệu lôgic và thiết kế mạch điện tử trong máy tính.
+  - Công nghệ lớp 12, Bài 21 (Mục II): Nền tảng toán học mô tả chức năng các cổng logic cơ bản trong điện tử số.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B5, tr. 24; SGK Tin học 10 KNTT, Chủ đề 01, B5 (Mục 1), tr. 24; SGK Tin học 10 KNTT, Chủ đề 01, B5 (Mục 1.a), tr. 24; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 114
 ### bounded sequence
 - **Tiếng Việt:** Dãy số bị chặn (bị chặn)
 - **Chuyên ngành gốc:** Toán học
@@ -4582,8 +4583,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Toán học lớp 11, Bài 15 (Mục 4): Liên hệ giữa giới hạn dãy tỉ số Fibonacci với tỉ lệ vàng trong mục Em có biết.
   - Tin học lớp 9, Bài 6 (Nhiệm vụ 3): Đo độ dài và tính tỉ số giữa các đoạn thẳng của ngôi sao năm cánh đều bằng phần mềm hình học động Geometer's Sketchpad.
-- **Nguồn:** SGK Toán 11 KNTT Tập 1, Chương 05, B15 (Mục 4), tr. 110; SGK Tin học 9 KNTT, Chủ đề 04, B6, tr. 26
-
+  - Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): trình bày công thức xác định và ứng dụng bố cục tỉ lệ vàng trong thiết kế mĩ thuật giao diện website.
+- **Nguồn:** SGK Toán 11 KNTT Tập 1, Chương 05, B15 (Mục 4), tr. 110; SGK Tin học 9 KNTT, Chủ đề 04, B6, tr. 26; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 17
 ### golden rectangle
 - **Tiếng Việt:** Hình chữ nhật tỉ lệ vàng
 - **Chuyên ngành gốc:** Toán học
@@ -6930,8 +6931,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Toán học lớp 11, Bài 24 (Mục 1): Xác định phép biến hình chiếu điểm, đường thẳng và hình không gian lên mặt phẳng theo phương vuông góc.
   - *Lưu ý:* Refers to the projection mapping onto a plane $(P)$ along a perpendicular direction $\Delta \perp (P)$, distinct from the projected image itself.
-- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38, 39; SGK Toán 11 KNTT Tập 2, Chương 07, B24, tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38
-
+  - Công nghệ lớp 8, Bài 2 (Mục I.1): Hình thành khái niệm phép chiếu vuông góc và hình chiếu vuông góc của điểm.
+- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38, 39; SGK Toán 11 KNTT Tập 2, Chương 07, B24, tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục I.1), tr. 10
 ### orthogonal projection of a figure
 - **Tiếng Việt:** Hình chiếu vuông góc (hình chiếu)
 - **Chuyên ngành gốc:** Toán học
@@ -6940,8 +6941,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Toán học lớp 11, Bài 24 (Mục 1): Xác định hình ảnh thu được của điểm, đoạn thẳng hoặc hình không gian trên mặt phẳng chiếu.
   - *Lưu ý:* Refers to the resulting image $\mathcal{H}'$ of a figure $\mathcal{H}$ on a plane $(P)$ under an orthogonal projection.
-- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38, 39; SGK Toán 11 KNTT Tập 2, Chương 07, B24, tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 39
-
+  - Công nghệ lớp 8, Bài 2 (Mục I.1, III): Khái niệm hình chiếu vuông góc và số lượng hình chiếu cần thiết để biểu diễn vật thể.
+- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38, 39; SGK Toán 11 KNTT Tập 2, Chương 07, B24, tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 38; SGK Toán 11 KNTT Tập 2, Chương 07, B24 (Mục 1), tr. 39; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục I.1), tr. 10; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III), tr. 17
 ### outlier
 - **Tiếng Việt:** Giá trị bất thường
 - **Chuyên ngành gốc:** Toán học
@@ -8673,8 +8674,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Toán học lớp 11, Bài 25 (Mục 5d): Khảo sát tính chất các mặt chữ nhật và độ dài đường chéo của hình hộp chữ nhật.
   - Toán học lớp 7, Bài 36 (Mục 1): Nhận biết các yếu tố đỉnh, cạnh, mặt, đường chéo của hình hộp chữ nhật trong hình học trực quan.
-- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.d), tr. 50; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 4), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.a), tr. 49; SGK Toán 7 KNTT Tập 2, Chương 10, B36, tr. 85; SGK Toán 7 KNTT Tập 2, Chương 10, B36 (Mục 1), tr. 86; SGK Toán 7 KNTT Tập 2, Chương 10, B36 (Mục 1), tr. 86, 87
-
+  - Công nghệ lớp 8, Bài 2 (Mục II.1, II.2): Đặc điểm hình học và các hình chiếu vuông góc của hình hộp chữ nhật.
+- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.d), tr. 50; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 4), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.a), tr. 49; SGK Toán 7 KNTT Tập 2, Chương 10, B36, tr. 85; SGK Toán 7 KNTT Tập 2, Chương 10, B36 (Mục 1), tr. 86; SGK Toán 7 KNTT Tập 2, Chương 10, B36 (Mục 1), tr. 86, 87; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12
 ### recurrence relation
 - **Tiếng Việt:** Hệ thức truy hồi
 - **Chuyên ngành gốc:** Toán học
@@ -8736,17 +8737,19 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A right prism whose bases are regular polygons. Its lateral faces are rectangles of identical dimensions.
 - **Giải thích (VI):** Hình lăng trụ đứng có mặt đáy là đa giác đều. Các mặt bên của hình lăng trụ đều là những hình chữ nhật có cùng kích thước.
-- **Bối cảnh:** Toán học lớp 11, Bài 25 (Mục 5b): Phân biệt hình lăng trụ đứng có đáy là đa giác đều với hình lăng trụ đứng tổng quát.
-- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 4), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.a), tr. 49
-
+- **Bối cảnh:**
+  - Toán học lớp 11, Bài 25 (Mục 5b): Phân biệt hình lăng trụ đứng có đáy là đa giác đều với hình lăng trụ đứng tổng quát.
+  - Công nghệ lớp 8, Bài 2 (Mục II.1, II.3): Khái niệm hình lăng trụ đều và hình chiếu vuông góc của hình lăng trụ tam giác đều.
+- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 4), tr. 49; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 5.a), tr. 49; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12
 ### regular pyramid
 - **Tiếng Việt:** Hình chóp đều
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A pyramid $S.A_1A_2\dots A_n$ whose base is a regular polygon and whose lateral edges all have equal length.
 - **Giải thích (VI):** Hình chóp $S.A_1A_2\dots A_n$ có mặt đáy là đa giác đều và các cạnh bên bằng nhau.
-- **Bối cảnh:** Toán học lớp 11, Bài 25 (Mục 6): Khảo sát lớp hình chóp có đáy là đa giác đều và các cạnh bên bằng nhau.
-- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 6), tr. 51, 52; SGK Toán 11 KNTT Tập 2, Chương 07, B25, tr. 44; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 6), tr. 51
-
+- **Bối cảnh:**
+  - Toán học lớp 11, Bài 25 (Mục 6): Khảo sát lớp hình chóp có đáy là đa giác đều và các cạnh bên bằng nhau.
+  - Công nghệ lớp 8, Bài 2 (Mục II.1, II.4): Khái niệm hình chóp đều và hình chiếu vuông góc của hình chóp tứ giác đều.
+- **Nguồn:** SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 6), tr. 51, 52; SGK Toán 11 KNTT Tập 2, Chương 07, B25, tr. 44; SGK Toán 11 KNTT Tập 2, Chương 07, B25 (Mục 6), tr. 51; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục II.1), tr. 12
 ### regular quadrangular pyramid
 - **Tiếng Việt:** Hình chóp tứ giác đều
 - **Chuyên ngành gốc:** Toán học
@@ -8968,17 +8971,19 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A three-dimensional geometric figure with apex $S$ generated by revolving a right triangle $SOA$ (right-angled at $O$) one full turn around its fixed leg $SO$.
 - **Giải thích (VI):** Hình không gian có đỉnh $S$ được tạo thành khi quay tam giác vuông $SOA$ (vuông tại $O$) một vòng quanh cạnh góc vuông $SO$ cố định.
-- **Bối cảnh:** Toán học lớp 9, Bài 31 (Mục 2): Nhận biết hình khối tròn xoay có một đáy hình tròn và một đỉnh trong hình học trực quan.
-- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B31, tr. 93; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 2), tr. 96; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 2), tr. 97
-
+- **Bối cảnh:**
+  - Toán học lớp 9, Bài 31 (Mục 2): Nhận biết hình khối tròn xoay có một đáy hình tròn và một đỉnh trong hình học trực quan.
+  - Công nghệ lớp 8, Bài 2 (Mục III.1, III.3): Cách tạo thành hình nón và các hình chiếu vuông góc của hình nón.
+- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B31, tr. 93; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 2), tr. 96; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 2), tr. 97; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15
 ### right circular cylinder
 - **Tiếng Việt:** Hình trụ
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A three-dimensional geometric figure generated by revolving a rectangle $O'ABO$ one full turn around its fixed side $OO'$.
 - **Giải thích (VI):** Hình không gian sinh ra khi quay một hình chữ nhật $O'ABO$ một vòng quanh cạnh $OO'$ cố định của nó.
-- **Bối cảnh:** Toán học lớp 9, Bài 31 (Mục 1): Nhận biết hình khối tròn xoay có hai đáy là hai hình tròn bằng nhau trong hình học trực quan.
-- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B31, tr. 93; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 1), tr. 94; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 1), tr. 94, 95
-
+- **Bối cảnh:**
+  - Toán học lớp 9, Bài 31 (Mục 1): Nhận biết hình khối tròn xoay có hai đáy là hai hình tròn bằng nhau trong hình học trực quan.
+  - Công nghệ lớp 8, Bài 2 (Mục III.1, III.2): Cách tạo thành hình trụ và các hình chiếu vuông góc của hình trụ.
+- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B31, tr. 93; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 1), tr. 94; SGK Toán 9 KNTT Tập 2, Chương 10, B31 (Mục 1), tr. 94, 95; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15
 ### right parallelepiped
 - **Tiếng Việt:** Hình hộp đứng
 - **Chuyên ngành gốc:** Toán học
@@ -9868,17 +9873,19 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A three-dimensional solid generated by revolving around the $Ox$-axis the planar region bounded by the graph of a continuous, nonnegative function $y = f(x)$ on $[a; b]$, the horizontal axis, and the lines $x = a, x = b$. Every cross-section of the solid by a plane perpendicular to the $Ox$-axis at $x \in [a; b]$ is a disk of radius $f(x)$.
 - **Giải thích (VI):** Hình khối không gian tạo thành khi quay hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$ liên tục, không âm trên đoạn $[a; b]$, trục hoành và hai đường thẳng $x = a, x = b$ xung quanh trục hoành $Ox$. Mặt cắt của khối khi cắt bởi mặt phẳng vuông góc với trục $Ox$ tại điểm $x \in [a; b]$ là hình tròn có bán kính $f(x)$.
-- **Bối cảnh:** Toán học lớp 12, Bài 13 (Mục 2.b): Mô hình hoá các vật thể đối xứng trục như khối nón, khối trụ, khối cầu thông qua phép quay hình phẳng quanh trục hoành.
-- **Nguồn:** SGK Toán 12 KNTT Tập 2, Chương 04, B13, tr. 19; SGK Toán 12 KNTT Tập 2, Chương 04, B13 (Mục 2.b), tr. 24; SGK Toán 12 KNTT Tập 2, Chương 04, B13 (Mục 2.b), tr. 24, 25
-
+- **Bối cảnh:**
+  - Toán học lớp 12, Bài 13 (Mục 2.b): Mô hình hoá các vật thể đối xứng trục như khối nón, khối trụ, khối cầu thông qua phép quay hình phẳng quanh trục hoành.
+  - Công nghệ lớp 8, Bài 2 (Mục III.1): Nhận biết các khối tròn xoay thường gặp và cách tạo thành chúng.
+- **Nguồn:** SGK Toán 12 KNTT Tập 2, Chương 04, B13, tr. 19; SGK Toán 12 KNTT Tập 2, Chương 04, B13 (Mục 2.b), tr. 24; SGK Toán 12 KNTT Tập 2, Chương 04, B13 (Mục 2.b), tr. 24, 25; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15
 ### solid sphere
 - **Tiếng Việt:** Hình cầu
 - **Chuyên ngành gốc:** Toán học
 - **Giải thích (EN):** A three-dimensional solid figure generated by revolving a semicircular disk with center $O$ and radius $R$ one full turn around its fixed diameter $AB$.
 - **Giải thích (VI):** Hình khối không gian sinh ra khi quay một nửa hình tròn tâm $O$, bán kính $R$ một vòng quanh đường kính $AB$ cố định của nó.
-- **Bối cảnh:** Toán học lớp 9, Bài 32 (Mục 1): Nhận biết hình khối đặc tạo bởi nửa hình tròn quay quanh đường kính và tính thể tích của nó.
-- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B32, tr. 101; SGK Toán 9 KNTT Tập 2, Chương 10, B32 (Mục 1), tr. 101; SGK Toán 9 KNTT Tập 2, Chương 10, B32 (Mục 1), tr. 101, 102
-
+- **Bối cảnh:**
+  - Toán học lớp 9, Bài 32 (Mục 1): Nhận biết hình khối đặc tạo bởi nửa hình tròn quay quanh đường kính và tính thể tích của nó.
+  - Công nghệ lớp 8, Bài 2 (Mục III.1, III.4): Cách tạo thành hình cầu và đặc điểm các hình chiếu vuông góc của hình cầu.
+- **Nguồn:** SGK Toán 9 KNTT Tập 2, Chương 10, B32, tr. 101; SGK Toán 9 KNTT Tập 2, Chương 10, B32 (Mục 1), tr. 101; SGK Toán 9 KNTT Tập 2, Chương 10, B32 (Mục 1), tr. 101, 102; SGK Công nghệ 8 KNTT, Chương I, B2 (Mục III.1), tr. 15
 ### solution of a linear equation in two unknowns
 - **Tiếng Việt:** Nghiệm của phương trình bậc nhất hai ẩn (nghiệm)
 - **Chuyên ngành gốc:** Toán học

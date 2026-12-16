@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Tiếng Anh",
-    "generated_at": "2026-11-23T01:19:44Z",
+    "generated_at": "2026-12-09T08:39:47Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -4878,6 +4884,23 @@
           ],
           "grade": 6,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): xếp phim hoạt hình cùng phim truyện là hai thể loại điện ảnh đề cao vai trò sáng tạo của hoạ sĩ thiết kế mĩ thuật.",
+          "disciplines": [
+            "Ngữ văn",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Khám phá và Mục Em có biết): định nghĩa phim hoạt hình và phân loại năm hình thức thể hiện phổ biến.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [
@@ -4938,6 +4961,40 @@
           "section": null,
           "printed_pages": [
             7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 6",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Khám phá), tr. 15",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Em có biết), tr. 16–17",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            16,
+            17
           ]
         }
       ],
@@ -19492,6 +19549,38 @@
           ],
           "grade": 11,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 2 (Mục 2): tìm hiểu và giới thiệu đức tính đặc trưng của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ đặc trưng dùng trong Chủ đề 2.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 1): nhận diện và giới thiệu những nét đặc trưng trong tính cách của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ đặc trưng dùng trong Chủ đề 2.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -19562,6 +19651,50 @@
           "section": null,
           "printed_pages": [
             21
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 2, Mục 2, tr. 12",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 1, tr. 14",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
           ]
         }
       ],
@@ -23987,6 +24120,38 @@
           ],
           "grade": 10,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 6 (Hoạt động 1, Hoạt động 7): liệt kê các hoạt động cộng đồng và đánh giá kết quả tham gia phát triển cộng đồng của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 6"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 37, 38, 42): định nghĩa khái niệm phát triển cộng đồng.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 5 (Hoạt động 1, Hoạt động 5): tìm hiểu biện pháp xây dựng, lập kế hoạch và quản lí hoạt động phát triển cộng đồng.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 5"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 5 (Hoạt động 9): đánh giá ý nghĩa của hoạt động xã hội đối với sự phát triển của cá nhân, gia đình và cộng đồng.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 5"
         }
       ],
       "disambiguation_notes": [],
@@ -24045,6 +24210,53 @@
           "section": null,
           "printed_pages": [
             42
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 6, tr. 39, 42",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 6",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            39,
+            42
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 5, tr. 38, 40–41",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 5",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            38,
+            40,
+            41
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 5, tr. 49",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 5",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            49
           ]
         }
       ],
@@ -24148,6 +24360,30 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 1 (Mục 3): tham gia lao động công ích nhằm kết nối nhà trường với cộng đồng và xây dựng truyền thống nhà trường.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 1 (Mục 3): xác định mục tiêu, xây dựng kế hoạch và thực hiện các buổi lao động công ích ở trường và địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Bảng giải thích thuật ngữ: giải thích thuật ngữ lao động công ích dùng trong Chủ đề 1.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -24251,6 +24487,41 @@
           "section": null,
           "printed_pages": [
             34
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 1, Mục 3, tr. 10",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 1, Mục 3, tr. 8–10",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Một số thuật ngữ dùng trong sách, tr. 61",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            61
           ]
         }
       ],
@@ -28063,6 +28334,30 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 1 (Hoạt động 2): thảo luận cách làm chủ và kiểm soát các mối quan hệ với bạn bè ở trường và qua mạng xã hội.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 3 (Hoạt động 10): nhận diện thói quen không kiểm soát chi tiêu là trở ngại khi thực hiện kế hoạch tài chính cá nhân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Bảng giải thích thuật ngữ (mục giải thích cho tr. 5–8, 12, 26): định nghĩa khái niệm kiểm soát.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -28132,6 +28427,39 @@
           "section": null,
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 1, tr. 7",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 3, tr. 26",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Một số thuật ngữ dùng trong sách, tr. 72",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            72
           ]
         }
       ],
@@ -41743,6 +42071,14 @@
           ],
           "grade": 10,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 11 (Mục Thông tin bổ sung): Hoạt động nâng cao ý thức tiết kiệm điện năng chiếu sáng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 11"
         }
       ],
       "disambiguation_notes": [],
@@ -41778,6 +42114,17 @@
           "section": null,
           "printed_pages": [
             108
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B11 (Mục Thông tin bổ sung), tr. 63",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B11",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            63
           ]
         }
       ],
@@ -43855,6 +44202,22 @@
           ],
           "grade": 9,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 7 (Mục I.3, III): Nhiệm vụ cụ thể và yêu cầu năng lực của thợ điện trong lắp đặt mạng điện trong nhà.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 2 (Mục II, III, V): Vị trí thợ điện trong sản xuất thiết bị điện, lắp đặt điện và bảo dưỡng, sửa chữa điện.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -43891,6 +44254,50 @@
           "printed_pages": [
             136,
             137
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B7 (Mục I.3), tr. 37",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.3",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B7 (Mục III), tr. 39",
+          "book": "SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT",
+          "unit": "cong_nghe_lap_dat_mang_dien_9",
+          "group": null,
+          "lesson": "B7",
+          "section": "III",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương I, B2 (Mục III), tr. 12",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "III",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương I, B2 (Mục V), tr. 13",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "V",
+          "printed_pages": [
+            13
           ]
         }
       ],
@@ -45606,6 +46013,23 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục II.2, Mục Ghi nhớ): khái niệm dịch bệnh và các biện pháp phòng, chống khi dịch bùng phát.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một vấn đề toàn cầu chịu tác động từ biến đổi khí hậu, ô nhiễm và suy thoái môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -45642,6 +46066,39 @@
           "section": null,
           "printed_pages": [
             114
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục II.2), tr. 39",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "II.2",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục Ghi nhớ), tr. 39",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "Ghi nhớ",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            26
           ]
         }
       ],
@@ -50896,6 +51353,46 @@
           ],
           "grade": 9,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 9 (Mục Kết nối nghề nghiệp): Giới thiệu nghề nghiệp sáng tạo trong ngành thời trang.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 17 (Mục III.2): Nội dung công việc và cơ hội việc làm của nhà thiết kế thời trang.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Mĩ thuật lớp 7, Bài 10 (Mục Em có biết): tìm hiểu vai trò nghiên cứu và sáng tạo của nhà thiết kế, tạo mẫu thời trang.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Thảo luận): phân tích phẩm chất, kiến thức và công việc của nhà thiết kế thời trang trong đời sống.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Vận dụng – Em có biết): định nghĩa thuật ngữ Fashion Designer trong bảng thuật ngữ ngành Thiết kế thời trang.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -50945,6 +51442,62 @@
           "section": null,
           "printed_pages": [
             125
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương III, B9 (Mục Kết nối nghề nghiệp), tr. 52",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương III",
+          "lesson": "B9",
+          "section": "Kết nối nghề nghiệp",
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B17 (Mục III.2), tr. 104",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương III",
+          "lesson": "B17",
+          "section": "III.2",
+          "printed_pages": [
+            104
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 7 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 44",
+          "book": "SGK Mĩ thuật 7 KNTT",
+          "unit": "mi_thuat_7",
+          "group": "Chủ đề 5",
+          "lesson": "B10",
+          "section": "Em có biết",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT, B1 (Mục Thảo luận), tr. 10–11",
+          "book": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Thảo luận",
+          "printed_pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT, B2 (Mục Vận dụng – Em có biết), tr. 29",
+          "book": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Vận dụng – Em có biết",
+          "printed_pages": [
+            29
           ]
         }
       ],
@@ -51919,6 +52472,14 @@
           ],
           "grade": 9,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục I): Trình bày khái niệm, thành phần dinh dưỡng chính và vai trò của phân bón trong trồng trọt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [],
@@ -51966,6 +52527,17 @@
           "section": null,
           "printed_pages": [
             109
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục I), tr. 41",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "I",
+          "printed_pages": [
+            41
           ]
         }
       ],
@@ -52712,6 +53284,14 @@
           ],
           "grade": 9,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 8: tìm hiểu hồ sơ đặc trưng nghề cảnh sát cứu hoả (theo Sách tra cứu nghề ILO 2020) và tự đánh giá sự phù hợp của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 8"
         }
       ],
       "disambiguation_notes": [],
@@ -52783,6 +53363,18 @@
           "printed_pages": [
             136,
             137
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 8, tr. 50–51",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            50,
+            51
           ]
         }
       ],
@@ -64854,6 +65446,22 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục I): tìm hiểu khái niệm sức khoẻ theo WHO, ba thành tố sức khoẻ và các điều kiện để có sức khoẻ tốt.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I): Tìm hiểu khái niệm sức khoẻ theo WHO và các yếu tố cấu thành sức khoẻ.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -64934,6 +65542,28 @@
           "section": null,
           "printed_pages": [
             19
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục I, tr. 4",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục I, tr. 4",
+          "book": "SGK GDTC 10 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
           ]
         }
       ],
@@ -66438,6 +67068,14 @@
           ],
           "grade": 11,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục I): các trình độ đào tạo và thời lượng của giáo dục đại học.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -66474,6 +67112,17 @@
           "section": null,
           "printed_pages": [
             79
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục I), tr. 10",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "I",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -67498,6 +68147,14 @@
           ],
           "grade": 9,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): Giải thích khái niệm Homestay khi nghiên cứu quy trình thiết kế công trình nhà cộng đồng và Homestay Nậm Đăm.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -67566,6 +68223,17 @@
           "section": null,
           "printed_pages": [
             87
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Kiến trúc KNTT, B2 (Mục Nhận biết), tr. 20",
+          "book": "SGK Mĩ thuật 10 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            20
           ]
         }
       ],
@@ -67650,6 +68318,38 @@
           ],
           "grade": 11,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 2 (Mục 2): nhận diện trung thực là một đức tính đặc trưng và giá trị của con người.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 2 (Mục 1): ví dụ điểm mạnh về tính trung thực trong học tập.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 9: tự đánh giá mức độ biểu hiện phẩm chất trung thực gắn với hoạt động nghề nghiệp.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 3 (Hoạt động 1, Hoạt động 5): xác định các biểu hiện của sự trung thực và thể hiện qua kịch tương tác trong tình huống đời sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -67709,6 +68409,53 @@
           "section": null,
           "printed_pages": [
             26
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 2, Mục 2, tr. 12",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 2, Mục 1, tr. 13",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 9, tr. 62",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            62
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 3, tr. 26–27, 29–30",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            26,
+            27,
+            29,
+            30
           ]
         }
       ],
@@ -95576,6 +96323,30 @@
           ],
           "grade": 12,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 2 (Hoạt động 2, Hoạt động 6): nhận diện biểu hiện của sự đam mê và giới thiệu quá trình theo đuổi đam mê của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 10 (Hoạt động 3, Hoạt động 7): tìm hiểu và thể hiện bản lĩnh thực hiện đam mê theo đuổi nghề yêu thích.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 10"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Bảng giải thích thuật ngữ (mục giải thích cho tr. 14–17, 19–23, 83–84, 86–87, 89–90): định nghĩa khái niệm đam mê.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -95612,6 +96383,43 @@
           "section": null,
           "printed_pages": [
             120
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 2, tr. 17, 19–20",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            17,
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 10, tr. 86–87, 89",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 10",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            86,
+            87,
+            89
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Một số thuật ngữ dùng trong sách, tr. 91",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            91
           ]
         }
       ],
@@ -98532,6 +99340,14 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá; Mục Em có biết; Mục Thảo luận): định nghĩa nhiếp ảnh, điểm lại các dấu mốc phát triển trên thế giới và ở Việt Nam, đồng thời phân tích vai trò của nhiếp ảnh trong đời sống.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -98556,6 +99372,41 @@
           "section": null,
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Khám phá), tr. 5–7",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Em có biết), tr. 7",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Thảo luận), tr. 15",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Thảo luận",
+          "printed_pages": [
+            15
           ]
         }
       ],
@@ -114438,6 +115289,14 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): Tìm hiểu chức năng che chắn và các hình thức mái phổ biến trong các bộ phận chính của công trình kiến trúc.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -114473,6 +115332,17 @@
           "section": null,
           "printed_pages": [
             77
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Kiến trúc KNTT, B2 (Mục Nhận biết), tr. 17",
+          "book": "SGK Mĩ thuật 10 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            17
           ]
         }
       ],
@@ -116824,6 +117694,14 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 1 (Mục I.1, I.4): Khái niệm khoa học và mối liên hệ giữa khoa học, kĩ thuật, công nghệ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -116860,6 +117738,28 @@
           "section": null,
           "printed_pages": [
             114
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.1), tr. 7",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.4), tr. 9",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.4",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -117372,6 +118272,63 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 1 (Mục Quan sát): tìm hiểu đặc điểm tạo hình khối và lớp không gian của điêu khắc qua phù điêu gò đồng Những người khởi nghĩa và tượng đá Bà cháu.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 9 (Mục Em có biết): nhận biết biểu hiện của nguyên lí cân bằng trên – dưới, trái – phải trong điêu khắc.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 1 (Mục Quan sát): sự đa dạng phong cách và chất liệu khi thể hiện hình tượng con người trong điêu khắc.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 15 (Mục Quan sát): các chất liệu cơ bản của ngành Điêu khắc trong lĩnh vực mĩ thuật tạo hình.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Mĩ thuật lớp 9, Bài 10 (Mục Quan sát, Em có biết): ngôn ngữ tạo hình, hình thức diễn đạt, chất liệu và không gian ba chiều của tác phẩm điêu khắc.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá và Mục Nhận biết – Em có biết): giới thiệu khái niệm, nguồn gốc lịch sử, chức năng và đặc trưng tạo hình của nghệ thuật điêu khắc.",
+          "disciplines": [
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (tr. 31, tham chiếu tr. 5): định nghĩa điêu khắc theo không gian ba chiều, hai chiều cùng kĩ thuật loại bỏ và bổ sung vật liệu.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -117396,6 +118353,105 @@
           "section": null,
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 1",
+          "lesson": "B1",
+          "section": "Quan sát",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 5, B9 (Mục Em có biết), tr. 41",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 5",
+          "lesson": "B9",
+          "section": "Em có biết",
+          "printed_pages": [
+            41
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 1",
+          "lesson": "B1",
+          "section": "Quan sát",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 8, B15 (Mục Quan sát), tr. 63",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 8",
+          "lesson": "B15",
+          "section": "Quan sát",
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 5, B10 (Mục Quan sát), tr. 43",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 5",
+          "lesson": "B10",
+          "section": "Quan sát",
+          "printed_pages": [
+            43
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 44",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 5",
+          "lesson": "B10",
+          "section": "Em có biết",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Khám phá), tr. 5",
+          "book": "SGK Mĩ thuật 10 Điêu khắc KNTT",
+          "unit": "mi_thuat_dieu_khac_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Nhận biết – Em có biết), tr. 15",
+          "book": "SGK Mĩ thuật 10 Điêu khắc KNTT",
+          "unit": "mi_thuat_dieu_khac_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết – Em có biết",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Điêu khắc KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Điêu khắc KNTT",
+          "unit": "mi_thuat_dieu_khac_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
           ]
         }
       ],
@@ -121554,6 +122610,14 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ kĩ năng dùng xuyên suốt sách (dẫn chiếu trang 3).",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -121601,6 +122665,17 @@
           "section": null,
           "printed_pages": [
             28
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
           ]
         }
       ],
@@ -126831,6 +127906,22 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): định nghĩa tượng là một trong ba thể loại chính của nghệ thuật điêu khắc.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (tr. 31, tham chiếu tr. 5): định nghĩa đặc trưng không gian ba chiều của tượng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -126866,6 +127957,28 @@
           "section": null,
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Điêu khắc KNTT, B1 (Mục Nhận biết), tr. 14",
+          "book": "SGK Mĩ thuật 10 Điêu khắc KNTT",
+          "unit": "mi_thuat_dieu_khac_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Điêu khắc KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Điêu khắc KNTT",
+          "unit": "mi_thuat_dieu_khac_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
           ]
         }
       ],
@@ -135704,6 +136817,62 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 1 (Mục 2) và Chủ đề 6 (Mục 4): tìm hiểu, giới thiệu và góp phần xây dựng truyền thống nhà trường, lễ hội, phong tục địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ truyền thống dùng trong Chủ đề 1 và Chủ đề 6.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 1 (Mục 2) và Chủ đề 6 (Mục 3): thiết kế sản phẩm giới thiệu nét nổi bật của truyền thống nhà trường và quê hương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 1 (Mục 3) và lớp 9, Chủ đề 1 (Mục 3): thực hiện việc làm và sáng tạo sản phẩm đóng góp xây dựng truyền thống nhà trường.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 1 (Hoạt động 2, Hoạt động 4): tìm hiểu và lập kế hoạch giáo dục truyền thống nhà trường.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 5–6, 8–11, 34, 36): định nghĩa khái niệm truyền thống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 1 (Hoạt động 6) và lớp 12, Chủ đề 1 (Hoạt động 6): đánh giá hiệu quả và ý nghĩa của hoạt động xây dựng, phát huy truyền thống nhà trường đối với cá nhân và tập thể.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
         }
       ],
       "disambiguation_notes": [],
@@ -135740,6 +136909,132 @@
           "section": null,
           "printed_pages": [
             51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 1, Mục 2, tr. 7",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 6, Mục 4, tr. 35–36",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 6",
+          "lesson": null,
+          "section": "4",
+          "printed_pages": [
+            35,
+            36
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 1, Mục 2, tr. 9–10",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 6, Mục 3, tr. 44",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 6",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            44
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 1, Mục 3, tr. 10–11",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 1, Mục 3, tr. 8–9",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 1, tr. 8–9",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 74",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            74
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 1, tr. 10",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 1, tr. 11",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 1",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            11
           ]
         }
       ],
@@ -141351,6 +142646,14 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 7 (Mục I.2d): Cách xác định hướng đông và hướng tây vào lúc bình minh và hoàng hôn dựa vào sao Kim.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [],
@@ -141412,6 +142715,17 @@
           "section": null,
           "printed_pages": [
             128
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B7 (Mục I.2d), tr. 64",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.2d",
+          "printed_pages": [
+            64
           ]
         }
       ],
@@ -143052,6 +144366,30 @@
           ],
           "grade": 11,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục I): ba trình độ đào tạo và thời gian học của giáo dục nghề nghiệp.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 9 (Mục 1): tìm hiểu hệ thống cơ sở, đối tượng tuyển sinh, văn bằng, chứng chỉ và cơ hội việc làm của giáo dục nghề nghiệp.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Bảng giải thích thuật ngữ: giải thích thuật ngữ giáo dục nghề nghiệp theo Luật Giáo dục nghề nghiệp 2014.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -143088,6 +144426,42 @@
           "section": null,
           "printed_pages": [
             79
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục I), tr. 10",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "I",
+          "printed_pages": [
+            10
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 9, Mục 1, tr. 53–55, 60",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            53,
+            54,
+            55,
+            60
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Một số thuật ngữ dùng trong sách, tr. 61",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            61
           ]
         }
       ],
@@ -143496,6 +144870,32 @@
           ],
           "grade": 6,
           "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Chủ đề 1, Bài 1–2 (Mục I, II, Kiến thức mới): tìm hiểu lịch sử hình thành, phát triển trên thế giới và Việt Nam cùng bản chất luật chơi của môn Bóng chuyền.",
+          "disciplines": [
+            "Lịch sử",
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 1, 2): phân tích vai trò và tác dụng của bóng chuyền đối với các hệ cơ quan và phát triển thể chất toàn diện.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1, 2): trình bày vai trò, ảnh hưởng của bóng chuyền đối với sức khoẻ, giáo dục, văn hoá, du lịch và kinh tế – xã hội.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
         }
       ],
       "disambiguation_notes": [],
@@ -143520,6 +144920,57 @@
           "section": null,
           "printed_pages": [
             24
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục I–II), tr. 10–13",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "I–II",
+          "printed_pages": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B2 (Mục Kiến thức mới), tr. 14",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 9–11",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "1–2",
+          "printed_pages": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 12–14",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "1–2",
+          "printed_pages": [
+            12,
+            13,
+            14
           ]
         }
       ],
@@ -144887,6 +146338,14 @@
           ],
           "grade": 7,
           "lesson_ref": null
+        },
+        {
+          "raw": "Mĩ thuật lớp 9, Bài 12 (Mục Quan sát, Em có biết): cấu tạo con rối, sân khấu thuỷ đình, nguồn gốc văn hoá lúa nước và giá trị độc đáo của múa rối nước Việt Nam.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 12"
         }
       ],
       "disambiguation_notes": [],
@@ -144922,6 +146381,28 @@
           "section": null,
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 6, B12 (Mục Quan sát), tr. 51",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 6",
+          "lesson": "B12",
+          "section": "Quan sát",
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 6, B12 (Mục Em có biết), tr. 52",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 6",
+          "lesson": "B12",
+          "section": "Em có biết",
+          "printed_pages": [
+            52
           ]
         }
       ],

@@ -49,3 +49,33 @@ Các trường hợp trùng tên Tiếng Việt nhưng khác bản chất khái 
 | tonal regulation | Luật | Đồng âm Tiếng Việt liên môn | `statute` (Giáo dục Kinh tế và Pháp luật) vs `tonal regulation` (Ngữ văn) | Đã đóng (tách theo chuyên ngành) |
 | military proclamation | Hịch | Đồng âm Tiếng Việt liên môn | `call-to-arms proclamation` (Lịch sử) vs `military proclamation` (Ngữ văn) | Đã đóng (tách theo chuyên ngành) |
 | Nom script | Chữ Nôm | Đồng âm Tiếng Việt liên môn | `Chu Nom script` (Lịch sử) vs `Nom script` (Ngữ văn) | Đã đóng (tách theo chuyên ngành) |
+| classic style (design) | Phong cách cổ điển | Đồng âm Tiếng Việt liên môn | `classical style` (Ngữ văn) vs `classic style (design)` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| romantic style (design) | Phong cách lãng mạn | Đồng âm Tiếng Việt liên môn | `romantic style` (Ngữ văn) vs `romantic style (design)` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| cross-section (engineering) | Mặt cắt | Đồng âm Tiếng Việt liên môn | `cross section` (Toán học) vs `cross-section (engineering)` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| drawing sheet size | Khổ giấy | Đồng âm Tiếng Việt liên môn | `paper size` (Tin học) vs `drawing sheet size` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| electrical contact | Tiếp điểm | Đồng âm Tiếng Việt liên môn | `point of tangency` (Toán học) vs `electrical contact` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| datasheet | Bảng dữ liệu | Đồng âm Tiếng Việt liên môn | `data table` (Tin học) vs `datasheet` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| resistor | Điện trở | Đồng âm Tiếng Việt liên môn | `electrical resistance` (Vật lí) vs `resistor` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| dietary energy | Năng lượng | Đồng âm Tiếng Việt liên môn | `energy` (Vật lí) vs `dietary energy` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| exterior conformation | Ngoại hình | Đồng âm Tiếng Việt liên môn | `character's appearance` (Ngữ văn) vs `exterior conformation` (Công nghệ) | Đã đóng (tách theo chuyên ngành) |
+| pressure (life skills) | Áp lực | Đồng âm Tiếng Việt liên môn | `pressing force` (Vật lí) vs `pressure (life skills)` (Hoạt động trải nghiệm, hướng nghiệp) | Đã đóng (tách theo chuyên ngành) |
+| whole tone | Cung | Đồng âm Tiếng Việt liên môn | `disk sector` (Tin học) vs `supply` (Giáo dục Kinh tế và Pháp luật) vs `whole tone` (Âm nhạc) | Đã đóng (tách theo chuyên ngành) |
+| physical constitution (physical education) | Thể chất | Đồng âm Tiếng Việt liên môn | `physical constitution` (Công nghệ) vs `physical constitution (physical education)` (Giáo dục thể chất) | Đã đóng (tách theo chuyên ngành) |
+| composition (art) | Bố cục | Đồng âm Tiếng Việt liên môn | `poetic composition` (Ngữ văn) vs `composition (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| logo | Logo | Đồng âm Tiếng Việt liên môn | `website logo` (Tin học) vs `logo` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| rhythm (art) | Nhịp điệu | Đồng âm Tiếng Việt liên môn | `poetic rhythm` (Ngữ văn) vs `rhythm (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| theme (art) | Chủ đề | Đồng âm Tiếng Việt liên môn | `theme` (Ngữ văn) vs `theme (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| artistic handling | Bút pháp | Đồng âm Tiếng Việt liên môn | `artistic style` (Ngữ văn) vs `artistic handling` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| original model | Nguyên mẫu | Đồng âm Tiếng Việt liên môn | `prototype` (Công nghệ) vs `original model` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| proportion (art) | Tỉ lệ | Đồng âm Tiếng Việt liên môn | `drawing scale` (Công nghệ) vs `proportion (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| clay (sculpture) | Đất sét | Đồng âm Tiếng Việt liên môn | `clay soil` (Công nghệ) vs `clay (sculpture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| form (sculpture) | Hình khối | Đồng âm Tiếng Việt liên môn | `shape object` (Tin học) vs `form (sculpture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| interactivity (sculpture) | Tính tương tác | Đồng âm Tiếng Việt liên môn | `interactivity` (Tin học) vs `interactivity (sculpture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| mass (sculpture) | Khối | Đồng âm Tiếng Việt liên môn | `HTML content block` (Tin học) vs `mass (sculpture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| chisel (art) | Đục | Đồng âm Tiếng Việt liên môn | `chisel` (Công nghệ) vs `chisel (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| column (architecture) | Cột | Đồng âm Tiếng Việt liên môn | `table column` (Tin học) vs `column (architecture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| cultural value (architecture) | Giá trị văn hoá | Đồng âm Tiếng Việt liên môn | `cultural value` (Ngữ văn) vs `cultural value (architecture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| structure (architecture) | Kết cấu | Đồng âm Tiếng Việt liên môn | `literary structure` (Ngữ văn) vs `structure (architecture)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| website footer | Chân trang | Đồng âm Tiếng Việt liên môn | `page footer` (Tin học) vs `website footer` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| exposition (art) | Thuyết minh | Đồng âm Tiếng Việt liên môn | `expository element` (Ngữ văn) vs `exposition (art)` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |
+| design consistency | Tính nhất quán | Đồng âm Tiếng Việt liên môn | `data consistency` (Tin học) vs `design consistency` (Mĩ thuật) | Đã đóng (tách theo chuyên ngành) |

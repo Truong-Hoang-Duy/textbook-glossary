@@ -1,38 +1,59 @@
 {
-  "status": "chua_khao_sat",
-  "verified_on": null,
+  "status": "da_kiem_chung",
+  "verified_on": "cong_nghe_6, cong_nghe_dinh_huong_9, cong_nghe_thiet_ke_10, cong_nghe_trong_trot_10, cong_nghe_dien_dien_tu_12, 2026-12-09",
   "profile": "cong_nghe",
   "subjects": [
-    "cong_nghe_cong_nghiep",
-    "cong_nghe_nong_nghiep",
+    "cong_nghe",
+    "cong_nghe_dinh_huong",
+    "cong_nghe_che_bien_thuc_pham",
+    "cong_nghe_lap_dat_mang_dien",
+    "cong_nghe_trong_cay_an_qua",
+    "cong_nghe_thiet_ke",
+    "cong_nghe_trong_trot",
     "cong_nghe_co_khi",
     "cong_nghe_chan_nuoi",
     "cong_nghe_dien_dien_tu",
-    "cong_nghe_lam_nghiep_thuy_san"
+    "cong_nghe_lam_nghiep_thuy_san",
+    "cong_nghe_cong_nghiep",
+    "cong_nghe_nong_nghiep"
   ],
   "section_levels": [
     {
       "prefix": "## ",
-      "regex": "^([IVX]+)\\. ",
-      "example": "## I. CHỨC NĂNG CỦA DNA"
+      "regex": "^([IVX]+)(?:\\.| ?–) ",
+      "example": "## I. Vai trò của nhà ở"
     },
     {
       "prefix": "### ",
       "regex": "^(\\d+)\\. ",
-      "example": "### 1. Khởi đầu sao chép"
+      "example": "### 1. Cấu tạo"
     },
     {
       "prefix": "**",
       "regex": "^([a-z])\\) ",
-      "example": "**a) mRNA**"
+      "example": "**a) Nguyên liệu**"
     }
+  ],
+  "extra_headings": [
+    "^🚀\\s*Vận dụng.*",
+    "^Vận dụng.*",
+    "^Khám phá.*",
+    "^Thực hành.*",
+    "^Kết nối (?:nghề nghiệp|năng lực).*",
+    "^Thông tin bổ sung.*",
+    "^Giải nghĩa thuật ngữ.*",
+    "^Dự án.*"
   ],
   "formula": "latex",
   "audit_focus": [
     "mo_ta",
     "hinh"
   ],
-  "open_questions": [
-    "Xác nhận cách đánh số mục trên PDF."
-  ]
+  "conventions": [
+    "SGK Công nghệ KNTT dùng mục lớn I., II. (THCS) hoặc I –, II – (THPT), tiểu mục 1., 2. và ý nhỏ a), b).",
+    "Các hộp chức năng chuẩn: Khám phá (❓), Thông tin bổ sung / Kết nối nghề nghiệp / Kết nối năng lực / Giải nghĩa thuật ngữ (💡), Luyện tập / Thực hành (✏️), Vận dụng (🚀 hoặc ✏️).",
+    "Công thức kĩ thuật (công suất điện, định luật Ohm, tỉ lệ bản vẽ, khẩu phần, hiệu suất...) viết bằng LaTeX $...$; đơn vị kĩ thuật chuẩn (W, kWh, V, A, Ω, Hz, mm, cm, °C, %) giữ nguyên theo sách.",
+    "Thuật ngữ kĩ thuật được in đậm (**...**) tại câu định nghĩa trong bài hoặc trong mục Giải thích một số thuật ngữ dùng trong sách; khái niệm có câu mô tả được gắn nhãn <!-- term: ... -->."
+  ],
+  "open_questions": []
 }

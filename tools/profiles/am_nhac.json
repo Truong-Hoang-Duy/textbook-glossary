@@ -1,6 +1,6 @@
 {
-  "status": "chua_khao_sat",
-  "verified_on": null,
+  "status": "da_kiem_chung",
+  "verified_on": "am_nhac_6, am_nhac_7, am_nhac_8, am_nhac_9, am_nhac_10, am_nhac_11, am_nhac_12, 2026-12-09",
   "profile": "am_nhac",
   "subjects": [
     "am_nhac"
@@ -8,22 +8,43 @@
   "section_levels": [
     {
       "prefix": "## ",
-      "regex": "^(\\d+)\\. ",
-      "example": "## 1. MỆNH ĐỀ"
+      "regex": "^([IVX]+|\\d+)[.:] ",
+      "example": "## 1. Các thuộc tính cơ bản của âm thanh có tính nhạc"
+    },
+    {
+      "prefix": "### ",
+      "regex": "^(\\d+|[a-z])[.)] ",
+      "example": "### 1. Khái niệm"
     },
     {
       "prefix": "**",
       "regex": "^([a-z])\\) ",
-      "example": "**a) Mệnh đề phủ định**"
+      "example": "**a) Cao độ**"
     }
+  ],
+  "extra_headings": [
+    "^(?:Hát|HÁT).*",
+    "^(?:Nghe nhạc|NGHE NHẠC).*",
+    "^(?:Thường thức âm nhạc|THƯỜNG THỨC ÂM NHẠC).*",
+    "^(?:Lí thuyết âm nhạc|LÍ THUYẾT ÂM NHẠC).*",
+    "^(?:Đọc nhạc|ĐỌC NHẠC).*",
+    "^(?:Nhạc cụ|NHẠC CỤ).*",
+    "^(?:Vận dụng|VẬN DỤNG).*",
+    "^(?:Trải nghiệm|TRẢI NGHIỆM).*",
+    "^(?:Ôn tập|ÔN TẬP).*",
+    "^(?:Bài \\d+).*",
+    "^(?:Khám phá|KHÁM PHÁ|Thực hành|THỰC HÀNH|Luyện tập|LUYỆN TẬP|Mở đầu|MỞ ĐẦU|Ghi nhớ|GHI NHỚ).*",
+    "^🚀\\s*.*"
   ],
   "formula": "none",
   "audit_focus": [
     "mo_ta",
     "hinh"
   ],
-  "open_questions": [
-    "Bản nhạc cắt thành hình, không chép kí âm.",
-    "Mạch nội dung không đánh số (kind mach_noi_dung)."
-  ]
+  "conventions": [
+    "Bản nhạc, khuông nhạc, bài đọc nhạc, mẫu tiết tấu và hình nhạc cụ được cắt thành hình 300 DPI (không chép kí âm); lời ca, chú giải, phần Lí thuyết âm nhạc và Thường thức âm nhạc chép nguyên văn.",
+    "Kí hiệu âm nhạc (tên nốt C, D, E, F, G, A, B; nhịp 2/4, 3/4, 4/4, 3/8, 6/8; dấu hoá thăng ♯, giáng ♭, bình ♮; sắc thái p, mf, f, crescendo...) giữ nguyên theo sách.",
+    "Thuật ngữ âm nhạc (lí thuyết âm nhạc, hình thức, thể loại, nhạc cụ, kĩ thuật thanh nhạc/nhạc cụ) in đậm (**...**) tại câu định nghĩa hoặc Bảng giải thích cuối sách và gắn nhãn <!-- term: ... --> tại đoạn mô tả."
+  ],
+  "open_questions": []
 }

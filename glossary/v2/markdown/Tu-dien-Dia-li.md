@@ -175,9 +175,14 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** The amount of water vapor present in the air, formed through continuous evaporation from oceans and the land surface. Air humidity is measured with a hygrometer and commonly expressed as a percentage (%).
 - **Giải thích (VI):** Lượng hơi nước chứa trong không khí, hình thành do quá trình bốc hơi liên tục từ đại dương và bề mặt đất. Độ ẩm không khí đo bằng ẩm kế và thường tính theo đơn vị phần trăm (%).
-- **Bối cảnh:** Lịch sử và Địa lí lớp 6, Bài 16 (Mục 2.a): giải thích nguồn gốc hơi nước trong khí quyển và điều kiện hình thành mây, mưa.
-- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.b), tr. 147; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 2.a), tr. 147, 148; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 2.a), tr. 148
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 6, Bài 16 (Mục 2.a): giải thích nguồn gốc hơi nước trong khí quyển và điều kiện hình thành mây, mưa.
+  - Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục I, II.1.b, II.3): nhận biết tác động của độ ẩm không khí đến khả năng toả nhiệt và biện pháp điều chỉnh khi tập luyện trong thời tiết nóng hoặc lạnh.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.a): phân tích ảnh hưởng của nhiệt độ và độ ẩm không khí cao khi luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a): giải thích cơ chế độ ẩm không khí ảnh hưởng đến quá trình thải nhiệt của cơ thể trong luyện tập.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.a): lưu ý điều chỉnh thời điểm, thời lượng, trang phục và bổ sung nước khi tập luyện trong điều kiện nắng nóng hoặc giá lạnh có độ ẩm cao.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a): phân tích ảnh hưởng của độ ẩm không khí đến khả năng thải nhiệt của cơ thể trong hoạt động thể dục thể thao.
+- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.b), tr. 147; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 2.a), tr. 147, 148; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 2.a), tr. 148; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục I, tr. 4; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.1.b, tr. 5; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3, tr. 6; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.a, tr. 4; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 5; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.a, tr. 4; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 4
 ### air mass
 - **Tiếng Việt:** Khối khí
 - **Chuyên ngành gốc:** Địa lí
@@ -206,8 +211,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Địa lí lớp 10, Bài 9 (Mục 2): Trình bày quy luật phân bố nhiệt độ không khí trên Trái Đất theo vĩ độ, lục địa – đại dương và địa hình.
   - Lịch sử và Địa lí lớp 6, Bài 16 (Mục 1.a): tìm hiểu nguồn gốc nhiệt của khí quyển, khái niệm và đơn vị đo nhiệt độ không khí.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 1), tr. 29; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.a), tr. 29; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.b), tr. 29, 30; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.c), tr. 30; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16, tr. 146; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.a), tr. 146; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.b), tr. 147
-
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.a): lưu ý điều chỉnh thời điểm, địa điểm, trang phục và khởi động theo điều kiện nắng nóng hoặc giá lạnh.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a): phân tích tác động bất lợi của nhiệt độ không khí cao và thấp đối với cơ thể người tập.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.a): lựa chọn thời điểm, địa điểm và cách khởi động phù hợp trong điều kiện nhiệt độ cao hoặc giá lạnh.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a, 1.b): phân tích tác động của nhiệt độ không khí cao và thấp tới cơ thể và điều chỉnh khối lượng khởi động khi tập ngoài trời.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 1), tr. 29; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.a), tr. 29; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.b), tr. 29, 30; SGK Địa lí 10 KNTT, Phần hai, B9 (Mục 2.c), tr. 30; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16, tr. 146; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.a), tr. 146; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B16 (Mục 1.b), tr. 147; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.a, tr. 4; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 4; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.a, tr. 4; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 4; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.b, tr. 5
 ### air transport
 - **Tiếng Việt:** Đường hàng không
 - **Chuyên ngành gốc:** Địa lí
@@ -386,9 +394,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A collection of islands, including parts of islands, interconnecting waters, and other closely interrelated natural features.
 - **Giải thích (VI):** Tập hợp các đảo, bao gồm cả bộ phận của các đảo, vùng nước tiếp liền và những thành phần tự nhiên khác có liên quan chặt chẽ với nhau.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Nhận diện cấu trúc tự nhiên – pháp lí của quần đảo Hoàng Sa, quần đảo Trường Sa và các quần đảo ven bờ.
-- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Nhận diện cấu trúc tự nhiên – pháp lí của quần đảo Hoàng Sa, quần đảo Trường Sa và các quần đảo ven bờ.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): khái niệm pháp lí biển, đảo gắn với chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và quần đảo Trường Sa.
+- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### area mental map
 - **Tiếng Việt:** Lược đồ trí nhớ một khu vực (lược đồ trí nhớ về một khu vực; lược đồ một khu vực)
 - **Chuyên ngành gốc:** Địa lí
@@ -994,8 +1003,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử và Địa lí lớp 6, Bài 17 (Mục 3.a): nhận diện khái niệm, nguyên nhân và các biểu hiện chủ yếu của biến đổi khí hậu.
   - Khoa học tự nhiên lớp 8, Bài 47 (Mục III.1): Sự biến đổi dài hạn của các yếu tố khí hậu toàn cầu và các biện pháp thích ứng tại địa phương.
-- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 2), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.a), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 151, 152; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục III.1), tr. 194; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục III.2), tr. 194; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục IV), tr. 194
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một trong các vấn đề môi trường toàn cầu ảnh hưởng trực tiếp đến an ninh môi trường và đời sống con người.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 3): tìm hiểu biểu hiện, tác động của biến đổi khí hậu đến sức khoẻ con người và lập kế hoạch tuyên truyền giảm thiểu.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ biến đổi khí hậu dùng trong Chủ đề 7.
+- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 2), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.a), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 151, 152; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục III.1), tr. 194; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục III.2), tr. 194; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục IV), tr. 194; SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 25–26; SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 3, tr. 40–42; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51
 ### climate change adaptation
 - **Tiếng Việt:** Thích ứng với biến đổi khí hậu
 - **Chuyên ngành gốc:** Địa lí
@@ -1345,8 +1356,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 12, Bài 1 (Mục I.2): Xác định vị trí và chiều rộng của vùng tiếp giáp lãnh hải Việt Nam.
   - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Xác định vị trí và chiều rộng các vùng biển của Việt Nam trên sơ đồ mặt cắt khái quát.
   - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 3.b): vùng biển tiếp liền ngoài lãnh hải nơi quốc gia ven biển thực hiện quyền chủ quyền và quyền kiểm soát chuyên biệt.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 150; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121, 122; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): một trong năm vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 150; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121, 122; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### continent
 - **Tiếng Việt:** Châu lục
 - **Chuyên ngành gốc:** Địa lí
@@ -1411,8 +1422,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 12, Bài 1 (Mục I.2): Xác định phạm vi đáy biển và lòng đất dưới đáy biển thuộc thềm lục địa Việt Nam.
   - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 3.b): vùng đáy biển và lòng đất dưới đáy biển thuộc quyền chủ quyền của quốc gia ven biển theo Công ước Luật Biển năm 1982.
   - *Lưu ý:* Khái niệm pháp lí về vùng thềm lục địa theo Điều 76 Công ước Luật Biển năm 1982 (xác định theo khoảng cách 200–350 hải lí và mép ngoài rìa lục địa), phân biệt với thềm lục địa tự nhiên xác định theo độ sâu địa hình trong địa chất – địa lí học.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 8; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục II.1), tr. 8; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121, 122; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng đáy biển và lòng đất dưới đáy biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 8; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục II.1), tr. 8; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121, 122; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### continental shelf of Vietnam
 - **Tiếng Việt:** Thềm lục địa Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -2142,16 +2153,20 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 10, Bài 39 (Mục 1.a): Trình bày khái niệm chung, các thành phần và mối quan hệ tác động qua lại giữa môi trường với con người.
   - Giáo dục Kinh tế và Pháp luật lớp 8, Bài 5 (Mục 1): xác định đối tượng cần bảo vệ gắn với phát triển bền vững và quy định pháp luật về môi trường.
   - *Lưu ý:* Phân biệt với môi trường sống của sinh vật trong Sinh học (tập hợp các nhân tố sinh thái vô sinh và hữu sinh tác động lên sinh vật); trong Địa lí, môi trường bao hàm các yếu tố tự nhiên, xã hội và nhân tạo lấy con người làm trung tâm.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39, tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.a), tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 108; SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 70; SGK GDCD 8 KNTT, B5, tr. 25; SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 70, 71
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): khái niệm pháp lí và vai trò của môi trường trong pháp luật bảo vệ môi trường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): thực hiện chiến dịch truyền thông bảo vệ môi trường thiên nhiên và giảm thiểu hiệu ứng nhà kính.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ môi trường dùng trong Chủ đề 7.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): khảo sát nguyên nhân ô nhiễm và tuyên truyền bảo vệ môi trường tại địa phương.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39, tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.a), tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 108; SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 70; SGK GDCD 8 KNTT, B5, tr. 25; SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 70, 71; SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 24; SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 46, 49–51; SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64; SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47
 ### environmental degradation
 - **Tiếng Việt:** Suy thoái môi trường
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** The decline in both quality and quantity of environmental components, causing adverse impacts on human health, organisms, and nature.
 - **Giải thích (VI):** Sự suy giảm về chất lượng và số lượng của thành phần môi trường, gây ảnh hưởng xấu đến sức khoẻ con người, sinh vật và tự nhiên.
-- **Bối cảnh:** Địa lí lớp 10, Bài 39 (Mục 1.b, Em có biết?): Giải thích khái niệm suy thoái môi trường và phân biệt với ô nhiễm môi trường.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 39 (Mục 1.b, Em có biết?): Giải thích khái niệm suy thoái môi trường và phân biệt với ô nhiễm môi trường.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): một trong ba trạng thái bất lợi của môi trường cùng với ô nhiễm môi trường và sự cố môi trường.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 109; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 2.a), tr. 109; SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25
 ### environmental impact of industry
 - **Tiếng Việt:** Tác động của công nghiệp tới môi trường
 - **Chuyên ngành gốc:** Địa lí
@@ -2264,8 +2279,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 3.b): vùng biển thuộc quyền chủ quyền của quốc gia ven biển (không thuộc chủ quyền lãnh thổ tuyệt đối), phân biệt với vùng lãnh hải.
   - Lịch sử lớp 12, Bài 9 (Mục 2.c): Giải thích khái niệm pháp lí biển trong Tuyên bố ngày 12 – 5 – 1977 của Chính phủ Việt Nam và Công ước Liên hợp quốc về Luật Biển năm 1982.
   - *Lưu ý:* Chiều rộng 200 hải lí được tính từ đường cơ sở (hợp với 12 hải lí của lãnh hải), không phải tính cộng thêm 200 hải lí từ ranh giới ngoài của lãnh hải.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 116; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121; SGK Lịch sử 12 KNTT, Bảng giải thích thuật ngữ, tr. 110; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 116; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.a), tr. 121; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 3.b), tr. 121; SGK Lịch sử 12 KNTT, Bảng giải thích thuật ngữ, tr. 110; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### exogenic force
 - **Tiếng Việt:** Ngoại lực
 - **Chuyên ngành gốc:** Địa lí
@@ -2519,9 +2534,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** An economic sector performing the functions of capturing and farming aquatic species across freshwater bodies (ponds, lakes, rivers, streams), brackish waters, and marine waters (seas, oceans). Fishery products provide protein-rich food for consumption, raw materials for processing industries, and valuable export commodities.
 - **Giải thích (VI):** Ngành kinh tế thực hiện chức năng khai thác và nuôi trồng các loài thuỷ sản trên các thuỷ vực nước ngọt (ao hồ, sông suối), nước lợ và nước mặn (biển, đại dương). Sản phẩm thuỷ sản cung cấp thực phẩm giàu đạm cho tiêu dùng, nguyên liệu cho công nghiệp chế biến và mặt hàng xuất khẩu có giá trị.
-- **Bối cảnh:** Địa lí lớp 10, Bài 23 (Mục 1): khái niệm và phạm vi hoạt động của ngành thuỷ sản trên các thuỷ vực.
-- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B23 (Mục 1), tr. 67; SGK Địa lí 10 KNTT, Phần ba, B23, tr. 67
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 23 (Mục 1): khái niệm và phạm vi hoạt động của ngành thuỷ sản trên các thuỷ vực.
+  - Công nghệ lớp 7, Bài 14 (Mục I và II): vai trò kinh tế – xã hội, quốc phòng và các loài thuỷ sản có giá trị kinh tế cao ở Việt Nam.
+  - Công nghệ lớp 12, Bài 8 (Mục I): Trình bày vai trò của thuỷ sản đối với đời sống, kinh tế và chủ quyền biển đảo.
+- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B23 (Mục 1), tr. 67; SGK Địa lí 10 KNTT, Phần ba, B23, tr. 67; SGK Công nghệ 7 KNTT, Chương IV, B14 (Mục I), tr. 70; SGK Công nghệ 7 KNTT, Chương IV, B14 (Mục II), tr. 71; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B8 (Mục I), tr. 41–42
 ### fisheries of China
 - **Tiếng Việt:** Thuỷ sản Trung Quốc
 - **Chuyên ngành gốc:** Địa lí
@@ -2639,9 +2656,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A group of crops providing essential starch for human consumption, feed for livestock, and raw materials for the food and grain processing industry. The three major food crops widely cultivated worldwide are rice, wheat, and maize.
 - **Giải thích (VI):** Nhóm cây trồng cung cấp chất tinh bột thiết yếu cho con người, thức ăn cho gia súc và nguyên liệu cho ngành công nghiệp chế biến lương thực, thực phẩm. Ba loại cây lương thực chính được sản xuất rộng rãi trên thế giới là lúa gạo, lúa mì và ngô.
-- **Bối cảnh:** Địa lí lớp 10, Bài 24 (Mục 1.c): khái niệm và sự phân bố theo đới khí hậu của các cây lương thực chính trên thế giới.
-- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 69; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 70; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.b), tr. 69
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 24 (Mục 1.c): khái niệm và sự phân bố theo đới khí hậu của các cây lương thực chính trên thế giới.
+  - Công nghệ lớp 7, Bài 1 (Mục II): phân loại các nhóm cây trồng phổ biến theo mục đích sử dụng.
+  - Công nghệ lớp 7, Bảng giải thích thuật ngữ (tham chiếu Bài 1, tr. 8): định nghĩa khái niệm cây lương thực và năm loại chính.
+- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 69; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 70; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.b), tr. 69; SGK Công nghệ 7 KNTT, Chương I, B1 (Mục II), tr. 8; SGK Công nghệ 7 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 83
 ### food crops in Vietnam
 - **Tiếng Việt:** Cây lương thực ở Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -2655,9 +2674,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** An industry processing raw materials from crop production, livestock, and fisheries into diverse food and beverage products for consumption and export, requiring strict food safety compliance in processing and preservation. This activity enhances the quality and value of agricultural produce, stimulates agricultural growth, and exists in every country, thriving most in China, the United States, the EU, and Australia.
 - **Giải thích (VI):** Ngành công nghiệp chế biến nguyên liệu từ trồng trọt, chăn nuôi và thuỷ sản thành các sản phẩm ăn, uống phong phú đáp ứng tiêu dùng và xuất khẩu, đòi hỏi tuân thủ nghiêm ngặt về an toàn thực phẩm trong chế biến, bảo quản. Hoạt động này nâng cao chất lượng, giá trị nông sản, thúc đẩy nông nghiệp phát triển và có mặt ở mọi quốc gia, phát triển mạnh nhất tại Trung Quốc, Hoa Kỳ, EU và Ô-xtrây-li-a.
-- **Bối cảnh:** Địa lí lớp 10, Bài 29 (Mục 5): vai trò, nguồn nguyên liệu và sự phân bố của ngành công nghiệp thực phẩm trên thế giới.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 5), tr. 85; SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 4), tr. 84; SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 4), tr. 85
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 29 (Mục 5): vai trò, nguồn nguyên liệu và sự phân bố của ngành công nghiệp thực phẩm trên thế giới.
+  - Công nghệ lớp 9, Bài 3 (Mục I): Giới thiệu chung về phạm vi và cơ hội việc làm của ngành chế biến thực phẩm.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 5), tr. 85; SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 4), tr. 84; SGK Địa lí 10 KNTT, Phần ba, B29 (Mục 4), tr. 85; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B3 (Mục I), tr. 23
 ### food processing industry in Vietnam
 - **Tiếng Việt:** Công nghiệp sản xuất, chế biến thực phẩm ở Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -2679,9 +2699,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A condition ensuring that all people have the right to access sufficient and safe food supplies to maintain a healthy life. Achieving food security meets basic human survival needs, reduces global poverty and hunger, promotes economic growth, and serves as a prerequisite for socio-political stability.
 - **Giải thích (VI):** Việc bảo đảm cho mọi người có quyền tiếp cận các nguồn lương thực một cách đầy đủ, an toàn để duy trì cuộc sống khoẻ mạnh. Bảo đảm an ninh lương thực giúp đáp ứng nhu cầu tồn tại của con người, giảm tỉ lệ đói nghèo, thúc đẩy tăng trưởng kinh tế và làm tiền đề ổn định chính trị – xã hội.
-- **Bối cảnh:** Địa lí lớp 11, Bài 4 (Mục II.1.a): Khái niệm, ý nghĩa và các giải pháp bảo đảm an ninh lương thực toàn cầu.
-- **Nguồn:** SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1), tr. 16; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.a), tr. 16; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.a), tr. 16, 17
-
+- **Bối cảnh:**
+  - Địa lí lớp 11, Bài 4 (Mục II.1.a): Khái niệm, ý nghĩa và các giải pháp bảo đảm an ninh lương thực toàn cầu.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): vấn đề mang tính toàn cầu gắn chặt với an ninh môi trường và biến đổi khí hậu.
+  - Công nghệ lớp 10, Bài 1 (Mục I.1a): Định nghĩa an ninh lương thực quốc gia trong vai trò đầu tiên của ngành trồng trọt.
+- **Nguồn:** SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1), tr. 16; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.a), tr. 16; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.a), tr. 16, 17; SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B1 (Mục I.1a), tr. 6
 ### foot of a mountain
 - **Tiếng Việt:** Chân núi
 - **Chuyên ngành gốc:** Địa lí
@@ -2739,9 +2761,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** An economic sector responsible for planting, protecting, and utilizing forests based on specific production methods and economic organizations. This sector aims to promote economic benefits and social welfare while simultaneously protecting the environment.
 - **Giải thích (VI):** Ngành kinh tế có nhiệm vụ trồng mới, bảo vệ và sử dụng rừng trên cơ sở những phương thức sản xuất và tổ chức kinh tế nhất định. Ngành này nhằm phát huy lợi ích kinh tế, công ích xã hội và đồng thời bảo vệ môi trường.
-- **Bối cảnh:** Địa lí lớp 10, Bài 23 (Mục 1): khái niệm và nhiệm vụ cơ bản của ngành lâm nghiệp trong khối nông, lâm nghiệp và thuỷ sản.
-- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B23 (Mục 1), tr. 67; SGK Địa lí 10 KNTT, Phần ba, B23, tr. 67
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 23 (Mục 1): khái niệm và nhiệm vụ cơ bản của ngành lâm nghiệp trong khối nông, lâm nghiệp và thuỷ sản.
+  - Công nghệ lớp 12, Bài 1 (Mục I.1): Giới thiệu khái niệm lâm nghiệp và vai trò đối với đời sống con người.
+  - Công nghệ lớp 12, Bài 1 (Mục I.2): Phân tích vai trò của lâm nghiệp đối với môi trường sinh thái và ứng phó biến đổi khí hậu.
+- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B23 (Mục 1), tr. 67; SGK Địa lí 10 KNTT, Phần ba, B23, tr. 67; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.1), tr. 7; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8
 ### forestry of China
 - **Tiếng Việt:** Lâm nghiệp Trung Quốc
 - **Chuyên ngành gốc:** Địa lí
@@ -3577,9 +3601,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A group of crops grown as raw materials for processing industries, particularly light industry and food processing, including sugar, fiber, oil-bearing, stimulant, and latex crops. Most industrial crops favor warm and humid conditions and require suitable soils within a narrow ecological amplitude.
 - **Giải thích (VI):** Nhóm cây trồng dùng làm nguyên liệu cho các ngành công nghiệp chế biến, đặc biệt là công nghiệp nhẹ và công nghiệp thực phẩm, gồm cây lấy đường, lấy sợi, lấy dầu, cho chất kích thích và lấy nhựa. Phần lớn cây công nghiệp ưa nhiệt, ưa ẩm và đòi hỏi loại đất thích hợp với biên độ sinh thái hẹp.
-- **Bối cảnh:** Địa lí lớp 10, Bài 24 (Mục 1.c): khái niệm, đặc điểm sinh thái, phân nhóm và phân bố các cây công nghiệp chính.
-- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 70; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 71; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.b), tr. 69
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 24 (Mục 1.c): khái niệm, đặc điểm sinh thái, phân nhóm và phân bố các cây công nghiệp chính.
+  - Công nghệ lớp 7, Bài 1 (Mục II): phân loại các nhóm cây trồng phổ biến theo mục đích sử dụng.
+  - Công nghệ lớp 7, Bảng giải thích thuật ngữ (tham chiếu Bài 1, tr. 8): định nghĩa nhóm cây công nghiệp kèm ví dụ ngành sử dụng.
+- **Nguồn:** SGK Địa lí 10 KNTT, Bảng giải thích thuật ngữ, tr. 113; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 70; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.c), tr. 71; SGK Địa lí 10 KNTT, Phần ba, B24 (Mục 1.b), tr. 69; SGK Công nghệ 7 KNTT, Chương I, B1 (Mục II), tr. 8; SGK Công nghệ 7 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 83
 ### industrial crops in Vietnam
 - **Tiếng Việt:** Cây công nghiệp ở Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -3853,8 +3879,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Phân biệt vị trí và quy chế của nội thuỷ với các vùng biển nằm phía ngoài đường cơ sở.
   - *Lưu ý:* Nằm ở phía trong đường cơ sở (giữa bờ biển và đường cơ sở), phân biệt với lãnh hải nằm ở phía ngoài đường cơ sở.
   - *Lưu ý:* Không nhầm với 'Vùng nội thuỷ' (`internal waters (economics)`) trong Giáo dục Kinh tế và Pháp luật.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): vùng nước thuộc chủ quyền hoàn toàn của Việt Nam theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8
 ### International Date Line
 - **Tiếng Việt:** Đường chuyển ngày quốc tế
 - **Chuyên ngành gốc:** Địa lí
@@ -3890,9 +3916,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A naturally formed area of land surrounded by water that remains above the water surface when the tide rises.
 - **Giải thích (VI):** Vùng đất tự nhiên có nước bao bọc xung quanh và vẫn nằm ở trên mặt nước khi thuỷ triều lên.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Xác định khái niệm địa lí – pháp lí về hệ thống đảo trong vùng biển Việt Nam.
-- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Xác định khái niệm địa lí – pháp lí về hệ thống đảo trong vùng biển Việt Nam.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): khái niệm pháp lí cơ bản về đảo trong Luật Biển Việt Nam.
+- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 149, 150; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### island and archipelago system of Vietnam
 - **Tiếng Việt:** Hệ thống đảo và quần đảo của Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -4149,9 +4176,14 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** In the broad sense, the overall view and natural complex of a region or area on the Earth's surface possessing distinct characteristics of nature, fauna, flora, climate, hydrology, soil, and environment.
 - **Giải thích (VI):** Theo nghĩa rộng, toàn cảnh của một vùng hoặc một khu vực trên bề mặt Trái Đất có những đặc điểm nhất định về thiên nhiên, động vật, thực vật, khí hậu, thuỷ văn, thổ nhưỡng và môi trường.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 7, Bài 5 (Mục 2.e): nhận diện các cảnh quan thảo nguyên, hoang mạc, bán hoang mạc hình thành ở vùng nội địa châu Á.
-- **Nguồn:** SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177, 178; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 02, B5 (Mục 2.e), tr. 113
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 7, Bài 5 (Mục 2.e): nhận diện các cảnh quan thảo nguyên, hoang mạc, bán hoang mạc hình thành ở vùng nội địa châu Á.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 1–2): khám phá và thực hiện việc làm bảo tồn cảnh quan thiên nhiên quê hương, đất nước.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 1): chia sẻ thu hoạch sau chuyến tham quan và thiết kế sản phẩm giới thiệu cảnh quan thiên nhiên địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ cảnh quan dùng trong Chủ đề 7.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 1): tổ chức sự kiện giới thiệu vẻ đẹp và cách bảo tồn cảnh quan thiên nhiên, danh lam thắng cảnh địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 1): thiết kế sản phẩm và tổ chức ngày hội quảng bá cảnh quan thiên nhiên, danh lam thắng cảnh đất nước.
+- **Nguồn:** SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177; SGK Lịch sử và Địa lí 7 KNTT, Bảng giải thích thuật ngữ, tr. 177, 178; SGK Lịch sử và Địa lí 7 KNTT, Phần Địa lí, Chương 02, B5 (Mục 2.e), tr. 113; SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 1–2, tr. 37–40; SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 1, tr. 46, 48–49; SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64; SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 1, tr. 48, 50–52; SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 1, tr. 41–44
 ### large-scale topographic sketch map
 - **Tiếng Việt:** Lược đồ địa hình tỉ lệ lớn
 - **Chuyên ngành gốc:** Địa lí
@@ -4728,8 +4760,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Xác định mốc tính chiều rộng lãnh hải, vùng tiếp giáp lãnh hải và vùng đặc quyền kinh tế của Việt Nam.
   - *Lưu ý:* Thuật ngữ pháp lí – địa lí biển dùng để xác định các vùng biển quốc gia, phân biệt với đường cơ sở trong trắc địa hoặc thống kê.
-- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147, 148; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 148
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): đường ranh giới pháp lí gốc dùng để xác định nội thuỷ, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa.
+- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147, 148; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 148; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8
 ### Maritime Southeast Asia
 - **Tiếng Việt:** Đông Nam Á hải đảo
 - **Chuyên ngành gốc:** Địa lí
@@ -4748,8 +4780,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Địa lí lớp 12, Bài 1 (Mục I.2): Trình bày quy mô diện tích, các quốc gia tiếp giáp và năm bộ phận cấu thành vùng biển Việt Nam.
   - Lịch sử và Địa lí lớp 8, Bài 1 (Mục 2): quy mô diện tích và chiều dài bờ biển của bộ phận vùng biển trong phạm vi lãnh thổ Việt Nam.
   - *Lưu ý:* Chỉ bộ phận vùng biển trong cấu trúc ba hợp phần lãnh thổ quốc gia (vùng đất, vùng biển, vùng trời); phân biệt với mục từ phân định 5 vùng biển cụ thể theo Luật Biển Việt Nam năm 2012.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 2), tr. 94; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 2), tr. 95; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 3), tr. 95
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): tổng thể năm vùng biển pháp lí của Việt Nam theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 2), tr. 94; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 2), tr. 95; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 01, B1 (Mục 3), tr. 95; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8
 ### maritime transport
 - **Tiếng Việt:** Đường biển
 - **Chuyên ngành gốc:** Địa lí
@@ -5263,9 +5295,15 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A sudden, violent natural event (such as an earthquake, volcanic eruption, tsunami, or storm) that adversely affects natural conditions and the environment on Earth and causes catastrophe to human life.
 - **Giải thích (VI):** Sự biến động đột ngột, dữ dội của tự nhiên (như động đất, núi lửa, sóng thần, bão) tác động xấu đến điều kiện tự nhiên, môi trường trên Trái Đất và gây thảm hoạ cho đời sống con người.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 6, Bài 17 (Mục 3.b): nhận diện các hiểm hoạ tự nhiên gia tăng về tần suất và mức độ khốc liệt do biến đổi khí hậu.
-- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 152
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 6, Bài 17 (Mục 3.b): nhận diện các hiểm hoạ tự nhiên gia tăng về tần suất và mức độ khốc liệt do biến đổi khí hậu.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục II.1, Mục Ghi nhớ): nhận diện các loại thiên tai thường gặp ở Việt Nam và tác hại để chủ động phòng, chống.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một trong các vấn đề môi trường toàn cầu chịu tác động từ biến đổi khí hậu.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 3 (Mục 2): nhận biết dấu hiệu một số loại thiên tai và thực hành cách tự bảo vệ bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ thiên tai dùng trong Chủ đề 3.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 2): sưu tầm tài liệu, viết báo cáo thiệt hại do thiên tai ở địa phương và truyền thông biện pháp đề phòng.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ thiên tai dùng trong Chủ đề 7.
+- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Bảng giải thích thuật ngữ, tr. 193; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 151; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 04, B17 (Mục 3.b), tr. 152; SGK GDQP&AN 10 KNTT, B7 (Mục II.1), tr. 38; SGK GDQP&AN 10 KNTT, B7 (Mục Ghi nhớ), tr. 38; SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26; SGK HĐTN-HN 6 KNTT, Chủ đề 3, Mục 2, tr. 17–20; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51; SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 2, tr. 53–54; SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71
 ### natural disaster prevention and response
 - **Tiếng Việt:** Phòng tránh thiên tai
 - **Chuyên ngành gốc:** Địa lí
@@ -5279,9 +5317,15 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A component of the human living environment comprising natural elements such as water, soil, air, and organisms that affect human life and development.
 - **Giải thích (VI):** Bộ phận của môi trường sống của con người bao gồm các yếu tố tự nhiên như nước, đất, không khí và sinh vật, có ảnh hưởng tới đời sống và sự phát triển của con người.
-- **Bối cảnh:** Địa lí lớp 10, Bài 39 (Mục 1.a): Phân biệt thành phần tự nhiên với môi trường xã hội và môi trường nhân tạo trong môi trường sống của con người.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39, tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.a), tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 108
-
+- **Bối cảnh:**
+  - Địa lí lớp 10, Bài 39 (Mục 1.a): Phân biệt thành phần tự nhiên với môi trường xã hội và môi trường nhân tạo trong môi trường sống của con người.
+  - Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục I, II): tìm hiểu bốn nhóm yếu tố của môi trường tự nhiên và nguyên tắc vận dụng vào rèn luyện thân thể.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục II): tìm hiểu vai trò của các yếu tố môi trường tự nhiên (ánh sáng, không khí, nước) trong tập luyện thể dục thể thao.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 1) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 4): định nghĩa môi trường tự nhiên và phân tích ảnh hưởng của không khí, nắng nóng và trời lạnh đến rèn luyện sức khoẻ.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 1.1, 1.2): vận dụng yếu tố môi trường tự nhiên, nước, ánh sáng và địa hình tự nhiên để rèn luyện sức khoẻ và phát triển tố chất thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I): vai trò của việc sử dụng hợp lí yếu tố có lợi và hạn chế yếu tố có hại của môi trường tự nhiên.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a, Mục 1.b): ảnh hưởng và vai trò của môi trường tự nhiên đối với hoạt động thể dục thể thao.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B39, tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.a), tr. 108; SGK Địa lí 10 KNTT, Phần ba, B39 (Mục 1.b), tr. 108; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục I, tr. 4; SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.1–II.4, tr. 5–7; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục II, tr. 5; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1, tr. 4–5; SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1.1–1.2, tr. 4–6; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I, tr. 4; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 4; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.b, tr. 5
 ### natural population growth rate
 - **Tiếng Việt:** Tỉ suất tăng tự nhiên dân số (gia tăng dân số tự nhiên)
 - **Chuyên ngành gốc:** Địa lí
@@ -5364,9 +5408,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A geographically delineated area within the special-use forest system organized into strictly managed functional zones to conserve biodiversity and natural ecosystems.
 - **Giải thích (VI):** Khu vực địa lí thuộc hệ thống rừng đặc dụng có xác lập ranh giới và phân khu chức năng chặt chẽ nhằm bảo tồn đa dạng sinh học và các hệ sinh thái tự nhiên.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a, 1.b): Xác định vai trò của khu bảo tồn thiên nhiên trong quản lí rừng đặc dụng và bảo vệ đa dạng sinh học ở Việt Nam.
-- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 237; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.b), tr. 137
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a, 1.b): Xác định vai trò của khu bảo tồn thiên nhiên trong quản lí rừng đặc dụng và bảo vệ đa dạng sinh học ở Việt Nam.
+  - Công nghệ lớp 12, Bài 7 (Mục I.5): Định nghĩa khu bảo tồn thiên nhiên, phân loại bốn loại hình và nêu vai trò bảo tồn.
+- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 237; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.b), tr. 137; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B7 (Mục I.5), tr. 37
 ### nature reserves in Africa
 - **Tiếng Việt:** Khu bảo tồn thiên nhiên ở châu Phi
 - **Chuyên ngành gốc:** Địa lí
@@ -5980,8 +6025,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử và Địa lí lớp 6, Bài 9 (Mục 2): cách xác định hướng bắc vào ban đêm ở bán cầu Bắc dựa vào các chòm sao.
   - *Lưu ý:* Also commonly known as the North Star; used in geography for night-time orientation in the Northern Hemisphere.
-- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 02, B9 (Mục 2), tr. 127
-
+  - Giáo dục Quốc phòng và An ninh lớp 12, Bài 7 (Mục I.2d): Kĩ thuật xác định hướng bắc ban đêm dựa vào sao Bắc Cực.
+- **Nguồn:** SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 02, B9 (Mục 2), tr. 127; SGK GDQP&AN 12 KNTT, B7 (Mục I.2d), tr. 64
 ### political map of Asia
 - **Tiếng Việt:** Bản đồ chính trị châu Á
 - **Chuyên ngành gốc:** Địa lí
@@ -6421,17 +6466,25 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A forest category classified by land-use purpose whose primary function is supplying timber and other forest products for production and processing, accounting for over 53% of Vietnam's total forest area (in 2024).
 - **Giải thích (VI):** Loại rừng phân theo mục đích sử dụng có chức năng chủ yếu là cung cấp gỗ và các lâm sản phục vụ sản xuất, chế biến, chiếm hơn 53% tổng diện tích rừng của Việt Nam (năm 2024).
-- **Bối cảnh:** Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Phân biệt chức năng kinh tế của rừng sản xuất với rừng phòng hộ và rừng đặc dụng theo Luật Lâm nghiệp.
-- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.b), tr. 137; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Phân biệt chức năng kinh tế của rừng sản xuất với rừng phòng hộ và rừng đặc dụng theo Luật Lâm nghiệp.
+  - Công nghệ lớp 7, Bài 7 (Mục II): phân biệt chức năng chính của rừng sản xuất với rừng phòng hộ và rừng đặc dụng.
+  - Công nghệ lớp 12, Bài 2 (Mục I.1): Nêu mục đích cho thuê rừng sản xuất trong hoạt động quản lí rừng.
+  - Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng sản xuất lấy gỗ và lâm đặc sản ngoài gỗ.
+  - Công nghệ lớp 12, Bài 4 (Mục II.3): Xác định thời điểm khai thác rừng sản xuất ở cuối giai đoạn thành thục.
+- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.b), tr. 137; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137; SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 31; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B2 (Mục I.1), tr. 12; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B4 (Mục II.3), tr. 24
 ### protection forest
 - **Tiếng Việt:** Rừng phòng hộ
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A forest category classified by land-use purpose whose primary functions are regulating water resources, breaking waves, stabilizing sand, and protecting the environment.
 - **Giải thích (VI):** Loại rừng phân theo mục đích sử dụng có chức năng chủ yếu là điều tiết nước, chắn sóng, chắn cát và bảo vệ môi trường.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Phân biệt vai trò bảo vệ môi trường của rừng phòng hộ với rừng sản xuất và rừng đặc dụng.
-- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Phân biệt vai trò bảo vệ môi trường của rừng phòng hộ với rừng sản xuất và rừng đặc dụng.
+  - Công nghệ lớp 7, Bài 7 (Mục II): phân loại rừng phổ biến ở Việt Nam theo mục đích sử dụng.
+  - Công nghệ lớp 12, Bài 3 (Mục I.1): Phân tích vai trò phòng hộ và bảo vệ môi trường của trồng rừng phòng hộ.
+  - Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng phòng hộ phù hợp với phân cấp phòng hộ.
+  - Công nghệ lớp 12, Bài 4 (Mục II.4): Nêu hướng xử lí cây già cỗi trong rừng phòng hộ.
+- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137; SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 30; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục I.1), tr. 20; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B4 (Mục II.4), tr. 25
 ### protection of Vietnam's marine and island environment
 - **Tiếng Việt:** Bảo vệ môi trường biển đảo Việt Nam
 - **Chuyên ngành gốc:** Địa lí
@@ -7380,8 +7433,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Địa lí lớp 10, Bài 14 (Mục 1): Định nghĩa độ phì với tư cách là đặc trưng cơ bản phân biệt đất với đá phong hoá thông thường.
   - Lịch sử và Địa lí lớp 6, Bài 22 (Mục 1): Thuộc tính đặc trưng của đất dùng để đánh giá chất lượng đất trồng đối với cây cối.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần hai, B14, tr. 45; SGK Địa lí 10 KNTT, Phần hai, B14 (Mục 1), tr. 45; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22, tr. 168; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22 (Mục 1), tr. 168; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22 (Mục 2), tr. 168
-
+  - Công nghệ lớp 10, Bài 4 (Thông tin bổ sung): Định nghĩa khái niệm độ phì nhiêu của đất.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần hai, B14, tr. 45; SGK Địa lí 10 KNTT, Phần hai, B14 (Mục 1), tr. 45; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22, tr. 168; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22 (Mục 1), tr. 168; SGK Lịch sử và Địa lí 6 KNTT, Phần Địa lí, Chương 06, B22 (Mục 2), tr. 168; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B4 (Thông tin bổ sung), tr. 26
 ### soil horizon
 - **Tiếng Việt:** Tầng đất
 - **Chuyên ngành gốc:** Địa lí
@@ -7566,9 +7619,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A forest category classified by land-use purpose encompassing national parks and nature reserves that harbour important natural ecosystems and endemic species requiring protection.
 - **Giải thích (VI):** Loại rừng phân theo mục đích sử dụng bao gồm các vườn quốc gia, khu bảo tồn thiên nhiên chứa đựng những hệ sinh thái tự nhiên quan trọng và các loài sinh vật đặc hữu cần bảo vệ.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Nhận diện chức năng bảo tồn hệ sinh thái và đa dạng sinh học của rừng đặc dụng so với rừng sản xuất, rừng phòng hộ.
-- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 9, Bài 6 (Mục 1.a): Nhận diện chức năng bảo tồn hệ sinh thái và đa dạng sinh học của rừng đặc dụng so với rừng sản xuất, rừng phòng hộ.
+  - Công nghệ lớp 7, Bài 7 (Mục II): mục đích sử dụng và ba dạng chính của rừng đặc dụng ở Việt Nam.
+  - Công nghệ lớp 12, Bài 2 (Mục I.4): Đề cập việc ổn định đời sống dân cư trong rừng đặc dụng và vùng đệm.
+  - Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng đặc dụng tại vườn quốc gia, khu bảo tồn và di tích lịch sử.
+- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6, tr. 136; SGK Lịch sử và Địa lí 9 KNTT, Phần Địa lí, Chương 02, B6 (Mục 1.a), tr. 136, 137; SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 31; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B2 (Mục I.4), tr. 13; SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22
 ### specialized farming region
 - **Tiếng Việt:** Vùng chuyên canh (Vùng sản xuất nông nghiệp trọng điểm)
 - **Chuyên ngành gốc:** Địa lí
@@ -7785,9 +7841,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Địa lí
 - **Giải thích (EN):** A set of methods, processes, skills, know-how, tools, and means used to transform resources into products or services serving social life.
 - **Giải thích (VI):** Tập hợp các phương pháp, quy trình, kĩ năng, bí quyết, công cụ và phương tiện dùng để biến đổi các nguồn lực thành sản phẩm hoặc dịch vụ phục vụ đời sống xã hội.
-- **Bối cảnh:** Địa lí lớp 11, Bài 1 (Mục II.1): Giải thích khái niệm công nghệ trong sản xuất các sản phẩm có hàm lượng khoa học – công nghệ cao.
-- **Nguồn:** SGK Địa lí 11 KNTT, Bảng giải thích thuật ngữ, tr. 165; SGK Địa lí 11 KNTT, Phần một, B1 (Mục I), tr. 5; SGK Địa lí 11 KNTT, Phần một, B1 (Mục II.1), tr. 7
-
+- **Bối cảnh:**
+  - Địa lí lớp 11, Bài 1 (Mục II.1): Giải thích khái niệm công nghệ trong sản xuất các sản phẩm có hàm lượng khoa học – công nghệ cao.
+  - Công nghệ lớp 10, Bài 1 (Mục I.3, II): Khái niệm, phân loại công nghệ và tác động của công nghệ đến tự nhiên, con người, xã hội.
+- **Nguồn:** SGK Địa lí 11 KNTT, Bảng giải thích thuật ngữ, tr. 165; SGK Địa lí 11 KNTT, Phần một, B1 (Mục I), tr. 5; SGK Địa lí 11 KNTT, Phần một, B1 (Mục II.1), tr. 7; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.3), tr. 8; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục II), tr. 10
 ### tectonic plate
 - **Tiếng Việt:** Mảng kiến tạo (mảng thạch quyển; Địa mảng)
 - **Chuyên ngành gốc:** Địa lí
@@ -8057,8 +8114,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử và Địa lí lớp 8, Bài 11 (Mục 2): Xác định phạm vi lãnh hải và đường biên giới quốc gia trên biển của Việt Nam.
   - *Lưu ý:* Tính từ đường cơ sở ra phía biển rộng 12 hải lí, phân biệt với vùng tiếp giáp lãnh hải rộng 12 hải lí tính từ ranh giới ngoài của lãnh hải.
   - *Lưu ý:* Không nhầm với 'Vùng lãnh hải' (`territorial sea (economics)`) trong Giáo dục Kinh tế và Pháp luật.
-- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 148
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): vùng biển thuộc chủ quyền quốc gia và xác định ranh giới biên giới quốc gia trên biển theo Luật Biển Việt Nam.
+- **Nguồn:** SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.1), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7; SGK Địa lí 12 KNTT, Phần 1, B1 (Mục I.2), tr. 7, 8; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 146; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 147; SGK Lịch sử và Địa lí 8 KNTT, Phần Địa lí, Chương 04, B11 (Mục 2), tr. 148; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### territory of Vietnam
 - **Tiếng Việt:** Lãnh thổ Việt Nam
 - **Chuyên ngành gốc:** Địa lí

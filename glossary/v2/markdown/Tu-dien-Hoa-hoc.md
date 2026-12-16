@@ -383,8 +383,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Hóa học lớp 12, Bài 21 (Mục I.1): khái niệm và sự biến đổi tính chất cơ, lí của hợp kim so với kim loại tinh khiết.
   - Khoa học tự nhiên lớp 9, Bài 20 (Mục II.1, Mục II.2): giải thích lí do phần lớn kim loại trong đời sống và kĩ thuật được sử dụng dưới dạng hợp kim thay vì kim loại tinh khiết.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21, tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.2), tr. 99; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97
-
+  - Công nghệ lớp 11, Bài 4 (Mục I): Định nghĩa hợp kim khi phân loại vật liệu kim loại và hợp kim.
+  - Công nghệ lớp 11, Bảng giải thích thuật ngữ: Giải thích thuật ngữ hợp kim (trang 8).
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21, tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.2), tr. 99; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục I), tr. 21; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 139
 ### alpha rule
 - **Tiếng Việt:** Quy tắc α (quy tắc alpha)
 - **Chuyên ngành gốc:** Hóa học
@@ -418,8 +419,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Hóa học lớp 12, Bài 9 (Mục I.1.a): Khái niệm và cấu tạo các đơn phân kiến tạo nên peptide và protein.
   - Sinh học lớp 10, Bài 5 (Mục II.3.b): Cấu trúc chung của các đơn phân cấu tạo nên phân tử protein.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 03, B9, tr. 41; SGK Hóa học 12 KNTT, Chương 03, B9 (Mục I.1.a), tr. 41; SGK Hóa học 12 KNTT, Chương 03, B9 (Mục I.1.a), tr. 41, 42; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 35
-
+  - Công nghệ lớp 9, Bài 1 (Mục I.1): Thành phần cấu tạo và giá trị dinh dưỡng của protein động vật và thực vật.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 03, B9, tr. 41; SGK Hóa học 12 KNTT, Chương 03, B9 (Mục I.1.a), tr. 41; SGK Hóa học 12 KNTT, Chương 03, B9 (Mục I.1.a), tr. 41, 42; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 35; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 5
 ### ammonia
 - **Tiếng Việt:** Ammonia (NH₃)
 - **Chuyên ngành gốc:** Hóa học
@@ -862,8 +863,24 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 9, Bài 29 (Mục I) và Bài 30: Nhóm hợp chất hữu cơ cung cấp, dự trữ năng lượng và kiến tạo cấu trúc tế bào thực vật.
   - Sinh học lớp 10, Bài 5 (Mục II.1, II.4): Cấu tạo, phân loại và vai trò của nhóm carbohydrate trong tế bào.
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III.2) và Bài 31 (Mục IV.1): chức năng cung cấp năng lượng của chất bột đường trong chế độ dinh dưỡng.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 02, B4, tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.1), tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.2), tr. 21; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 53; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.1), tr. 53; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục III), tr. 55; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29, tr. 131; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 131; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 132; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.1), tr. 29; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126
-
+  - Công nghệ lớp 6, Bài 4 (Mục I.1): Nhóm thực phẩm giàu chất tinh bột, chất đường và chất xơ cùng vai trò đối với cơ thể.
+  - Công nghệ lớp 9, Bài 1 (Mục I.3): Nguồn thực phẩm, vai trò sinh lí và nhu cầu khuyến nghị của carbohydrate.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết nhóm chất dinh dưỡng thiết yếu và nguồn thực phẩm giàu chất bột đường.
+  - Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 1–4): xác định vai trò dự trữ năng lượng và tỉ lệ carbohydrate trong khẩu phần luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): xác định tỉ lệ carbohydrate cho luyện tập sức nhanh, sức mạnh và nhận diện nhóm thực phẩm giàu carbohydrate tốt cho sức khoẻ.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.a): tìm hiểu vai trò cung cấp năng lượng, nguồn thực phẩm và nhu cầu chất bột đường hằng ngày cho học sinh vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.1): phân tích tác dụng tích trữ, vận chuyển năng lượng của chất đường (glucide) và nguyên tắc bổ sung đủ chất đường trong thể thao.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại carbohydrate đơn giản và phức hợp, xác định tỉ lệ năng lượng trong khẩu phần ăn và cách bổ sung trước, sau khi tập luyện.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.b, Mục II.2.b): nguồn thực phẩm, vai trò cung cấp năng lượng và hậu quả thừa, thiếu chất bột đường.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo mô, duy trì hoạt động não bộ và sinh năng lượng nhanh của carbohydrate.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): vai trò dự trữ glycogen và bổ sung carbohydrate trong các môn thể thao cường độ cực đại.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.a): Tìm hiểu vai trò, nguồn thực phẩm và nhu cầu chất bột đường cho lứa tuổi vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.1): Tìm hiểu vai trò của chất đường (glucide) trong tích trữ, vận chuyển năng lượng cho vận động thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Phân loại carbohydrate và vận dụng bổ sung chất bột đường trước, sau tập luyện thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.b, II.2.b): nguồn thực phẩm, vai trò cung cấp năng lượng và hậu quả thừa, thiếu chất bột đường.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): ưu thế sinh năng lượng nhanh, tiêu hao ít oxygen của chất bột đường trong luyện tập thể dục thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): phân loại, giá trị năng lượng, tỉ lệ khẩu phần và cách bổ sung chất bột đường trước và sau tập luyện.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 02, B4, tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.1), tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.2), tr. 21; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục I), tr. 53; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.1), tr. 53; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục III), tr. 55; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29, tr. 131; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 131; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 132; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.1), tr. 29; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.1), tr. 23; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.3), tr. 7–8; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5; SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 1–4, tr. 4–5, 7–8; SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8–9; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.a, tr. 6; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1, tr. 6, 8; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 7, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.b, tr. 7–8; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.b, tr. 9; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 12–13; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.a, tr. 6; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 6; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.b, tr. 7–8; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.b, tr. 9; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### carbon chain
 - **Tiếng Việt:** Mạch carbon
 - **Chuyên ngành gốc:** Hóa học
@@ -926,8 +943,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 6, Bài 13 (Mục III): Vật liệu kim loại chế tạo từ quặng sắt, phân biệt với thép ở hàm lượng carbon cao hơn (khoảng 5%).
   - Khoa học tự nhiên lớp 9, Bài 20 (Mục II.3, Mục III.1): tìm hiểu thành phần, tính chất của hợp kim sắt giàu carbon và quy trình luyện gang trong lò cao.
   - *Lưu ý:* Phân biệt với thép có hàm lượng carbon dưới $2\%$.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục II), tr. 100; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục III.1.a), tr. 100; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục III), tr. 48; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97
-
+  - Công nghệ lớp 8, Bài 6 (Mục II.1): Tỉ lệ carbon, đặc điểm và ứng dụng của gang.
+  - Công nghệ lớp 11, Bài 4 (Mục III.1): Thành phần, tính chất cơ – lí – hoá – công nghệ và ứng dụng của gang.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục II), tr. 100; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục III.1.a), tr. 100; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục III), tr. 48; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97; SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục III.1), tr. 22
 ### catalyst
 - **Tiếng Việt:** Chất xúc tác (xúc tác)
 - **Chuyên ngành gốc:** Hóa học
@@ -981,9 +999,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A greenish-gray finely powdered binding material used in construction. Cement is produced by firing a finely ground mixture of limestone, $\text{SiO}_2$-rich clay, and a small amount of iron ore at $1,400$–$1,600\ ^\circ\text{C}$ to form clinker, then grinding it finely with about $5\%$ gypsum ($\text{CaSO}_4\cdot 2\text{H}_2\text{O}$) and additives.
 - **Giải thích (VI):** Vật liệu kết dính dùng trong xây dựng tồn tại ở dạng bột mịn màu lục xám. Xi măng được sản xuất bằng cách nung hỗn hợp nghiền mịn của đá vôi, đất sét giàu $\text{SiO}_2$ và một ít quặng sắt ở $1\,400$–$1\,600\ ^\circ\text{C}$ tạo thành clanhke, sau đó nghiền mịn cùng khoảng $5\%$ thạch cao ($\text{CaSO}_4\cdot 2\text{H}_2\text{O}$) và chất phụ gia.
-- **Bối cảnh:** Khoa học tự nhiên lớp 9, Bài 34 (Mục II.2.c): Tìm hiểu nguyên liệu và các công đoạn sản xuất xi măng trong công nghiệp silicate.
-- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục I.3.a), tr. 150; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục II.1), tr. 151; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục II.2), tr. 151
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 9, Bài 34 (Mục II.2.c): Tìm hiểu nguyên liệu và các công đoạn sản xuất xi măng trong công nghiệp silicate.
+  - Công nghệ lớp 6, Bài 2 (Mục I): Ứng dụng của xi măng và tác động môi trường của sản xuất xi măng.
+- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục I.3.a), tr. 150; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục II.1), tr. 151; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B34 (Mục II.2), tr. 151; SGK Công nghệ 6 KNTT, Chương I, B2 (Mục I), tr. 13
 ### central atom
 - **Tiếng Việt:** Nguyên tử trung tâm
 - **Chuyên ngành gốc:** Hóa học
@@ -1103,9 +1122,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A chemical substance containing essential nutrient elements applied to crops to replenish soil nutrients and increase agricultural yield.
 - **Giải thích (VI):** Hoá chất có chứa các nguyên tố dinh dưỡng thiết yếu, dùng để bón cho cây nhằm bổ sung dinh dưỡng cho đất và nâng cao năng suất cây trồng.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 12 (Mục I): Khái niệm chung cho các loại phân đạm, phân lân, phân kali, phân NPK và phân vi lượng.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12, tr. 53; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 53; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 53, 54
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 12 (Mục I): Khái niệm chung cho các loại phân đạm, phân lân, phân kali, phân NPK và phân vi lượng.
+  - Công nghệ lớp 10, Bài 7 (Mục II.1): Định nghĩa và phân tích đặc điểm của phân bón hoá học.
+  - Công nghệ lớp 10, Bài 8 (Mục I): Nêu cách sử dụng và bốn nguyên tắc bảo quản phân bón hoá học.
+  - Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành nhận biết một số loại phân bón hoá học dựa vào độ tan, đốt nóng và thuốc thử.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12, tr. 53; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 53; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 53, 54; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I), tr. 44–45; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53
 ### chemical formula
 - **Tiếng Việt:** Công thức hoá học
 - **Chuyên ngành gốc:** Hóa học
@@ -1349,8 +1371,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Hóa học lớp 12, Bài 13 (Mục II.1, II.2): Thành phần cấu tạo và ứng dụng của composite cốt sợi và composite cốt hạt trong công nghiệp hiện đại.
   - Khoa học tự nhiên lớp 9, Bài 32 (Mục III.4): Ứng dụng làm gỗ nhựa, ống dẫn nước, bồn chứa hoá chất, vật liệu xây dựng và thân vỏ ô tô, máy bay, tàu thuyền.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục II.1), tr. 58; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục II.2), tr. 59; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.4), tr. 58; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.3), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.4), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục IV.1), tr. 144
-
+  - Công nghệ lớp 11, Bài 6 (Mục II.2): Cấu tạo gồm vật liệu cốt – vật liệu nền, tính chất và ứng dụng của vật liệu composite.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục II.1), tr. 58; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục II.2), tr. 59; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.4), tr. 58; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.3), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.4), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục IV.1), tr. 144; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B6 (Mục II.2), tr. 30
 ### composition of oxides and hydroxides across a period
 - **Tiếng Việt:** Thành phần của các oxide và hydroxide theo chu kì
 - **Chuyên ngành gốc:** Hóa học
@@ -1687,9 +1709,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** Two closely spaced oppositely charged layers formed at the interface between a metal surface and an electrolyte solution once the equilibrium $\text{M}^{n+} + n\text{e} \rightleftharpoons \text{M}$ is established, giving rise to the electrode potential difference.
 - **Giải thích (VI):** Hai lớp tích điện trái dấu nằm rất gần nhau tại ranh giới giữa kim loại và dung dịch điện li khi cân bằng $\text{M}^{n+} + n\text{e} \rightleftharpoons \text{M}$ được thiết lập, tạo ra sự chênh lệch điện thế của điện cực.
-- **Bối cảnh:** Hóa học lớp 12, Bài 15 (Mục II.2): giải thích nguyên nhân vi mô xuất hiện thế điện cực trên bề mặt kim loại.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 05, B15 (Mục II.2), tr. 71; SGK Hóa học 12 KNTT, Chương 05, B15 (Mục II.3.a), tr. 71
-
+- **Bối cảnh:**
+  - Hóa học lớp 12, Bài 15 (Mục II.2): giải thích nguyên nhân vi mô xuất hiện thế điện cực trên bề mặt kim loại.
+  - Công nghệ lớp 10, Bài 3 (Mục III.1b): Mô tả cấu tạo lớp điện kép trên bề mặt nhân keo đất.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 05, B15 (Mục II.2), tr. 71; SGK Hóa học 12 KNTT, Chương 05, B15 (Mục II.3.a), tr. 71; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B3 (Mục III.1b), tr. 21
 ### electrochemical corrosion
 - **Tiếng Việt:** Ăn mòn điện hoá
 - **Chuyên ngành gốc:** Hóa học
@@ -2300,8 +2323,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Hóa học lớp 12, Bài 4 (Mục II): Cấu tạo mạch hở - mạch vòng, tính chất hoá học và vai trò sinh lí của đường nho.
   - Khoa học tự nhiên lớp 9, Bài 29 (Mục II.1–II.3): Nhận biết và phân biệt với saccharose nhờ khả năng tham gia phản ứng tráng bạc.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 02, B4, tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.1), tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.2), tr. 21; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục II.3.a), tr. 24; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.1), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.2.a), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.2.a), tr. 133
-
+  - Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 4a): nhận biết vai trò phân giải đường glucose trong cung cấp năng lượng cho vận động tốc độ.
+  - Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): vận dụng bổ sung đường glucose nhằm duy trì năng lực vận động và phục hồi trong luyện tập sức nhanh.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 02, B4, tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.1), tr. 20; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục I.2), tr. 21; SGK Hóa học 12 KNTT, Chương 02, B4 (Mục II.3.a), tr. 24; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục I), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.1), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.2.a), tr. 132; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B29 (Mục II.2.a), tr. 133; SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 4a, tr. 7; SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8
 ### glucose fermentation
 - **Tiếng Việt:** Phản ứng lên men của glucose
 - **Chuyên ngành gốc:** Hóa học
@@ -2959,8 +2983,24 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 9, Bài 28 (Mục I): Khái niệm rộng bao hàm chất béo, sáp và các hợp chất tương tự; không đồng nhất lipid nói chung với riêng chất béo.
   - Sinh học lớp 10, Bài 5 (Mục II.2, II.4): Đặc tính kị nước, phân loại và vai trò của nhóm lipid trong tế bào.
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III.2) và Bài 31 (Mục IV.1): vai trò sinh học của chất béo trong cơ thể động vật và dinh dưỡng ở người.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 01, B1 (Mục I.6), tr. 10; SGK Hóa học 12 KNTT, Chương 01, B1 (Mục II.1), tr. 10; SGK Hóa học 12 KNTT, Chương 01, B1 (Mục II.1), tr. 10, 11; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28, tr. 128; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28 (Mục I), tr. 128; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28 (Mục I), tr. 128, 129; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.2), tr. 31; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126
-
+  - Công nghệ lớp 6, Bài 4 (Mục I.3): Vai trò và nguồn cung cấp chính của nhóm thực phẩm giàu chất béo.
+  - Công nghệ lớp 9, Bài 1 (Mục I.2): Vai trò sinh lí, ứng dụng chế biến và nhu cầu khuyến nghị của lipid.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết chất béo là chất dinh dưỡng thiết yếu và các nguồn thực phẩm cung cấp chất béo.
+  - Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 2, 3, 4b): xác định vai trò và tỉ lệ lipid trong khẩu phần luyện tập TDTT và luyện tập sức bền.
+  - Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): phân tích vai trò nguồn lipid dự trữ và tác hại của chế độ ăn quá nhiều lipid đối với sức bền.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.b): tìm hiểu vai trò sinh lí, nguồn thực phẩm động vật – thực vật và nhu cầu chất béo hằng ngày của lứa tuổi vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.3): phân biệt chất béo không bão hoà và chất béo bão hoà cùng tỉ lệ khuyến nghị trong dinh dưỡng thể thao.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại ba nhóm chất béo, tính nhu cầu theo trọng lượng cơ thể và vai trò năng lượng dự trữ khi hoạt động thể lực kéo dài.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.c, Mục II.2.c): nguồn thực phẩm, vai trò và hậu quả thừa, thiếu chất béo.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo tế bào, hoà tan vitamin và cung cấp năng lượng kéo dài của lipid.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): vai trò dự trữ năng lượng ưa khí và tác hại của chế độ ăn nhiều lipid đối với sức bền.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.b): Tìm hiểu vai trò, nguồn thực phẩm và nhu cầu chất béo cho tuổi vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.3): Phân biệt chất béo không bão hoà và chất béo bão hoà trong dinh dưỡng thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Tìm hiểu ba loại chất béo, giá trị năng lượng và vai trò dự trữ năng lượng trong hoạt động thể lực.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.c, II.2.c): nguồn thực phẩm, vai trò tích trữ năng lượng, bảo vệ cơ thể và ảnh hưởng của thừa, thiếu chất béo.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò cấu tạo tế bào, dung môi hoà tan vitamin và cung cấp năng lượng cho môn thể thao kéo dài.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): ba nhóm chất béo, mức năng lượng 9 kcal/g và tỉ lệ chất béo hợp lí trong khẩu phần.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 01, B1 (Mục I.6), tr. 10; SGK Hóa học 12 KNTT, Chương 01, B1 (Mục II.1), tr. 10; SGK Hóa học 12 KNTT, Chương 01, B1 (Mục II.1), tr. 10, 11; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28, tr. 128; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28 (Mục I), tr. 128; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B28 (Mục I), tr. 128, 129; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.2), tr. 31; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 126; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.3), tr. 23; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.2), tr. 6–7; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5; SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 2–4, tr. 5, 7; SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 9; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.b, tr. 7; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.3, tr. 7; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 7, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.c, tr. 8; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.c, tr. 9; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.b, tr. 7; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.3, tr. 7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 7–8; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.c, tr. 8; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.c, tr. 9; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### liquefied natural gas
 - **Tiếng Việt:** LNG (Liquefied Natural Gas; khí thiên nhiên hoá lỏng)
 - **Chuyên ngành gốc:** Hóa học
@@ -3601,9 +3641,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A water-soluble chemical fertilizer that supplies nitrogen to crops in the form of nitrate salts (such as NaNO₃, Ca(NO₃)₂, or NH₄NO₃) or urea ((NH₂)₂CO). Nitrogen fertilizer promotes vigorous plant growth and the development of stems, roots, and leaves.
 - **Giải thích (VI):** Loại phân bón hoá học dễ tan trong nước dùng để cung cấp nguyên tố nitrogen cho cây trồng dưới dạng muối nitrate (như NaNO₃, Ca(NO₃)₂, NH₄NO₃) hoặc urea ((NH₂)₂CO). Phân đạm thúc đẩy mạnh quá trình sinh trưởng, giúp cây phát triển thân, rễ và lá.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 12 (Mục II.1): Tìm hiểu thành phần hoá học, tính tan và vai trò sinh lí của nhóm phân bón đơn cung cấp nitrogen.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 12 (Mục II.1): Tìm hiểu thành phần hoá học, tính tan và vai trò sinh lí của nhóm phân bón đơn cung cấp nitrogen.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục Thông tin bổ sung): vai trò sinh lí và thời điểm ưu tiên bón phân đạm cho cây ăn quả.
+  - Công nghệ lớp 10, Bài 7 (Mục II.1): Nêu đặc điểm hàm lượng dinh dưỡng và độ hoà tan của phân đạm.
+  - Công nghệ lớp 10, Bài 8 (Mục I.1): Hướng dẫn sử dụng phân đạm chủ yếu để bón thúc.
+  - Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành nhận biết phân đạm bằng độ tan, đốt trên đèn cồn và thuốc thử.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục Thông tin bổ sung), tr. 9; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53–54
 ### nitrogen oxides
 - **Tiếng Việt:** Các oxide của nitrogen (NOₓ)
 - **Chuyên ngành gốc:** Hóa học
@@ -3857,9 +3901,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A fertilizer produced from the decomposition of organic waste (such as plant residues composted with microbial inoculants) that is rich in nutrients, improves soil friability, facilitates plant absorption, and is safe to use.
 - **Giải thích (VI):** Loại phân bón thu được từ quá trình phân huỷ các chất thải hữu cơ (như phụ phẩm thực vật ủ với chế phẩm vi sinh), giàu chất dinh dưỡng, giúp đất tơi xốp, cây dễ hấp thụ và an toàn khi sử dụng.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 12 (Mục III): Giải pháp thay thế một phần phân bón hoá học và thực hành ủ rác thải hữu cơ thực vật với chế phẩm vi sinh.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục III), tr. 55
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 12 (Mục III): Giải pháp thay thế một phần phân bón hoá học và thực hành ủ rác thải hữu cơ thực vật với chế phẩm vi sinh.
+  - Công nghệ lớp 10, Bài 7 (Mục II.2): Định nghĩa, liệt kê các loại phổ biến và phân tích đặc điểm phân bón hữu cơ.
+  - Công nghệ lớp 10, Bài 8 (Mục II): Trình bày cách sử dụng và các phương pháp ủ bảo quản phân bón hữu cơ.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục III), tr. 55; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.2), tr. 42–43; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục II), tr. 46
 ### orientation rule in alkylbenzene substitution
 - **Tiếng Việt:** Quy tắc thế
 - **Chuyên ngành gốc:** Hóa học
@@ -4131,9 +4177,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A specialized laboratory and practical instrument (including benchtop pH meters and pH pens) used to directly determine the pH value of a solution with high accuracy. When the electrode of the device is immersed in the test solution, the pH value is displayed directly on the screen.
 - **Giải thích (VI):** Dụng cụ chuyên dụng trong phòng thí nghiệm và thực tiễn (gồm máy đo pH, bút đo pH) dùng để xác định trực tiếp giá trị pH của dung dịch với độ chính xác cao. Khi nhúng điện cực của thiết bị vào dung dịch cần đo, giá trị pH sẽ hiển thị trực tiếp trên màn hình.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 1 (Mục III.1) và Bài 9 (Mục III): Sử dụng điện cực để đo độ acid – base của dung dịch khi cần độ chính xác cao hơn giấy pH.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.1), tr. 8; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B9 (Mục III), tr. 42; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục II.2.b), tr. 8; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.2), tr. 8
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 1 (Mục III.1) và Bài 9 (Mục III): Sử dụng điện cực để đo độ acid – base của dung dịch khi cần độ chính xác cao hơn giấy pH.
+  - Công nghệ lớp 10, Bài 6 (Mục I.1a): Hướng dẫn chuẩn bị và sử dụng máy đo pH trong thực hành xác định độ chua của đất.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.1), tr. 8; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B9 (Mục III), tr. 42; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục II.2.b), tr. 8; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.2), tr. 8; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B6 (Mục I.1a), tr. 33; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B6 (Mục I.2), tr. 34
 ### pH scale
 - **Tiếng Việt:** Thang đo pH (độ pH; Thang pH)
 - **Chuyên ngành gốc:** Hóa học
@@ -4168,9 +4215,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A chemical fertilizer that supplies phosphorus to crops, commonly used as fused calcium magnesium phosphate (Ca₃(PO₄)₂), single superphosphate (Ca(H₂PO₄)₂ and CaSO₄), or triple superphosphate (Ca(H₂PO₄)₂). Phosphate fertilizer stimulates root development, flowering, and fruiting, and is selected according to soil acidity.
 - **Giải thích (VI):** Loại phân bón hoá học cung cấp nguyên tố phosphorus cho cây trồng, thường gặp dưới dạng phân lân nung chảy (Ca₃(PO₄)₂), superphosphate đơn (Ca(H₂PO₄)₂ và CaSO₄) hoặc superphosphate kép (Ca(H₂PO₄)₂). Phân lân kích thích sự phát triển của bộ rễ, quá trình nở hoa và đậu quả, được lựa chọn tuỳ theo độ chua của đất.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 12 (Mục II.2): Phân biệt độ tan của các loại phân lân để dùng bón lót hoặc bón thúc phù hợp với từng loại đất.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 12 (Mục II.2): Phân biệt độ tan của các loại phân lân để dùng bón lót hoặc bón thúc phù hợp với từng loại đất.
+  - Công nghệ lớp 10, Bài 7 (Mục II.1): Nêu đặc điểm khó hoà tan và hàm lượng dinh dưỡng của phân lân.
+  - Công nghệ lớp 10, Bài 8 (Mục I.1): Hướng dẫn bón lót phân lân và ủ cùng phân bón hữu cơ.
+  - Công nghệ lớp 10, Bài 10 (Mục 2a): Phân biệt phân lân dựa vào đặc điểm hoà tan rất ít hoặc không tan trong nước.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục II.1), tr. 46; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2a), tr. 53
 ### physical change
 - **Tiếng Việt:** Biến đổi vật lí
 - **Chuyên ngành gốc:** Hóa học
@@ -4264,8 +4314,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Hóa học lớp 12, Bài 13 (Mục I.1, I.2): Thành phần và ứng dụng của các chất dẻo thông dụng (PE, PP, PVC, PS, PPF) và vấn đề giảm thiểu rác thải nhựa.
   - Khoa học tự nhiên lớp 6, Bài 12 (Mục II, III): khảo sát công dụng làm ghế ngồi, ống dẫn nước, tấm lợp và lưu ý không tái sử dụng chai nhựa dùng một lần có kí hiệu số 1 PETE.
   - Khoa học tự nhiên lớp 9, Bài 32 (Mục III.1): Vật liệu phổ biến làm đồ dùng gia dụng, bao bì; cần tránh nguồn nhiệt cao và lựa chọn phù hợp theo kí hiệu phân loại nhựa.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.1), tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.2), tr. 56, 57; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục I), tr. 42; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 43; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 44; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.2), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục II), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.1), tr. 143; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.3), tr. 142
-
+  - Công nghệ lớp 8, Bài 6 (Mục II.2): Nguồn gốc tổng hợp và phân loại chất dẻo trong vật liệu cơ khí.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.1), tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục I.2), tr. 56, 57; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục I), tr. 42; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 43; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 44; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.2), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục II), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.1), tr. 143; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.3), tr. 142; SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.2), tr. 36
 ### polar covalent bond
 - **Tiếng Việt:** Liên kết cộng hoá trị phân cực (có cực)
 - **Chuyên ngành gốc:** Hóa học
@@ -4404,9 +4454,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A fertilizer that supplies potassium to crops, typically containing KCl or K₂SO₄ salts as its main component (also found in plant ash and bat guano). Potassium fertilizer enhances water and nutrient absorption by roots, strengthens plant tissues, and improves cold tolerance.
 - **Giải thích (VI):** Loại phân bón cung cấp nguyên tố potassium (kali) cho cây trồng, thường chứa thành phần chính là muối KCl hoặc K₂SO₄ (cũng có trong tro thực vật và phân dơi). Phân kali giúp rễ tăng hấp thụ nước và dinh dưỡng, làm cây cứng cáp và tăng khả năng chịu lạnh.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 12 (Mục II.3): Tìm hiểu thành phần hoá học và tác dụng sinh lí của nhóm phân bón đơn cung cấp potassium.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 12 (Mục II.3): Tìm hiểu thành phần hoá học và tác dụng sinh lí của nhóm phân bón đơn cung cấp potassium.
+  - Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục Thông tin bổ sung): vai trò và thời điểm tăng cường bón phân kali cho cây ăn quả.
+  - Công nghệ lớp 10, Bài 7 (Mục II.1): Giới thiệu đặc điểm hàm lượng dinh dưỡng của phân kali.
+  - Công nghệ lớp 10, Bài 8 (Mục I.1): Nêu cách bón thúc phân kali và yêu cầu bón vôi khi bón liên tục nhiều năm.
+  - Công nghệ lớp 10, Bài 10 (Mục 2): Thực hành phân biệt phân kali qua độ tan, ngọn lửa đèn cồn và thuốc thử BaCl₂.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục I), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.1), tr. 54; SGK Khoa học tự nhiên 8 KNTT, Chương 02, B12 (Mục II.2), tr. 54; SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục Thông tin bổ sung), tr. 9; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B7 (Mục II.1), tr. 42; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B8 (Mục I.1), tr. 44; SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương III, B10 (Mục 2), tr. 53–54
 ### preparation of alcohols
 - **Tiếng Việt:** Điều chế alcohol
 - **Chuyên ngành gốc:** Hóa học
@@ -4489,8 +4543,25 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 9, Bài 31 (Mục I–III): Dấu hiệu mùi khét khi đốt dùng để phân biệt tơ tự nhiên bản chất protein (tơ tằm, len lông cừu) với bông vải hoặc tơ tổng hợp.
   - Sinh học lớp 10, Bài 5 (Mục II.3, II.4): Cấu trúc bốn bậc và chức năng sinh học đa dạng của protein trong tế bào.
   - Khoa học tự nhiên lớp 7, Bài 29 (Mục III.2) và Bài 31 (Mục IV.1): vai trò của chất đạm trong khẩu phần dinh dưỡng của động vật và con người.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.1), tr. 46, 47; SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.2), tr. 47; SGK Hóa học 12 KNTT, Chương 03, B10, tr. 46; SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.1), tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31, tr. 138; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục I), tr. 138; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục I), tr. 139; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục II), tr. 139; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.a), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126
-
+  - Công nghệ lớp 6, Bài 4 (Mục I.2): Vai trò cấu trúc cơ thể và nguồn thực phẩm giàu chất đạm.
+  - Công nghệ lớp 9, Bài 1 (Mục I.1): Thành phần cấu tạo, phân loại nguồn gốc, vai trò sinh lí và nhu cầu khuyến nghị của protein.
+  - Công nghệ lớp 11, Bài 7 (Mục III.2b): Vai trò và đơn vị tính của chỉ số protein trong tiêu chuẩn ăn.
+  - Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 2): nhận biết nhóm chất đạm và phân biệt nguồn cung cấp đạm động vật, đạm thực vật.
+  - Giáo dục thể chất lớp 8, Phần một – Chủ đề Dinh dưỡng (Mục 2, 3, 4c): xác định tỉ lệ năng lượng từ protein trong khẩu phần chung và nhu cầu phát triển cơ khi tập sức mạnh.
+  - Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.2): xác định định mức protein theo cân nặng và tổng năng lượng cho luyện tập sức nhanh và sức mạnh.
+  - Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục III.1.c): tìm hiểu vai trò cấu tạo cơ xương, kháng thể, nguồn thực phẩm và nhu cầu chất đạm cho học sinh vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 2.2): phân tích tác dụng phục hồi cơ, dự trữ glycogen và cách chọn nguồn protein ít chất béo bão hoà trong dinh dưỡng thể thao.
+  - Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 2.1, 2.2): phân loại đạm động vật, đạm thực vật, tính nhu cầu năng lượng và bổ sung chất đạm sau tập luyện.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục II.1.a, Mục II.2.a): phân loại, vai trò và ảnh hưởng của việc thừa, thiếu chất đạm.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.a): vai trò cấu tạo tế bào, miễn dịch và sinh năng lượng của protein đối với người tập thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.b): tác dụng phát triển cơ bắp và phục hồi mô cơ của protein trong các môn thể thao sức mạnh.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục III.1.c): Tìm hiểu vai trò cấu trúc, miễn dịch, nguồn thực phẩm và nhu cầu chất đạm tuổi vị thành niên.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 2.2): Tìm hiểu vai trò phục hồi cơ của chất đạm và lưu ý chọn thực phẩm ít chất béo bão hoà.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 2.1, 2.2): Phân loại đạm động vật, đạm thực vật và bổ sung chất đạm sau tập luyện sức mạnh.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục II.1.a, II.2.a): phân loại đạm động vật, đạm thực vật, vai trò tăng trưởng và hậu quả thừa, thiếu chất đạm.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 2.a): vai trò cấu tạo, miễn dịch và cung cấp năng lượng dự phòng của chất đạm trong tập luyện thể thao.
+  - Giáo dục thể chất lớp 12, Phần một – Chủ đề (Mục 2.a, 2.b): mức năng lượng 4 kcal/g, nhu cầu theo cân nặng và bổ sung chất đạm sau tập luyện hỗ trợ phát triển cơ bắp.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.1), tr. 46, 47; SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.2), tr. 47; SGK Hóa học 12 KNTT, Chương 03, B10, tr. 46; SGK Hóa học 12 KNTT, Chương 03, B10 (Mục I.1), tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.a), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.b), tr. 54; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B15 (Mục II.2.c), tr. 54; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31, tr. 138; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục I), tr. 138; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục I), tr. 139; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B31 (Mục II), tr. 139; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.a), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.3.b), tr. 34; SGK Sinh học 10 KNTT, Chương 01, B5 (Mục II.4), tr. 39, 40; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.1), tr. 124; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125; SGK Khoa học tự nhiên 7 KNTT, Chương 07, B29 (Mục III.2), tr. 125, 126; SGK Công nghệ 6 KNTT, Chương II, B4 (Mục I.2), tr. 23; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B1 (Mục I.1), tr. 5–6; SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương III, B7 (Mục III.2b), tr. 42; SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 2, tr. 5; SGK GDTC 8 KNTT, Phần một, Chủ đề, Mục 2–4, tr. 5, 7–8; SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.2, tr. 8–9; SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7; SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.2, tr. 7; SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 2.1–2.2, tr. 8, 10; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.1.a, tr. 7; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục II.2.a, tr. 8; SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 2.a, tr. 7; SGK GDTC 12 Bóng đá KNTT, Phần một, Mục 2.b, tr. 13; SGK GDTC 10 Bóng rổ KNTT, Phần một, Chủ đề, Mục III.1.c, tr. 7; SGK GDTC 11 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 6–7; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.1, tr. 8; SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 2.2, tr. 10; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.1.a, tr. 7; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục II.2.a, tr. 8; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 6; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.a, tr. 7–8; SGK GDTC 12 Cầu lông KNTT, Phần một, Chủ đề, Mục 2.b, tr. 10
 ### protein coagulation
 - **Tiếng Việt:** Phản ứng đông tụ (sự đông tụ protein)
 - **Chuyên ngành gốc:** Hóa học
@@ -4585,9 +4656,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** An input substance obtained from nature (soil, rock, ore, crude oil, crops) or chemically synthesized (basic chemicals) that is processed to manufacture new materials and products.
 - **Giải thích (VI):** Vật chất đầu vào lấy từ tự nhiên (đất, đá, quặng, dầu mỏ, cây trồng) hoặc do con người điều chế ra (các hoá chất cơ bản) dùng để chế biến thành các vật liệu và sản phẩm mới.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 13 (Mục I): phân loại thành nguyên liệu tự nhiên và nguyên liệu nhân tạo, đồng thời phân biệt với vật liệu trực tiếp tạo nên đồ dùng.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13, tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục I), tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục II), tr. 46
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 13 (Mục I): phân loại thành nguyên liệu tự nhiên và nguyên liệu nhân tạo, đồng thời phân biệt với vật liệu trực tiếp tạo nên đồ dùng.
+  - Công nghệ lớp 10, Bảng giải thích thuật ngữ: Giải thích thuật ngữ nguyên liệu thô gắn với phân tích vòng đời sản phẩm (trang 112).
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13, tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục I), tr. 46; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục II), tr. 46; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 135
 ### reactant
 - **Tiếng Việt:** Chất phản ứng (chất tham gia; chất đầu)
 - **Chuyên ngành gốc:** Hóa học
@@ -4765,8 +4837,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Hóa học lớp 12, Bài 13 (Mục IV.1): Nhóm vật liệu đàn hồi ứng dụng rộng rãi trong sản xuất săm lốp xe, gioăng đệm và vật dụng cách điện.
   - Khoa học tự nhiên lớp 6, Bài 12 (Mục II): giải thích việc lựa chọn cao su để sản xuất lốp xe, gioăng cao su và đệm đàn hồi.
   - Khoa học tự nhiên lớp 9, Bài 32 (Mục III.3): Vật liệu làm lốp xe, ống dẫn, gioăng đệm; khi sử dụng cần tránh nhiệt độ quá cao, quá thấp, ánh sáng mạnh và xăng dầu.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục IV.1), tr. 61; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục III.3.c), tr. 61; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 43; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 44; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.2), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.1), tr. 143; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.3), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.3), tr. 142
-
+  - Công nghệ lớp 8, Bài 6 (Mục II.2): Đặc điểm và ứng dụng của cao su trong cơ khí.
+  - Công nghệ lớp 11, Bài 5 (Mục III.3): Phân loại nguồn gốc, thông số đàn hồi và công dụng cơ khí của cao su.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 04, B13 (Mục IV.1), tr. 61; SGK Hóa học 12 KNTT, Chương 04, B13, tr. 56; SGK Hóa học 12 KNTT, Chương 04, B13 (Mục III.3.c), tr. 61; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 43; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B12 (Mục II), tr. 44; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.2), tr. 142; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.1), tr. 143; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục III.3), tr. 144; SGK Khoa học tự nhiên 9 KNTT, Chương 09, B32 (Mục I.3), tr. 142; SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.2), tr. 36; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục III.3), tr. 27
 ### rubber cement
 - **Tiếng Việt:** Nhựa vá săm
 - **Chuyên ngành gốc:** Hóa học
@@ -5174,9 +5247,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Hóa học
 - **Giải thích (EN):** A specialized grade of steel containing iron and carbon alloyed with elements such as chromium and nickel, characterized by high hardness and strong resistance to rusting, widely used in household goods and medical instruments.
 - **Giải thích (VI):** Loại thép đặc biệt chứa sắt, carbon cùng các nguyên tố hợp kim như chromium và nickel, có đặc tính cứng và khó bị gỉ nên được dùng phổ biến làm đồ gia dụng và thiết bị y tế.
-- **Bối cảnh:** Khoa học tự nhiên lớp 9, Bài 20 (Mục II.3): ví dụ tiêu biểu về hợp kim thép chống ăn mòn trong đời sống và y tế.
-- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 9, Bài 20 (Mục II.3): ví dụ tiêu biểu về hợp kim thép chống ăn mòn trong đời sống và y tế.
+  - Công nghệ lớp 8, Bài 6 (Mục II.1): Giới thiệu thành phần cấu tạo của inox (thép không gỉ).
+- **Nguồn:** SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97; SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35
 ### standard amino acid
 - **Tiếng Việt:** Amino acid tiêu chuẩn
 - **Chuyên ngành gốc:** Hóa học
@@ -5293,8 +5367,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 6, Bài 13 (Mục III): Vật liệu quan trọng chế tạo từ quặng sắt và gang, phân biệt với gang nhờ hàm lượng carbon thấp hơn 1,5%.
   - Khoa học tự nhiên lớp 9, Bài 20 (Mục II.3, Mục III.2): phân biệt thành phần, tính chất cơ học và ứng dụng của thép so với gang.
   - *Lưu ý:* Phân biệt với gang có hàm lượng carbon từ $2\%$ đến $5\%$.
-- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục II), tr. 100; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục III.1.a), tr. 100; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục III), tr. 48; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97
-
+  - Công nghệ lớp 8, Bài 6 (Mục II.1): Phân biệt thép với gang theo tỉ lệ carbon, đặc điểm và ứng dụng.
+  - Công nghệ lớp 11, Bài 4 (Mục II.4): Tính công nghệ đặc trưng của thép trong gia công cơ khí.
+- **Nguồn:** SGK Hóa học 12 KNTT, Chương 06, B21 (Mục I.1), tr. 99; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục II), tr. 100; SGK Hóa học 12 KNTT, Chương 06, B21 (Mục III.1.a), tr. 100; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B13 (Mục III), tr. 48; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.3), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.1), tr. 97; SGK Khoa học tự nhiên 9 KNTT, Chương 06, B20 (Mục II.2), tr. 97; SGK Công nghệ 8 KNTT, Chương II, B6 (Mục II.1), tr. 35; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục II.4), tr. 22
 ### steelmaking
 - **Tiếng Việt:** Sản xuất thép
 - **Chuyên ngành gốc:** Hóa học

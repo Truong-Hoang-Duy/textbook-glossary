@@ -1,0 +1,49 @@
+{
+  "status": "da_kiem_chung",
+  "verified_on": "gdtc_6, gdtc_7, gdtc_8, gdtc_9, gdtc_bong_da_10, gdtc_bong_chuyen_10, gdtc_bong_ro_10, 2026-12-09",
+  "profile": "gdtc",
+  "subjects": [
+    "gdtc",
+    "gdtc_bong_chuyen",
+    "gdtc_bong_da",
+    "gdtc_bong_ro",
+    "gdtc_cau_long"
+  ],
+  "section_levels": [
+    {
+      "prefix": "## ",
+      "regex": "^([IVX]+|\\d+)(?:\\.| ?–) ",
+      "example": "## I. SỬ DỤNG CÁC YẾU TỐ TỰ NHIÊN ĐỂ RÈN LUYỆN SỨC KHOẺ"
+    },
+    {
+      "prefix": "### ",
+      "regex": "^(\\d+|[a-z])[.)] ",
+      "example": "### 1. Sử dụng các yếu tố của không khí để luyện tập"
+    },
+    {
+      "prefix": "**",
+      "regex": "^([a-z])\\) ",
+      "example": "**a) Nhiệt độ và độ ẩm không khí**"
+    }
+  ],
+  "extra_headings": [
+    "^(?:MỞ ĐẦU|Mở đầu|KHỞI ĐỘNG|Khởi động).*",
+    "^(?:KIẾN THỨC MỚI|Kiến thức mới|HÌNH THÀNH KIẾN THỨC|Hình thành kiến thức).*",
+    "^(?:LUYỆN TẬP|Luyện tập|THỰC HÀNH|Thực hành).*",
+    "^(?:VẬN DỤNG|Vận dụng|TRÒ CHƠI|Trò chơi).*",
+    "^(?:Mục tiêu|MỤC TIÊU|Yêu cầu cần đạt|YÊU CẦU CẦN ĐẠT).*",
+    "^(?:Nhịp|NHỊP|Giai đoạn|GIAI ĐOẠN|Tư thế|TƯ THẾ|Động tác|ĐỘNG TÁC).*",
+    "^🚀\\s*.*"
+  ],
+  "formula": "latex",
+  "audit_focus": [
+    "mo_ta",
+    "hinh"
+  ],
+  "conventions": [
+    "SGK Giáo dục thể chất KNTT tổ chức theo Phần (Kiến thức chung, Vận động cơ bản, Thể thao tự chọn) → Chủ đề → Bài; mỗi bài gồm Mục tiêu/Yêu cầu cần đạt, Mở đầu, Kiến thức mới, Luyện tập, Trò chơi vận động và Vận dụng.",
+    "Hình minh hoạ động tác, tư thế, kĩ thuật và sơ đồ sân bãi được cắt ở độ phân giải 300 DPI (img/H...png).",
+    "Thuật ngữ thể dục thể thao, dinh dưỡng vận động, sinh lí thể thao, kĩ thuật và luật thi đấu các môn (điền kinh, thể dục, bóng đá, bóng chuyền, bóng rổ, cầu lông) in đậm (**...**) tại câu định nghĩa hoặc Bảng giải thích thuật ngữ cuối sách và gắn nhãn <!-- term: ... --> tại đoạn mô tả."
+  ],
+  "open_questions": []
+}

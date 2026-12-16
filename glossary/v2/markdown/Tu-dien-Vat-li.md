@@ -114,9 +114,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The pressure formed within an air medium, which directly affects living organisms and is applied in technical devices such as suction cups, spray bottles, and hovercrafts.
 - **Giải thích (VI):** Áp suất hình thành bên trong môi trường không khí, có ảnh hưởng trực tiếp tới hoạt động sống của sinh vật và được ứng dụng trong nhiều dụng cụ kĩ thuật như giác mút, bình xịt, tàu đệm khí.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 16 (Mục II.2): Khái niệm rộng bao gồm cả áp suất khí quyển tự nhiên và áp suất của khối không khí bên trong các dụng cụ, thiết bị.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.1.b), tr. 70; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.2), tr. 70; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.2.a), tr. 70
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 16 (Mục II.2): Khái niệm rộng bao gồm cả áp suất khí quyển tự nhiên và áp suất của khối không khí bên trong các dụng cụ, thiết bị.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.c, Mục I.4): tác động của sự thay đổi áp suất không khí đến thể lực và việc luyện tập ở vùng núi cao.
+  - Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.c, I.4): tác động của áp suất không khí giảm đến hoạt động thể lực và ứng dụng luyện tập ở vùng núi cao.
+  - Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a): căn cứ lựa chọn và xây dựng chế độ vận động hợp lí nhằm nâng cao sức khoẻ.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.1.b), tr. 70; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.2), tr. 70; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B16 (Mục II.2.a), tr. 70; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.c, tr. 5; SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.4, tr. 6; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.c, tr. 5; SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.4, tr. 6; SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 5
 ### air resistance
 - **Tiếng Việt:** Lực cản của không khí
 - **Chuyên ngành gốc:** Vật lí
@@ -174,8 +177,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 12, Bài 17 (Mục II.1): dòng điện biến thiên tuần hoàn chạy trong mạch tiêu thụ điện xoay chiều.
   - Khoa học tự nhiên lớp 9, Bài 14 (Mục III): phân biệt với dòng điện một chiều không đổi về đồ thị cường độ và chiều dòng điện theo thời gian.
-- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17, tr. 72; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục I), tr. 72; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục I), tr. 73; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục II), tr. 70; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục III), tr. 70; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục III), tr. 70, 71
-
+  - Công nghệ lớp 9, Bài 2 (Mục I.2, II.5b): Đại lượng điện đo bằng ampe kìm và đồng hồ vạn năng trong thực hành đo điện cơ bản.
+  - Công nghệ lớp 9, Bảng giải thích thuật ngữ: Định nghĩa chuẩn của dòng điện xoay chiều dùng trong lắp đặt mạng điện.
+- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17, tr. 72; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục I), tr. 72; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục I), tr. 73; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục II), tr. 70; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục III), tr. 70; SGK Khoa học tự nhiên 9 KNTT, Chương 04, B14 (Mục III), tr. 70, 71; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.2), tr. 10; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục II.5b), tr. 13; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 43
 ### alternating current generator
 - **Tiếng Việt:** Máy phát điện xoay chiều
 - **Chuyên ngành gốc:** Vật lí
@@ -695,17 +699,19 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A physical quantity characterizing a capacitor's ability to store electric charge at a given voltage, defined as the ratio of the capacitor charge $Q$ to the potential difference $U$ across its plates, $C = \frac{Q}{U}$, with the SI unit farad ($\text{F}$).
 - **Giải thích (VI):** Đại lượng đặc trưng cho khả năng tích điện của tụ điện ở một hiệu điện thế xác định, bằng tỉ số giữa điện tích $Q$ của tụ điện và hiệu điện thế $U$ đặt vào hai bản tụ theo công thức $C = \frac{Q}{U}$, có đơn vị hệ SI là fara ($\text{F}$).
-- **Bối cảnh:** Vật lí lớp 11, Bài 21 (Mục II.1): Thông số kĩ thuật đặc trưng cho khả năng tích điện của mỗi tụ điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.1), tr. 85; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.2), tr. 86; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.2.a), tr. 86
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 21 (Mục II.1): Thông số kĩ thuật đặc trưng cho khả năng tích điện của mỗi tụ điện.
+  - Công nghệ lớp 12, Bài 15 (Mục II.3): Thông số đặc trưng cơ bản ghi trên thân tụ điện và kiểm tra bằng đồng hồ vạn năng.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.1), tr. 85; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.2), tr. 86; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục II.2.a), tr. 86; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79
 ### capacitor
 - **Tiếng Việt:** Tụ điện
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** An electronic component consisting of two conductors placed close together and separated by an insulating medium (dielectric), functioning to store and discharge electric charge in circuits.
 - **Giải thích (VI):** Linh kiện điện tử gồm hai vật dẫn đặt gần nhau và ngăn cách nhau bởi một lớp chất cách điện (điện môi), thực hiện chức năng tích điện và phóng điện trong mạch điện.
-- **Bối cảnh:** Vật lí lớp 11, Bài 21 (Mục I): Cấu tạo và vai trò tích phóng điện năng của linh kiện tụ điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B21, tr. 83; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục I), tr. 83; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục I), tr. 83, 84
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 21 (Mục I): Cấu tạo và vai trò tích phóng điện năng của linh kiện tụ điện.
+  - Công nghệ lớp 12, Bài 15 (Mục II): Công dụng, phân loại, kí hiệu, đọc thông số kĩ thuật và kiểm tra tụ điện bằng đồng hồ vạn năng.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B21, tr. 83; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục I), tr. 83; SGK Vật lí 11 KNTT, Chương 03, B21 (Mục I), tr. 83, 84; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.1), tr. 78; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.2), tr. 78; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79
 ### capacitor bank
 - **Tiếng Việt:** Bộ tụ điện
 - **Chuyên ngành gốc:** Vật lí
@@ -803,9 +809,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The point of application of the force of gravity acting on an object, commonly denoted by $G$. For flat, thin, geometrically symmetric objects, the center of gravity lies at the object's center of symmetry.
 - **Giải thích (VI):** Điểm đặt của trọng lực tác dụng lên vật, thường kí hiệu là $G$. Đối với các vật phẳng, mỏng và có dạng hình học đối xứng, trọng tâm nằm tại tâm đối xứng của vật.
-- **Bối cảnh:** Vật lí lớp 10, Bài 17 (Mục I.1): xác định điểm đặt của trọng lực khi biểu diễn lực và khảo sát cân bằng của vật rắn.
-- **Nguồn:** SGK Vật lí 10 KNTT, Chương 03, B17, tr. 69; SGK Vật lí 10 KNTT, Chương 03, B17 (Mục I), tr. 69; SGK Vật lí 10 KNTT, Chương 03, B17 (Mục I.1), tr. 69
-
+- **Bối cảnh:**
+  - Vật lí lớp 10, Bài 17 (Mục I.1): xác định điểm đặt của trọng lực khi biểu diễn lực và khảo sát cân bằng của vật rắn.
+  - Giáo dục thể chất lớp 10, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 52): định nghĩa trọng tâm và vận dụng hạ thấp trọng tâm khi chạy đà, giậm nhảy và tiếp đất đập bóng.
+  - Giáo dục thể chất lớp 11, Chủ đề 2, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 22): vận dụng hạ thấp trọng tâm khi thực hiện kĩ thuật chuyền bóng cao tay sau đầu.
+- **Nguồn:** SGK Vật lí 10 KNTT, Chương 03, B17, tr. 69; SGK Vật lí 10 KNTT, Chương 03, B17 (Mục I), tr. 69; SGK Vật lí 10 KNTT, Chương 03, B17 (Mục I.1), tr. 69; SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 52, 54; SGK GDTC 10 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 66; SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 2, B2 (Mục Kiến thức mới), tr. 22; SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54
 ### central bright fringe
 - **Tiếng Việt:** Vân sáng chính giữa
 - **Chuyên ngành gốc:** Vật lí
@@ -918,9 +926,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A circuit protection device that automatically interrupts the circuit when the electric current exceeds the permissible limit. After inspection and fault repair, it can be reset to restore circuit operation.
 - **Giải thích (VI):** Thiết bị bảo vệ mạch điện có chức năng tự động ngắt mạch khi dòng điện chạy trong mạch tăng vượt mức cho phép. Sau khi kiểm tra và sửa chữa sự cố, cầu dao có thể đóng lại để mạch điện tiếp tục hoạt động.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 22 (Mục II): thiết bị bảo vệ an toàn có khả năng đóng lại sau sự cố trong mạng điện gia đình.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93, 94
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 22 (Mục II): thiết bị bảo vệ an toàn có khả năng đóng lại sau sự cố trong mạng điện gia đình.
+  - Công nghệ lớp 9, Bài 1 (Mục I.3): Chức năng, cấu tạo ba bộ phận (cần đóng cắt, vỏ, cực nối điện) và đọc thông số kĩ thuật của aptomat một pha.
+  - Công nghệ lớp 12, Bài 9 (Mục I.3, II.2b): Thông số kĩ thuật, yêu cầu tính chọn lọc và cách tính dòng định mức aptomat cho hệ thống điện gia đình.
+  - Công nghệ lớp 12, Bài 11 (Mục II.1): Hai loại aptomat bảo vệ quá tải/ngắn mạch và bảo vệ chống giật do dòng rò trong an toàn điện.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93, 94; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.3), tr. 6–7; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.3), tr. 44–45; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục II.2b), tr. 48; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IV, B11 (Mục II.1), tr. 56
 ### circuit diagram
 - **Tiếng Việt:** Sơ đồ mạch điện
 - **Chuyên ngành gốc:** Vật lí
@@ -1397,8 +1408,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 10, Bài 34 (Mục I): Tính khối lượng riêng của các chất rắn, lỏng, khí và thiết lập công thức áp suất chất lỏng.
   - Khoa học tự nhiên lớp 8, Bài 13 (Mục II): So sánh mức độ nặng nhẹ của các chất có cùng thể tích và tính toán khối lượng hoặc thể tích vật.
-- **Nguồn:** SGK Vật lí 10 KNTT, Chương 07, B34, tr. 131; SGK Vật lí 10 KNTT, Chương 07, B34 (Mục I), tr. 131; SGK Vật lí 10 KNTT, Chương 07, B34 (Mục II.1.a), tr. 131; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục I), tr. 57; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục II), tr. 57; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục II), tr. 57, 58
-
+  - Công nghệ lớp 11, Bài 4 (Mục IV.5): Phương pháp xác định khối lượng riêng để nhận biết kim loại và hợp kim.
+  - Công nghệ lớp 11, Bài 5 (Mục IV.2): Khoảng giá trị khối lượng riêng của vật liệu phi kim loại.
+- **Nguồn:** SGK Vật lí 10 KNTT, Chương 07, B34, tr. 131; SGK Vật lí 10 KNTT, Chương 07, B34 (Mục I), tr. 131; SGK Vật lí 10 KNTT, Chương 07, B34 (Mục II.1.a), tr. 131; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục I), tr. 57; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục II), tr. 57; SGK Khoa học tự nhiên 8 KNTT, Chương 03, B13 (Mục II), tr. 57, 58; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B4 (Mục IV.5), tr. 24; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương II, B5 (Mục IV.2), tr. 28
 ### deuterium
 - **Tiếng Việt:** Deuterium (hydrogen nặng)
 - **Chuyên ngành gốc:** Vật lí
@@ -1463,9 +1475,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** An electronic component exhibiting unidirectional conductivity, allowing electric current to pass through it in only one direction while blocking it in the reverse direction.
 - **Giải thích (VI):** Linh kiện điện tử có tính dẫn điện một chiều, chỉ cho phép dòng điện đi qua nó theo một chiều xác định mà không cho đi qua theo chiều ngược lại.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 1 (Mục III.3.e): Khái niệm cơ sở giải thích nguyên lí phân cực âm – dương của các linh kiện bán dẫn trong mạch điện một chiều.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195, 196
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 1 (Mục III.3.e): Khái niệm cơ sở giải thích nguyên lí phân cực âm – dương của các linh kiện bán dẫn trong mạch điện một chiều.
+  - Công nghệ lớp 12, Bài 16 (Mục I, IV.2a): Công dụng, cấu tạo P–N, kí hiệu, thông số kĩ thuật và kiểm tra diode bằng đồng hồ vạn năng.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195, 196; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.1), tr. 85; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.2), tr. 85; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục I.3), tr. 85
 ### direct current
 - **Tiếng Việt:** Dòng điện một chiều
 - **Chuyên ngành gốc:** Vật lí
@@ -1757,9 +1770,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** An assembly consisting of a power source and electrical energy-consuming devices (along with control switches) interconnected by conducting wires to form a closed loop.
 - **Giải thích (VI):** Tập hợp gồm nguồn điện và các thiết bị tiêu thụ năng lượng điện (cùng công tắc điều khiển) được kết nối với nhau bằng dây dẫn tạo thành một mạch kín.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 22 (Mục I): nhận diện các bộ phận cơ bản và điều kiện mạch kín để thiết bị điện hoạt động.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22, tr. 91; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 91; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 91, 92
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 22 (Mục I): nhận diện các bộ phận cơ bản và điều kiện mạch kín để thiết bị điện hoạt động.
+  - Công nghệ lớp 8, Bài 14 (Mục I): Cấu trúc ba khối, vai trò từng phần tử và bảng kí hiệu quy ước sơ đồ mạch điện.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22, tr. 91; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 91; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 91, 92; SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục I), tr. 72–73
 ### electric constant
 - **Tiếng Việt:** Hằng số điện
 - **Chuyên ngành gốc:** Vật lí
@@ -1858,9 +1872,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A solid-body musical instrument without a soundbox that operates via electromagnetic induction using six pickup coils containing permanent magnets placed beneath six steel strings. When the magnetized strings vibrate and vary the magnetic flux through the coils, an induced current matching the sound frequency is generated and sent to an amplifier and loudspeaker.
 - **Giải thích (VI):** Nhạc cụ có thân đặc, không có hộp cộng hưởng, hoạt động dựa trên hiện tượng cảm ứng điện từ thông qua sáu cuộn dây cảm ứng chứa nam châm vĩnh cửu đặt ngay dưới sáu dây đàn bằng thép. Khi dây đàn bị từ hóa dao động làm biến thiên từ thông qua cuộn dây, dòng điện cảm ứng xuất hiện cùng tần số với dao động âm và truyền tới máy tăng âm rồi phát ra loa.
-- **Bối cảnh:** Vật lí lớp 12, Bài 18 (Mục II): ứng dụng hiện tượng cảm ứng điện từ để chuyển dao động cơ của dây đàn thành tín hiệu điện âm tần.
-- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B18 (Mục I), tr. 79; SGK Vật lí 12 KNTT, Chương 03, B18 (Mục II), tr. 79; SGK Vật lí 12 KNTT, Chương 03, B18 (Mục II), tr. 79, 80
-
+- **Bối cảnh:**
+  - Vật lí lớp 12, Bài 18 (Mục II): ứng dụng hiện tượng cảm ứng điện từ để chuyển dao động cơ của dây đàn thành tín hiệu điện âm tần.
+  - Âm nhạc lớp 8, Bài 8 (Mục Thường thức âm nhạc): tìm hiểu đặc điểm cấu tạo, cách chơi và khả năng biểu cảm của guitar điện.
+- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B18 (Mục I), tr. 79; SGK Vật lí 12 KNTT, Chương 03, B18 (Mục II), tr. 79; SGK Vật lí 12 KNTT, Chương 03, B18 (Mục II), tr. 79, 80; SGK Âm nhạc 8 KNTT, Chủ đề 4, B8 (Mục Thường thức âm nhạc), tr. 30
 ### electric potential
 - **Tiếng Việt:** Điện thế (điện thế của điện trường tại điểm M)
 - **Chuyên ngành gốc:** Vật lí
@@ -1916,8 +1931,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 11, Bài 24 (Mục I.2): Thiết bị cung cấp năng lượng điện và duy trì dòng điện lâu dài trong mạch điện.
   - Khoa học tự nhiên lớp 8, Bài 21 (Mục I.2): nhận biết vai trò và hai cực của các nguồn điện đơn giản như pin, acquy.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B24, tr. 102; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục I.1), tr. 102; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục I.2), tr. 102; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21, tr. 88; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21 (Mục I.1), tr. 88; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21 (Mục I.2), tr. 88
-
+  - Công nghệ lớp 8, Bài 14 (Mục I, II): Chức năng của khối nguồn điện trong mạch điện và mạch điện điều khiển.
+  - Công nghệ lớp 12, Bài 4 (Mục II.1): Thành phần đầu tiên trong sơ đồ cấu trúc chung của hệ thống điện quốc gia.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B24, tr. 102; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục I.1), tr. 102; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục I.2), tr. 102; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21, tr. 88; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21 (Mục I.1), tr. 88; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B21 (Mục I.2), tr. 88; SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục I), tr. 73; SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục II), tr. 73; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.1), tr. 23
 ### electric shock
 - **Tiếng Việt:** Sốc điện (điện giật)
 - **Chuyên ngành gốc:** Vật lí
@@ -2033,8 +2049,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 11, Bài 25 (Mục I): Đo lượng điện năng tiêu thụ trong gia đình và sản xuất.
   - Khoa học tự nhiên lớp 9, Bài 13 (Mục III): đo lường điện năng tiêu thụ thực tế và tính tiền điện sinh hoạt.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục I), tr. 107; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 107; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 107, 108; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 66
-
+  - Công nghệ lớp 9, Bài 2 (Mục I.3): Chức năng và cấu tạo ba bộ phận cơ bản của công tơ điện một pha kĩ thuật số.
+  - Công nghệ lớp 12, Bài 8 (Mục I): Vai trò đo đếm điện năng trong tủ điện ngoài trời của hệ thống điện gia đình.
+  - Công nghệ lớp 12, Bài 9 (Mục I.1): Chức năng và bốn thông số kĩ thuật cơ bản của công tơ điện một pha.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục I), tr. 107; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 107; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 107, 108; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 66; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.3), tr. 10–11; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B8 (Mục I), tr. 39; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.1), tr. 44
 ### electromagnet
 - **Tiếng Việt:** Nam châm điện
 - **Chuyên ngành gốc:** Vật lí
@@ -2716,9 +2734,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A circuit protection device whose core element is a short lead-alloy wire with a lower melting point than other metals. When the current in the circuit suddenly rises excessively, the wire melts and breaks the circuit.
 - **Giải thích (VI):** Thiết bị bảo vệ mạch điện có bộ phận cơ bản là một đoạn dây chì nóng chảy ở nhiệt độ thấp so với các kim loại khác. Khi dòng điện trong mạch đột ngột tăng quá mức, dây chì tự nóng chảy để ngắt mạch điện.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 22 (Mục II): thiết bị an toàn tự ngắt mạch khi xảy ra sự cố quá dòng trong mạng điện.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93, 94
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 22 (Mục II): thiết bị an toàn tự ngắt mạch khi xảy ra sự cố quá dòng trong mạng điện.
+  - Công nghệ lớp 9, Bài 1 (Mục I.2a): Vai trò bảo vệ mạch điện khi kết hợp cầu dao với cầu chì.
+  - Công nghệ lớp 9, Bài 6 (Mục II–IV): Lắp đặt cầu chì mắc nối tiếp để bảo vệ mạch bảng điện, mạch đèn cầu thang và mạch hai đèn sáng luân phiên.
+  - Công nghệ lớp 12, Bài 9 (Mục I.2a): Chức năng bảo vệ quá tải và ngắn mạch khi mắc thêm cầu chì với cầu dao điện.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục I), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B22 (Mục II), tr. 93, 94; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.2a), tr. 6; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B6 (Mục III), tr. 32; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.2a), tr. 44
 ### galaxy
 - **Tiếng Việt:** Thiên hà
 - **Chuyên ngành gốc:** Vật lí
@@ -2891,8 +2912,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 9, Bài 35 (Mục III.3): Giải thích cơ chế làm Trái Đất nóng lên do phát thải quá mức $\text{CO}_2$ và $\text{CH}_4$.
   - *Lưu ý:* Thuật ngữ dùng cho cả tác dụng giữ nhiệt của nhà lợp kính trong nông nghiệp và hiệu ứng giữ bức xạ nhiệt của bầu khí quyển Trái Đất.
   - *Lưu ý:* Xét dưới góc độ hệ quả ô nhiễm không khí do khí thải công nghiệp và sinh hoạt ở Bài 47, bổ sung cho cơ chế bức xạ nhiệt ở Bài 28.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.2), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.3.a), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.3.b), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục II.2), tr. 119; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục III.1), tr. 119; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục III.1), tr. 119, 120; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.2), tr. 157; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.3), tr. 157; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.3), tr. 157, 158
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): tìm hiểu ảnh hưởng của hiệu ứng nhà kính đến sự sống trên Trái Đất và thực hiện chiến dịch truyền thông giảm thiểu.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.2), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.3.a), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 06, B28 (Mục III.3.b), tr. 116; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.2.a), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục I.3), tr. 192; SGK Khoa học tự nhiên 8 KNTT, Chương 08, B47 (Mục II.1), tr. 192; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục II.2), tr. 119; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục III.1), tr. 119; SGK Khoa học tự nhiên 6 KNTT, Chương 07, B34 (Mục III.1), tr. 119, 120; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.2), tr. 157; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.3), tr. 157; SGK Khoa học tự nhiên 9 KNTT, Chương 10, B35 (Mục III.3), tr. 157, 158; SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 49–50
 ### half moon
 - **Tiếng Việt:** Bán nguyệt
 - **Chuyên ngành gốc:** Vật lí
@@ -2998,9 +3019,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A power-grid voltage classification covering electrical networks operating above $66\text{ kV}$ under Vietnamese power transmission standards, whereas grid safety-corridor regulations classify any voltage exceeding $1\text{ kV}$ as high voltage.
 - **Giải thích (VI):** Cấp điện áp của các mạng lưới điện có hiệu điện thế lớn hơn $66\text{ kV}$ theo quy định phân loại lưới điện truyền tải tại Việt Nam; riêng trong quy định về hành lang an toàn lưới điện, mức điện áp lớn hơn $1\text{ kV}$ đã thuộc diện cao thế.
-- **Bối cảnh:** Vật lí lớp 11, Bài 20 (Mục I): Phân biệt ngưỡng điện áp cao thế trong kĩ thuật truyền tải và trong an toàn lưới điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 20 (Mục I): Phân biệt ngưỡng điện áp cao thế trong kĩ thuật truyền tải và trong an toàn lưới điện.
+  - Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23
 ### historical development of physics
 - **Tiếng Việt:** Quá trình phát triển của Vật lí
 - **Chuyên ngành gốc:** Vật lí
@@ -3134,9 +3156,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A vector quantity characterizing the cumulative effect of a constant force $\vec{F}$ acting on an object over a short time interval $\Delta t$, defined by the product $\vec{F} \cdot \Delta t$. In the SI system, impulse has the unit newton-second ($\text{N}\cdot\text{s}$) and equals the change in momentum of the object over that time interval.
 - **Giải thích (VI):** Đại lượng vectơ đặc trưng cho tác dụng của lực không đổi $\vec{F}$ lên một vật trong khoảng thời gian ngắn $\Delta t$, xác định bởi tích $\vec{F} \cdot \Delta t$. Trong hệ SI, xung lượng của lực có đơn vị là niutơn giây ($\text{N}\cdot\text{s}$) và bằng độ biến thiên động lượng của vật trong khoảng thời gian đó.
-- **Bối cảnh:** Vật lí lớp 10, Bài 28 (Mục II.1): Tính tác dụng của lực trong các tương tác ngắn như sút bóng, va chạm xe hoặc đóng đinh.
-- **Nguồn:** SGK Vật lí 10 KNTT, Chương 05, B28 (Mục I), tr. 111; SGK Vật lí 10 KNTT, Chương 05, B28 (Mục II.1), tr. 111; SGK Vật lí 10 KNTT, Chương 05, B28 (Mục II.2), tr. 112
-
+- **Bối cảnh:**
+  - Vật lí lớp 10, Bài 28 (Mục II.1): Tính tác dụng của lực trong các tương tác ngắn như sút bóng, va chạm xe hoặc đóng đinh.
+  - Giáo dục thể chất lớp 10, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 54): định nghĩa xung lực và kĩ thuật tiếp đất giảm xung lực sau đập bóng.
+  - Giáo dục thể chất lớp 11, Chủ đề 3, Bài 2 (Mục Kiến thức mới) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 33): vận dụng tiếp đất khuỵu gối hạ trọng tâm để giảm xung lực khi đập bóng xoay người.
+- **Nguồn:** SGK Vật lí 10 KNTT, Chương 05, B28 (Mục I), tr. 111; SGK Vật lí 10 KNTT, Chương 05, B28 (Mục II.1), tr. 111; SGK Vật lí 10 KNTT, Chương 05, B28 (Mục II.2), tr. 112; SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 54; SGK GDTC 10 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 66; SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 3, B2 (Mục Kiến thức mới), tr. 33; SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54
 ### in-phase oscillations
 - **Tiếng Việt:** Hai dao động đồng pha (hai dao động cùng pha)
 - **Chuyên ngành gốc:** Vật lí
@@ -3420,8 +3444,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử lớp 10, Bài 7 (Mục 2.b): Phát minh động lực quan trọng thúc đẩy ngành chế tạo phương tiện giao thông và khai thác dầu mỏ trong Cách mạng công nghiệp lần thứ hai.
   - Lịch sử và Địa lí lớp 8, Bài 13 (Mục 1.b): Thành tựu kĩ thuật trọng yếu thế kỉ XIX mở đường cho giao thông vận tải hiện đại.
   - *Lưu ý:* Trong phân môn Lịch sử lớp 8, động cơ đốt trong được xét theo vai trò cách mạng hoá giao thông vận tải và công nghiệp dầu mỏ thế kỉ XIX.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 64; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 64, 65; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 1.b), tr. 58; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 2), tr. 58; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 2), tr. 58, 59
-
+  - Công nghệ lớp 11, Bài 17 (Mục I–III): Khái niệm, phân loại và cấu tạo chung gồm hai cơ cấu và các hệ thống chính của động cơ đốt trong.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 64; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 64, 65; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 1.b), tr. 58; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 2), tr. 58; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 05, B13 (Mục 2), tr. 58, 59; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục I), tr. 84; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục II), tr. 85; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục III), tr. 85–86
 ### internal energy
 - **Tiếng Việt:** Nội năng
 - **Chuyên ngành gốc:** Vật lí
@@ -3849,8 +3873,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Khoa học tự nhiên lớp 8, Bài 1 (Mục III.3.e): Thiết bị tiêu thụ và chỉ thị dòng điện một chiều trong các thí nghiệm điện.
   - Khoa học tự nhiên lớp 8, Bài 23 (Mục II): khảo sát tính dẫn điện một chiều của đèn LED và ứng dụng chiếu sáng tiết kiệm điện, y học.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.d), tr. 9; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.g), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục II), tr. 96; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục III), tr. 96, 97; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục IV), tr. 98
-
+  - Công nghệ lớp 6, Bài 11 (Mục Giải nghĩa thuật ngữ): Giải nghĩa linh kiện phát sáng cốt lõi của bóng đèn LED.
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.d), tr. 9; SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.g), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục II), tr. 96; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục III), tr. 96, 97; SGK Khoa học tự nhiên 8 KNTT, Chương 05, B23 (Mục IV), tr. 98; SGK Công nghệ 6 KNTT, Chương IV, B11 (Mục Giải nghĩa thuật ngữ), tr. 62
 ### light-year
 - **Tiếng Việt:** Năm ánh sáng (ly)
 - **Chuyên ngành gốc:** Vật lí
@@ -3966,9 +3990,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A power-grid voltage classification covering electrical networks operating at a voltage below $1\text{ kV}$ under Vietnamese power transmission regulations.
 - **Giải thích (VI):** Cấp điện áp của các mạng lưới điện có hiệu điện thế nhỏ hơn $1\text{ kV}$ theo quy định phân loại lưới điện truyền tải tại Việt Nam.
-- **Bối cảnh:** Vật lí lớp 11, Bài 20 (Mục I): Phân loại cấp điện áp dưới $1\text{ kV}$ trong mạng lưới truyền tải điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 20 (Mục I): Phân loại cấp điện áp dưới $1\text{ kV}$ trong mạng lưới truyền tải điện.
+  - Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23
 ### lunar phases
 - **Tiếng Việt:** Các pha của Mặt Trăng (pha của Mặt Trăng; pha Mặt Trăng)
 - **Chuyên ngành gốc:** Vật lí
@@ -4322,9 +4347,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A power-grid voltage classification covering electrical networks operating at voltages from $1\text{ kV}$ to $66\text{ kV}$ under Vietnamese power transmission regulations.
 - **Giải thích (VI):** Cấp điện áp của các mạng lưới điện có hiệu điện thế nằm trong khoảng từ $1\text{ kV}$ đến $66\text{ kV}$ theo quy định phân loại lưới điện truyền tải tại Việt Nam.
-- **Bối cảnh:** Vật lí lớp 11, Bài 20 (Mục I): Phân loại cấp điện áp từ $1\text{ kV}$ đến $66\text{ kV}$ trong mạng lưới truyền tải điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 20 (Mục I): Phân loại cấp điện áp từ $1\text{ kV}$ đến $66\text{ kV}$ trong mạng lưới truyền tải điện.
+  - Công nghệ lớp 12, Bài 4 (Mục II.2a): Phân loại bốn cấp điện áp của lưới điện trong hệ thống điện quốc gia.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 03, B20, tr. 79; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục I), tr. 80; SGK Vật lí 11 KNTT, Chương 03, B20 (Mục II), tr. 80; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B4 (Mục II.2a), tr. 23
 ### melting
 - **Tiếng Việt:** Sự nóng chảy
 - **Chuyên ngành gốc:** Vật lí
@@ -4542,8 +4568,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 10, Bài 2 (Mục II.2): Thiết bị đo điện thông dụng cần tuân thủ quy tắc chọn thang đo và chốt cắm trong phòng thực hành.
   - Khoa học tự nhiên lớp 9, Bài 1 (Mục I.2.b): Nhận biết thiết bị đo các đại lượng điện cơ bản trong thí nghiệm điện học và điện từ.
-- **Nguồn:** SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.1), tr. 14; SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.2), tr. 14; SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.2), tr. 14, 15; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.1.c), tr. 7; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.2.a), tr. 7; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.2.b), tr. 7
-
+  - Công nghệ lớp 9, Bài 2 (Mục I.1, II.5a): Chức năng, cấu tạo cơ bản và quy trình thực hành đo điện áp, điện trở bằng đồng hồ vạn năng.
+  - Công nghệ lớp 9, Bài 4 (Mục III.2a): Sử dụng đồng hồ vạn năng kiểm tra điện áp và phát hiện đứt dây, chập mạch (khi đã ngắt điện).
+  - Công nghệ lớp 12, Bài 15 (Mục IV.2, IV.3): Ứng dụng đồng hồ vạn năng đo kiểm tra điện trở, tụ điện và cuộn cảm.
+  - Công nghệ lớp 12, Bài 16 (Mục IV.2): Sử dụng chế độ đo diode và đo thông mạch để kiểm tra diode, transistor và IC.
+- **Nguồn:** SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.1), tr. 14; SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.2), tr. 14; SGK Vật lí 10 KNTT, Chương 01, B2 (Mục II.2), tr. 14, 15; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.1.c), tr. 7; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.2.a), tr. 7; SGK Khoa học tự nhiên 9 KNTT, Chương 01, B1 (Mục I.2.b), tr. 7; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục I.1), tr. 9; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B2 (Mục II.5a), tr. 12–13; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B4 (Mục III.2a), tr. 22; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục IV.2), tr. 82–83; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục IV.2), tr. 89–90
 ### musculoskeletal lever
 - **Tiếng Việt:** Đòn bẩy trong cơ thể người
 - **Chuyên ngành gốc:** Vật lí
@@ -4560,8 +4589,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử lớp 10, Bài 8 (Mục 2.b): Ngành công nghệ điều khiển vật chất ở quy mô cực nhỏ trong cuộc Cách mạng công nghiệp lần thứ tư.
   - *Lưu ý:* Không nhầm với 'Công nghệ nano' (`nanotechnology (biology)`) trong Sinh học.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72
-
+  - Công nghệ lớp 10, Bài 4 (Mục II.1): Bản chất kích thước nano và ứng dụng của công nghệ nano.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.1), tr. 23–24
 ### natural frequency
 - **Tiếng Việt:** Tần số riêng
 - **Chuyên ngành gốc:** Vật lí
@@ -4593,9 +4622,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A branch of science that studies natural phenomena to discover their properties and governing laws. Achievements in natural science form the basis for technological applications serving human life.
 - **Giải thích (VI):** Nhánh của khoa học nghiên cứu các hiện tượng tự nhiên nhằm tìm ra các tính chất và quy luật của chúng. Các thành tựu của khoa học tự nhiên là cơ sở ứng dụng vào công nghệ phục vụ đời sống con người.
-- **Bối cảnh:** Khoa học tự nhiên lớp 6, Bài 1 (Mục I, IV): giới thiệu đối tượng nghiên cứu và vai trò của khoa học tự nhiên trong đời sống và công nghệ.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 01, B1 (Mục I), tr. 7; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194, 195
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 6, Bài 1 (Mục I, IV): giới thiệu đối tượng nghiên cứu và vai trò của khoa học tự nhiên trong đời sống và công nghệ.
+  - Công nghệ lớp 10, Bài 1 (Mục I.1): Vai trò và các lĩnh vực cấu thành khoa học tự nhiên.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 01, B1 (Mục I), tr. 7; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194, 195; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.1), tr. 7
 ### nautical mile
 - **Tiếng Việt:** Hải lí (nmi; NM)
 - **Chuyên ngành gốc:** Vật lí
@@ -4875,9 +4905,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** An industrial facility that converts energy released from nuclear reactions into electrical energy through a nuclear reactor core coupled with a steam-generating heat exchanger, turbines, and electrical generators. Such plants can generate electricity continuously for years without directly emitting CO₂ or CO, though they require stringent radioactive waste management and storage.
 - **Giải thích (VI):** Tổ hợp công nghiệp chuyển hoá năng lượng toả ra từ phản ứng hạt nhân thành điện năng thông qua bộ phận chính là lò phản ứng hạt nhân kết hợp với hệ trao đổi nhiệt sinh hơi, tua bin và máy phát điện. Hệ thống này có thể phát điện liên tục nhiều năm mà không trực tiếp thải khí CO₂ hay CO, nhưng đòi hỏi quy trình xử lí và lưu giữ chất thải phóng xạ rất nghiêm ngặt.
-- **Bối cảnh:** Vật lí lớp 12, Bài 24 (Mục I): ứng dụng phản ứng phân hạch dây chuyền có điều khiển để sản xuất điện năng quy mô lớn.
-- **Nguồn:** SGK Vật lí 12 KNTT, Chương 04, B24, tr. 114; SGK Vật lí 12 KNTT, Chương 04, B24 (Mục I), tr. 114; SGK Vật lí 12 KNTT, Chương 04, B24 (Mục I), tr. 114, 115
-
+- **Bối cảnh:**
+  - Vật lí lớp 12, Bài 24 (Mục I): ứng dụng phản ứng phân hạch dây chuyền có điều khiển để sản xuất điện năng quy mô lớn.
+  - Công nghệ lớp 12, Bài 5 (Mục II.3): Nguyên lí hoạt động, ưu điểm và nhược điểm của nhà máy điện hạt nhân.
+- **Nguồn:** SGK Vật lí 12 KNTT, Chương 04, B24, tr. 114; SGK Vật lí 12 KNTT, Chương 04, B24 (Mục I), tr. 114; SGK Vật lí 12 KNTT, Chương 04, B24 (Mục I), tr. 114, 115; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B5 (Mục II.3), tr. 28–29
 ### nuclear radius
 - **Tiếng Việt:** Bán kính hạt nhân
 - **Chuyên ngành gốc:** Vật lí
@@ -5813,9 +5844,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The electric power marked on the nameplate of an electrical appliance or device, consumed when the device operates at its exact rated voltage.
 - **Giải thích (VI):** Giá trị công suất điện ghi trên nhãn của dụng cụ hoặc thiết bị dùng điện, đạt được khi thiết bị hoạt động ở đúng hiệu điện thế định mức.
-- **Bối cảnh:** Vật lí lớp 11, Bài 25 (Mục II, III.2): Thông số kĩ thuật ghi trên nhãn thiết bị điện (như $220\text{ V} - 100\text{ W}$) để tính điện năng tiêu thụ.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 108; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục III.2), tr. 109
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 25 (Mục II, III.2): Thông số kĩ thuật ghi trên nhãn thiết bị điện (như $220\text{ V} - 100\text{ W}$) để tính điện năng tiêu thụ.
+  - Công nghệ lớp 6, Bài 10 (Mục II): Một trong hai đại lượng điện định mức chung ghi trên đồ dùng điện gia đình.
+  - Công nghệ lớp 12, Bài 15 (Mục I.3): Một trong hai thông số kĩ thuật cơ bản của điện trở bên cạnh giá trị điện trở.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 108; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục III.2), tr. 109; SGK Công nghệ 6 KNTT, Chương IV, B10 (Mục II), tr. 56; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục I.3), tr. 76
 ### rated voltage
 - **Tiếng Việt:** Hiệu điện thế định mức
 - **Chuyên ngành gốc:** Vật lí
@@ -5825,8 +5858,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 11, Bài 25 (Mục II, III.2): Đọc thông số kĩ thuật trên nhãn thiết bị điện và lựa chọn cách mắc phù hợp vào mạng điện.
   - Khoa học tự nhiên lớp 9, Bài 13 (Mục III): lựa chọn nguồn điện phù hợp để đảm bảo an toàn và tuổi thọ cho thiết bị điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 108; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục III.2), tr. 109; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục II), tr. 65; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 65; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 65, 66
-
+  - Công nghệ lớp 6, Bài 10 (Mục II): Một trong hai đại lượng điện định mức chung ghi trên đồ dùng điện gia đình.
+  - Công nghệ lớp 9, Bài 4 (Mục II.1): Một trong hai tiêu chí chính để lựa chọn thiết bị đóng cắt và lấy điện.
+  - Công nghệ lớp 12, Bài 7 (Mục II): Thông số điện áp định mức 380/220 V của mạng điện hạ áp sinh hoạt.
+  - Công nghệ lớp 12, Bài 9 (Mục I.1–I.6): Thông số điện áp định mức của công tơ, cầu dao, aptomat, ổ cắm, công tắc và dây dẫn điện.
+  - Công nghệ lớp 12, Bài 15 (Mục II.3): Trị số điện áp lớn nhất cho phép đặt lên hai cực tụ điện.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B25 (Mục II), tr. 108; SGK Vật lí 11 KNTT, Chương 04, B25 (Mục III.2), tr. 109; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục II), tr. 65; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 65; SGK Khoa học tự nhiên 9 KNTT, Chương 03, B13 (Mục III), tr. 65, 66; SGK Công nghệ 6 KNTT, Chương IV, B10 (Mục II), tr. 56; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B4 (Mục II.1), tr. 20; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B7 (Mục II), tr. 36; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.1b), tr. 44; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương III, B9 (Mục I.6b), tr. 46; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B15 (Mục II.3), tr. 79
 ### ray-tracing rules for lenses
 - **Tiếng Việt:** Cách vẽ ảnh tạo bởi thấu kính
 - **Chuyên ngành gốc:** Vật lí
@@ -6027,8 +6064,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Khoa học tự nhiên lớp 6, Bài 14 (Mục III) và Bài 50 (Mục I, II): phân biệt các nguồn năng lượng sạch thay thế nhiên liệu hoá thạch đang dần cạn kiệt.
   - Khoa học tự nhiên lớp 9, Bài 17 (Mục I): khái niệm trung tâm để phân biệt các nguồn năng lượng tự bổ sung với năng lượng hoá thạch có nguy cơ cạn kiệt.
   - Địa lí lớp 10, Bài 31 (Mục 2): trình bày các nguồn năng lượng tái tạo và vai trò thay thế nhiên liệu hoá thạch.
-- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B14 (Mục II), tr. 51; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B14 (Mục III), tr. 51; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 6 KNTT, Chương 09, B50, tr. 173; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17, tr. 80; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục I), tr. 80; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục I), tr. 80, 81; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 1), tr. 88; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 2), tr. 89; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 1), tr. 89
-
+  - Công nghệ lớp 6, Bài 14 (Mục Thông tin bổ trợ): Biện pháp phát triển năng lượng bền vững trong dự án tiết kiệm điện năng.
+  - Công nghệ lớp 10, Bài 19 (Mục I.4): Hướng ưu tiên sử dụng năng lượng tái tạo thay cho năng lượng hoá thạch trong thiết kế kĩ thuật.
+- **Nguồn:** SGK Khoa học tự nhiên 6 KNTT, Chương 03, B14 (Mục II), tr. 51; SGK Khoa học tự nhiên 6 KNTT, Chương 03, B14 (Mục III), tr. 51; SGK Khoa học tự nhiên 6 KNTT, Bảng giải thích thuật ngữ, tr. 194; SGK Khoa học tự nhiên 6 KNTT, Chương 09, B50, tr. 173; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17, tr. 80; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục I), tr. 80; SGK Khoa học tự nhiên 9 KNTT, Chương 05, B17 (Mục I), tr. 80, 81; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 1), tr. 88; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 2), tr. 89; SGK Địa lí 10 KNTT, Phần ba, B31 (Mục 1), tr. 89; SGK Công nghệ 6 KNTT, Chương IV, B14 (Mục Thông tin bổ trợ), tr. 73; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.4), tr. 111
 ### research subject of physics
 - **Tiếng Việt:** Đối tượng nghiên cứu của Vật lí
 - **Chuyên ngành gốc:** Vật lí
@@ -6160,8 +6198,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Vật lí lớp 12, Bài 17 (Mục III.1): cấu tạo của máy phát điện xoay chiều, phân biệt với bộ phận cố định là stato.
   - *Lưu ý:* Chỉ bộ phận quay trong máy phát điện xoay chiều, đóng vai trò là phần cảm hoặc phần ứng tùy theo thiết kế máy.
-- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.1), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.2), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục III.1), tr. 74
-
+  - Công nghệ lớp 12, Bài 3 (Mục I.2b): Cấu tạo và nguyên lí tạo sức điện động ba pha của máy phát điện xoay chiều ba pha.
+- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.1), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.2), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục III.1), tr. 74; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B3 (Mục I.2b), tr. 19
 ### ruler
 - **Tiếng Việt:** Thước đo chiều dài
 - **Chuyên ngành gốc:** Vật lí
@@ -6265,9 +6303,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** A device capable of detecting and capturing environmental signals or changes as data so that intelligent systems—such as smart homes and IoT networks—can automatically monitor conditions and control equipment.
 - **Giải thích (VI):** Thiết bị có khả năng phát hiện và thu nhận các tín hiệu, biến đổi từ môi trường xung quanh thành dữ liệu để các hệ thống thông minh như nhà thông minh hay mạng IoT tự động theo dõi và điều khiển thiết bị.
-- **Bối cảnh:** Tin học lớp 10, Bài 8 (Mục 4): Vai trò thu thập dữ liệu và kích hoạt tự động của cảm biến trong nhà thông minh và hệ thống IoT.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43
-
+- **Bối cảnh:**
+  - Tin học lớp 10, Bài 8 (Mục 4): Vai trò thu thập dữ liệu và kích hoạt tự động của cảm biến trong nhà thông minh và hệ thống IoT.
+  - Công nghệ lớp 8, Bài 14 (Mục II): Nhiệm vụ của cảm biến trong mạch điện điều khiển đơn giản.
+  - Công nghệ lớp 8, Bài 15 (Mục I): Định nghĩa và phân loại một số cảm biến thông dụng.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43; SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục II), tr. 73; SGK Công nghệ 8 KNTT, Chương IV, B15 (Mục I), tr. 75
 ### series circuit
 - **Tiếng Việt:** Đoạn mạch nối tiếp
 - **Chuyên ngành gốc:** Vật lí
@@ -6289,9 +6329,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The phenomenon occurring when a power source is connected to an external circuit of negligible or zero resistance ($R = 0$), typically due to accidental wire contact connecting the negative terminal directly to the positive terminal without passing through any electrical load.
 - **Giải thích (VI):** Hiện tượng xảy ra khi nguồn điện nối với mạch ngoài có điện trở không đáng kể hoặc bằng $0$ ($R = 0$), thường do sự cố chập mạch điện làm cực âm nối trực tiếp với cực dương của nguồn mà không qua thiết bị tiêu thụ điện.
-- **Bối cảnh:** Vật lí lớp 11, Bài 24 (Mục II.2): Giải thích nguy cơ mất an toàn điện khi xảy ra sự cố chập mạch trong mạng điện.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B24 (Mục II.2), tr. 105; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục II.3), tr. 105
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 24 (Mục II.2): Giải thích nguy cơ mất an toàn điện khi xảy ra sự cố chập mạch trong mạng điện.
+  - Công nghệ lớp 9, Bài 1 (Mục I.3a): Sự cố mạch điện kích hoạt chức năng tự động cắt bảo vệ của aptomat.
+  - Công nghệ lớp 9, Bài 6 (Mục I.1): Kiểm tra đảm bảo mạch lắp đặt không xảy ra đứt mạch hay ngắn mạch trước khi đóng điện.
+  - Công nghệ lớp 9, Bảng giải thích thuật ngữ: Định nghĩa ngắn mạch (đoản mạch).
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 04, B24 (Mục II.2), tr. 105; SGK Vật lí 11 KNTT, Chương 04, B24 (Mục II.3), tr. 105; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B1 (Mục I.3a), tr. 6; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, B6 (Mục I.1), tr. 30; SGK Công nghệ 9 Lắp đặt mạng điện trong nhà KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 43
 ### significant figures
 - **Tiếng Việt:** Chữ số có nghĩa
 - **Chuyên ngành gốc:** Vật lí
@@ -6739,9 +6782,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The stationary main component (functioning as either the field system or the armature) in the structure of an alternating current generator, as distinguished from the rotating component (the rotor).
 - **Giải thích (VI):** Bộ phận chính được đặt cố định (có thể là phần cảm hoặc phần ứng) trong cấu tạo của máy phát điện xoay chiều, phân biệt với bộ phận quay quanh trục là rôto.
-- **Bối cảnh:** Vật lí lớp 12, Bài 17 (Mục III.1): bộ phận đứng yên trong cấu tạo máy phát điện xoay chiều.
-- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.1), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.2), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục III.1), tr. 74
-
+- **Bối cảnh:**
+  - Vật lí lớp 12, Bài 17 (Mục III.1): bộ phận đứng yên trong cấu tạo máy phát điện xoay chiều.
+  - Công nghệ lớp 12, Bài 3 (Mục I.2b): Cấu tạo phần tĩnh trong nguyên lí tạo dòng điện xoay chiều ba pha.
+- **Nguồn:** SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.1), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục II.2), tr. 74; SGK Vật lí 12 KNTT, Chương 03, B17 (Mục III.1), tr. 74; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương II, B3 (Mục I.2b), tr. 19
 ### stroboscopic photography
 - **Tiếng Việt:** Phương pháp chụp ảnh hoạt nghiệm
 - **Chuyên ngành gốc:** Vật lí
@@ -7318,17 +7362,19 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** Sound waves with frequencies above $20\,000\text{ Hz}$, exceeding the upper hearing limit of the human ear. Ultrasound is used to measure ocean depth and is emitted by bats (at frequencies from $50\,000\text{ Hz}$ to $70\,000\text{ Hz}$) to detect obstacles and hunt prey.
 - **Giải thích (VI):** Sóng âm có tần số lớn hơn $20\,000\text{ Hz}$, vượt quá giới hạn nghe cao nhất của tai người. Siêu âm được ứng dụng để đo độ sâu của biển và được loài dơi phát ra (tần số từ $50\,000\text{ Hz}$ đến $70\,000\text{ Hz}$) nhằm nhận biết vật cản và săn mồi.
-- **Bối cảnh:** Khoa học tự nhiên lớp 7, Bài 14 (Mục I, III.2): tìm hiểu ứng dụng phản xạ sóng siêu âm trong kĩ thuật hàng hải và trong đời sống động vật.
-- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Bảng giải thích thuật ngữ, tr. 179; SGK Khoa học tự nhiên 7 KNTT, Chương 04, B14 (Mục III.2), tr. 71
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 7, Bài 14 (Mục I, III.2): tìm hiểu ứng dụng phản xạ sóng siêu âm trong kĩ thuật hàng hải và trong đời sống động vật.
+  - Công nghệ lớp 9, Bài 2 (Mục II.1.h) và Bảng giải thích thuật ngữ: Ứng dụng sóng siêu âm trong bảo quản thực phẩm bằng tác nhân vật lí.
+- **Nguồn:** SGK Khoa học tự nhiên 7 KNTT, Bảng giải thích thuật ngữ, tr. 179; SGK Khoa học tự nhiên 7 KNTT, Chương 04, B14 (Mục III.2), tr. 71; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 21; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67
 ### ultraviolet radiation
 - **Tiếng Việt:** Tia tử ngoại
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** Invisible electromagnetic radiation with wavelengths shorter than violet light, spanning from $1\text{ nm}$ to $0.38\ \mu\text{m}$ (commonly cited as $10\text{ nm}$ to $400\text{ nm}$). Objects heated above $2000\ ^\circ\text{C}$ (such as electric arcs and mercury-vapor lamps) emit ultraviolet radiation, with higher temperatures producing shorter ultraviolet wavelengths.
 - **Giải thích (VI):** Sóng điện từ không nhìn thấy có bước sóng ngắn hơn ánh sáng tím, nằm trong khoảng từ $1\text{ nm}$ đến $0,38\ \mu\text{m}$ (thường xét trong dải $10\text{ nm}$ đến $400\text{ nm}$). Các vật có nhiệt độ trên $2000\ ^\circ\text{C}$ (như hồ quang điện, đèn hơi thuỷ ngân) phát ra tia tử ngoại, và nhiệt độ của vật càng cao thì bước sóng tử ngoại phát ra càng ngắn.
-- **Bối cảnh:** Vật lí lớp 11, Bài 11 (Mục II.3): Khảo sát vùng bức xạ điện từ bước sóng ngắn hơn ánh sáng tím, nguồn phát và tác dụng sinh học, công nghiệp.
-- **Nguồn:** SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II), tr. 45; SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II.1), tr. 45; SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II.2), tr. 45
-
+- **Bối cảnh:**
+  - Vật lí lớp 11, Bài 11 (Mục II.3): Khảo sát vùng bức xạ điện từ bước sóng ngắn hơn ánh sáng tím, nguồn phát và tác dụng sinh học, công nghiệp.
+  - Công nghệ lớp 9, Bài 2 (Mục II.1.h) và Bảng giải thích thuật ngữ: Chiếu tia UV khử khuẩn thực phẩm và dụng cụ trong bảo quản.
+- **Nguồn:** SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II), tr. 45; SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II.1), tr. 45; SGK Vật lí 11 KNTT, Chương 02, B11 (Mục II.2), tr. 45; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B2 (Mục II.1.h), tr. 20; SGK Công nghệ 9 Chế biến thực phẩm KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67
 ### umbra
 - **Tiếng Việt:** Vùng tối
 - **Chuyên ngành gốc:** Vật lí
@@ -7467,9 +7513,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** The output power corresponding to the useful energy delivered by a machine or device per unit time, denoted by $\mathscr{P}_{\text{ci}}$. The ratio of useful power output to total power input determines the efficiency of the device via $H = \frac{\mathscr{P}_{\text{ci}}}{\mathscr{P}_{\text{tp}}} \cdot 100\%$.
 - **Giải thích (VI):** Phần công suất đầu ra tương ứng với năng lượng có ích mà máy hoặc thiết bị sinh ra trong một đơn vị thời gian, kí hiệu là $\mathscr{P}_{\text{ci}}$. Tỉ số giữa công suất có ích và công suất toàn phần quyết định hiệu suất của thiết bị theo công thức $H = \frac{\mathscr{P}_{\text{ci}}}{\mathscr{P}_{\text{tp}}} \cdot 100\%$.
-- **Bối cảnh:** Vật lí lớp 10, Bài 27 (Mục II): Xác định hiệu suất của động cơ và máy móc thông qua công suất đầu ra thực tế.
-- **Nguồn:** SGK Vật lí 10 KNTT, Chương 04, B27, tr. 106; SGK Vật lí 10 KNTT, Chương 04, B27 (Mục I), tr. 106; SGK Vật lí 10 KNTT, Chương 04, B27 (Mục II), tr. 106
-
+- **Bối cảnh:**
+  - Vật lí lớp 10, Bài 27 (Mục II): Xác định hiệu suất của động cơ và máy móc thông qua công suất đầu ra thực tế.
+  - Công nghệ lớp 11, Bài 18 (Mục III.1): Thông số kĩ thuật công suất có ích của động cơ đốt trong.
+- **Nguồn:** SGK Vật lí 10 KNTT, Chương 04, B27, tr. 106; SGK Vật lí 10 KNTT, Chương 04, B27 (Mục I), tr. 106; SGK Vật lí 10 KNTT, Chương 04, B27 (Mục II), tr. 106; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B18 (Mục III.1), tr. 92
 ### vacuum photocell
 - **Tiếng Việt:** Tế bào quang điện chân không
 - **Chuyên ngành gốc:** Vật lí
@@ -7509,9 +7556,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Vật lí
 - **Giải thích (EN):** An electrical component consisting of a resistor whose resistance value can be varied (for instance by moving a sliding contact), used to adjust the electric current in an experimental circuit.
 - **Giải thích (VI):** Thiết bị điện thuộc loại điện trở có giá trị điện trở thay đổi được (chẳng hạn bằng cách dịch chuyển con chạy), dùng để điều chỉnh cường độ dòng điện trong mạch điện thí nghiệm.
-- **Bối cảnh:** Khoa học tự nhiên lớp 8, Bài 1 (Mục III.3.e) và Bài 24 (Mục I.1): Thiết bị sử dụng điện trong phòng thí nghiệm giúp thay đổi mức độ mạnh yếu của dòng điện trong mạch.
-- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195, 196
-
+- **Bối cảnh:**
+  - Khoa học tự nhiên lớp 8, Bài 1 (Mục III.3.e) và Bài 24 (Mục I.1): Thiết bị sử dụng điện trong phòng thí nghiệm giúp thay đổi mức độ mạnh yếu của dòng điện trong mạch.
+  - Công nghệ lớp 8, Bài 16 (Mục II.2.a): Sử dụng biến trở tinh chỉnh trên mô đun cảm biến ánh sáng XH M131.
+  - Công nghệ lớp 8, Bảng giải thích thuật ngữ: Giải thích thuật ngữ biến trở (trang 80).
+- **Nguồn:** SGK Khoa học tự nhiên 8 KNTT, Chương 01, B1 (Mục III.3.e), tr. 10; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195; SGK Khoa học tự nhiên 8 KNTT, Bảng giải thích thuật ngữ, tr. 195, 196; SGK Công nghệ 8 KNTT, Chương IV, B16 (Mục II.2), tr. 80; SGK Công nghệ 8 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 107
 ### vector quantity
 - **Tiếng Việt:** Đại lượng vectơ
 - **Chuyên ngành gốc:** Vật lí

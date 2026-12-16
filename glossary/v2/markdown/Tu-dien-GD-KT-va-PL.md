@@ -150,9 +150,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** The vertical plane extending upward into the airspace from a state's land border and maritime border.
 - **Giải thích (VI):** Mặt thẳng đứng kéo dài từ biên giới quốc gia trên đất liền và biên giới quốc gia trên biển lên vùng trời.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): bộ phận biên giới quốc gia xác định ranh giới không gian vùng trời thuộc chủ quyền quốc gia.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): bộ phận biên giới quốc gia xác định ranh giới không gian vùng trời thuộc chủ quyền quốc gia.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): một trong bốn bộ phận cấu thành biên giới quốc gia theo Luật Biên giới quốc gia năm 2003.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6
 ### annual interest rate
 - **Tiếng Việt:** Lãi suất một năm (lãi suất tiền gửi một năm)
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -346,8 +347,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bài 7 (Mục 1): Khái niệm chung bao quát các hoạt động đầu tư, sản xuất và thương mại vì lợi nhuận.
   - Giáo dục Kinh tế và Pháp luật lớp 9, Bài 10 (Mục 1): khái niệm pháp lí – kinh tế xác định bản chất hoạt động kinh doanh vì mục tiêu lợi nhuận.
   - *Lưu ý:* Chỉ hoạt động đầu tư, sản xuất, tiêu thụ sản phẩm hoặc cung ứng dịch vụ sinh lời trên thị trường, phân biệt với chủ thể tổ chức kinh tế là doanh nghiệp (enterprise).
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 04, B7, tr. 39; SGK GD KT&PL 10 KNTT, Chủ đề 04, B7 (Mục 1), tr. 39; SGK GD KT&PL 10 KNTT, Chủ đề 04, B7 (Mục 1), tr. 40; SGK GDCD 9 KNTT, B10, tr. 49; SGK GDCD 9 KNTT, B10 (Mục 1), tr. 49; SGK GDCD 9 KNTT, B10 (Mục 1), tr. 49, 50
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 4 (Mục 2): tìm hiểu ý tưởng kinh doanh và thực hành lập kế hoạch kinh doanh phù hợp lứa tuổi.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ kinh doanh dùng trong Chủ đề 4.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 5 (Mục 3): nhận diện nhóm biện pháp kinh doanh trong phát triển kinh tế gia đình.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 5 (Hoạt động 1, Hoạt động 4): lựa chọn và thực hiện hoạt động kinh doanh phù hợp để góp phần phát triển kinh tế gia đình.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 9 (Hoạt động 1): phân loại và tìm hiểu nhóm nghề kinh doanh tại địa phương bên cạnh sản xuất và dịch vụ.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 34–36, 55–57, 59, 63): định nghĩa khái niệm kinh doanh.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 04, B7, tr. 39; SGK GD KT&PL 10 KNTT, Chủ đề 04, B7 (Mục 1), tr. 39; SGK GD KT&PL 10 KNTT, Chủ đề 04, B7 (Mục 1), tr. 40; SGK GDCD 9 KNTT, B10, tr. 49; SGK GDCD 9 KNTT, B10 (Mục 1), tr. 49; SGK GDCD 9 KNTT, B10 (Mục 1), tr. 49, 50; SGK HĐTN-HN 8 KNTT, Chủ đề 4, Mục 2, tr. 33–34; SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71; SGK HĐTN-HN 9 KNTT, Chủ đề 5, Mục 3, tr. 32; SGK HĐTN-HN 10 KNTT, Chủ đề 5, tr. 34–36; SGK HĐTN-HN 10 KNTT, Chủ đề 9, tr. 57; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73
 ### business ethics
 - **Tiếng Việt:** Đạo đức kinh doanh
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -385,9 +391,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A document presenting a business idea and the approach to realizing it over a specified timeframe. It outlines future orientations, objectives, implementation conditions, development strategies, organizational plans, and potential risks with mitigation measures to ensure the successful attainment of set goals.
 - **Giải thích (VI):** Bản trình bày ý tưởng kinh doanh và cách thức hiện thực hoá ý tưởng đó của chủ thể kinh doanh trong một khoảng thời gian nhất định. Nội dung kế hoạch xác lập định hướng tương lai, mục tiêu, điều kiện thực hiện, chiến lược phát triển, kế hoạch tổ chức thực hiện cùng các rủi ro tiềm ẩn và biện pháp xử lí nhằm bảo đảm thực hiện thành công mục tiêu đã đặt ra.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 5 (Mục 1): công cụ định hướng chiến lược và tổ chức thực hiện hoạt động khởi sự, vận hành kinh doanh.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 04, B5, tr. 39; SGK GD KT&PL 12 KNTT, Chủ đề 04, B5 (Mục 1), tr. 39, 40; SGK GD KT&PL 12 KNTT, Chủ đề 04, B5 (Mục 1), tr. 40
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 5 (Mục 1): công cụ định hướng chiến lược và tổ chức thực hiện hoạt động khởi sự, vận hành kinh doanh.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 4 (Mục 2): thực hành lập kế hoạch kinh doanh đồ thủ công và tham vấn ý kiến người thân.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 04, B5, tr. 39; SGK GD KT&PL 12 KNTT, Chủ đề 04, B5 (Mục 1), tr. 39, 40; SGK GD KT&PL 12 KNTT, Chủ đề 04, B5 (Mục 1), tr. 40; SGK HĐTN-HN 8 KNTT, Chủ đề 4, Mục 2, tr. 33–34
 ### capital punishment
 - **Tiếng Việt:** Tử hình
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -468,8 +475,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Giáo dục Kinh tế và Pháp luật lớp 6, Bảng giải thích thuật ngữ: khái niệm tâm lí hỗ trợ việc tự nhận thức bản thân và đánh giá cách ứng xử cá nhân.
   - *Lưu ý:* Không nhầm với 'Kí tự' (`character`) trong Tin học.
-- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59
-
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 4 (Mục III.1) và Bảng giải thích thuật ngữ: định nghĩa tính cách/cá tính và tác động tới định hướng nghề nghiệp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 1): nhận diện và giới thiệu những nét đặc trưng trong tính cách của bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ tính cách dùng trong Chủ đề 2.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 2 (Hoạt động 1, Hoạt động 4): nhận diện nét tính cách, phân biệt điểm mạnh, điểm yếu và lập kế hoạch rèn luyện tính cách.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 10 (Hoạt động 3): tập hợp đặc điểm tính cách của bản thân để đối chiếu khi chọn nghề phù hợp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 12–14, 16–17, 64): định nghĩa khái niệm tính cách.
+- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B4 (Mục III.1), tr. 30; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35; SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 1, tr. 12, 14–15; SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71; SGK HĐTN-HN 10 KNTT, Chủ đề 2, tr. 14, 16; SGK HĐTN-HN 10 KNTT, Chủ đề 10, tr. 64; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 74
 ### characteristics of credit
 - **Tiếng Việt:** Đặc điểm của tín dụng
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -896,8 +908,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bài 13 (Mục 2.a): Hình thức thực hiện pháp luật mang tính kiềm chế tương ứng với các quy phạm cấm đoán.
   - *Lưu ý:* Phân biệt với thi hành pháp luật (chủ động làm điều bắt buộc) và sử dụng pháp luật (tự do lựa chọn làm hoặc không làm điều pháp luật cho phép).
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 1), tr. 84; SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 2.a), tr. 84; SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 84
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 9: tự đánh giá mức độ biểu hiện phẩm chất tuân thủ pháp luật liên quan đến hoạt động nghề nghiệp.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 1), tr. 84; SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 2.a), tr. 84; SGK GD KT&PL 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 84; SGK HĐTN-HN 7 KNTT, Chủ đề 9, tr. 62
 ### components of the labor market
 - **Tiếng Việt:** Các yếu tố cấu thành thị trường lao động
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -1200,8 +1212,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Giáo dục Kinh tế và Pháp luật lớp 6, Bảng giải thích thuật ngữ: khái niệm nền tảng phục vụ rèn luyện kĩ năng xử lí kịp thời trước các tình huống bất lợi, nguy hiểm.
   - Giáo dục Kinh tế và Pháp luật lớp 7, Bài 6 (Mục 3): giải thích kĩ năng chủ động xử lí trước các tình huống bất lợi như căng thẳng tâm lí hoặc bạo lực học đường.
-- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59; SGK GDCD 7 KNTT, Bảng giải thích thuật ngữ, tr. 63; SGK GDCD 7 KNTT, B6, tr. 31; SGK GDCD 7 KNTT, B6 (Mục 3), tr. 35
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 3 (Mục 2): thực hành tự bảo vệ và ứng phó với bão, dông sét, lũ lụt và sạt lở đất.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 3): tìm hiểu và thực hiện các biện pháp ứng phó, giảm thiểu biến đổi khí hậu.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ ứng phó dùng trong Chủ đề 3 và Chủ đề 7.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 3 (Mục 2): rèn luyện kĩ năng ứng phó với căng thẳng trong học tập và áp lực của cuộc sống.
+- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59; SGK GDCD 7 KNTT, Bảng giải thích thuật ngữ, tr. 63; SGK GDCD 7 KNTT, B6, tr. 31; SGK GDCD 7 KNTT, B6 (Mục 3), tr. 35; SGK HĐTN-HN 6 KNTT, Chủ đề 3, Mục 2, tr. 17–20; SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 3, tr. 40; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51; SGK HĐTN-HN 9 KNTT, Chủ đề 3, Mục 2, tr. 20–21
 ### coping skills for dangerous situations
 - **Tiếng Việt:** Kĩ năng ứng phó với tình huống nguy hiểm (Ứng phó với tình huống nguy hiểm)
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -1297,9 +1312,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A socially dangerous act stipulated in the Penal Code, committed intentionally or unintentionally by a person with criminal liability capacity or a commercial legal entity, and subject to criminal prosecution. Such an act infringes upon national independence, sovereignty, and territorial integrity, the political and economic system, culture, defense, security, social order and safety, human rights, the lawful rights and interests of organizations and citizens, and other spheres of the socialist legal order.
 - **Giải thích (VI):** Hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý và phải bị xử lí hình sự. Hành vi này xâm phạm độc lập, chủ quyền, toàn vẹn lãnh thổ Tổ quốc, chế độ chính trị, kinh tế, văn hoá, quốc phòng, an ninh, trật tự, an toàn xã hội, quyền con người cũng như quyền, lợi ích hợp pháp của tổ chức, công dân và các lĩnh vực khác của trật tự pháp luật xã hội chủ nghĩa.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 9, Bài 9 (Mục 1): Định nghĩa pháp lí chính thức theo Khoản 1 Điều 8 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017) làm rõ phạm vi chủ thể gồm cả cá nhân và pháp nhân thương mại.
-- **Nguồn:** SGK GDCD 9 KNTT, B9 (Mục 1), tr. 43; SGK GDCD 9 KNTT, B9 (Mục 1), tr. 43, 44; SGK GDCD 9 KNTT, B9 (Mục 2), tr. 46
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 9, Bài 9 (Mục 1): Định nghĩa pháp lí chính thức theo Khoản 1 Điều 8 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017) làm rõ phạm vi chủ thể gồm cả cá nhân và pháp nhân thương mại.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục I.1): khái niệm pháp lí cơ bản về tội phạm làm nền tảng nhận diện các loại tội phạm và trách nhiệm phòng chống.
+- **Nguồn:** SGK GDCD 9 KNTT, B9 (Mục 1), tr. 43; SGK GDCD 9 KNTT, B9 (Mục 1), tr. 43, 44; SGK GDCD 9 KNTT, B9 (Mục 2), tr. 46; SGK GDQP&AN 11 KNTT, B3 (Mục I.1), tr. 19
 ### crime of abusing democratic freedoms to infringe upon interests of the State and lawful rights and interests of organizations and individuals
 - **Tiếng Việt:** Tội lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của Nhà nước, quyền, lợi ích hợp pháp của tổ chức, cá nhân
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -1906,9 +1922,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** Any income-generating labor activity that is not prohibited by law, playing a vital role in enabling individuals to sustain and improve their livelihoods.
 - **Giải thích (VI):** Hoạt động lao động tạo ra thu nhập và không bị pháp luật cấm, đóng vai trò thiết yếu giúp mỗi cá nhân duy trì và cải thiện đời sống.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 11, Bài 5 (Mục 2): tiêu chí pháp lí phân biệt hoạt động nghề nghiệp hợp pháp với các hoạt động bị pháp luật nghiêm cấm.
-- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 03, B5, tr. 29; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 1.b), tr. 31; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 2), tr. 32
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 11, Bài 5 (Mục 2): tiêu chí pháp lí phân biệt hoạt động nghề nghiệp hợp pháp với các hoạt động bị pháp luật nghiêm cấm.
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục Thông tin bổ sung): phân biệt khái niệm việc làm với nghề nghiệp.
+- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 03, B5, tr. 29; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 1.b), tr. 31; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 2), tr. 32; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục Thông tin bổ sung), tr. 7
 ### employment contract
 - **Tiếng Việt:** Hợp đồng lao động
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -1946,9 +1963,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** An adverse event occurring during human activities or resulting from abnormal natural changes that causes severe environmental pollution or degradation.
 - **Giải thích (VI):** Biến cố xảy ra trong quá trình hoạt động của con người hoặc do biến đổi bất thường của tự nhiên, gây ra tình trạng ô nhiễm, suy thoái môi trường nghiêm trọng.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bảng giải thích thuật ngữ: khái niệm pháp lí xác định biến cố gây ô nhiễm, suy thoái môi trường nghiêm trọng trong lĩnh vực bảo vệ môi trường.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Bảng giải thích thuật ngữ, tr. 138; SGK GD KT&PL 12 KNTT, Bảng giải thích thuật ngữ, tr. 138, 139
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bảng giải thích thuật ngữ: khái niệm pháp lí xác định biến cố gây ô nhiễm, suy thoái môi trường nghiêm trọng trong lĩnh vực bảo vệ môi trường.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái tổn hại nghiêm trọng của môi trường cần phòng ngừa, ứng phó và khắc phục theo pháp luật.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Bảng giải thích thuật ngữ, tr. 138; SGK GD KT&PL 12 KNTT, Bảng giải thích thuật ngữ, tr. 138, 139; SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25
 ### environmental protection tax
 - **Tiếng Việt:** Thuế bảo vệ môi trường
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3041,8 +3059,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bài 3 (Mục 2): Loại thị trường yếu tố đầu vào gắn với việc tuyển dụng và sử dụng sức lao động.
   - Giáo dục Kinh tế và Pháp luật lớp 11, Bài 5 (Mục 1.b): tổng thể quan hệ cung – cầu sức lao động trong nền kinh tế thị trường.
   - *Lưu ý:* Phân biệt với 'Thị trường việc làm' (job market) thiên về nơi kết nối cụ thể thông tin tuyển dụng và vị trí việc làm.
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 18; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 2), tr. 18; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5, tr. 29; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 1.b), tr. 31; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 2), tr. 32
-
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I và III): khái niệm thị trường lao động và vai trò trong định hướng nghề nghiệp kĩ thuật, công nghệ.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 8 (Hoạt động 4): sưu tầm tài liệu về xu hướng phát triển nghề và yêu cầu tuyển dụng của thị trường lao động.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 8 (Hoạt động 8): thu thập và phân tích thông tin cơ bản về nhu cầu sử dụng của thị trường lao động.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Bảng giải thích thuật ngữ (mục giải thích cho tr. 66, 67, 73, 74): định nghĩa khái niệm thị trường lao động.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 18; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 2), tr. 18; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5, tr. 29; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 1.b), tr. 31; SGK GD KT&PL 11 KNTT, Chủ đề 03, B5 (Mục 2), tr. 32; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục III), tr. 19–20; SGK HĐTN-HN 11 KNTT, Chủ đề 8, tr. 60; SGK HĐTN-HN 12 KNTT, Chủ đề 8, tr. 73; SGK HĐTN-HN 12 KNTT, Một số thuật ngữ dùng trong sách, tr. 91
 ### labor recruitment trends
 - **Tiếng Việt:** Xu hướng tuyển dụng lao động
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3056,9 +3077,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A national boundary line determined on the mainland, islands, rivers, lakes, canals, or inland seas. Under Vietnamese law, the national border on land is delimited and marked on the ground by a system of national border markers.
 - **Giải thích (VI):** Đường biên giới của quốc gia được xác định trên đất liền, trên đảo, trên sông, hồ, kênh hoặc biển nội địa. Theo pháp luật Việt Nam, biên giới quốc gia trên đất liền được hoạch định và đánh dấu trên thực địa bằng hệ thống mốc quốc giới.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): một trong bốn bộ phận cấu thành biên giới quốc gia phân chia theo không gian địa lí.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): một trong bốn bộ phận cấu thành biên giới quốc gia phân chia theo không gian địa lí.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): xác định giới hạn lãnh thổ đất liền của nước Cộng hoà xã hội chủ nghĩa Việt Nam theo Luật Biên giới quốc gia năm 2003.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6
 ### law
 - **Tiếng Việt:** Pháp luật
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3390,9 +3412,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** The outer limit of the territorial sea of a state's mainland, islands, and archipelagos, delimited and marked by coordinates on nautical charts determined in accordance with the 1982 United Nations Convention on the Law of the Sea and international treaties among concerned states.
 - **Giải thích (VI):** Ranh giới phía ngoài lãnh hải của đất liền, lãnh hải của đảo và lãnh hải của quần đảo thuộc quốc gia, được hoạch định và đánh dấu bằng các toạ độ trên hải đồ theo Công ước của Liên hợp quốc về Luật Biển năm 1982 và các điều ước quốc tế giữa các quốc gia hữu quan.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): ranh giới phân định lãnh hải thuộc chủ quyền quốc gia với vùng biển thuộc quyền chủ quyền hoặc lãnh hải quốc gia hữu quan.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): ranh giới phân định lãnh hải thuộc chủ quyền quốc gia với vùng biển thuộc quyền chủ quyền hoặc lãnh hải quốc gia hữu quan.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2, Mục III.2): ranh giới phía ngoài lãnh hải xác định biên giới trên biển của Việt Nam.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9
 ### market
 - **Tiếng Việt:** Thị trường
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3402,8 +3425,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Địa lí lớp 10, Bài 37 (Mục I.1.b): giải thích sự hình thành thị trường gắn với hoạt động thương mại và quy luật cung – cầu.
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bài 3 (Mục 1): Khái niệm trung tâm nhận diện cả ở cấp độ hữu hình và cấp độ các mối quan hệ kinh tế trừu tượng.
-- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B37 (Mục I.1.b), tr. 103; SGK Địa lí 10 KNTT, Phần ba, B37, tr. 103; SGK Địa lí 10 KNTT, Phần ba, B37 (Mục I.1.a), tr. 103; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3, tr. 17; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 17; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 18
-
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I) và Bảng giải thích thuật ngữ: khái niệm nền tảng để dẫn nhập vào thị trường lao động.
+- **Nguồn:** SGK Địa lí 10 KNTT, Phần ba, B37 (Mục I.1.b), tr. 103; SGK Địa lí 10 KNTT, Phần ba, B37, tr. 103; SGK Địa lí 10 KNTT, Phần ba, B37 (Mục I.1.a), tr. 103; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3, tr. 17; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 17; SGK GD KT&PL 10 KNTT, Chủ đề 02, B3 (Mục 1), tr. 18; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35
 ### market access principle
 - **Tiếng Việt:** Nguyên tắc mở cửa thị trường
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3564,9 +3587,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A glorious statutory obligation of citizens to serve in the People's Army, comprising both active-duty service and service in the reserve ranks of the People's Army.
 - **Giải thích (VI):** Nghĩa vụ vẻ vang của công dân phục vụ trong Quân đội nhân dân theo quy định của pháp luật, bao gồm hai hình thức là phục vụ tại ngũ và phục vụ trong ngạch dự bị của Quân đội nhân dân.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 11, Bài 16 (Mục 1.b): nghĩa vụ pháp lí cốt lõi của công dân trong độ tuổi luật định đối với nhiệm vụ bảo vệ Tổ quốc.
-- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 104; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.b), tr. 104
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 11, Bài 16 (Mục 1.b): nghĩa vụ pháp lí cốt lõi của công dân trong độ tuổi luật định đối với nhiệm vụ bảo vệ Tổ quốc.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.1): bản chất, hình thức thực hiện và các trường hợp được công nhận hoàn thành nghĩa vụ quân sự tại ngũ trong thời bình.
+- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 104; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.b), tr. 104; SGK GDQP&AN 11 KNTT, B2 (Mục I.1), tr. 11
 ### minor worker
 - **Tiếng Việt:** Lao động chưa thành niên
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3702,9 +3726,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** The boundary that delimits the territory of one state from the territory of another state or from maritime zones over which the state exercises sovereign rights at sea. Its legal regime is established in domestic law and international treaties concluded between neighboring or concerned states on the basis of international law.
 - **Giải thích (VI):** Ranh giới phân định lãnh thổ của quốc gia này với lãnh thổ của quốc gia khác hoặc với các vùng mà quốc gia có quyền chủ quyền trên biển. Chế độ pháp lí của biên giới quốc gia được quy định trong pháp luật quốc gia và các điều ước quốc tế giữa các quốc gia hữu quan trên cơ sở pháp luật quốc tế.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): giới hạn pháp lí phân định chủ quyền lãnh thổ quốc gia trên bộ, trên biển, trong lòng đất và trên không.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 117, 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 117; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 119
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): giới hạn pháp lí phân định chủ quyền lãnh thổ quốc gia trên bộ, trên biển, trong lòng đất và trên không.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): khái niệm tổng quát về biên giới quốc gia và bốn bộ phận hợp thành.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 117, 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 117; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 119; SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6
 ### National Election Council
 - **Tiếng Việt:** Hội đồng bầu cử quốc gia
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3726,9 +3751,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** The stability and sustainable development of the socialist regime and the Socialist Republic of Vietnam, together with the inviolability of the independence, sovereignty, unity, and territorial integrity of the Fatherland.
 - **Giải thích (VI):** Sự ổn định, phát triển bền vững của chế độ xã hội chủ nghĩa và Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam, cùng sự bất khả xâm phạm về độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 11, Bài 16 (Mục 1.a): khách thể trọng yếu được pháp luật bảo vệ và giới hạn không được xâm phạm khi công dân thực hiện các quyền tự do, dân chủ.
-- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103, 104; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 104
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 11, Bài 16 (Mục 1.a): khách thể trọng yếu được pháp luật bảo vệ và giới hạn không được xâm phạm khi công dân thực hiện các quyền tự do, dân chủ.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 5 (Mục I.1): khái niệm nền tảng định hướng nhiệm vụ bảo vệ Tổ quốc của Đảng, Nhà nước, lực lượng vũ trang và công dân.
+- **Nguồn:** SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 103, 104; SGK GD KT&PL 11 KNTT, Chủ đề 08, B16 (Mục 1.a), tr. 104; SGK GDQP&AN 10 KNTT, B5 (Mục I.1), tr. 27
 ### national territory
 - **Tiếng Việt:** Lãnh thổ quốc gia
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3972,9 +3998,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A virtue manifested in the determination to carry a task through to completion despite difficulties and hardships.
 - **Giải thích (VI):** Đức tính thể hiện ở sự quyết tâm thực hiện công việc đến cùng dù gặp khó khăn, gian khổ.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 6, Bài 3 (Mục 1): phẩm chất ý chí bền bỉ, quyết tâm theo đuổi mục tiêu đến cùng trước khó khăn, thử thách.
-- **Nguồn:** SGK GDCD 6 KNTT, B3, tr. 13; SGK GDCD 6 KNTT, B3 (Mục 1), tr. 13; SGK GDCD 6 KNTT, B3 (Mục 1), tr. 14; SGK GDCD 6 KNTT, B3 (Mục 2), tr. 15
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 6, Bài 3 (Mục 1): phẩm chất ý chí bền bỉ, quyết tâm theo đuổi mục tiêu đến cùng trước khó khăn, thử thách.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 4 (Mục 2): tìm hiểu biểu hiện và xây dựng kế hoạch rèn luyện tính kiên trì, chăm chỉ.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ kiên trì dùng trong Chủ đề 4.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 9 (Mục 2): lập kế hoạch rèn luyện độ bền và tính kiên trì trong công việc theo định hướng nghề nghiệp.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 8: đề xuất biện pháp rèn luyện tính kiên trì theo yêu cầu của nghề quan tâm.
+- **Nguồn:** SGK GDCD 6 KNTT, B3, tr. 13; SGK GDCD 6 KNTT, B3 (Mục 1), tr. 13; SGK GDCD 6 KNTT, B3 (Mục 1), tr. 14; SGK GDCD 6 KNTT, B3 (Mục 2), tr. 15; SGK HĐTN-HN 7 KNTT, Chủ đề 4, Mục 2, tr. 28–29; SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64; SGK HĐTN-HN 8 KNTT, Chủ đề 9, Mục 2, tr. 66, 68; SGK HĐTN-HN 9 KNTT, Chủ đề 8, tr. 51
 ### personal expense items
 - **Tiếng Việt:** Các khoản chi
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -3996,9 +4026,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A personal income and expenditure plan that guides money management through decisions on earning, spending, saving, and investing to achieve individual financial goals.
 - **Giải thích (VI):** Bản kế hoạch thu chi giúp cá nhân quản lí tiền bạc thông qua các quyết định về thu nhập, chi tiêu, tiết kiệm và đầu tư nhằm thực hiện những mục tiêu tài chính đề ra.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 10, Bài 10 (Mục 1): Khái niệm cốt lõi trong quản lí thu chi, tiết kiệm và đầu tư của mỗi cá nhân.
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 06, B10, tr. 61; SGK GD KT&PL 10 KNTT, Chủ đề 06, B10 (Mục 1), tr. 61; SGK GD KT&PL 10 KNTT, Chủ đề 06, B10 (Mục 1), tr. 62
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 10, Bài 10 (Mục 1): Khái niệm cốt lõi trong quản lí thu chi, tiết kiệm và đầu tư của mỗi cá nhân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 3 (Hoạt động 4, Hoạt động 7): phân loại, tìm hiểu quy trình lập và xây dựng kế hoạch tài chính cá nhân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 18–19, 22–25): định nghĩa khái niệm kế hoạch tài chính cá nhân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 3 (Hoạt động 5, Hoạt động 10): xác định trở ngại và thực hiện kế hoạch tài chính cá nhân hợp lí qua ghi chép, điều chỉnh thu–chi.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Chủ đề 06, B10, tr. 61; SGK GD KT&PL 10 KNTT, Chủ đề 06, B10 (Mục 1), tr. 61; SGK GD KT&PL 10 KNTT, Chủ đề 06, B10 (Mục 1), tr. 62; SGK HĐTN-HN 10 KNTT, Chủ đề 3, tr. 22–24; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73; SGK HĐTN-HN 11 KNTT, Chủ đề 3, tr. 23, 26
 ### personal goal
 - **Tiếng Việt:** Mục tiêu cá nhân
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -4373,9 +4406,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** Total expenditure on living labor, embodied labor, and other necessary expenses incurred by an enterprise in producing goods and services within a given period.
 - **Giải thích (VI):** Toàn bộ hao phí về lao động sống, lao động vật hoá và các khoản chi cần thiết khác mà doanh nghiệp bỏ ra liên quan đến việc tạo ra sản phẩm, dịch vụ trong một thời kì nhất định.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 10, Bảng giải thích thuật ngữ (Phần Giáo dục kinh tế): Cơ sở hạch toán đầu vào của doanh nghiệp để xác định giá thành và lợi nhuận.
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152, 153
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 10, Bảng giải thích thuật ngữ (Phần Giáo dục kinh tế): Cơ sở hạch toán đầu vào của doanh nghiệp để xác định giá thành và lợi nhuận.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích mục tiêu đảm bảo tối ưu chi phí sản xuất trong thiết kế sản phẩm tạo dáng công nghiệp.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152, 153; SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 9
 ### professional competency
 - **Tiếng Việt:** Năng lực chuyên môn
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -4685,9 +4719,15 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** An assigned task that an individual must ensure is completed and for which they must bear the consequences if the outcome is poor.
 - **Giải thích (VI):** Phần việc được giao mà cá nhân phải bảo đảm hoàn thành và phải gánh chịu hậu quả nếu kết quả không tốt.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 6, Bảng giải thích thuật ngữ: chuẩn mực đòi hỏi cá nhân hoàn thành phần việc được giao và chịu trách nhiệm về kết quả thực hiện.
-- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 6, Bảng giải thích thuật ngữ: chuẩn mực đòi hỏi cá nhân hoàn thành phần việc được giao và chịu trách nhiệm về kết quả thực hiện.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 3 (Mục 1): nhận diện biểu hiện sống có trách nhiệm và lập kế hoạch thực hiện cam kết đề ra.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 9 (Mục 2): tự đánh giá việc rèn luyện phẩm chất trách nhiệm theo yêu cầu của người lao động hiện đại.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 3 (Mục 1): xác định cách thức và thực hành hoàn thành có trách nhiệm các nhiệm vụ được giao.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 9 (Mục 2): rèn luyện và tự đánh giá phẩm chất trách nhiệm trong kế hoạch phát triển bản thân.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 3 (Hoạt động 1): tìm hiểu biểu hiện của người có trách nhiệm trong công việc và trong hỗ trợ người khác.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 3 (Hoạt động 1): nhận diện và xác định các biểu hiện của tinh thần trách nhiệm trong đời sống.
+- **Nguồn:** SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59; SGK HĐTN-HN 8 KNTT, Chủ đề 3, Mục 1, tr. 22–24; SGK HĐTN-HN 8 KNTT, Chủ đề 9, Mục 2, tr. 69; SGK HĐTN-HN 9 KNTT, Chủ đề 3, Mục 1, tr. 17–19; SGK HĐTN-HN 9 KNTT, Chủ đề 9, Mục 2, tr. 58–59; SGK HĐTN-HN 10 KNTT, Chủ đề 3, tr. 20; SGK HĐTN-HN 12 KNTT, Chủ đề 3, tr. 26
 ### revenue function
 - **Tiếng Việt:** Hàm doanh thu
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -5124,8 +5164,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bảng giải thích thuật ngữ (Phần Giáo dục kinh tế): Phân biệt hàng hoá vô hình với hàng hoá vật chất hữu hình trong trao đổi thị trường.
   - *Lưu ý:* Khác với hàng hoá hữu hình có thể dự trữ tách rời sau khi sản xuất, dịch vụ mang tính phi vật thể và được tiêu dùng ngay khi cung ứng.
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152, 153
-
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 9 (Hoạt động 1) và Chủ đề 10 (Hoạt động 3): nhận diện và phân loại các nghề thuộc nhóm hoạt động dịch vụ ở địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 55–57, 59, 63): định nghĩa khái niệm dịch vụ.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 152, 153; SGK HĐTN-HN 10 KNTT, Chủ đề 9, tr. 57; SGK HĐTN-HN 10 KNTT, Chủ đề 10, tr. 63; SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73
 ### service personalization
 - **Tiếng Việt:** Cá nhân hoá dịch vụ
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -5449,9 +5490,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** Widespread behaviors that deviate from social norms and violate morality and law, causing harmful consequences across all aspects of social life. Typical forms include drug abuse, prostitution, gambling, superstition, and alcohol addiction.
 - **Giải thích (VI):** Những hành vi sai lệch chuẩn mực xã hội, vi phạm đạo đức và pháp luật mang tính phổ biến, gây hậu quả xấu về mọi mặt đối với đời sống xã hội. Các loại tệ nạn xã hội điển hình bao gồm ma tuý, mại dâm, cờ bạc, mê tín dị đoan và nghiện rượu, bia.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 7, Bài 9 (Mục 1, 4): định nghĩa khái niệm và nhận diện các loại tệ nạn xã hội phổ biến cần phòng tránh.
-- **Nguồn:** SGK GDCD 7 KNTT, B9, tr. 50; SGK GDCD 7 KNTT, B9 (Mục 1), tr. 51; SGK GDCD 7 KNTT, B9 (Mục 2), tr. 52; SGK GDCD 7 KNTT, B9 (Mục 4), tr. 54
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 7, Bài 9 (Mục 1, 4): định nghĩa khái niệm và nhận diện các loại tệ nạn xã hội phổ biến cần phòng tránh.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục III.1): khái niệm chung về tệ nạn xã hội và cơ sở phân loại các tệ nạn phổ biến ở Việt Nam.
+- **Nguồn:** SGK GDCD 7 KNTT, B9, tr. 50; SGK GDCD 7 KNTT, B9 (Mục 1), tr. 51; SGK GDCD 7 KNTT, B9 (Mục 2), tr. 52; SGK GDCD 7 KNTT, B9 (Mục 4), tr. 54; SGK GDQP&AN 11 KNTT, B3 (Mục III.1), tr. 21
 ### social insurance
 - **Tiếng Việt:** Bảo hiểm xã hội
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -5739,8 +5781,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Giáo dục Kinh tế và Pháp luật lớp 10, Bảng giải thích thuật ngữ (Phần Giáo dục kinh tế): Một trong hai bộ phận cấu thành tư liệu sản xuất, phân biệt với tư liệu lao động.
   - *Lưu ý:* Là yếu tố vật chất chịu sự tác động để biến đổi thành sản phẩm; phân biệt với tư liệu lao động là phương tiện con người dùng để tác động.
-- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 153; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 153, 154
-
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục II.1): đặc điểm đối tượng lao động trong lĩnh vực kĩ thuật, công nghệ.
+- **Nguồn:** SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 153; SGK GD KT&PL 10 KNTT, Bảng giải thích thuật ngữ, tr. 153, 154; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục II.1), tr. 8
 ### subordinate legislation
 - **Tiếng Việt:** Văn bản dưới luật
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -5960,9 +6002,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** The vertical plane extending downward into the subsoil from a state's land border and maritime border.
 - **Giải thích (VI):** Mặt thẳng đứng kéo dài từ biên giới quốc gia trên đất liền và biên giới quốc gia trên biển xuống lòng đất.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): bộ phận biên giới quốc gia xác định giới hạn vùng lòng đất thuộc chủ quyền quốc gia.
-- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): bộ phận biên giới quốc gia xác định giới hạn vùng lòng đất thuộc chủ quyền quốc gia.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): một trong bốn bộ phận của biên giới quốc gia xác định giới hạn lãnh thổ trong lòng đất.
+- **Nguồn:** SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119; SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118; SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6
 ### unemployment
 - **Tiếng Việt:** Thất nghiệp
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -6135,9 +6178,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A statute enacted by the National Assembly of Vietnam in 2018 governing activities to protect national security and ensure social order and safety in cyberspace, the responsibilities of relevant agencies, organizations, and individuals, and strictly prohibited cybersecurity acts.
 - **Giải thích (VI):** Đạo luật do Quốc hội Việt Nam ban hành năm 2018 quy định về hoạt động bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội trên không gian mạng, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan và các hành vi bị nghiêm cấm về an ninh mạng.
-- **Bối cảnh:** Tin học lớp 9, Bài 4 (Mục 2b): Hành lang pháp lí bảo vệ an ninh quốc gia và trật tự, an toàn xã hội khi tham gia không gian mạng.
-- **Nguồn:** SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.a), tr. 18; SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.b), tr. 18; SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.b), tr. 18, 19
-
+- **Bối cảnh:**
+  - Tin học lớp 9, Bài 4 (Mục 2b): Hành lang pháp lí bảo vệ an ninh quốc gia và trật tự, an toàn xã hội khi tham gia không gian mạng.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục II, Mục Ghi nhớ): cơ sở pháp lí bảo đảm hoạt động an toàn, đúng pháp luật và bảo vệ chủ quyền trên không gian mạng.
+- **Nguồn:** SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.a), tr. 18; SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.b), tr. 18; SGK Tin học 9 KNTT, Chủ đề 03, B4 (Mục 2.b), tr. 18, 19; SGK GDQP&AN 10 KNTT, B6 (Mục II), tr. 32–33; SGK GDQP&AN 10 KNTT, B6 (Mục Ghi nhớ), tr. 35
 ### Vietnam Law on Information Technology of 2006
 - **Tiếng Việt:** Luật Công nghệ thông tin số 67/2006/QH11
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
@@ -6257,9 +6301,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật
 - **Giải thích (EN):** A device, means, or combination of means manufactured or produced with the capability to inflict casualties, endanger human life and health, and destroy material structures, including military weapons, hunting guns, rudimentary weapons, sporting weapons, and other weapons with similar features and effects.
 - **Giải thích (VI):** Thiết bị, phương tiện hoặc tổ hợp những phương tiện được chế tạo, sản xuất có khả năng gây sát thương, nguy hại cho tính mạng, sức khoẻ của con người và phá huỷ kết cấu vật chất, bao gồm vũ khí quân dụng, súng săn, vũ khí thô sơ, vũ khí thể thao và vũ khí khác có tính năng, tác dụng tương tự.
-- **Bối cảnh:** Giáo dục Kinh tế và Pháp luật lớp 8, Bài 9 (Mục 1): nhận diện các phương tiện nguy hiểm bị pháp luật quản lí nghiêm ngặt để phòng ngừa tai nạn vũ khí, cháy, nổ.
-- **Nguồn:** SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 71; SGK GDCD 8 KNTT, B9, tr. 52; SGK GDCD 8 KNTT, B9 (Mục 1), tr. 53
-
+- **Bối cảnh:**
+  - Giáo dục Kinh tế và Pháp luật lớp 8, Bài 9 (Mục 1): nhận diện các phương tiện nguy hiểm bị pháp luật quản lí nghiêm ngặt để phòng ngừa tai nạn vũ khí, cháy, nổ.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): khái niệm và bốn nhóm vũ khí theo pháp luật quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.
+- **Nguồn:** SGK GDCD 8 KNTT, Bảng giải thích thuật ngữ, tr. 71; SGK GDCD 8 KNTT, B9, tr. 52; SGK GDCD 8 KNTT, B9 (Mục 1), tr. 53; SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 46
 ### World Bank
 - **Tiếng Việt:** Ngân hàng Thế giới (WB)
 - **Chuyên ngành gốc:** Giáo dục Kinh tế và Pháp luật

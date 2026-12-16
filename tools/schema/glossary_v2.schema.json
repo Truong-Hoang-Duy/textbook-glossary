@@ -27,6 +27,12 @@
             "Giáo dục Kinh tế và Pháp luật",
             "Ngữ văn",
             "Tiếng Anh",
+            "Công nghệ",
+            "Giáo dục Quốc phòng và An ninh",
+            "Âm nhạc",
+            "Mĩ thuật",
+            "Giáo dục thể chất",
+            "Hoạt động trải nghiệm, hướng nghiệp",
             null
           ]
         },
@@ -106,7 +112,13 @@
             "Lịch sử",
             "Giáo dục Kinh tế và Pháp luật",
             "Ngữ văn",
-            "Tiếng Anh"
+            "Tiếng Anh",
+            "Công nghệ",
+            "Giáo dục Quốc phòng và An ninh",
+            "Âm nhạc",
+            "Mĩ thuật",
+            "Giáo dục thể chất",
+            "Hoạt động trải nghiệm, hướng nghiệp"
           ]
         },
         "explanation_en": { "type": "string", "minLength": 5 },
@@ -147,7 +159,13 @@
                     "Lịch sử",
                     "Giáo dục Kinh tế và Pháp luật",
                     "Ngữ văn",
-                    "Tiếng Anh"
+                    "Tiếng Anh",
+                    "Công nghệ",
+                    "Giáo dục Quốc phòng và An ninh",
+                    "Âm nhạc",
+                    "Mĩ thuật",
+                    "Giáo dục thể chất",
+                    "Hoạt động trải nghiệm, hướng nghiệp"
                   ]
                 }
               },

@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Giáo dục Kinh tế và Pháp luật",
-    "generated_at": "2026-11-23T01:19:41Z",
+    "generated_at": "2026-12-09T08:39:43Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,11 +23,16 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 806,
+      "entries": 846,
       "by_origin_discipline": {
+        "Công nghệ": 5,
         "Giáo dục Kinh tế và Pháp luật": 740,
+        "Giáo dục Quốc phòng và An ninh": 22,
+        "Giáo dục thể chất": 5,
+        "Hoạt động trải nghiệm, hướng nghiệp": 4,
         "Hóa học": 1,
         "Lịch sử": 18,
+        "Mĩ thuật": 4,
         "Ngữ văn": 2,
         "Sinh học": 6,
         "Tin học": 8,
@@ -29,7 +40,7 @@
         "Toán học": 1,
         "Địa lí": 26
       },
-      "multi_context_entries": 681,
+      "multi_context_entries": 702,
       "alt_explanation_entries": 56
     }
   },
@@ -712,6 +723,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdqp-va-an-administrative-handling-measures-for-drug-violations",
+      "term_en": "administrative handling measures for drug violations",
+      "term_vi": "Biện pháp xử lí hành chính về ma tuý",
+      "term_vi_display": "Biện pháp xử lí hành chính về ma tuý",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Non-criminal statutory measures applied to administrative violations involving narcotics under Part Three of the Law on Handling Administrative Violations. These measures include education at the commune level, placement in a reformatory school, placement in a compulsory education establishment, and placement in a compulsory drug rehabilitation establishment.",
+      "explanation_vi": "Các biện pháp xử lí theo Phần thứ ba Luật Xử lí vi phạm hành chính áp dụng đối với hành vi vi phạm hành chính về ma tuý. Các biện pháp này gồm giáo dục tại cấp xã, đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 3 (Mục I.2): các chế tài hành chính áp dụng đối với hành vi vi phạm pháp luật về phòng, chống ma tuý.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B3 (Mục I.2), tr. 17",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B3",
+          "section": "I.2",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "gd-kt-va-pl-administrative-liability",
       "term_en": "administrative liability",
       "term_vi": "Trách nhiệm hành chính",
@@ -1159,6 +1207,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): một trong bốn bộ phận cấu thành biên giới quốc gia theo Luật Biên giới quốc gia năm 2003.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -1184,6 +1240,17 @@
           "section": "2",
           "printed_pages": [
             118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -1453,6 +1520,112 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "cong-nghe-aquatic-breed",
+      "term_en": "aquatic breed",
+      "term_vi": "Giống thuỷ sản",
+      "term_vi_display": "Giống thuỷ sản",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Aquatic animal, seaweed, or algae stock used for seed production or aquaculture farming—including broodstock, eggs, sperm, embryos, larvae, tissue fragments, spores, and juvenile seed—whose individuals share relatively uniform appearance, physique, fecundity, and productive traits. It determines aquaculture yield and product quality, and marketed seed must belong to permitted species lists, carry declared standards and conformity, meet quality benchmarks, and pass legal quarantine.",
+      "explanation_vi": "Loài động vật thuỷ sản, rong, tảo dùng để sản xuất giống hoặc làm giống cho nuôi trồng thuỷ sản gồm bố mẹ, trứng, tinh, phôi, ấu trùng, mảnh cơ thể, bào tử và con giống, trong đó các cá thể cùng giống có ngoại hình, thể chất, sức sinh sản và tính năng sản xuất tương đối đồng nhất. Giống quyết định năng suất và chất lượng sản phẩm thuỷ sản, còn con giống lưu thông phải thuộc danh mục được phép kinh doanh, công bố tiêu chuẩn và hợp quy, đạt chất lượng và được kiểm dịch.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 13 (Mục I): Định nghĩa giống thuỷ sản, đặc điểm chung và bốn yêu cầu lưu thông con giống trên thị trường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 13 (Mục II): Phân tích vai trò quyết định năng suất và chất lượng sản phẩm của giống trong nuôi thuỷ sản.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 13"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương VI, B13 (Mục I), tr. 67",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương VI",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            67
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương VI, B13 (Mục II), tr. 68",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương VI",
+          "lesson": "B13",
+          "section": "II",
+          "printed_pages": [
+            68
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
+      "id": "mi-thuat-art-market",
+      "term_en": "art market",
+      "term_vi": "Thị trường nghệ thuật",
+      "term_vi_display": "Thị trường nghệ thuật (thị trường trao đổi – mua bán sản phẩm tác phẩm mĩ thuật)",
+      "aliases_vi": [
+        "thị trường trao đổi – mua bán sản phẩm tác phẩm mĩ thuật"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A marketplace where buyers and sellers trade goods, services, and artworks according to diverse needs and purposes. Art products and artworks are transacted directly from artists or through collectors and duly authorized auction houses.",
+      "explanation_vi": "Nơi người mua và người bán kinh doanh hàng hoá, dịch vụ và tác phẩm nghệ thuật theo những nhu cầu, mục đích khác nhau. Sản phẩm, tác phẩm nghệ thuật được giao dịch trực tiếp từ nghệ sĩ hoặc thông qua các nhà sưu tầm, nhà đấu giá có đủ chức năng hoạt động trong lĩnh vực này.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 16 (Mục Quan sát, Thể hiện): cơ chế giao dịch và vai trò của thị trường trao đổi, mua bán sản phẩm, tác phẩm mĩ thuật tạo hình.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 16"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 8, B16 (Mục Quan sát), tr. 66",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 8",
+          "lesson": "B16",
+          "section": "Quan sát",
+          "printed_pages": [
+            66
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 8, B16 (Mục Thể hiện), tr. 67",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 8",
+          "lesson": "B16",
+          "section": "Thể hiện",
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "gd-kt-va-pl-article-101-clause-1-of-decree-no-15-2020-nd-cp",
@@ -2004,6 +2177,85 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdtc-badminton-umpire",
+      "term_en": "badminton umpire",
+      "term_vi": "Trọng tài chính",
+      "term_vi_display": "Trọng tài chính",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The match official seated on a high chair behind a net post who is directly responsible for the match, court, and immediate surroundings and reports to the referee. Duties include inspecting courts and equipment, conducting the coin toss and pre-match protocol, managing play, announcing scores, ruling on delays and misconduct, overruling clear errors by other officials, keeping the match sheet, and reporting protests.",
+      "explanation_vi": "Người chịu trách nhiệm trực tiếp về trận đấu, sân bãi và khu vực sát xung quanh, ngồi ghế cao sau cột lưới và báo cáo lên tổng trọng tài. Nhiệm vụ của trọng tài chính gồm kiểm tra sân bãi dụng cụ, phân công trọng tài sân, tổ chức bốc thăm và nghi thức, điều hành trận đấu, hô điểm, xử lí trì hoãn và vi phạm, phủ quyết phán quyết sai của trọng tài khác, ghi biên bản, tuyên bố kết quả và báo cáo khiếu nại.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 2 (Mục 5): quyền quyết định tạm dừng trận đấu, trì hoãn và xử lí vi phạm tác phong đạo đức.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 2 (Mục 1.b, 2.b, 3.b): vị trí, nhiệm vụ, quyền hạn và quyền phủ quyết của trọng tài chính.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 5), tr. 15–16",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "5",
+          "printed_pages": [
+            15,
+            16
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 1.b), tr. 16",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "1.b",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 2.b), tr. 17",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "2.b",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 3.b), tr. 18",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "3.b",
+          "printed_pages": [
+            18
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "gd-kt-va-pl-balance-of-trade",
       "term_en": "balance of trade",
       "term_vi": "Cán cân xuất nhập khẩu",
@@ -2509,6 +2761,43 @@
       "markdown_file": "Tu-dien-Sinh-hoc.md"
     },
     {
+      "id": "gdtc-black-card",
+      "term_en": "black card",
+      "term_vi": "Thẻ đen",
+      "term_vi_display": "Thẻ đen",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "A disciplinary disqualification card in badminton issued when the referee decides to disqualify an offending athlete for misconduct. The umpire receives the black card from the referee, faces the offending player, announces \"Disqualified for misconduct\", and raises the black card above the head with the right hand.",
+      "explanation_vi": "Thẻ kỉ luật truất quyền thi đấu trong môn Cầu lông khi tổng trọng tài quyết định loại vận động viên vi phạm. Trọng tài chính nhận thẻ đen từ tổng trọng tài, quay mặt về phía vận động viên vi phạm, hô “Truất quyền thi đấu vì mất tác phong” và giơ thẻ đen bằng tay phải lên cao khỏi đầu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 2 (Mục 4.i): quy trình phạt thẻ đen đối với lỗi vi phạm tác phong đạo đức nghiêm trọng trong thi đấu cầu lông.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 4.i), tr. 22",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "4.i",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "gd-kt-va-pl-book-value",
       "term_en": "book value",
       "term_vi": "Giá trị sổ sách",
@@ -2687,6 +2976,54 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 4 (Mục 2): tìm hiểu ý tưởng kinh doanh và thực hành lập kế hoạch kinh doanh phù hợp lứa tuổi.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ kinh doanh dùng trong Chủ đề 4.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 5 (Mục 3): nhận diện nhóm biện pháp kinh doanh trong phát triển kinh tế gia đình.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 5"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 5 (Hoạt động 1, Hoạt động 4): lựa chọn và thực hiện hoạt động kinh doanh phù hợp để góp phần phát triển kinh tế gia đình.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 5"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 9 (Hoạt động 1): phân loại và tìm hiểu nhóm nghề kinh doanh tại địa phương bên cạnh sản xuất và dịch vụ.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 34–36, 55–57, 59, 63): định nghĩa khái niệm kinh doanh.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -2758,6 +3095,75 @@
           "printed_pages": [
             49,
             50
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 4, Mục 2, tr. 33–34",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 4",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            33,
+            34
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 5, Mục 3, tr. 32",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 5",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 5, tr. 34–36",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 5",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 9, tr. 57",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            57
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            73
           ]
         }
       ],
@@ -3014,6 +3420,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 4 (Mục 2): thực hành lập kế hoạch kinh doanh đồ thủ công và tham vấn ý kiến người thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 4"
         }
       ],
       "disambiguation_notes": [],
@@ -3050,6 +3464,18 @@
           "section": "1",
           "printed_pages": [
             40
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 4, Mục 2, tr. 33–34",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 4",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            33,
+            34
           ]
         }
       ],
@@ -3254,6 +3680,62 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "hdtn-va-hn-career-development-trends",
+      "term_en": "career development trends",
+      "term_vi": "Xu hướng phát triển nghề nghiệp trong xã hội hiện đại",
+      "term_vi_display": "Xu hướng phát triển nghề nghiệp trong xã hội hiện đại",
+      "aliases_vi": [],
+      "origin_discipline": "Hoạt động trải nghiệm, hướng nghiệp",
+      "explanation_en": "Shifts in the occupational structure driven by rapid scientific and technological advancement, rising living standards, modern psychological pressures, and the growth of social media platforms. These drivers expand fields such as healthcare, cybersecurity, artificial intelligence, alternative energy, psychology, marketing, and content creation while putting traditional roles like bank tellers, cashiers, and traditional taxi drivers at risk of decline.",
+      "explanation_vi": "Sự biến đổi của các lĩnh vực nghề nghiệp dưới tác động của khoa học – công nghệ, chất lượng cuộc sống ngày càng cao, áp lực tâm lí xã hội hiện đại và sự phát triển nhanh của các nền tảng mạng xã hội. Quá trình này thúc đẩy mạnh các lĩnh vực như chăm sóc sức khoẻ, an ninh mạng, trí tuệ nhân tạo, năng lượng thay thế, tâm lí, marketing và sáng tạo nội dung, đồng thời khiến một số nghề như nhân viên giao dịch ngân hàng, thu ngân hay lái xe tắc xi truyền thống có nguy cơ mai một.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 8 (Hoạt động 4): sưu tầm và giới thiệu tài liệu về nghề có nhu cầu tuyển dụng cao, nghề nhiều người chọn và xu hướng phát triển nghề trong thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 8"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 8 (Hoạt động 1): phân tích yếu tố tác động, xác định lĩnh vực nghề phát triển và dự báo các nghề có nguy cơ mai một trong xã hội hiện đại.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 8, tr. 60",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            60
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 8, tr. 68",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            68
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-HDTN-va-HN.md"
     },
     {
       "id": "gd-kt-va-pl-causes-and-consequences-of-social-evils",
@@ -3580,6 +4062,54 @@
           ],
           "grade": 6,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 4 (Mục III.1) và Bảng giải thích thuật ngữ: định nghĩa tính cách/cá tính và tác động tới định hướng nghề nghiệp.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 1): nhận diện và giới thiệu những nét đặc trưng trong tính cách của bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ tính cách dùng trong Chủ đề 2.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 2 (Hoạt động 1, Hoạt động 4): nhận diện nét tính cách, phân biệt điểm mạnh, điểm yếu và lập kế hoạch rèn luyện tính cách.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 2"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 10 (Hoạt động 3): tập hợp đặc điểm tính cách của bản thân để đối chiếu khi chọn nghề phù hợp.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 10"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 12–14, 16–17, 64): định nghĩa khái niệm tính cách.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -3595,6 +4125,86 @@
           "section": null,
           "printed_pages": [
             59
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B4 (Mục III.1), tr. 30",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B4",
+          "section": "III.1",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 1, tr. 12, 14–15",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 2, tr. 14, 16",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 2",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            14,
+            16
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 10, tr. 64",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 10",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 74",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            74
           ]
         }
       ],
@@ -4342,7 +4952,8 @@
         {
           "raw": "Giáo dục Kinh tế và Pháp luật lớp 11, Bài 16 (Mục 1.b): các nghĩa vụ pháp lí bắt buộc của công dân đối với quốc phòng và an ninh quốc gia.",
           "disciplines": [
-            "Giáo dục Kinh tế và Pháp luật"
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
           ],
           "grade": 11,
           "lesson_ref": "Bài 16"
@@ -5758,6 +6369,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "mi-thuat-commercial-logo",
+      "term_en": "commercial logo",
+      "term_vi": "Logo thương mại",
+      "term_vi_display": "Logo thương mại",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A distinctively designed visual emblem representing a company's name or brand label for recognition in the marketplace. Within a product marketing strategy, it functions as a trademark distinguishing a specific offering from competing goods.",
+      "explanation_vi": "Hình ảnh mang tính đại diện hoặc biểu tượng cho tên một công ty và nhãn hiệu, được thiết kế độc đáo để nhận biết. Trong chiến lược tiếp thị, loại logo này đóng vai trò thương hiệu giúp phân biệt một sản phẩm cụ thể giữa nhiều sản phẩm cạnh tranh trên thị trường.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): phân biệt đặc điểm và chức năng thị trường của logo thương mại qua ví dụ các ngành thuỷ sản, hàng hải, hàng không và nông nghiệp.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B2 (Mục Nhận biết), tr. 19",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            19
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "gd-kt-va-pl-commercial-production",
       "term_en": "commercial production",
       "term_vi": "Sản xuất kinh doanh",
@@ -5975,6 +6623,122 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-commune-level-administrative-unit",
+      "term_en": "commune-level administrative unit",
+      "term_vi": "Cấp xã",
+      "term_vi_display": "Cấp xã",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An administrative unit within the two-tier local government organization of Vietnam, comprising communes, wards, and special zones.",
+      "explanation_vi": "Đơn vị hành chính trong tổ chức chính quyền địa phương hai cấp, bao gồm xã, phường và đặc khu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 3 (Mục I.2), Bài 5 (Mục III.2) và Bảng giải thích một số thuật ngữ: cấp hành chính cơ sở thực hiện biện pháp giáo dục vi phạm hành chính về ma tuý và bảo đảm an ninh, trật tự địa phương.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.2): cấp hành chính cơ sở tổ chức đăng kí nghĩa vụ quân sự và tuyển chọn công dân thực hiện nghĩa vụ tham gia Công an nhân dân.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bảng giải thích một số thuật ngữ: giải thích thuật ngữ xuất hiện lần đầu tại trang 12.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bảng giải thích thuật ngữ (giải thích cho tr. 13): Đơn vị hành chính cơ sở gắn với Ban chỉ huy quân sự cấp xã và Công an cấp xã.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B3 (Mục I.2), tr. 17",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B3",
+          "section": "I.2",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B5 (Mục III.2), tr. 29",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B5",
+          "section": "III.2",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, Bảng giải thích một số thuật ngữ, tr. 83",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            83
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục I.2), tr. 12",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.2",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, Bảng giải thích một số thuật ngữ, tr. 67",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, Bảng giải thích một số thuật ngữ, tr. 79",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            79
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "lich-su-communist-party-of-vietnam",
@@ -6617,6 +7381,102 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "hdtn-va-hn-compliance",
+      "term_en": "compliance",
+      "term_vi": "Tuân thủ",
+      "term_vi_display": "Tuân thủ",
+      "aliases_vi": [],
+      "origin_discipline": "Hoạt động trải nghiệm, hướng nghiệp",
+      "explanation_en": "Adhering to and acting strictly in accordance with established rules, discipline, or regulations. In school, community, environmental, and legal contexts, it involves knowing applicable regulations, forming disciplined habits, fulfilling required duties, and refraining from acts prohibited by law.",
+      "explanation_vi": "Hành vi giữ gìn và làm đúng theo những điều đã quy định. Trong học tập, cộng đồng, môi trường và đời sống pháp luật, việc tuân thủ thể hiện qua nắm rõ nội quy và quy định pháp luật, tạo thói quen thực hiện nghiêm túc, tự giác làm đúng quy định và không thực hiện hành vi pháp luật cấm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 3 (Hoạt động 1): tìm hiểu biện pháp tuân thủ kỉ luật, quy định của nhóm, lớp, tập thể trường và cộng đồng.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 7 (Hoạt động 4): giám sát việc tuân thủ quy định bảo vệ môi trường của các cơ sở sản xuất, kinh doanh.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Bảng giải thích thuật ngữ (mục giải thích cho tr. 19–23, 27, 52): định nghĩa khái niệm tuân thủ.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 3 (Hoạt động 1, Hoạt động 6): xác định biểu hiện và rèn luyện thói quen tuân thủ nội quy, quy định của pháp luật trong đời sống.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 3, tr. 21",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 7, tr. 52",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Một số thuật ngữ dùng trong sách, tr. 72",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            72
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 3, tr. 26–27, 30",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            26,
+            27,
+            30
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-HDTN-va-HN.md"
+    },
+    {
       "id": "gd-kt-va-pl-compliance-with-law",
       "term_en": "compliance with law",
       "term_vi": "Tuân thủ pháp luật",
@@ -6634,6 +7494,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 9: tự đánh giá mức độ biểu hiện phẩm chất tuân thủ pháp luật liên quan đến hoạt động nghề nghiệp.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 9"
         }
       ],
       "disambiguation_notes": [
@@ -6671,6 +7540,17 @@
           "section": "2.b",
           "printed_pages": [
             84
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 9, tr. 62",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            62
           ]
         }
       ],
@@ -6832,6 +7712,56 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-compulsory-service-in-the-people-s-public-security",
+      "term_en": "compulsory service in the People's Public Security",
+      "term_vi": "Thực hiện nghĩa vụ tham gia Công an nhân dân",
+      "term_vi_display": "Thực hiện nghĩa vụ tham gia Công an nhân dân",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Fixed-term service by eligible citizens in the People's Public Security, governed by Government Decree No. 70/2019/ND-CP (as amended by Decree No. 184/2025/ND-CP) and recognized as equivalent to active-duty military service. Selection targets military-registered male citizens of conscription age and qualified female volunteers meeting political, background, educational, health, and physical standards.",
+      "explanation_vi": "Chế độ phục vụ có thời hạn của công dân trong Công an nhân dân theo Nghị định số 70/2019/NĐ-CP (sửa đổi, bổ sung bởi Nghị định số 184/2025/NĐ-CP) và được coi là thực hiện nghĩa vụ quân sự tại ngũ. Đối tượng tuyển chọn là công dân nam trong độ tuổi gọi nhập ngũ đã đăng kí nghĩa vụ quân sự và công dân nữ tự nguyện có chuyên môn phù hợp, đáp ứng tiêu chuẩn lí lịch, chính trị, học vấn, thể hình và sức khoẻ theo quy định.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.1, Mục II): đối tượng, tiêu chuẩn, hồ sơ, trình tự tuyển chọn và chế độ, chính sách đối với công dân thực hiện nghĩa vụ tham gia Công an nhân dân.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục I.1), tr. 11",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            11
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục II), tr. 15–17",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "II",
+          "printed_pages": [
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-compulsory-social-insurance",
@@ -8386,6 +9316,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): một trong năm vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -8491,6 +9429,17 @@
           "printed_pages": [
             121
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
@@ -8529,6 +9478,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng đáy biển và lòng đất dưới đáy biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -8601,9 +9558,58 @@
           "printed_pages": [
             121
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdtc-continuous-play",
+      "term_en": "continuous play",
+      "term_vi": "Thi đấu liên tục",
+      "term_vi_display": "Thi đấu liên tục",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The badminton rule (Law 16) requiring play to run uninterrupted from the first serve to match end, permitting only intervals up to 60 s when a side reaches 11 points, up to 120 s between games, or authorized stoppages with the score preserved. Athletes may not delay play to recover or receive coaching (allowed only when the shuttle is not in play), leave the court without umpire consent outside intervals, tamper with the shuttle, or commit misconduct.",
+      "explanation_vi": "Điều luật thi đấu cầu lông (Điều 16) quy định trận đấu phải diễn ra liên tục từ quả giao cầu đầu tiên đến khi kết thúc, chỉ có các quãng nghỉ tối đa 60 giây khi một bên đạt 11 điểm, tối đa 120 giây giữa các hiệp hoặc tạm dừng khi bắt buộc mà vẫn giữ nguyên tỉ số. Vận động viên không được trì hoãn để hồi phục, chỉ được nhận chỉ đạo khi cầu không trong cuộc, không rời sân khi chưa được trọng tài chính đồng ý và không làm hỏng cầu hay vi phạm tác phong đạo đức.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 2 (Mục 5): quy định thi đấu liên tục, quãng nghỉ, tạm dừng, chỉ đạo, rời sân và xử lí vi phạm tác phong đạo đức theo Điều 16.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 5), tr. 15–16",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "5",
+          "printed_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
     },
     {
       "id": "gd-kt-va-pl-controlling-and-curbing-inflation",
@@ -8829,6 +9835,39 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 3 (Mục 2): thực hành tự bảo vệ và ứng phó với bão, dông sét, lũ lụt và sạt lở đất.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 3): tìm hiểu và thực hiện các biện pháp ứng phó, giảm thiểu biến đổi khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ ứng phó dùng trong Chủ đề 3 và Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 3 (Mục 2): rèn luyện kĩ năng ứng phó với căng thẳng trong học tập và áp lực của cuộc sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -8875,6 +9914,54 @@
           "section": "3",
           "printed_pages": [
             35
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 3, Mục 2, tr. 17–20",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 3, tr. 40",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            40
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 3, Mục 2, tr. 20–21",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            20,
+            21
           ]
         }
       ],
@@ -9483,6 +10570,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục I.1): khái niệm pháp lí cơ bản về tội phạm làm nền tảng nhận diện các loại tội phạm và trách nhiệm phòng chống.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -9519,6 +10614,17 @@
           "section": "2",
           "printed_pages": [
             46
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục I.1), tr. 19",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            19
           ]
         }
       ],
@@ -10073,6 +11179,62 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-cryptographic-work",
+      "term_en": "cryptographic work",
+      "term_vi": "Công tác cơ yếu",
+      "term_vi_display": "Công tác cơ yếu",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A specially classified activity within the field of national security. Under the Law on Military Service, personnel performing cryptographic work who are not military or People's Public Security members are exempt from conscription call-up.",
+      "explanation_vi": "Hoạt động cơ mật đặc biệt thuộc lĩnh vực an ninh quốc gia. Theo Luật Nghĩa vụ quân sự, người làm công tác cơ yếu không phải là quân nhân hoặc Công an nhân dân thuộc diện được miễn gọi nhập ngũ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.3): một trong các trường hợp công dân được miễn gọi nhập ngũ theo Luật Nghĩa vụ quân sự.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bảng giải thích một số thuật ngữ: giải thích thuật ngữ xuất hiện lần đầu tại trang 13.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục I.3), tr. 13",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.3",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, Bảng giải thích một số thuật ngữ, tr. 67",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-cultivating-tolerance",
@@ -14191,6 +15353,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục Thông tin bổ sung): phân biệt khái niệm việc làm với nghề nghiệp.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -14226,6 +15396,17 @@
           "section": "2",
           "printed_pages": [
             32
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục Thông tin bổ sung), tr. 7",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            7
           ]
         }
       ],
@@ -14408,6 +15589,100 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "cong-nghe-endangered-and-rare-wild-forest-species",
+      "term_en": "endangered and rare wild forest species",
+      "term_vi": "Động vật, thực vật rừng hoang dã, quý hiếm",
+      "term_vi_display": "Động vật, thực vật rừng hoang dã, quý hiếm",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Forest animal and plant species of special economic, scientific, and environmental value that have small wild populations or face extinction risk and appear on the Government's list of endangered, precious, and rare forest species. Their conservation requires creating protected habitats such as reserves and national parks, banning illegal hunting, harvesting, transport, and trade, and enforcing the international convention on trade in endangered wild fauna and flora.",
+      "explanation_vi": "Các loài động vật, thực vật có giá trị đặc biệt về kinh tế, khoa học và môi trường, còn ít trong tự nhiên hoặc có nguy cơ tuyệt chủng, thuộc danh mục động vật, thực vật rừng nguy cấp, quý, hiếm do Chính phủ quy định. Việc kiểm soát suy giảm các loài này đòi hỏi xây dựng khu bảo tồn, vườn quốc gia, nghiêm cấm khai thác, săn bắt, vận chuyển, mua bán trái phép và thực thi công ước quốc tế liên quan.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 2 (Mục II.2d): Định nghĩa động vật, thực vật rừng hoang dã, quý hiếm và biện pháp kiểm soát suy thoái.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 6 (Mục II.2): Nêu yêu cầu tuân thủ quy định pháp luật và công ước quốc tế khi khai thác loài nguy cấp, quý, hiếm.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 6"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B2 (Mục II.2d), tr. 16",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "II.2d",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B6 (Mục II.2), tr. 33",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương III",
+          "lesson": "B6",
+          "section": "II.2",
+          "printed_pages": [
+            33
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
+      "id": "cong-nghe-engineering-and-technology-professions",
+      "term_en": "engineering and technology professions",
+      "term_vi": "Ngành nghề kĩ thuật, công nghệ",
+      "term_vi_display": "Ngành nghề kĩ thuật, công nghệ",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Occupations within the engineering and technology sectors across industry, agriculture, and fisheries that directly create material wealth, develop the economy, provide modern services, and conduct research to continuously improve products.",
+      "explanation_vi": "Nhóm ngành nghề thuộc lĩnh vực kĩ thuật và công nghệ hiện hữu trong sản xuất công nghiệp, nông nghiệp, thuỷ sản, trực tiếp tạo ra của cải, phát triển kinh tế, cung cấp dịch vụ nâng cao chất lượng sống và nghiên cứu cải tiến sản phẩm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 7 (Mục I): Khái quát vai trò và xu hướng thị trường lao động ngành nghề kĩ thuật, công nghệ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B7 (Mục I), tr. 39",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B7",
+          "section": "I",
+          "printed_pages": [
+            39
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "gd-kt-va-pl-enterprise",
       "term_en": "enterprise",
       "term_vi": "Doanh nghiệp",
@@ -14500,6 +15775,39 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): khái niệm pháp lí và vai trò của môi trường trong pháp luật bảo vệ môi trường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): thực hiện chiến dịch truyền thông bảo vệ môi trường thiên nhiên và giảm thiểu hiệu ứng nhà kính.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ môi trường dùng trong Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): khảo sát nguyên nhân ô nhiễm và tuyên truyền bảo vệ môi trường tại địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [
@@ -14572,6 +15880,56 @@
             70,
             71
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 24",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 46, 49–51",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            46,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
@@ -14594,6 +15952,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái tổn hại nghiêm trọng của môi trường cần phòng ngừa, ứng phó và khắc phục theo pháp luật.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -14619,6 +15986,17 @@
           "printed_pages": [
             138,
             139
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
           ]
         }
       ],
@@ -14691,6 +16069,33 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 28"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái biến đổi xấu của các thành phần môi trường do tự nhiên và chủ yếu từ hoạt động con người.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 14 (Mục II.1): Định nghĩa ô nhiễm môi trường và phân loại yếu tố vật lí, hoá học, vi sinh vật.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): thiết kế công cụ, tiến hành khảo sát nguyên nhân gây ô nhiễm môi trường và tuyên truyền phòng chống ô nhiễm tại địa bàn sinh sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [],
@@ -14837,6 +16242,42 @@
           "section": "2",
           "printed_pages": [
             186
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B14 (Mục II.1), tr. 70",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B14",
+          "section": "II.1",
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
           ]
         }
       ],
@@ -15850,6 +17291,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -15978,6 +17427,17 @@
           "printed_pages": [
             57
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
@@ -16065,6 +17525,44 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-exemption-from-military-conscription",
+      "term_en": "exemption from military conscription",
+      "term_vi": "Miễn gọi nhập ngũ",
+      "term_vi_display": "Miễn gọi nhập ngũ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A statutory exemption from call-up to active military service granted to specific citizen categories under the Law on Military Service, including children of martyrs or class-one war invalids, one brother of a martyr, one child of a class-two war invalid or of a sick soldier or Agent Orange victim with 81% or higher work-capacity loss, non-military/non-police cryptographic workers, and officials or youth volunteers deployed for 24 months or more to areas with especially difficult socio-economic conditions.",
+      "explanation_vi": "Chế độ miễn gọi nhập ngũ theo Luật Nghĩa vụ quân sự đối với con liệt sĩ, con thương binh hạng một, một anh hoặc em trai của liệt sĩ, một con của thương binh hạng hai, bệnh binh hoặc người nhiễm chất độc da cam suy giảm khả năng lao động từ 81% trở lên, người làm công tác cơ yếu không phải quân nhân hay Công an nhân dân, và cán bộ, công chức, viên chức, thanh niên xung phong công tác từ 24 tháng trở lên ở vùng đặc biệt khó khăn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.3): các trường hợp công dân được miễn gọi nhập ngũ phân biệt với diện tạm hoãn gọi nhập ngũ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục I.3), tr. 13–14",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.3",
+          "printed_pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-exercise-of-legal-rights",
@@ -16254,6 +17752,99 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-explosive",
+      "term_en": "explosive",
+      "term_vi": "Thuốc nổ",
+      "term_vi_display": "Thuốc nổ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A chemical substance, mixture, or explosive preparation manufactured and used to produce an explosive reaction (primarily detonating rather than burning) when subjected to a sufficiently strong external initiating impulse. Under Vietnam's legal classification, explosives consist of military explosives and industrial explosives.",
+      "explanation_vi": "Chế phẩm của chất nổ hoặc hoá chất, hỗn hợp chất được sản xuất, sử dụng nhằm tạo ra phản ứng nổ (thường nổ mà ít cháy) khi chịu tác động của xung kích thích từ bên ngoài đủ mạnh. Theo quy định pháp luật, thuốc nổ bao gồm thuốc nổ quân dụng và thuốc nổ dùng trong công nghiệp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 6 (Mục II.1a): khái niệm quân sự về thuốc nổ làm cơ sở tìm hiểu thuốc nổ TNT và C4.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1b): thành phần của vật liệu nổ chịu sự quản lí nghiêm ngặt của pháp luật.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B6 (Mục II.1a), tr. 42",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B6",
+          "section": "II.1a",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1b), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1b",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-explosive-accessory",
+      "term_en": "explosive accessory",
+      "term_vi": "Phụ kiện nổ",
+      "term_vi_display": "Phụ kiện nổ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Devices or articles containing explosives that generate an initial impulse to detonate an explosive charge, or specialized equipment containing explosives, including detonators, detonating cords, safety fuses, boosters, and specialized devices.",
+      "explanation_vi": "Các loại thiết bị, vật phẩm chứa thuốc nổ có tác dụng tạo xung kích thích ban đầu làm nổ khối thuốc nổ hoặc thiết bị chuyên dùng có chứa thuốc nổ, gồm kíp nổ, dây nổ, dây cháy chậm, mồi nổ và thiết bị chuyên dùng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1b): một trong hai bộ phận cấu thành vật liệu nổ trong pháp luật quản lí vũ khí, vật liệu nổ, công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1b), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1b",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-expressions-of-care-empathy-and-sharing",
@@ -20395,6 +21986,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdqp-va-an-high-lethality-knife",
+      "term_en": "high-lethality knife",
+      "term_vi": "Dao có tính sát thương",
+      "term_vi_display": "Dao có tính sát thương",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A sharp or pointed knife classified as a rudimentary weapon when used with the intent to commit a crime, cause public disorder, disturb public order, or resist agencies, organizations performing official duties, or law enforcement officers.",
+      "explanation_vi": "Dao sắc, dao nhọn thuộc nhóm vũ khí thô sơ khi được sử dụng với mục đích thực hiện hành vi phạm tội, gây rối, làm mất trật tự công cộng hoặc chống đối cơ quan, tổ chức thực hiện nhiệm vụ, người thi hành công vụ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): tiêu chí nhận diện dao có tính sát thương thuộc nhóm vũ khí thô sơ theo pháp luật quản lí vũ khí.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "gd-kt-va-pl-high-quality-vietnamese-goods",
       "term_en": "High-Quality Vietnamese Goods",
       "term_vi": "Hàng Việt Nam chất lượng cao",
@@ -20452,6 +22080,65 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-high-tech-crime",
+      "term_en": "high-tech crime",
+      "term_vi": "Tội phạm sử dụng công nghệ cao",
+      "term_vi_display": "Tội phạm sử dụng công nghệ cao",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A socially dangerous act committed by a criminally liable person who intentionally uses advanced information-technology knowledge, skills, tools, or equipment to unlawfully interfere with digital information stored, processed, or transmitted in computer systems, infringing information security and harming state, organizational, or individual interests, punishable under the Penal Code. Common offenses include online fraud, online gambling, cyber-prostitution brokering, online trafficking of people or prohibited goods, distributing malware, and unauthorized intrusion into computer or telecommunications networks.",
+      "explanation_vi": "Hành vi nguy hiểm cho xã hội do người có năng lực trách nhiệm hình sự cố ý sử dụng tri thức, kĩ năng, công cụ, phương tiện công nghệ thông tin ở trình độ cao tác động trái pháp luật đến thông tin số được lưu trữ, xử lí, truyền tải trong hệ thống máy tính, xâm phạm trật tự an toàn thông tin, gây tổn hại lợi ích của Nhà nước, tổ chức, cá nhân và phải bị xử lí hình sự theo Bộ luật Hình sự. Các hành vi phổ biến gồm lừa đảo chiếm đoạt tài sản, đánh bạc, môi giới mại dâm, mua bán người hoặc hàng cấm trên không gian mạng, phát tán chương trình tin học gây hại và xâm nhập trái phép mạng máy tính, viễn thông.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục II.1, Mục II.2, Mục II.3): khái niệm, các hành vi phổ biến và quy định pháp luật nghiêm cấm về tội phạm sử dụng công nghệ cao.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục II.1), tr. 20",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "II.1",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục II.2), tr. 20",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "II.2",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục II.3), tr. 21",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "II.3",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-homeland",
@@ -21027,6 +22714,43 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "gdqp-va-an-hunting-gun",
+      "term_en": "hunting gun",
+      "term_vi": "Súng săn",
+      "term_vi_display": "Súng săn",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A long-barreled weapon manufactured manually or industrially for hunting purposes, including flintlock or percussion-cap guns and the ammunition used for them.",
+      "explanation_vi": "Loại vũ khí nòng dài được sản xuất thủ công hoặc công nghiệp dùng cho mục đích săn bắn, bao gồm súng kíp và đạn sử dụng cho loại súng này vào mục đích săn bắn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): một trong bốn nhóm vũ khí thuộc phạm vi điều chỉnh của pháp luật quản lí vũ khí.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "gd-kt-va-pl-hyperinflation",
       "term_en": "hyperinflation",
       "term_vi": "Siêu lạm phát",
@@ -21156,6 +22880,54 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-illegal-gambling",
+      "term_en": "illegal gambling",
+      "term_vi": "Tệ nạn cờ bạc",
+      "term_vi_display": "Tệ nạn cờ bạc",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A social evil encompassing acts that exploit games or entertainment to wager and compete for money or goods without authorization from competent state agencies. Prohibited forms include illegal lottery betting, football betting, organizing gambling, and hosting gambling dens.",
+      "explanation_vi": "Tệ nạn xã hội gồm các hành vi lợi dụng hình thức vui chơi, giải trí để cá cược, sát phạt nhau bằng tiền hoặc hiện vật mà không được cơ quan nhà nước có thẩm quyền cho phép. Pháp luật nghiêm cấm đánh bạc trái phép (mua bán số lô, số đề, cá độ bóng đá,...), tổ chức đánh bạc và gá bạc.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục III.2, Mục III.3): nhận diện các hình thức tệ nạn cờ bạc và quy định pháp luật nghiêm cấm.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.2), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.2",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.3), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.3",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "tin-hoc-illegal-unethical-and-uncivil-behaviors-in-the-digital-environment",
@@ -24621,6 +26393,56 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "cong-nghe-labor-demand",
+      "term_en": "labor demand",
+      "term_vi": "Cầu lao động",
+      "term_vi_display": "Cầu lao động (Nhu cầu lao động)",
+      "aliases_vi": [
+        "Nhu cầu lao động"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The demand for labor power of a nation, locality, industry, or enterprise within a given period, reflecting employers' capacity to hire workers and expressed through available jobs and job-creation potential.",
+      "explanation_vi": "Nhu cầu về sức lao động của một quốc gia, địa phương, ngành hay tổ chức, doanh nghiệp trong một thời kì nhất định, phản ánh khả năng thuê mướn nhân lực của người sử dụng lao động thông qua số việc làm và khả năng tạo việc làm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục II) và Bảng giải thích thuật ngữ: yếu tố nhu cầu lao động tác động đến thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục II), tr. 18",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "II",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "gd-kt-va-pl-labor-market",
       "term_en": "labor market",
       "term_vi": "Thị trường lao động",
@@ -24654,6 +26476,42 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I và III): khái niệm thị trường lao động và vai trò trong định hướng nghề nghiệp kĩ thuật, công nghệ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 8 (Hoạt động 4): sưu tầm tài liệu về xu hướng phát triển nghề và yêu cầu tuyển dụng của thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 8"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 8 (Hoạt động 8): thu thập và phân tích thông tin cơ bản về nhu cầu sử dụng của thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 8"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Bảng giải thích thuật ngữ (mục giải thích cho tr. 66, 67, 73, 74): định nghĩa khái niệm thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -24714,9 +26572,102 @@
           "printed_pages": [
             32
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục III), tr. 19–20",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "III",
+          "printed_pages": [
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 8, tr. 60",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            60
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 8, tr. 73",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Một số thuật ngữ dùng trong sách, tr. 91",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            91
+          ]
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "cong-nghe-labor-power-commodity",
+      "term_en": "labor power commodity",
+      "term_vi": "Hàng hoá sức lao động",
+      "term_vi_display": "Hàng hoá sức lao động",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The entirety of a human being's physical and mental capacities deployed during the labor process and exchanged in the labor market.",
+      "explanation_vi": "Toàn bộ thể lực và trí lực của con người được vận dụng trong quá trình lao động và đem trao đổi trên thị trường lao động.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I): đối tượng trao đổi đặc thù trong thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "gd-kt-va-pl-labor-recruitment-trends",
@@ -24773,6 +26724,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): xác định giới hạn lãnh thổ đất liền của nước Cộng hoà xã hội chủ nghĩa Việt Nam theo Luật Biên giới quốc gia năm 2003.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -24798,6 +26758,17 @@
           "section": "2",
           "printed_pages": [
             118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -24961,6 +26932,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdqp-va-an-law-on-drug-prevention-and-control",
+      "term_en": "Law on Drug Prevention and Control",
+      "term_vi": "Luật Phòng, chống ma tuý",
+      "term_vi_display": "Luật Phòng, chống ma tuý",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Vietnamese Law No. 120/2025/QH15 enacted on December 10, 2025, comprising 8 chapters and 56 articles governing drug prevention and control, management of illegal drug users, drug rehabilitation, responsibilities of individuals, families, agencies, and organizations, state management, and international cooperation.",
+      "explanation_vi": "Văn bản luật số 120/2025/QH15 ban hành ngày 10/12/2025 gồm 8 chương, 56 điều, quy định về phòng, chống ma tuý, quản lí người sử dụng trái phép chất ma tuý, cai nghiện ma tuý, trách nhiệm của cá nhân, gia đình, cơ quan, tổ chức, quản lí nhà nước và hợp tác quốc tế về phòng, chống ma tuý.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 3 (Mục I.2): văn bản pháp luật chuyên ngành điều chỉnh công tác phòng, chống ma tuý ở Việt Nam.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B3 (Mục I.2), tr. 17",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B3",
+          "section": "I.2",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "gd-kt-va-pl-law-on-environmental-protection-2020",
       "term_en": "Law on Environmental Protection 2020",
       "term_vi": "Luật Bảo vệ môi trường năm 2020",
@@ -25077,6 +27085,92 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-law-on-national-borders",
+      "term_en": "Law on National Borders",
+      "term_vi": "Luật Biên giới quốc gia",
+      "term_vi_display": "Luật Biên giới quốc gia",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A Vietnamese statute enacted in 2003 (consolidated under Document No. 26/VBHN-VPQH dated December 7, 2020) regulating national borders, the legal regime governing national borders, and the construction, management, and protection of national borders and border areas.",
+      "explanation_vi": "Văn bản luật năm 2003 (Văn bản hợp nhất số 26/VBHN-VPQH ngày 07/12/2020) quy định về biên giới quốc gia, chế độ pháp lí về biên giới quốc gia và việc xây dựng, quản lí, bảo vệ biên giới quốc gia cùng khu vực biên giới.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 2 (Mục Em có biết): giới thiệu văn bản pháp luật về quản lí, bảo vệ biên giới quốc gia.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B2 (Mục Em có biết), tr. 14",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-law-on-the-people-s-public-security-force",
+      "term_en": "Law on the People's Public Security Force",
+      "term_vi": "Luật Công an nhân dân",
+      "term_vi_display": "Luật Công an nhân dân",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A Vietnamese statute enacted in 2018 (consolidated under Document No. 139/VBHN-VPQH dated September 5, 2025), comprising 7 chapters and 46 articles regulating the position, ranks (company, field, and general grades), duties, responsibilities, selection criteria, training, and recruitment into the Vietnam People's Public Security.",
+      "explanation_vi": "Văn bản luật năm 2018 (Văn bản hợp nhất số 139/VBHN-VPQH ngày 05/9/2025) gồm 7 chương, 46 điều, quy định về vị trí, cấp bậc hàm cấp Uý, cấp Tá, cấp Tướng, nghĩa vụ, trách nhiệm, tiêu chuẩn tuyển chọn đào tạo và nguồn tuyển bổ sung sĩ quan Công an nhân dân Việt Nam.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 2 (Mục I.2, Mục II.1): tìm hiểu quy định pháp luật và định hướng phấn đấu trở thành sĩ quan Công an nhân dân.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B2 (Mục I.2), tr. 13–14",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.2",
+          "printed_pages": [
+            13,
+            14
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B2 (Mục II.1), tr. 14",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "II.1",
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-leadership-competency",
@@ -27061,6 +29155,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2, Mục III.2): ranh giới phía ngoài lãnh hải xác định biên giới trên biển của Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -27086,6 +29188,28 @@
           "section": "2",
           "printed_pages": [
             118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -27123,6 +29247,15 @@
             "Giáo dục Kinh tế và Pháp luật"
           ],
           "grade": 10,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I) và Bảng giải thích thuật ngữ: khái niệm nền tảng để dẫn nhập vào thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 9,
           "lesson_ref": "Bài 3"
         }
       ],
@@ -27192,6 +29325,28 @@
           "section": "1",
           "printed_pages": [
             18
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
           ]
         }
       ],
@@ -28148,6 +30303,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 2 (Mục I.1): bản chất, hình thức thực hiện và các trường hợp được công nhận hoàn thành nghĩa vụ quân sự tại ngũ trong thời bình.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -28184,9 +30347,57 @@
           "printed_pages": [
             104
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B2 (Mục I.1), tr. 11",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            11
+          ]
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-military-weapon",
+      "term_en": "military weapon",
+      "term_vi": "Vũ khí quân dụng",
+      "term_vi_display": "Vũ khí quân dụng",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Weapons lawfully manufactured or homemade according to technical standards that can inflict casualties or destroy targets for military and national defense purposes and are issued to armed forces or competent authorities, including small arms, heavy weapons, bombs, mines, grenades, torpedoes, naval mines, and homemade firearms.",
+      "explanation_vi": "Các loại vũ khí được chế tạo, sản xuất hợp pháp hoặc tự chế theo tiêu chuẩn kĩ thuật, có khả năng gây sát thương, phá huỷ mục tiêu, phục vụ mục đích quân sự, quốc phòng và trang bị cho lực lượng vũ trang hoặc lực lượng chức năng, gồm súng cầm tay, vũ khí hạng nặng, bom, mìn, lựu đạn, ngư lôi, thuỷ lôi và súng tự chế.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): phân loại vũ khí quân dụng trong pháp luật về quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 46",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            46
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-minor-worker",
@@ -29065,6 +31276,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdqp-va-an-narcotic-precursor",
+      "term_en": "narcotic precursor",
+      "term_vi": "Tiền chất ma tuý",
+      "term_vi_display": "Tiền chất ma tuý",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An indispensable chemical substance used in the preparation or manufacture of narcotic substances, listed in the official list of drug precursors promulgated by the Government.",
+      "explanation_vi": "Hoá chất không thể thiếu trong quá trình điều chế, sản xuất chất ma tuý, được quy định trong danh mục tiền chất ma tuý do Chính phủ ban hành.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 3 (Mục I.1): phân biệt tiền chất ma tuý với chất ma tuý theo quy định pháp luật.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B3 (Mục I.1), tr. 17",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "dia-li-nation",
       "term_en": "nation",
       "term_vi": "Dân tộc",
@@ -29322,6 +31570,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): khái niệm tổng quát về biên giới quốc gia và bốn bộ phận hợp thành.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -29370,6 +31626,17 @@
           "section": "2",
           "printed_pages": [
             119
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -29521,6 +31788,15 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 5 (Mục I.1): khái niệm nền tảng định hướng nhiệm vụ bảo vệ Tổ quốc của Đảng, Nhà nước, lực lượng vũ trang và công dân.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 5"
         }
       ],
       "disambiguation_notes": [],
@@ -29557,6 +31833,17 @@
           "section": "1.a",
           "printed_pages": [
             104
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B5 (Mục I.1), tr. 27",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B5",
+          "section": "I.1",
+          "printed_pages": [
+            27
           ]
         }
       ],
@@ -31725,6 +34012,38 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 4 (Mục 2): tìm hiểu biểu hiện và xây dựng kế hoạch rèn luyện tính kiên trì, chăm chỉ.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ kiên trì dùng trong Chủ đề 4.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 9 (Mục 2): lập kế hoạch rèn luyện độ bền và tính kiên trì trong công việc theo định hướng nghề nghiệp.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 8: đề xuất biện pháp rèn luyện tính kiên trì theo yêu cầu của nghề quan tâm.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 8"
         }
       ],
       "disambiguation_notes": [],
@@ -31772,9 +34091,132 @@
           "printed_pages": [
             15
           ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 4, Mục 2, tr. 28–29",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 4",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            28,
+            29
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 9, Mục 2, tr. 66, 68",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            66,
+            68
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 8, tr. 51",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            51
+          ]
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdtc-persistent-offense",
+      "term_en": "persistent offense",
+      "term_vi": "Vi phạm liên tục",
+      "term_vi_display": "Vi phạm liên tục",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "A disciplinary misconduct classification under badminton Law 16 occurring when a side commits two fault-level offenses after a prior warning. In cases of persistent offense or flagrant misconduct, the umpire faults the offending side and reports immediately to the referee, who holds authority to disqualify them.",
+      "explanation_vi": "Trạng thái tái phạm trong luật thi đấu cầu lông (Điều 16) xảy ra khi một bên bị phạt hai lỗi tác phong sau khi trước đó đã bị cảnh cáo. Khi xảy ra vi phạm liên tục hoặc vi phạm hiển nhiên, trọng tài chính phạt lỗi bên vi phạm và báo cáo ngay tổng trọng tài để xem xét truất quyền thi đấu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 2 (Mục 5): mức độ xử lí vi phạm tác phong đạo đức theo Điều 16 luật thi đấu cầu lông.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 5), tr. 16",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "5",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
+      "id": "hdtn-va-hn-personal-budget",
+      "term_en": "personal budget",
+      "term_vi": "Ngân sách cá nhân",
+      "term_vi_display": "Ngân sách cá nhân",
+      "aliases_vi": [],
+      "origin_discipline": "Hoạt động trải nghiệm, hướng nghiệp",
+      "explanation_en": "A personal financial plan that balances income and expenditure rationally over a set period. Constructing it entails identifying potential income sources, allocating funds for essential needs, personal hobbies, gifts or charity, and setting aside planned savings.",
+      "explanation_vi": "Bản kế hoạch quản lí tài chính của cá nhân nhằm cân đối thu – chi một cách hợp lí. Xây dựng ngân sách cá nhân gồm xác định các khoản thu có thể có, dự kiến các khoản chi cho nhu cầu thiết yếu, sở thích cá nhân, các khoản cho, tặng hoặc từ thiện và dự kiến số tiền tiết kiệm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 4 (Mục 2): tìm hiểu cách xây dựng và thực hiện ngân sách cá nhân hợp lí gồm các khoản thu, chi, tiết kiệm, cho, tặng.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 4, Mục 2, tr. 22, 24–26",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 4",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            22,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-HDTN-va-HN.md"
     },
     {
       "id": "gd-kt-va-pl-personal-expense-items",
@@ -31911,6 +34353,30 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 3 (Hoạt động 4, Hoạt động 7): phân loại, tìm hiểu quy trình lập và xây dựng kế hoạch tài chính cá nhân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 18–19, 22–25): định nghĩa khái niệm kế hoạch tài chính cá nhân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 11, Chủ đề 3 (Hoạt động 5, Hoạt động 10): xác định trở ngại và thực hiện kế hoạch tài chính cá nhân hợp lí qua ghi chép, điều chỉnh thu–chi.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -31946,6 +34412,42 @@
           "section": "1",
           "printed_pages": [
             62
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 3, tr. 22–24",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 11 KNTT, Chủ đề 3, tr. 23, 26",
+          "book": "SGK HĐTN-HN 11 KNTT",
+          "unit": "hdtn_11",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            23,
+            26
           ]
         }
       ],
@@ -34556,6 +37058,64 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "mi-thuat-product-design-process",
+      "term_en": "product design process",
+      "term_vi": "Quy trình thiết kế sản phẩm",
+      "term_vi_display": "Quy trình thiết kế sản phẩm",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "The structured sequence of steps an industrial designer follows from concept to production readiness, including researching users and market conditions, generating ideas and sketching (2D and 3D), detailing specifications and ISO technical drawings, fabricating physical models or prototypes, testing and evaluating usability and aesthetics, and finalizing the design.",
+      "explanation_vi": "Chuỗi các bước và giai đoạn cơ bản nhà thiết kế thực hiện để đưa sản phẩm từ ý tưởng đến hoàn thiện sản xuất, bao gồm khảo sát người dùng và thị trường, tìm ý tưởng và vẽ phác thảo, thiết kế chi tiết và lập bản vẽ kĩ thuật, bản vẽ 3D, chế thử hoặc gia công mô hình, kiểm định dùng thử và hoàn thiện thiết kế.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): hệ thống hoá năm bước cơ bản hoạ sĩ thiết kế công nghiệp thực hiện khi thiết kế sản phẩm.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích năm giai đoạn thiết kế sản phẩm tạo dáng công nghiệp từ khảo sát thị trường đến gia công mô hình.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT, B1 (Mục Em có biết), tr. 15",
+          "book": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 11–13",
+          "book": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "gd-kt-va-pl-production-activity",
       "term_en": "production activity",
       "term_vi": "Hoạt động sản xuất",
@@ -34633,6 +37193,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích mục tiêu đảm bảo tối ưu chi phí sản xuất trong thiết kế sản phẩm tạo dáng công nghiệp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -34658,6 +37226,17 @@
           "printed_pages": [
             152,
             153
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 9",
+          "book": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -35046,6 +37625,54 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-prostitution",
+      "term_en": "prostitution",
+      "term_vi": "Tệ nạn mại dâm",
+      "term_vi_display": "Tệ nạn mại dâm",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A social evil involving acts aimed at performing commercialized sexual services outside marriage in exchange for a specified material value. Vietnamese law strictly prohibits selling or buying sexual services, harboring, organizing, coercing, brokering, and protecting prostitution.",
+      "explanation_vi": "Tệ nạn xã hội gồm các hành vi nhằm thực hiện dịch vụ quan hệ tình dục có tính chất mua bán trên cơ sở một giá trị vật chất nhất định ngoài phạm vi hôn nhân. Pháp luật nghiêm cấm bán dâm, mua dâm, chứa mại dâm, tổ chức hoạt động mại dâm, cưỡng bức bán dâm, môi giới và bảo kê mại dâm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục III.2, Mục III.3): nhận diện các hành vi thuộc tệ nạn mại dâm và quy định pháp luật nghiêm cấm.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.2), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.2",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.3), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.3",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-protecting-peace",
@@ -35836,6 +38463,82 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdtc-red-card",
+      "term_en": "red card",
+      "term_vi": "Thẻ đỏ",
+      "term_vi_display": "Thẻ đỏ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "A disciplinary card held aloft by the referee facing an offender to send off a player, substitute, or substituted player—requiring them to leave the technical area and pitch perimeter. It is issued for serious foul play, violent conduct, spitting, denying a goal or obvious goal-scoring opportunity by deliberate handball or foul, offensive or abusive language or gestures, or receiving a second yellow card in the same match.",
+      "explanation_vi": "Thẻ phạt do trọng tài giơ cao khi đứng đối diện người vi phạm để truất quyền thi đấu đối với cầu thủ, cầu thủ dự bị hoặc cầu thủ đã bị thay thế và buộc họ rời khỏi khu vực kĩ thuật cùng khu vực sát sân. Thẻ đỏ áp dụng cho các lỗi phạm lỗi nghiêm trọng, hành vi bạo lực, nhổ nước bọt, cố tình dùng tay hoặc phạm lỗi ngăn cản bàn thắng hay cơ hội ghi bàn rõ ràng, xúc phạm lăng mạ đối phương hoặc nhận thẻ vàng thứ hai trong trận.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 2 (Mục 4.c): bảy lỗi bị truất quyền thi đấu bằng thẻ đỏ theo Điều 12 Luật Bóng đá.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 2 (Mục 2.a): kí hiệu giơ thẻ đỏ của trọng tài trong điều hành trận đấu.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 2 (Mục 4.i): nghi thức và điều kiện phạt thẻ đỏ trong xử lí lỗi tác phong đạo đức môn Cầu lông.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần hai, Chủ đề 1, B2 (Mục 4.c), tr. 16–17",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "4.c",
+          "printed_pages": [
+            16,
+            17
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng đá KNTT, Phần hai, Chủ đề 1, B2 (Mục 2.a), tr. 25",
+          "book": "SGK GDTC 12 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "2.a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Cầu lông KNTT, Phần hai, Chủ đề 1, B2 (Mục 4.i), tr. 22",
+          "book": "SGK GDTC 12 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "4.i",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
     },
     {
       "id": "gd-kt-va-pl-regional-economic-integration",
@@ -36946,6 +39649,54 @@
           ],
           "grade": 6,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 3 (Mục 1): nhận diện biểu hiện sống có trách nhiệm và lập kế hoạch thực hiện cam kết đề ra.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 9 (Mục 2): tự đánh giá việc rèn luyện phẩm chất trách nhiệm theo yêu cầu của người lao động hiện đại.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 3 (Mục 1): xác định cách thức và thực hành hoàn thành có trách nhiệm các nhiệm vụ được giao.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 9 (Mục 2): rèn luyện và tự đánh giá phẩm chất trách nhiệm trong kế hoạch phát triển bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 3 (Hoạt động 1): tìm hiểu biểu hiện của người có trách nhiệm trong công việc và trong hỗ trợ người khác.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 12, Chủ đề 3 (Hoạt động 1): nhận diện và xác định các biểu hiện của tinh thần trách nhiệm trong đời sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -36959,6 +39710,77 @@
           "section": null,
           "printed_pages": [
             59
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 3, Mục 1, tr. 22–24",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 9, Mục 2, tr. 69",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            69
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 3, Mục 1, tr. 17–19",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 9, Mục 2, tr. 58–59",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            58,
+            59
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 3, tr. 20",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 12 KNTT, Chủ đề 3, tr. 26",
+          "book": "SGK HĐTN-HN 12 KNTT",
+          "unit": "hdtn_12",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            26
           ]
         }
       ],
@@ -38991,6 +41813,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "gdqp-va-an-rudimentary-weapon",
+      "term_en": "rudimentary weapon",
+      "term_vi": "Vũ khí thô sơ",
+      "term_vi_display": "Vũ khí thô sơ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A weapon with a simple structure and operating principle manufactured manually or industrially, including swords, spears, halberds, lances, daggers, bayonets, sabers, machetes, batons, brass knuckles, maces, bows, crossbows, darts, and high-lethality knives used for committing crimes, causing public disorder, or resisting official duty.",
+      "explanation_vi": "Loại vũ khí có cấu tạo và nguyên lí hoạt động đơn giản được chế tạo thủ công hoặc công nghiệp, gồm kiếm, giáo, mác, thương, dao găm, lưỡi lê, đao, mã tấu, côn, quả đấm, quả chuỳ, cung, nỏ, phi và dao có tính sát thương dùng để phạm tội, gây rối trật tự công cộng hoặc chống đối cơ quan, tổ chức, người thi hành công vụ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): phân loại vũ khí thô sơ trong pháp luật về quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "gd-kt-va-pl-rule-of-72",
       "term_en": "Rule of 72",
       "term_vi": "Quy tắc 72",
@@ -39798,6 +42657,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Chủ đề 9 (Hoạt động 1) và Chủ đề 10 (Hoạt động 3): nhận diện và phân loại các nghề thuộc nhóm hoạt động dịch vụ ở địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 9"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 10, Bảng giải thích thuật ngữ (mục giải thích cho tr. 55–57, 59, 63): định nghĩa khái niệm dịch vụ.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -39825,6 +42700,39 @@
           "printed_pages": [
             152,
             153
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 9, tr. 57",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            57
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Chủ đề 10, tr. 63",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": "Chủ đề 10",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 10 KNTT, Một số thuật ngữ dùng trong sách, tr. 73",
+          "book": "SGK HĐTN-HN 10 KNTT",
+          "unit": "hdtn_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            73
           ]
         }
       ],
@@ -41544,6 +44452,14 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục III.1): khái niệm chung về tệ nạn xã hội và cơ sở phân loại các tệ nạn phổ biến ở Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -41590,6 +44506,17 @@
           "section": "4",
           "printed_pages": [
             54
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.1), tr. 21",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.1",
+          "printed_pages": [
+            21
           ]
         }
       ],
@@ -42304,6 +45231,43 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-sporting-weapon",
+      "term_en": "sporting weapon",
+      "term_vi": "Vũ khí thể thao",
+      "term_vi_display": "Vũ khí thể thao",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Weapons manufactured manually or industrially for sports training and competition, including air rifles, cartridge-firing sporting rifles, air pistols, cartridge-firing sporting pistols, paintball guns, and clay-pigeon shotguns.",
+      "explanation_vi": "Các loại vũ khí được chế tạo thủ công hoặc công nghiệp sử dụng để luyện tập, thi đấu thể thao, gồm súng trường hơi, súng trường bắn đạn nổ, súng ngắn hơi, súng ngắn bắn đạn nổ, súng thể thao bắn đạn sơn và súng bắn đĩa bay.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): một trong bốn nhóm vũ khí theo pháp luật quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-standing-committee-of-the-national-assembly",
@@ -43580,6 +46544,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục II.1): đặc điểm đối tượng lao động trong lĩnh vực kĩ thuật, công nghệ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -43607,6 +46579,17 @@
           "printed_pages": [
             153,
             154
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục II.1), tr. 8",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.1",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -43669,6 +46652,54 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-superstition",
+      "term_en": "superstition",
+      "term_vi": "Tệ nạn mê tín dị đoan",
+      "term_vi_display": "Tệ nạn mê tín dị đoan",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A social evil comprising behaviors expressing excessive, blind belief in unreal mystical phenomena that produce abnormal reasoning, fanatical conduct, and actions contrary to social norms and natural laws. Vietnamese law strictly prohibits both engaging in and practicing superstitious activities for profit, such as fortune-telling, spirit mediumship, spell-casting, misfortune-warding rituals, and exorcism.",
+      "explanation_vi": "Tệ nạn xã hội gồm các hành vi biểu hiện thái quá lòng tin mù quáng vào những điều huyền bí không có thật, dẫn đến suy đoán khác thường, ứng xử cuồng tín và hành động trái chuẩn mực xã hội, không phù hợp quy luật tự nhiên. Pháp luật nghiêm cấm hoạt động mê tín dị đoan và hành nghề mê tín dị đoan để kiếm tiền như bói toán, đồng bóng, yểm bùa, cúng giải hạn và cúng trừ tà ma.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 3 (Mục III.2, Mục III.3): nhận diện các hành vi mê tín dị đoan và quy định pháp luật nghiêm cấm.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.2), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.2",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B3 (Mục III.3), tr. 22",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B3",
+          "section": "III.3",
+          "printed_pages": [
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-supervision-of-judicial-activities",
@@ -43825,6 +46856,43 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-support-tool",
+      "term_en": "support tool",
+      "term_vi": "Công cụ hỗ trợ",
+      "term_vi_display": "Công cụ hỗ trợ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Equipment or service animals used in official law-enforcement or security duties to restrain or prevent law violators from resisting or fleeing, protect officers and guards, or give emergency signals. Examples include stun guns, tear gas, batons, body armor, knife-catching gloves, anesthetics, magnetic/laser devices, nets, line-throwing guns, and trained military or police animals such as horses and service dogs.",
+      "explanation_vi": "Phương tiện hoặc động vật nghiệp vụ được sử dụng để thi hành công vụ, thực hiện nhiệm vụ bảo vệ nhằm hạn chế, ngăn chặn người vi phạm pháp luật chống trả, trốn chạy, bảo vệ người thi hành công vụ hoặc báo hiệu khẩn cấp. Công cụ hỗ trợ gồm súng bắn điện, hơi ngạt, dùi cui, áo giáp, găng tay bắt dao, chất gây mê, từ trường, laser, lưới, súng phóng dây mồi và động vật nghiệp vụ như ngựa, chó nghiệp vụ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1c): khái niệm và phân loại công cụ hỗ trợ trong pháp luật về quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1c), tr. 47",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1c",
+          "printed_pages": [
+            47
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-supreme-oversight-function-of-the-national-assembly",
@@ -44090,6 +47158,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 19 (Mục I.6): Định nghĩa phát triển bền vững và yêu cầu bảo vệ môi trường trong thiết kế kĩ thuật.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 19"
         }
       ],
       "disambiguation_notes": [
@@ -44271,6 +47347,17 @@
           "section": "3",
           "printed_pages": [
             16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.6), tr. 112",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương III",
+          "lesson": "B19",
+          "section": "I.6",
+          "printed_pages": [
+            112
           ]
         }
       ],
@@ -45074,6 +48161,102 @@
       "markdown_file": "Tu-dien-Hoa-hoc.md"
     },
     {
+      "id": "mi-thuat-toy-design",
+      "term_en": "toy design",
+      "term_vi": "Thiết kế đồ chơi",
+      "term_vi_display": "Thiết kế đồ chơi (thiết kế đồ chơi cho trẻ em)",
+      "aliases_vi": [
+        "thiết kế đồ chơi cho trẻ em"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A branch of industrial design creating entertaining and educational play objects for children across age groups using safe, non-toxic materials such as clay, plastic, rubber, wood, metal, or found materials. Designers align styling, size, and bright colors with child psychology, cultural morals, and strict safety rules while avoiding violent themes and minimizing potential hazards.",
+      "explanation_vi": "Lĩnh vực thuộc ngành thiết kế công nghiệp sáng tạo những món đồ chơi phục vụ mục đích giải trí và giáo dục cho trẻ em ở các độ tuổi khác nhau từ chất liệu an toàn như đất sét, nhựa, cao su, gỗ, kim loại hoặc vật liệu sẵn có. Công việc thiết kế tuân thủ quy tắc an toàn, phù hợp tâm sinh lí lứa tuổi và thuần phong mĩ tục, không mang tính bạo lực và hạn chế tối đa nguy hiểm tiềm tàng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 6 (Mục Em có biết): tìm hiểu nội dung công việc và nguyên tắc an toàn của lĩnh vực thiết kế đồ chơi.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): tìm hiểu thiết kế đồ chơi là một lĩnh vực cơ bản của ngành Thiết kế công nghiệp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Khám phá): định nghĩa thiết kế đồ chơi cho trẻ em gắn với mục đích giải trí, giáo dục và quy tắc an toàn.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Em có biết): lưu ý các yêu cầu đạo đức, tâm sinh lí lứa tuổi, thẩm mĩ màu sắc và phòng ngừa nguy hiểm trong thiết kế đồ chơi.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 3, B6 (Mục Em có biết), tr. 27",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 3",
+          "lesson": "B6",
+          "section": "Em có biết",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT, B1 (Mục Khám phá), tr. 7",
+          "book": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT, B2 (Mục Em có biết), tr. 29",
+          "book": "SGK Mĩ thuật 10 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            29
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "gd-kt-va-pl-trade-credit",
       "term_en": "trade credit",
       "term_vi": "Tín dụng thương mại",
@@ -45345,6 +48528,44 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-traffic-order-and-safety-law-violation",
+      "term_en": "traffic order and safety law violation",
+      "term_vi": "Vi phạm pháp luật về trật tự an toàn giao thông",
+      "term_vi_display": "Vi phạm pháp luật về trật tự an toàn giao thông",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An unlawful, culpable act committed by a person possessing legal capacity, as defined by traffic order and safety laws. Identifying such a violation requires four indicators: an observable act, contrariety to traffic law, fault of the actor, and legal capacity (statutory age of legal responsibility, absence of mental illness, and ability to perceive consequences).",
+      "explanation_vi": "Hành vi trái pháp luật, có lỗi của người có năng lực thực hiện hành vi, được quy định bởi pháp luật về trật tự an toàn giao thông. Dấu hiệu xác định gồm hành vi nhận biết được, trái quy định pháp luật về trật tự an toàn giao thông, có lỗi của người thực hiện và chủ thể đạt độ tuổi chịu trách nhiệm pháp lí, không mắc bệnh tâm thần, có khả năng nhận thức hậu quả.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 4 (Mục I.2): bốn dấu hiệu pháp lí để nhận diện hành vi vi phạm pháp luật về trật tự an toàn giao thông.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B4 (Mục I.2), tr. 21–22",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.2",
+          "printed_pages": [
+            21,
+            22
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "gd-kt-va-pl-transparency-principle",
@@ -45717,6 +48938,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): một trong bốn bộ phận của biên giới quốc gia xác định giới hạn lãnh thổ trong lòng đất.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -45742,6 +48972,17 @@
           "section": "2",
           "printed_pages": [
             118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -46399,6 +49640,43 @@
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
+      "id": "hdtn-va-hn-upholding-rules-and-laws",
+      "term_en": "upholding rules and laws",
+      "term_vi": "Bảo vệ nội quy, pháp luật",
+      "term_vi_display": "Bảo vệ nội quy, pháp luật",
+      "aliases_vi": [],
+      "origin_discipline": "Hoạt động trải nghiệm, hướng nghiệp",
+      "explanation_en": "A civic quality demonstrated by actively criticizing behaviors that violate collective regulations or statutory laws.",
+      "explanation_vi": "Phẩm chất công dân thể hiện ở thái độ chủ động phê phán những hành vi trái với quy định của nội quy tập thể và pháp luật.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 9: tự đánh giá mức độ biểu hiện phẩm chất bảo vệ nội quy, pháp luật liên quan đến hoạt động nghề nghiệp.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 9"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 9, tr. 62",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 9",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            62
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-HDTN-va-HN.md"
+    },
+    {
       "id": "gd-kt-va-pl-value-of-compassion",
       "term_en": "value of compassion",
       "term_vi": "Giá trị của tình yêu thương con người",
@@ -46809,6 +50087,15 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục II, Mục Ghi nhớ): cơ sở pháp lí bảo đảm hoạt động an toàn, đúng pháp luật và bảo vệ chủ quyền trên không gian mạng.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -46845,6 +50132,29 @@
           "printed_pages": [
             18,
             19
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục II), tr. 32–33",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "II",
+          "printed_pages": [
+            32,
+            33
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục Ghi nhớ), tr. 35",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "Ghi nhớ",
+          "printed_pages": [
+            35
           ]
         }
       ],
@@ -47619,6 +50929,15 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 7 (Mục I.1a): khái niệm và bốn nhóm vũ khí theo pháp luật quản lí vũ khí, vật liệu nổ và công cụ hỗ trợ.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [],
@@ -47654,6 +50973,17 @@
           "section": "1",
           "printed_pages": [
             53
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B7 (Mục I.1a), tr. 46",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.1a",
+          "printed_pages": [
+            46
           ]
         }
       ],

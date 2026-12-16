@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Địa lí",
-    "generated_at": "2026-11-23T01:19:47Z",
+    "generated_at": "2026-12-09T08:39:49Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,20 +23,24 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 1747,
+      "entries": 1787,
       "by_origin_discipline": {
-        "Giáo dục Kinh tế và Pháp luật": 24,
+        "Công nghệ": 15,
+        "Giáo dục Kinh tế và Pháp luật": 26,
+        "Giáo dục Quốc phòng và An ninh": 15,
+        "Giáo dục thể chất": 4,
         "Hóa học": 2,
         "Lịch sử": 589,
+        "Mĩ thuật": 2,
         "Sinh học": 14,
         "Tin học": 9,
-        "Tiếng Anh": 33,
+        "Tiếng Anh": 35,
         "Toán học": 1,
         "Vật lí": 14,
         "Địa lí": 1061
       },
-      "multi_context_entries": 1630,
-      "alt_explanation_entries": 275
+      "multi_context_entries": 1651,
+      "alt_explanation_entries": 276
     }
   },
   "entries": [
@@ -938,6 +948,14 @@
           ],
           "grade": 8,
           "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.1): cơ sở pháp lí quốc tế xác định các vùng biển và chủ quyền biển, đảo của Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -1008,6 +1026,18 @@
           "printed_pages": [
             167,
             168
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.1), tr. 7–8",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.1",
+          "printed_pages": [
+            7,
+            8
           ]
         }
       ],
@@ -2638,6 +2668,46 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục I, II.1.b, II.3): nhận biết tác động của độ ẩm không khí đến khả năng toả nhiệt và biện pháp điều chỉnh khi tập luyện trong thời tiết nóng hoặc lạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 7,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.a): phân tích ảnh hưởng của nhiệt độ và độ ẩm không khí cao khi luyện tập thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a): giải thích cơ chế độ ẩm không khí ảnh hưởng đến quá trình thải nhiệt của cơ thể trong luyện tập.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.a): lưu ý điều chỉnh thời điểm, thời lượng, trang phục và bổ sung nước khi tập luyện trong điều kiện nắng nóng hoặc giá lạnh có độ ẩm cao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a): phân tích ảnh hưởng của độ ẩm không khí đến khả năng thải nhiệt của cơ thể trong hoạt động thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -2674,6 +2744,83 @@
           "section": "2.a",
           "printed_pages": [
             148
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục I, tr. 4",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.1.b, tr. 5",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1.b",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3, tr. 6",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.3",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.a, tr. 4",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "I.1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 5",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.a, tr. 4",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 4",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            4
           ]
         }
       ],
@@ -2856,6 +3003,38 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I.1.a): lưu ý điều chỉnh thời điểm, địa điểm, trang phục và khởi động theo điều kiện nắng nóng hoặc giá lạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a): phân tích tác động bất lợi của nhiệt độ không khí cao và thấp đối với cơ thể người tập.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề (Mục I.1.a): lựa chọn thời điểm, địa điểm và cách khởi động phù hợp trong điều kiện nhiệt độ cao hoặc giá lạnh.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề (Mục 1.a, 1.b): phân tích tác động của nhiệt độ không khí cao và thấp tới cơ thể và điều chỉnh khối lượng khởi động khi tập ngoài trời.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -2936,6 +3115,61 @@
           "section": "1.b",
           "printed_pages": [
             147
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I.1.a, tr. 4",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "I.1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 4",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Cầu lông KNTT, Phần một, Chủ đề, Mục I.1.a, tr. 4",
+          "book": "SGK GDTC 10 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.a, tr. 4",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Cầu lông KNTT, Phần một, Chủ đề, Mục 1.b, tr. 5",
+          "book": "SGK GDTC 11 Cầu lông KNTT",
+          "unit": "gdtc_cau_long_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.b",
+          "printed_pages": [
+            5
           ]
         }
       ],
@@ -5417,6 +5651,44 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-aquatic-animal-disease-prevention-and-treatment",
+      "term_en": "aquatic animal disease prevention and treatment",
+      "term_vi": "Phòng, trị bệnh thuỷ sản",
+      "term_vi_display": "Phòng, trị bệnh thuỷ sản",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A set of proactive and therapeutic practices that protect cultured aquatic species against pathogens to improve growth and survival, prevent zoonotic transmission to humans (such as Mycobacterium, Vibrio, and fluke infections) and drug residues in food, reduce economic losses, and safeguard surrounding aquatic ecosystems.",
+      "explanation_vi": "Hệ thống các biện pháp chủ động và điều trị nhằm bảo vệ các loài thuỷ sản trước tác nhân gây bệnh, nâng cao tỉ lệ sống và năng suất, hạn chế bệnh lây sang người (do vi khuẩn Mycobacterium, Vibrio hay sán lá) và tồn dư thuốc hoá chất trong thực phẩm, giảm thiệt hại kinh tế và bảo vệ hệ sinh thái thuỷ sinh tự nhiên.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 23 (Mục II): Bốn vai trò của phòng, trị bệnh thuỷ sản đối với loài nuôi, con người, kinh tế – xã hội và môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 23"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IX, B23 (Mục II), tr. 120–121",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương IX",
+          "lesson": "B23",
+          "section": "II",
+          "printed_pages": [
+            120,
+            121
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-aquatic-natural-ecosystem",
       "term_en": "aquatic natural ecosystem",
       "term_vi": "Hệ sinh thái tự nhiên dưới nước",
@@ -5677,6 +5949,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): khái niệm pháp lí biển, đảo gắn với chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và quần đảo Trường Sa.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -5713,6 +5993,17 @@
           "printed_pages": [
             149,
             150
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -6105,6 +6396,24 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.5): Khái niệm công nghệ trí tuệ nhân tạo (AI) và ứng dụng trong đời sống, sản xuất.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của trí tuệ nhân tạo trong xử lí dữ liệu và gia công thông minh thời kì Công nghiệp 4.0.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -6296,6 +6605,39 @@
           "printed_pages": [
             112,
             113
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.5), tr. 27",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.5",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
           ]
         }
       ],
@@ -8009,6 +8351,63 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-automobile",
+      "term_en": "automobile",
+      "term_vi": "Ô tô",
+      "term_vi_display": "Ô tô",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A motive power machine whose working mechanisms are elastic wheels for road travel, serving as the primary mode of road transportation and mechanizing urban and industrial tasks. A conventional internal-combustion automobile consists of an engine, power transmission system, wheels and suspension, steering system, braking system, chassis and body, and electrical/electronic systems.",
+      "explanation_vi": "Loại máy cơ khí động lực có máy công tác là các bánh xe đàn hồi hoạt động trên đường bộ, là phương tiện giao thông đường bộ chủ yếu. Cấu tạo chung của ô tô dùng động cơ đốt trong gồm động cơ, hệ thống truyền lực, bánh xe và hệ thống treo, hệ thống lái, hệ thống phanh, khung vỏ và hệ thống điện – điện tử.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 15 (Mục II.1): Phân loại ô tô trong nhóm máy cơ khí động lực mặt đất.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 21 (Mục I, II): Vai trò kinh tế – xã hội và cấu tạo chung các bộ phận chính của ô tô.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 21"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương V, B15 (Mục II.1), tr. 77",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương V",
+          "lesson": "B15",
+          "section": "II.1",
+          "printed_pages": [
+            77
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VII, B21 (Mục II), tr. 112–113",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VII",
+          "lesson": "B21",
+          "section": "II",
+          "printed_pages": [
+            112,
+            113
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-average-transport-distance",
       "term_en": "average transport distance",
       "term_vi": "Cự li vận chuyển trung bình",
@@ -9685,6 +10084,33 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục I.2): Nêu vai trò của rừng là nơi bảo tồn đa dạng sinh học.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 6 (Mục I): Trình bày ý nghĩa bảo vệ đa dạng sinh học của bảo vệ và khai thác rừng bền vững.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 7 (Mục I.5): Định nghĩa khái niệm đa dạng sinh học trong biện pháp xây dựng khu bảo tồn thiên nhiên.",
+          "disciplines": [
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [],
@@ -9776,6 +10202,39 @@
           "section": "3.b",
           "printed_pages": [
             108
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B6 (Mục I), tr. 32",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương III",
+          "lesson": "B6",
+          "section": "I",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B7 (Mục I.5), tr. 37",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "I.5",
+          "printed_pages": [
+            37
           ]
         }
       ],
@@ -12402,6 +12861,62 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdqp-va-an-camouflage",
+      "term_en": "camouflage",
+      "term_vi": "Nguỵ trang",
+      "term_vi_display": "Nguỵ trang",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A method of altering the external appearance or shape of a person or object so that it blends into the colors and features of the surrounding environment and terrain. In combat and people's air defense, it conceals movements, positions, and structures from enemy detection.",
+      "explanation_vi": "Phương pháp thay đổi ngoại hình, hình dáng của người hoặc một vật để lẫn vào màu sắc và đặc điểm của môi trường, địa hình xung quanh. Trong chiến đấu và phòng không nhân dân, nguỵ trang giúp che giấu hành động, trận địa và tránh bị đối phương phát hiện.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 8 (Mục II.1, Mục II.2): yêu cầu nguỵ trang phù hợp với màu sắc địa hình khi lợi dụng vật che khuất, che đỡ và vượt địa hình trống trải.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bảng giải thích một số thuật ngữ: giải thích thuật ngữ xuất hiện lần đầu tại trang 51.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B8 (Mục II.1), tr. 51",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.1",
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, Bảng giải thích một số thuật ngữ, tr. 67",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "lich-su-can-vuong-edict",
@@ -15135,6 +15650,32 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 47"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một trong các vấn đề môi trường toàn cầu ảnh hưởng trực tiếp đến an ninh môi trường và đời sống con người.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 3): tìm hiểu biểu hiện, tác động của biến đổi khí hậu đến sức khoẻ con người và lập kế hoạch tuyên truyền giảm thiểu.",
+          "disciplines": [
+            "Địa lí",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ biến đổi khí hậu dùng trong Chủ đề 7.",
+          "disciplines": [
+            "Địa lí",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -15204,6 +15745,42 @@
           "section": "IV",
           "printed_pages": [
             194
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 25–26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            25,
+            26
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 3, tr. 40–42",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
           ]
         }
       ],
@@ -16993,6 +17570,62 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-coastal-protection-forest",
+      "term_en": "coastal protection forest",
+      "term_vi": "Rừng phòng hộ ven biển",
+      "term_vi_display": "Rừng phòng hộ ven biển",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A type of protection forest along coastlines that breaks waves, blocks wind, stops shifting sand, and limits saltwater intrusion to protect coastal farmlands, villages, residential areas, and roads.",
+      "explanation_vi": "Loại rừng phòng hộ phân bố dọc bờ biển có vai trò chắn sóng, chắn gió, chống cát bay và ngăn sự xâm nhập của nước mặn nhằm bảo vệ đồng ruộng, xóm làng, khu dân cư và đường giao thông ven biển.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục I.2): Trình bày vai trò chắn sóng, chắn gió và ngăn mặn của rừng phòng hộ ven biển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục I.1): Nêu tác dụng chắn cát bảo vệ dân cư và đồng ruộng của rừng phòng hộ ven biển.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục I.1), tr. 20",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            20
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-coastal-region-of-china",
       "term_en": "coastal region of China",
       "term_vi": "Vùng duyên hải Trung Quốc",
@@ -17436,6 +18069,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Lich-su.md"
+    },
+    {
+      "id": "cong-nghe-cold-water-temperate-fish",
+      "term_en": "cold-water temperate fish",
+      "term_vi": "Cá ôn đới – nước lạnh",
+      "term_vi_display": "Cá ôn đới – nước lạnh",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Fish species adapted to temperate climates and cool water environments, exemplified by sturgeon and trout.",
+      "explanation_vi": "Nhóm loài cá thích nghi với điều kiện khí hậu ôn đới và môi trường nước lạnh, ví dụ như cá tầm và cá hồi.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.2c): Phân loại nhóm cá ôn đới – nước lạnh theo điều kiện khí hậu môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2c), tr. 48",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương IV",
+          "lesson": "B9",
+          "section": "I.2c",
+          "printed_pages": [
+            48
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "dia-li-collecting-and-processing-documents-on-services",
@@ -19647,6 +20317,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): một trong năm vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -19751,6 +20429,17 @@
           "section": "3.b",
           "printed_pages": [
             121
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -20140,6 +20829,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng đáy biển và lòng đất dưới đáy biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -20211,6 +20908,17 @@
           "section": "3.b",
           "printed_pages": [
             121
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -20480,6 +21188,170 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gd-kt-va-pl-coping",
+      "term_en": "coping",
+      "term_vi": "Ứng phó",
+      "term_vi_display": "Ứng phó",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Kinh tế và Pháp luật",
+      "explanation_en": "Proactive readiness to respond promptly to adverse situations.",
+      "explanation_vi": "Sự chủ động, sẵn sàng đáp lại một cách kịp thời trước các tình thế bất lợi.",
+      "alt_explanations": [
+        {
+          "source_label": "SGK GDCD 7",
+          "explanation_en": "Proactive attitudes and actions taken in readiness to respond promptly to an unfavorable situation.",
+          "explanation_vi": "Thái độ và hành động chủ động, sẵn sàng đáp lại một tình thế bất lợi một cách kịp thời."
+        }
+      ],
+      "contexts": [
+        {
+          "raw": "Giáo dục Kinh tế và Pháp luật lớp 6, Bảng giải thích thuật ngữ: khái niệm nền tảng phục vụ rèn luyện kĩ năng xử lí kịp thời trước các tình huống bất lợi, nguy hiểm.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Giáo dục Kinh tế và Pháp luật lớp 7, Bài 6 (Mục 3): giải thích kĩ năng chủ động xử lí trước các tình huống bất lợi như căng thẳng tâm lí hoặc bạo lực học đường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 3 (Mục 2): thực hành tự bảo vệ và ứng phó với bão, dông sét, lũ lụt và sạt lở đất.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 3): tìm hiểu và thực hiện các biện pháp ứng phó, giảm thiểu biến đổi khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ ứng phó dùng trong Chủ đề 3 và Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 3 (Mục 2): rèn luyện kĩ năng ứng phó với căng thẳng trong học tập và áp lực của cuộc sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDCD 6 KNTT, Bảng giải thích thuật ngữ, tr. 59",
+          "book": "SGK GDCD 6 KNTT",
+          "unit": "giao_duc_cong_dan_6",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            59
+          ]
+        },
+        {
+          "raw": "SGK GDCD 7 KNTT, Bảng giải thích thuật ngữ, tr. 63",
+          "book": "SGK GDCD 7 KNTT",
+          "unit": "giao_duc_cong_dan_7",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "raw": "SGK GDCD 7 KNTT, B6, tr. 31",
+          "book": "SGK GDCD 7 KNTT",
+          "unit": "giao_duc_cong_dan_7",
+          "group": null,
+          "lesson": "B6",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK GDCD 7 KNTT, B6 (Mục 3), tr. 35",
+          "book": "SGK GDCD 7 KNTT",
+          "unit": "giao_duc_cong_dan_7",
+          "group": null,
+          "lesson": "B6",
+          "section": "3",
+          "printed_pages": [
+            35
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 3, Mục 2, tr. 17–20",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 3, tr. 40",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "3",
+          "printed_pages": [
+            40
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 3, Mục 2, tr. 20–21",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            20,
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
       "id": "lich-su-copper-and-bronze",
@@ -21215,6 +22087,43 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "gdqp-va-an-crouched-run",
+      "term_en": "crouched run",
+      "term_vi": "Động tác chạy khom",
+      "term_vi_display": "Động tác chạy khom",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A basic combat movement technique applied when crossing open terrain within enemy sight or evading enemy bombs and artillery fire. It uses the same body posture and rifle-holding position as the crouched walk, executed at a faster and more forceful pace according to the situation.",
+      "explanation_vi": "Động tác vận động chiến đấu vận dụng khi vượt qua địa hình trống trải trong tầm nhìn hoặc tránh bom đạn của địch. Tư thế người và tư thế cầm súng giống động tác đi khom, nhưng di chuyển với tốc độ nhanh và mạnh hơn tuỳ tình hình cụ thể.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 11 (Mục II.2): thực hành vận động nhanh vượt địa hình trống trải với súng tiểu liên AK.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 11"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B11 (Mục II.2), tr. 68",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B11",
+          "section": "II.2",
+          "printed_pages": [
+            68
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "dia-li-crude-birth-rate",
       "term_en": "crude birth rate",
       "term_vi": "Tỉ suất sinh thô",
@@ -21509,6 +22418,65 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "mi-thuat-cultural-value-architecture",
+      "term_en": "cultural value (architecture)",
+      "term_vi": "Giá trị văn hoá",
+      "term_vi_display": "Giá trị văn hoá",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "An architectural value reflecting the distinctive climatic, cultural, and social characteristics of each nation or region, which shape unique regional identities in building forms, materials, and spatial arrangements. In architectural heritage, it embodies typical cultural traits of a locality or people.",
+      "explanation_vi": "Giá trị của công trình kiến trúc phản ánh điều kiện đặc thù về khí hậu, văn hoá và xã hội của từng dân tộc, vùng miền, tạo nên bản sắc kiến trúc riêng biệt cho mỗi địa phương. Đối với di sản kiến trúc, giá trị này gắn liền với những đặc điểm, tính chất văn hoá tiêu biểu của địa phương và dân tộc.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): Phân tích giá trị văn hoá của kiến trúc qua nhà ở vùng khí hậu nóng khô Iran và vùng khí hậu lạnh Phần Lan.",
+          "disciplines": [
+            "Địa lí",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): Tìm hiểu giá trị lịch sử, văn hoá trong hệ thống giá trị của di sản kiến trúc.",
+          "disciplines": [
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [
+        "Cần phân biệt với giá trị văn hoá của tác phẩm văn học (cultural value) trong Ngữ văn."
+      ],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Kiến trúc KNTT, B1 (Mục Em có biết), tr. 12",
+          "book": "SGK Mĩ thuật 10 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Kiến trúc KNTT, B1 (Mục Nhận biết), tr. 8",
+          "book": "SGK Mĩ thuật 12 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            8
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "dia-li-culture-and-society-of-the-russian-federation",
       "term_en": "culture and society of the Russian Federation",
       "term_vi": "Văn hoá và xã hội Liên bang Nga",
@@ -21765,6 +22733,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục I.2): khái niệm pháp lí cốt lõi làm cơ sở tìm hiểu Luật An ninh mạng và bảo mật trên không gian mạng.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -21800,6 +22776,17 @@
           "section": "II.2",
           "printed_pages": [
             18
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục I.2), tr. 31",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "I.2",
+          "printed_pages": [
+            31
           ]
         }
       ],
@@ -25517,6 +26504,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 16 (Mục Quan sát): tìm hiểu đặc điểm hình dáng, cấu trúc hình khối và hệ thống hoa văn trên trống đồng Đông Sơn.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 16"
         }
       ],
       "disambiguation_notes": [
@@ -25579,6 +26574,17 @@
             63,
             64
           ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 8, B16 (Mục Quan sát), tr. 65",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 8",
+          "lesson": "B16",
+          "section": "Quan sát",
+          "printed_pages": [
+            65
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Lich-su.md"
@@ -25618,6 +26624,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdqp-va-an-downhill-armed-running",
+      "term_en": "downhill armed running",
+      "term_vi": "Chạy xuống dốc",
+      "term_vi_display": "Chạy xuống dốc",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An armed-running terrain technique in which the runner leans the torso slightly backward according to the slope gradient, lands on the entire sole of the foot, lifts the knees lower than on level ground, and takes long strides at a moderate speed to maintain safety.",
+      "explanation_vi": "Kĩ thuật vận dụng chạy vũ trang trên địa hình dốc xuống, trong đó người chạy hơi ngả thân ra sau tuỳ độ dốc, tiếp đất bằng cả bàn chân, nhấc đầu gối thấp hơn so với chạy đường bằng và sải bước dài với tốc độ vừa phải để bảo đảm an toàn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 9 (Mục II.2b): Vận dụng kĩ thuật chạy vũ trang trên địa hình dốc.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B9 (Mục II.2b), tr. 76",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B9",
+          "section": "II.2b",
+          "printed_pages": [
+            76
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "dia-li-drainage-basin",
@@ -26548,6 +27591,14 @@
           ],
           "grade": 10,
           "lesson_ref": null
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 11 (Mục Thông tin bổ sung): Hoạt động nâng cao ý thức tiết kiệm điện năng chiếu sáng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 11"
         }
       ],
       "disambiguation_notes": [],
@@ -26583,6 +27634,17 @@
           "section": null,
           "printed_pages": [
             108
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B11 (Mục Thông tin bổ sung), tr. 63",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B11",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            63
           ]
         }
       ],
@@ -30692,6 +31754,39 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): khái niệm pháp lí và vai trò của môi trường trong pháp luật bảo vệ môi trường.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): thực hiện chiến dịch truyền thông bảo vệ môi trường thiên nhiên và giảm thiểu hiệu ứng nhà kính.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ môi trường dùng trong Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): khảo sát nguyên nhân ô nhiễm và tuyên truyền bảo vệ môi trường tại địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [
@@ -30764,6 +31859,56 @@
             70,
             71
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 24",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 46, 49–51",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            46,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
@@ -30786,6 +31931,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 39"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): một trong ba trạng thái bất lợi của môi trường cùng với ô nhiễm môi trường và sự cố môi trường.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -30810,6 +31963,17 @@
           "section": "2.a",
           "printed_pages": [
             109
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
           ]
         }
       ],
@@ -30989,6 +32153,33 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 28"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1a): trạng thái biến đổi xấu của các thành phần môi trường do tự nhiên và chủ yếu từ hoạt động con người.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 14 (Mục II.1): Định nghĩa ô nhiễm môi trường và phân loại yếu tố vật lí, hoá học, vi sinh vật.",
+          "disciplines": [
+            "Vật lí",
+            "Hóa học",
+            "Sinh học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 2): thiết kế công cụ, tiến hành khảo sát nguyên nhân gây ô nhiễm môi trường và tuyên truyền phòng chống ô nhiễm tại địa bàn sinh sống.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [],
@@ -31136,6 +32327,42 @@
           "printed_pages": [
             186
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1a), tr. 25",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1a",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B14 (Mục II.1), tr. 70",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B14",
+          "section": "II.1",
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 2, tr. 44–47",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            44,
+            45,
+            46,
+            47
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Sinh-hoc.md"
@@ -31200,6 +32427,14 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.2a, Mục I.2b): khái niệm pháp lí và các lĩnh vực hoạt động bảo vệ môi trường.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -31349,6 +32584,28 @@
           "printed_pages": [
             105
           ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.2a), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.2a",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.2b), tr. 27",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.2b",
+          "printed_pages": [
+            27
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Sinh-hoc.md"
@@ -31389,6 +32646,115 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "tieng-anh-epidemic",
+      "term_en": "epidemic",
+      "term_vi": "dịch bệnh",
+      "term_vi_display": "dịch bệnh",
+      "aliases_vi": [],
+      "origin_discipline": "Tiếng Anh",
+      "explanation_en": "(n) /ˌepɪˈdemɪk/ — A large number of cases of a particular infectious disease happening at the same time in a community or region.",
+      "explanation_vi": "(danh từ) Đợt bùng phát và lây lan nhanh chóng của một căn bệnh truyền nhiễm trên diện rộng trong cộng đồng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Tiếng Anh lớp 8, Unit 11 (Science and technology): dùng khi nêu bối cảnh lớp học trực tuyến phát huy sự tiện lợi (during bad weather or epidemics).",
+          "disciplines": [
+            "Tiếng Anh"
+          ],
+          "grade": 8,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục II.2, Mục Ghi nhớ): khái niệm dịch bệnh và các biện pháp phòng, chống khi dịch bùng phát.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một vấn đề toàn cầu chịu tác động từ biến đổi khí hậu, ô nhiễm và suy thoái môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114, 115",
+          "book": "SGK Tiếng Anh 8 Global Success",
+          "unit": "tieng_anh_8",
+          "group": "Unit 11",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            114,
+            115
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 8 Global Success, Bảng giải thích thuật ngữ, tr. 139",
+          "book": "SGK Tiếng Anh 8 Global Success",
+          "unit": "tieng_anh_8",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            139
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 8 Global Success, Unit 11, tr. 114",
+          "book": "SGK Tiếng Anh 8 Global Success",
+          "unit": "tieng_anh_8",
+          "group": "Unit 11",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            114
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục II.2), tr. 39",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "II.2",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục Ghi nhớ), tr. 39",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "Ghi nhớ",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Tieng-Anh.md"
     },
     {
       "id": "lich-su-equal-field-distribution-policy",
@@ -32569,6 +33935,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): phạm vi vùng biển thuộc quyền chủ quyền và quyền tài phán của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -32696,6 +34070,17 @@
           "section": "2.c",
           "printed_pages": [
             57
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -36213,6 +37598,23 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 23"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 14 (Mục I và II): vai trò kinh tế – xã hội, quốc phòng và các loài thuỷ sản có giá trị kinh tế cao ở Việt Nam.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 8 (Mục I): Trình bày vai trò của thuỷ sản đối với đời sống, kinh tế và chủ quyền biển đảo.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
         }
       ],
       "disambiguation_notes": [],
@@ -36248,6 +37650,40 @@
           "section": null,
           "printed_pages": [
             67
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương IV, B14 (Mục I), tr. 70",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "I",
+          "printed_pages": [
+            70
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương IV, B14 (Mục II), tr. 71",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "II",
+          "printed_pages": [
+            71
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B8 (Mục I), tr. 41–42",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương IV",
+          "lesson": "B8",
+          "section": "I",
+          "printed_pages": [
+            41,
+            42
           ]
         }
       ],
@@ -37056,6 +38492,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 1 (Mục II): phân loại các nhóm cây trồng phổ biến theo mục đích sử dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bảng giải thích thuật ngữ (tham chiếu Bài 1, tr. 8): định nghĩa khái niệm cây lương thực và năm loại chính.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -37102,6 +38554,28 @@
           "section": "1.b",
           "printed_pages": [
             69
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương I, B1 (Mục II), tr. 8",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "II",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 83",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            83
           ]
         }
       ],
@@ -37185,6 +38659,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 9, Bài 3 (Mục I): Giới thiệu chung về phạm vi và cơ hội việc làm của ngành chế biến thực phẩm.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -37220,6 +38702,17 @@
           "section": "4",
           "printed_pages": [
             85
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Chế biến thực phẩm KNTT, Chương I, B3 (Mục I), tr. 23",
+          "book": "SGK Công nghệ 9 Chế biến thực phẩm KNTT",
+          "unit": "cong_nghe_che_bien_thuc_pham_9",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -37352,6 +38845,23 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): vấn đề mang tính toàn cầu gắn chặt với an ninh môi trường và biến đổi khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 1 (Mục I.1a): Định nghĩa an ninh lương thực quốc gia trong vai trò đầu tiên của ngành trồng trọt.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -37388,6 +38898,28 @@
           "printed_pages": [
             16,
             17
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B1 (Mục I.1a), tr. 6",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1a",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -37729,6 +39261,62 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-forest-planting-season",
+      "term_en": "forest planting season",
+      "term_vi": "Thời vụ trồng rừng",
+      "term_vi_display": "Thời vụ trồng rừng",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The seasonally scheduled period with cool temperatures and adequate moisture selected to maximize seedling survival and early stand growth. In Vietnam, main planting seasons are spring or spring–summer (February to July) in the North, the rainy season (September to December) in the Central region, and the rainy season (May to November) in the South.",
+      "explanation_vi": "Khoảng thời gian trong năm có thời tiết mát, đủ ẩm được bố trí để trồng rừng nhằm giúp cây đạt tỉ lệ sống cao và sinh trưởng, phát triển tốt. Ở Việt Nam, thời vụ chính là mùa xuân hoặc xuân hè (tháng 2 đến tháng 7) ở miền Bắc, mùa mưa (tháng 9 đến tháng 12) ở miền Trung và mùa mưa (tháng 5 đến tháng 11) ở miền Nam.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 7, Bài 8 (Mục I.1): điều kiện thời tiết và mùa vụ trồng rừng theo từng miền ở nước ta.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 5 (Mục I.1): Xác định thời vụ trồng rừng ở ba miền nước ta và cơ sở khí hậu lựa chọn.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 5"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương II, B8 (Mục I.1), tr. 33",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương II",
+          "lesson": "B8",
+          "section": "I.1",
+          "printed_pages": [
+            33
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B5 (Mục I.1), tr. 26",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B5",
+          "section": "I.1",
+          "printed_pages": [
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-forest-product-harvesting-and-processing",
       "term_en": "forest product harvesting and processing",
       "term_vi": "Khai thác, chế biến lâm sản",
@@ -37876,6 +39464,24 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 23"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục I.1): Giới thiệu khái niệm lâm nghiệp và vai trò đối với đời sống con người.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục I.2): Phân tích vai trò của lâm nghiệp đối với môi trường sinh thái và ứng phó biến đổi khí hậu.",
+          "disciplines": [
+            "Sinh học",
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -37911,6 +39517,28 @@
           "section": null,
           "printed_pages": [
             67
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.1), tr. 7",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -43060,6 +44688,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 35"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 2): tìm hiểu ảnh hưởng của hiệu ứng nhà kính đến sự sống trên Trái Đất và thực hiện chiến dịch truyền thông giảm thiểu.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [
@@ -43199,6 +44835,18 @@
           "printed_pages": [
             157,
             158
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 2, tr. 49–50",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            49,
+            50
           ]
         }
       ],
@@ -48447,6 +50095,65 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "cong-nghe-imported-livestock",
+      "term_en": "imported livestock",
+      "term_vi": "Vật nuôi ngoại nhập",
+      "term_vi_display": "Vật nuôi ngoại nhập (vật nuôi nhập nội; giống nhập nội)",
+      "aliases_vi": [
+        "vật nuôi nhập nội",
+        "giống nhập nội"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Livestock breeds originating from foreign countries that are introduced into Vietnam through various routes at different times. Representative examples include Murrah buffalo, Red Sindhi cattle, Beetal and Boer goats, Cabardin horses, Yorkshire pigs, Hybro and Plymouth chickens, Cherry Valley ducks, and French Muscovy ducks.",
+      "explanation_vi": "Các giống vật nuôi có nguồn gốc từ nước ngoài được du nhập vào Việt Nam qua nhiều con đường và ở các thời điểm khác nhau. Một số giống phổ biến gồm trâu Murrah, bò Red Sindhi, dê Beetal, dê Boer, ngựa Cabardin, lợn Yorkshire, gà Hybro, gà Polymouth, vịt Anh Đào và ngan Pháp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 2 (Mục I.1): Phân loại nhóm vật nuôi có nguồn gốc từ nước ngoài du nhập vào Việt Nam.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 3 (Mục I.1): Phân loại giống vật nuôi theo nguồn gốc địa lí.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương I, B2 (Mục I.1), tr. 14",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương II, B3 (Mục I.1), tr. 20",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            20
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "lich-su-indian-national-congress",
       "term_en": "Indian National Congress",
       "term_vi": "Đảng Quốc đại",
@@ -48955,6 +50662,62 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "cong-nghe-industrial-and-urban-protection-forest",
+      "term_en": "industrial and urban protection forest",
+      "term_vi": "Rừng phòng hộ khu công nghiệp và khu đô thị",
+      "term_vi_display": "Rừng phòng hộ khu công nghiệp và khu đô thị",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A type of protection forest surrounding residential settlements, industrial zones, and urban areas that purifies the air, reduces noise, moderates the local climate, creates a healthy living environment, and supports industrial development.",
+      "explanation_vi": "Loại rừng phòng hộ bố trí quanh điểm dân cư, khu công nghiệp và khu đô thị có vai trò làm sạch không khí, giảm thiểu tiếng ồn, điều hoà khí hậu, tạo môi trường sống trong lành cho con người và điều kiện cho công nghiệp phát triển.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục I.2): Trình bày vai trò cải thiện không khí và giảm tiếng ồn của rừng phòng hộ khu công nghiệp và khu đô thị.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục I.1): Nêu tác dụng điều hoà không khí của rừng phòng hộ quanh điểm dân cư và khu đô thị.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B1 (Mục I.2), tr. 8",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.2",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục I.1), tr. 20",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            20
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "lich-su-industrial-capital",
       "term_en": "industrial capital",
       "term_vi": "Tư bản công nghiệp",
@@ -49178,6 +50941,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 24"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 1 (Mục II): phân loại các nhóm cây trồng phổ biến theo mục đích sử dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bảng giải thích thuật ngữ (tham chiếu Bài 1, tr. 8): định nghĩa nhóm cây công nghiệp kèm ví dụ ngành sử dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -49224,6 +51003,28 @@
           "section": "1.b",
           "printed_pages": [
             69
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương I, B1 (Mục II), tr. 8",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "II",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 83",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            83
           ]
         }
       ],
@@ -49604,6 +51405,15 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 6 (Mục I): Khái niệm chung và đặc trưng khái quát của bốn cuộc cách mạng công nghiệp.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -49707,6 +51517,17 @@
           "section": "1",
           "printed_pages": [
             16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục I), tr. 33",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B6",
+          "section": "I",
+          "printed_pages": [
+            33
           ]
         }
       ],
@@ -50963,6 +52784,95 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "gdqp-va-an-integrated-drill",
+      "term_en": "integrated drill",
+      "term_vi": "Tập tổng hợp",
+      "term_vi_display": "Tập tổng hợp",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A military practical-training stage in which learners link individual movements together from slow to rapid speed to perform the complete technique smoothly and proficiently.",
+      "explanation_vi": "Bước luyện tập kĩ thuật quân sự liên kết các cử động từ chậm đến nhanh để hoàn chỉnh và thành thạo toàn bộ động tác.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 6, Bài 8, Bài 9, Bài 10 (Luyện tập): bước luyện tập liên kết hoàn chỉnh các động tác tháo lắp súng, lợi dụng địa hình, quan sát truyền tin và ném lựu đạn.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bảng giải thích một số thuật ngữ: giải thích thuật ngữ xuất hiện lần đầu tại trang 45.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B6, tr. 45",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B6",
+          "section": null,
+          "printed_pages": [
+            45
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B8, tr. 53",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B8",
+          "section": null,
+          "printed_pages": [
+            53
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B9, tr. 58",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B9",
+          "section": null,
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B10, tr. 66",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B10",
+          "section": null,
+          "printed_pages": [
+            66
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, Bảng giải thích một số thuật ngữ, tr. 67",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "dia-li-integrated-marine-economic-development",
       "term_en": "integrated marine economic development",
       "term_vi": "Phát triển tổng hợp các ngành kinh tế biển",
@@ -51269,6 +53179,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 17 (Mục I–III): Khái niệm, phân loại và cấu tạo chung gồm hai cơ cấu và các hệ thống chính của động cơ đốt trong.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 17"
         }
       ],
       "disambiguation_notes": [
@@ -51330,6 +53248,40 @@
           "printed_pages": [
             58,
             59
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục I), tr. 84",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "I",
+          "printed_pages": [
+            84
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục II), tr. 85",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "II",
+          "printed_pages": [
+            85
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương VI, B17 (Mục III), tr. 85–86",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương VI",
+          "lesson": "B17",
+          "section": "III",
+          "printed_pages": [
+            85,
+            86
           ]
         }
       ],
@@ -51528,6 +53480,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): vùng nước thuộc chủ quyền hoàn toàn của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -51601,6 +53561,17 @@
           "printed_pages": [
             149,
             150
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -52131,6 +54102,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): khái niệm pháp lí cơ bản về đảo trong Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -52167,6 +54146,17 @@
           "printed_pages": [
             149,
             150
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -54636,6 +56626,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): xác định giới hạn lãnh thổ đất liền của nước Cộng hoà xã hội chủ nghĩa Việt Nam theo Luật Biên giới quốc gia năm 2003.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -54661,6 +56660,17 @@
           "section": "2",
           "printed_pages": [
             118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -55263,6 +57273,46 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 1–2): khám phá và thực hiện việc làm bảo tồn cảnh quan thiên nhiên quê hương, đất nước.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 7 (Mục 1): chia sẻ thu hoạch sau chuyến tham quan và thiết kế sản phẩm giới thiệu cảnh quan thiên nhiên địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ cảnh quan dùng trong Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 1): tổ chức sự kiện giới thiệu vẻ đẹp và cách bảo tồn cảnh quan thiên nhiên, danh lam thắng cảnh địa phương.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 9, Chủ đề 7 (Mục 1): thiết kế sản phẩm và tổ chức ngày hội quảng bá cảnh quan thiên nhiên, danh lam thắng cảnh đất nước.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 9,
+          "lesson_ref": "Chủ đề 7"
         }
       ],
       "disambiguation_notes": [],
@@ -55299,6 +57349,72 @@
           "section": "2.e",
           "printed_pages": [
             113
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 1–2, tr. 37–40",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "1–2",
+          "printed_pages": [
+            37,
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Chủ đề 7, Mục 1, tr. 46, 48–49",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            46,
+            48,
+            49
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64",
+          "book": "SGK HĐTN-HN 7 KNTT",
+          "unit": "hdtn_7",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 1, tr. 48, 50–52",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            48,
+            50,
+            51,
+            52
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 9 KNTT, Chủ đề 7, Mục 1, tr. 41–44",
+          "book": "SGK HĐTN-HN 9 KNTT",
+          "unit": "hdtn_9",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            41,
+            42,
+            43,
+            44
           ]
         }
       ],
@@ -56960,6 +59076,64 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-livestock-housing-microclimate",
+      "term_en": "livestock housing microclimate",
+      "term_vi": "Tiểu khí hậu chuồng nuôi",
+      "term_vi_display": "Tiểu khí hậu chuồng nuôi",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The internal environmental conditions inside a livestock house—including temperature, humidity, ventilation, and light—that govern animal comfort, health, and productivity. It depends primarily on outdoor conditions in open houses but is actively controlled by internal equipment in closed houses.",
+      "explanation_vi": "Tổ hợp các yếu tố môi trường bên trong chuồng nuôi như nhiệt độ, độ ẩm, thông khí và ánh sáng chi phối sức khoẻ, sự thoải mái và năng suất của vật nuôi. Tiểu khí hậu phụ thuộc chủ yếu vào môi trường bên ngoài ở chuồng hở và được hệ thống thiết bị chủ động tạo ra theo nhu cầu vật nuôi ở chuồng kín.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 16 (Mục I): Giải thích vai trò tạo tiểu khí hậu của chuồng nuôi và sự kiểm soát tiểu khí hậu ở các kiểu chuồng.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 21 (Mục III.4): Nêu tác dụng của vệ sinh chuồng nuôi trong việc tạo tiểu khí hậu tốt cho vật nuôi.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 21"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương V, B16 (Mục I), tr. 79–80",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương V",
+          "lesson": "B16",
+          "section": "I",
+          "printed_pages": [
+            79,
+            80
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT, Chương VI, B21 (Mục III.4), tr. 111",
+          "book": "SGK Công nghệ 11 Công nghệ chăn nuôi KNTT",
+          "unit": "cong_nghe_chan_nuoi_11",
+          "group": "Chương VI",
+          "lesson": "B21",
+          "section": "III.4",
+          "printed_pages": [
+            111
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-livestock-production",
       "term_en": "livestock production",
       "term_vi": "Ngành chăn nuôi",
@@ -58006,6 +60180,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 5 (Mục I.3c): Lực lượng chính trị quần chúng tiêu biểu phối hợp với lực lượng vũ trang địa phương đánh giặc.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bảng giải thích thuật ngữ (giải thích cho tr. 43): Giải thích nguồn gốc và vai trò đấu tranh của Đội quân tóc dài.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -58076,6 +60266,28 @@
           "printed_pages": [
             236,
             237
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B5 (Mục I.3c), tr. 43",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B5",
+          "section": "I.3c",
+          "printed_pages": [
+            43
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, Bảng giải thích một số thuật ngữ, tr. 79",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            79
           ]
         }
       ],
@@ -61887,6 +64099,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): đường ranh giới pháp lí gốc dùng để xác định nội thuỷ, lãnh hải, vùng đặc quyền kinh tế và thềm lục địa.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -61925,6 +64145,17 @@
           "section": "2",
           "printed_pages": [
             148
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -62022,6 +64253,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): tổng thể năm vùng biển pháp lí của Việt Nam theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -62093,6 +64332,17 @@
           "section": "3",
           "printed_pages": [
             95
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            8
           ]
         }
       ],
@@ -62312,6 +64562,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục I) và Bảng giải thích thuật ngữ: khái niệm nền tảng để dẫn nhập vào thị trường lao động.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -62380,6 +64639,28 @@
           "section": "1",
           "printed_pages": [
             18
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục I), tr. 17",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 35",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            35
           ]
         }
       ],
@@ -65217,6 +67498,73 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "gdqp-va-an-military-region",
+      "term_en": "military region",
+      "term_vi": "Quân khu",
+      "term_vi_display": "Quân khu",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A territorial military organization subordinate to the Ministry of National Defense—typically grouping several adjacent, militarily interrelated provinces and cities (Military Regions 1, 2, 3, 4, 5, 7, and 9) with subordinate provincial and commune military commands. It directs national defense work and builds military potential in peacetime, and commands subordinate armed forces to defend its territory in wartime.",
+      "explanation_vi": "Tổ chức quân sự theo một vùng lãnh thổ trực thuộc Bộ Quốc phòng, thường gồm một số tỉnh, thành phố giáp ranh có liên quan về quân sự (gồm Quân khu 1, 2, 3, 4, 5, 7, 9 cùng Bộ chỉ huy quân sự cấp tỉnh, Ban chỉ huy quân sự cấp xã). Quân khu chỉ đạo công tác quốc phòng và xây dựng tiềm lực quân sự thời bình, đồng thời chỉ đạo, chỉ huy lực lượng vũ trang thuộc quyền bảo vệ lãnh thổ quân khu thời chiến.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 2 (Mục I.1, I.2c): Vị trí, cơ cấu và nhiệm vụ của quân khu trong tổ chức Quân đội nhân dân Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bảng giải thích thuật ngữ (giải thích cho tr. 13): Định nghĩa tổ chức quân khu theo vùng lãnh thổ.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B2 (Mục I.1), tr. 13",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B2 (Mục I.2c), tr. 14",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "I.2c",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, Bảng giải thích một số thuật ngữ, tr. 79",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "Bảng giải thích một số thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            79
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "lich-su-military-agricultural-colony-commissioner",
       "term_en": "Military-Agricultural Colony Commissioner",
       "term_vi": "Đồn điền sứ",
@@ -67285,6 +69633,99 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-motive-power-mechanical-system",
+      "term_en": "motive power mechanical system",
+      "term_vi": "Hệ thống cơ khí động lực",
+      "term_vi_display": "Hệ thống cơ khí động lực",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A mechanical machine system composed of a power unit, a power transmission system, and a working mechanism, most commonly represented by motorized vehicles operating on land, water, or in the air (such as automobiles, special-purpose vehicles, ships, and aircraft).",
+      "explanation_vi": "Hệ thống máy cơ khí bao gồm ba bộ phận chính là nguồn động lực, hệ thống truyền lực và máy công tác, phổ biến nhất là các phương tiện cơ giới hoạt động trên bộ, trên nước hoặc trên không như ô tô, xe chuyên dụng, tàu thuỷ và máy bay.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 11, Bài 15 (Mục I, II): Cấu tạo ba bộ phận, vai trò kinh tế – xã hội và các máy cơ khí động lực điển hình.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 15"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần hai, Chương V, B15 (Mục I), tr. 76",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần hai, Chương V",
+          "lesson": "B15",
+          "section": "I",
+          "printed_pages": [
+            76
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
+      "id": "gdtc-motor-reaction",
+      "term_en": "motor reaction",
+      "term_vi": "Phản ứng vận động",
+      "term_vi_display": "Phản ứng vận động",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The ability to respond quickly and accurately to unexpected situations arising during sports training and competition. It can be developed through natural-terrain obstacle running and targeted reaction games.",
+      "explanation_vi": "Khả năng xử lí nhanh chóng, chính xác các tình huống xuất hiện bất ngờ trong quá trình luyện tập và thi đấu thể thao. Năng lực này có thể rèn luyện qua chạy vượt chướng ngại vật trên địa hình tự nhiên và các trò chơi vận động phản xạ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.1): phát triển năng lực phản ứng vận động qua chạy vượt chướng ngại vật trên địa hình tự nhiên.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 9, Bảng giải thích thuật ngữ: giải thích khái niệm phản ứng vận động.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.1, tr. 7",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.1",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 9 KNTT, Bảng giải thích thuật ngữ, tr. 94",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            94
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "dia-li-mount-fuji-and-the-kanto-plain",
       "term_en": "Mount Fuji and the Kanto Plain",
       "term_vi": "Núi Phú Sĩ và đồng bằng Can-tô",
@@ -67658,6 +70099,117 @@
         }
       ],
       "markdown_file": "Tu-dien-Lich-su.md"
+    },
+    {
+      "id": "gdqp-va-an-movement-across-muddy-or-waterlogged-terrain",
+      "term_en": "movement across muddy or waterlogged terrain",
+      "term_vi": "Vận động qua địa hình có bùn hoặc nước",
+      "term_vi_display": "Vận động qua địa hình có bùn hoặc nước",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A stealth combat movement method using crouched walking with rolled trousers and secured or waist-tied footwear, lifting straight feet clear of water or mud and gently probing toe-first to solid ground before shifting weight. Over deep mud, soldiers step on thick grass or debris mats rather than prior footprints, high-crawl or low-crawl with gear strapped on the back, or bundle equipment into a float where water exceeds head depth.",
+      "explanation_vi": "Kĩ thuật vận động bí mật vượt vùng bùn nước chủ yếu bằng tư thế đi khom, xắn quần quá gối, buộc chặt hoặc tháo giày dép buộc thắt lưng, nhấc chân khỏi mặt nước bùn rồi từ từ cắm mũi chân đến đất rắn mới đặt cả bàn chân. Qua bùn thụt sâu cần bước lên lớp cỏ rác dày thay vì vết chân trước hoặc đeo trang bị sau lưng để bò cao, trườn; khi nước ngập quá đầu có thể gói trang bị làm phao vượt qua.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 8 (Mục II.3): Kĩ thuật bổ sung vận động bí mật qua địa hình bùn lầy hoặc ngập nước.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B8 (Mục II.3), tr. 71",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.3",
+          "printed_pages": [
+            71
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-movement-across-noise-prone-terrain",
+      "term_en": "movement across noise-prone terrain",
+      "term_vi": "Vận động qua địa hình dễ phát ra tiếng động",
+      "term_vi_display": "Vận động qua địa hình dễ phát ra tiếng động",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A stealth combat movement technique used over surfaces such as gravel, rubble, dry twigs, decaying leaves, or areas inhabited by animals and insects. Soldiers move gently and cautiously, securing a completely stable foothold before slowly lifting the rear foot to prevent stumbling and loud noises.",
+      "explanation_vi": "Kĩ thuật vận động bí mật qua khu vực có nhiều sỏi đá, gạch vụn, cành khô, lá mục hoặc nơi có súc vật, côn trùng. Người chiến sĩ di chuyển nhẹ nhàng, thận trọng, chọn chỗ đặt chân thật vững rồi mới từ từ nhấc chân sau lên để giữ thăng bằng, tránh vấp ngã và hạn chế tiếng động mạnh.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 8 (Mục II.3c): Cách vận động bí mật đến gần địch trên địa hình dễ gây tiếng động.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B8 (Mục II.3c), tr. 71",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.3c",
+          "printed_pages": [
+            71
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-movement-through-dense-vegetation-terrain",
+      "term_en": "movement through dense vegetation terrain",
+      "term_vi": "Vận động qua địa hình nhiều cây cối rậm rạp",
+      "term_vi_display": "Vận động qua địa hình nhiều cây cối rậm rạp",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A stealth combat movement technique crossing thickly vegetated areas that readily conceal movement and halts yet easily rustle and produce noise. Soldiers typically employ regular walking or crouched walking with gentle, cautious motions to pass silently.",
+      "explanation_vi": "Kĩ thuật vận động bí mật qua khu vực cây cối rậm rạp tuy thuận lợi che giấu hành động nhưng dễ rung động và phát tiếng động khi đi qua hoặc ẩn nấp. Người chiến sĩ thường dùng động tác đi thường hoặc đi khom với thao tác nhẹ nhàng, thận trọng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 8 (Mục II.3a): Cách vận động bí mật đến gần địch qua địa hình cây cối rậm rạp.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B8 (Mục II.3a), tr. 70",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.3a",
+          "printed_pages": [
+            70
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "lich-su-muang",
@@ -68399,6 +70951,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): khái niệm tổng quát về biên giới quốc gia và bốn bộ phận hợp thành.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -68447,6 +71007,17 @@
           "section": "2",
           "printed_pages": [
             119
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -69246,6 +71817,55 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 7 (Mục II.1, Mục Ghi nhớ): nhận diện các loại thiên tai thường gặp ở Việt Nam và tác hại để chủ động phòng, chống.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): một trong các vấn đề môi trường toàn cầu chịu tác động từ biến đổi khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 3 (Mục 2): nhận biết dấu hiệu một số loại thiên tai và thực hành cách tự bảo vệ bản thân.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Chủ đề 3"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ thiên tai dùng trong Chủ đề 3.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 2): sưu tầm tài liệu, viết báo cáo thiệt hại do thiên tai ở địa phương và truyền thông biện pháp đề phòng.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Chủ đề 7"
+        },
+        {
+          "raw": "Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ thiên tai dùng trong Chủ đề 7.",
+          "disciplines": [
+            "Hoạt động trải nghiệm, hướng nghiệp"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -69281,6 +71901,87 @@
           "section": "3.b",
           "printed_pages": [
             152
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục II.1), tr. 38",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "II.1",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B7 (Mục Ghi nhớ), tr. 38",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B7",
+          "section": "Ghi nhớ",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Chủ đề 3, Mục 2, tr. 17–20",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": "Chủ đề 3",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51",
+          "book": "SGK HĐTN-HN 6 KNTT",
+          "unit": "hdtn_6",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            51
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 2, tr. 53–54",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": "Chủ đề 7",
+          "lesson": null,
+          "section": "2",
+          "printed_pages": [
+            53,
+            54
+          ]
+        },
+        {
+          "raw": "SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71",
+          "book": "SGK HĐTN-HN 8 KNTT",
+          "unit": "hdtn_8",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            71
           ]
         }
       ],
@@ -69364,6 +72065,55 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 39"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục I, II): tìm hiểu bốn nhóm yếu tố của môi trường tự nhiên và nguyên tắc vận dụng vào rèn luyện thân thể.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 7,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một, Chủ đề (Mục II): tìm hiểu vai trò của các yếu tố môi trường tự nhiên (ánh sáng, không khí, nước) trong tập luyện thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một, Chủ đề (Mục 1) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 4): định nghĩa môi trường tự nhiên và phân tích ảnh hưởng của không khí, nắng nóng và trời lạnh đến rèn luyện sức khoẻ.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một, Chủ đề (Mục 1.1, 1.2): vận dụng yếu tố môi trường tự nhiên, nước, ánh sáng và địa hình tự nhiên để rèn luyện sức khoẻ và phát triển tố chất thể lực.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Phần một – Chủ đề Kiến thức chung (Mục I): vai trò của việc sử dụng hợp lí yếu tố có lợi và hạn chế yếu tố có hại của môi trường tự nhiên.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Phần một – Chủ đề Kiến thức chung (Mục 1.a, Mục 1.b): ảnh hưởng và vai trò của môi trường tự nhiên đối với hoạt động thể dục thể thao.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": null
         }
       ],
       "disambiguation_notes": [],
@@ -69399,6 +72149,110 @@
           "section": "1.b",
           "printed_pages": [
             108
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục I, tr. 4",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.1–II.4, tr. 5–7",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.1–II.4",
+          "printed_pages": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần một, Chủ đề, Mục II, tr. 5",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1, tr. 4–5",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Bảng giải thích thuật ngữ, tr. 54",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            54
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần một, Chủ đề, Mục 1.1–1.2, tr. 4–6",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.1–1.2",
+          "printed_pages": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng đá KNTT, Phần một, Mục I, tr. 4",
+          "book": "SGK GDTC 10 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_10",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "I",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.a, tr. 4",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "1.a",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng đá KNTT, Phần một, Mục 1.b, tr. 5",
+          "book": "SGK GDTC 11 Bóng đá KNTT",
+          "unit": "gdtc_bong_da_11",
+          "group": "Phần một",
+          "lesson": null,
+          "section": "1.b",
+          "printed_pages": [
+            5
           ]
         }
       ],
@@ -69891,6 +72745,43 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "gdtc-natural-terrain-training",
+      "term_en": "natural terrain training",
+      "term_vi": "Tập luyện trong địa hình tự nhiên",
+      "term_vi_display": "Tập luyện trong địa hình tự nhiên",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "A conditioning method that utilizes natural landforms to enhance health and physical fitness—such as uphill running for strength and cardiovascular endurance, downhill running for speed, coordination, and musculoskeletal strength, and hiking or sand running and jumping for comprehensive fitness—requiring thorough warm-ups and gradual load progression to prevent injury.",
+      "explanation_vi": "Phương pháp sử dụng hợp lí các dạng địa hình tự nhiên để phát triển thể lực, như chạy lên dốc tăng sức mạnh và sức bền tim mạch, chạy xuống dốc phát triển sức nhanh, phối hợp vận động và sức mạnh xương khớp, hay đi bộ đường dài và chạy, bật nhảy trên cát giúp phát triển thể lực toàn diện; cần khởi động kĩ và tăng dần lượng vận động để tránh chấn thương.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 12, Phần một – Chủ đề Kiến thức chung (Mục 1.2): Tìm hiểu cách tận dụng địa hình tự nhiên để rèn luyện sức khoẻ và phát triển các tố chất thể lực.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 12 Bóng rổ KNTT, Phần một, Chủ đề, Mục 1.2, tr. 6",
+          "book": "SGK GDTC 12 Bóng rổ KNTT",
+          "unit": "gdtc_bong_ro_12",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1.2",
+          "printed_pages": [
+            6
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "dia-li-natural-zone",
       "term_en": "natural zone",
       "term_vi": "Đới thiên nhiên",
@@ -69948,6 +72839,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdtc-natural-terrain-physical-training",
+      "term_en": "natural-terrain physical training",
+      "term_vi": "Rèn luyện thể lực với địa hình tự nhiên",
+      "term_vi_display": "Rèn luyện thể lực với địa hình tự nhiên",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "Physical conditioning that harnesses diverse natural-terrain features—distance, flatness, slopes, obstacles, and low-oxygen high-altitude environments—to build fitness. Flat running develops speed and speed-strength, maximal uphill running develops strength, downhill running develops movement frequency speed, obstacle running builds endurance and motor reaction, and high-altitude training enhances endurance and respiratory capacity.",
+      "explanation_vi": "Phương pháp nỗ lực thể lực khắc phục các đặc điểm đa dạng của địa hình tự nhiên như mức độ bằng phẳng, độ dốc, chướng ngại vật và vùng núi cao ít oxygen để phát triển thể chất. Chạy trên địa hình bằng phẳng phát triển tốc độ và sức mạnh tốc độ, chạy lên dốc phát triển sức mạnh, chạy xuống dốc phát triển sức nhanh tần số, chạy vượt chướng ngại vật phát triển sức bền và phản ứng vận động, còn luyện tập ở vùng núi cao phát triển sức bền và hệ hô hấp.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 9, Phần một – Chủ đề Yếu tố tự nhiên và dinh dưỡng (Mục I.1): tìm hiểu các hình thức, tác dụng và lưu ý an toàn khi luyện tập thể lực trên địa hình tự nhiên.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 9,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 9 KNTT, Phần một, Chủ đề, Mục I.1, tr. 7–8",
+          "book": "SGK GDTC 9 KNTT",
+          "unit": "gdtc_9",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "I.1",
+          "printed_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
     },
     {
       "id": "dia-li-nature-conservation",
@@ -70028,6 +72957,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 7 (Mục I.5): Định nghĩa khu bảo tồn thiên nhiên, phân loại bốn loại hình và nêu vai trò bảo tồn.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [],
@@ -70063,6 +73000,17 @@
           "section": "1.b",
           "printed_pages": [
             137
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương III, B7 (Mục I.5), tr. 37",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương III",
+          "lesson": "B7",
+          "section": "I.5",
+          "printed_pages": [
+            37
           ]
         }
       ],
@@ -74914,6 +77862,91 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "gdqp-va-an-open-or-unconcealed-terrain",
+      "term_en": "open or unconcealed terrain",
+      "term_vi": "Địa hình trống trải hoặc không kín đáo",
+      "term_vi_display": "Địa hình trống trải hoặc không kín đáo",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Terrain across which moving soldiers are exposed to enemy observation, such as flat open expanses, road surfaces, bare hills, or sparse orchards. Crossing requires exploiting favorable timing (enemy inattention, fog, smoke, or deception) via walking, running, rushing, creeping, or crawling, and using full camouflage and low profiles advancing straight toward the enemy at night.",
+      "explanation_vi": "Loại địa hình mà khi chiến sĩ vận động qua địch có thể nhìn thấy như bãi phẳng, mặt đường, đồi trọc hoặc vườn cây thưa. Khi vượt qua cần vận dụng động tác đi, chạy, vọt tiến, lê, bò tranh thủ thời cơ địch sơ hở, sương mù, khói bụi hoặc nghi binh; ban đêm cần nguỵ trang cả hình dạng, dùng tư thế thấp thu nhỏ tiết diện cơ thể và tiến thẳng hướng địch.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 8 (Mục II.3b): Đặc điểm và cách vận động bí mật vượt qua địa hình trống trải trong chiến đấu.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B8 (Mục II.3b), tr. 70",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.3b",
+          "printed_pages": [
+            70
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
+      "id": "gdqp-va-an-open-terrain",
+      "term_en": "open terrain",
+      "term_vi": "Địa hình trống trải",
+      "term_vi_display": "Địa hình trống trải",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An area lacking both concealment and cover objects, such as flat open grounds, bare hills, or road surfaces. When crossing or observing in open terrain, soldiers exploit enemy lapses, fog, or smoke to rush rapidly, or apply matching camouflage and low postures to minimize their silhouette without abrupt movement.",
+      "explanation_vi": "Những nơi không có vật che khuất hoặc vật che đỡ như bãi bằng phẳng, đồi trọc và mặt đường. Khi vượt qua hoặc ẩn nấp, quan sát trên địa hình trống trải, chiến sĩ lợi dụng lúc địch sơ hở, sương mù, khói bụi để vọt tiến nhanh hoặc nguỵ trang phù hợp, dùng tư thế thấp thu nhỏ mục tiêu và không thay đổi tư thế đột ngột.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 8 (Mục I.3, Mục II.2c): nhận diện địa hình trống trải và tư thế, động tác vượt qua an toàn trong chiến đấu.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B8 (Mục I.3), tr. 50",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B8",
+          "section": "I.3",
+          "printed_pages": [
+            50
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B8 (Mục II.2c), tr. 53",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.2c",
+          "printed_pages": [
+            53
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "dia-li-operating-mechanism-of-asean",
       "term_en": "operating mechanism of ASEAN",
       "term_vi": "Cơ chế hoạt động của ASEAN",
@@ -77738,6 +80771,62 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "gdtc-physical-development",
+      "term_en": "physical development",
+      "term_vi": "Phát triển thể chất",
+      "term_vi_display": "Phát triển thể chất",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục thể chất",
+      "explanation_en": "The growth and strengthening of the human body's physical condition and health, governed primarily by three fundamental factors: nutrition, physical movement, and rest. It is further shaped and enhanced by appropriately utilizing natural environmental conditions such as air, sunlight, water, and varied terrain during exercise.",
+      "explanation_vi": "Sự tăng trưởng và hoàn thiện về sức khoẻ cùng thể lực của con người, phụ thuộc vào ba yếu tố cơ bản là dinh dưỡng, vận động cơ thể và nghỉ ngơi. Sự phát triển thể chất còn chịu ảnh hưởng trực tiếp và được thúc đẩy thông qua việc lựa chọn, sử dụng hợp lí các yếu tố môi trường tự nhiên trong luyện tập.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục thể chất lớp 6, Phần một – Chủ đề Chế độ dinh dưỡng trong luyện tập thể dục thể thao (Mục 1): nhận biết ba yếu tố cơ bản tác động đến sức khoẻ và sự phát triển thể chất.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 7, Phần một – Chủ đề Lựa chọn và sử dụng các yếu tố của môi trường tự nhiên trong luyện tập (Mục II.3, II.4): nhận biết tác dụng của môi trường nước và địa hình đối với phát triển thể lực, thể chất.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 7,
+          "lesson_ref": null
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDTC 6 KNTT, Phần một, Chủ đề, Mục 1, tr. 4",
+          "book": "SGK GDTC 6 KNTT",
+          "unit": "gdtc_6",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "1",
+          "printed_pages": [
+            4
+          ]
+        },
+        {
+          "raw": "SGK GDTC 7 KNTT, Phần một, Chủ đề, Mục II.3–II.4, tr. 7",
+          "book": "SGK GDTC 7 KNTT",
+          "unit": "gdtc_7",
+          "group": "Phần một, Chủ đề",
+          "lesson": null,
+          "section": "II.3–II.4",
+          "printed_pages": [
+            7
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDTC.md"
+    },
+    {
       "id": "dia-li-physical-weathering",
       "term_en": "physical weathering",
       "term_vi": "Phong hoá vật lí",
@@ -78600,6 +81689,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 7 (Mục I.2d): Kĩ thuật xác định hướng bắc ban đêm dựa vào sao Bắc Cực.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 7"
         }
       ],
       "disambiguation_notes": [
@@ -78615,6 +81712,17 @@
           "section": "2",
           "printed_pages": [
             127
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B7 (Mục I.2d), tr. 64",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B7",
+          "section": "I.2d",
+          "printed_pages": [
+            64
           ]
         }
       ],
@@ -82605,6 +85713,38 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 7 (Mục II): phân biệt chức năng chính của rừng sản xuất với rừng phòng hộ và rừng đặc dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 2 (Mục I.1): Nêu mục đích cho thuê rừng sản xuất trong hoạt động quản lí rừng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng sản xuất lấy gỗ và lâm đặc sản ngoài gỗ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.3): Xác định thời điểm khai thác rừng sản xuất ở cuối giai đoạn thành thục.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -82652,6 +85792,50 @@
           "printed_pages": [
             136,
             137
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 31",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương II",
+          "lesson": "B7",
+          "section": "II",
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B2 (Mục I.1), tr. 12",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "II.1",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B4 (Mục II.3), tr. 24",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.3",
+          "printed_pages": [
+            24
           ]
         }
       ],
@@ -82896,6 +86080,38 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 7 (Mục II): phân loại rừng phổ biến ở Việt Nam theo mục đích sử dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục I.1): Phân tích vai trò phòng hộ và bảo vệ môi trường của trồng rừng phòng hộ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng phòng hộ phù hợp với phân cấp phòng hộ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 4 (Mục II.4): Nêu hướng xử lí cây già cỗi trong rừng phòng hộ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -82932,6 +86148,50 @@
           "printed_pages": [
             136,
             137
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 30",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương II",
+          "lesson": "B7",
+          "section": "II",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục I.1), tr. 20",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "I.1",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "II.1",
+          "printed_pages": [
+            22
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B4 (Mục II.4), tr. 25",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B4",
+          "section": "II.4",
+          "printed_pages": [
+            25
           ]
         }
       ],
@@ -85374,6 +88634,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 31"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 14 (Mục Thông tin bổ trợ): Biện pháp phát triển năng lượng bền vững trong dự án tiết kiệm điện năng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 19 (Mục I.4): Hướng ưu tiên sử dụng năng lượng tái tạo thay cho năng lượng hoá thạch trong thiết kế kĩ thuật.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 19"
         }
       ],
       "disambiguation_notes": [],
@@ -85487,6 +88763,28 @@
           "section": "1",
           "printed_pages": [
             89
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương IV, B14 (Mục Thông tin bổ trợ), tr. 73",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "Thông tin bổ trợ",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.4), tr. 111",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương III",
+          "lesson": "B19",
+          "section": "I.4",
+          "printed_pages": [
+            111
           ]
         }
       ],
@@ -89352,6 +92650,44 @@
       "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
+      "id": "gdqp-va-an-running-on-slippery-surfaces-sand-or-loose-soil",
+      "term_en": "running on slippery surfaces, sand, or loose soil",
+      "term_vi": "Chạy qua các đoạn đường trơn, trên cát hoặc đất xốp",
+      "term_vi_display": "Chạy qua các đoạn đường trơn, trên cát hoặc đất xốp",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "Armed-running techniques adapted for low-traction ground: on slippery segments, runners closely observe the surface, reduce speed, take short strides, land flat on the whole foot, and swing arms wider for balance; on sand or loose soil, runners take short strides, lean the torso forward, and land on the forefoot.",
+      "explanation_vi": "Kĩ thuật chạy vũ trang trên bề mặt kém bám: khi qua đoạn đường trơn cần quan sát mặt đường, giảm tốc độ, chạy bước ngắn, tiếp đất bằng cả bàn chân và đánh tay rộng để giữ thăng bằng; khi chạy trên cát hoặc đất xốp thì chạy bước ngắn, thân ngả về trước và tiếp đất bằng nửa bàn chân trước.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 12, Bài 9 (Mục II.2d): Vận dụng kĩ thuật chạy vũ trang trên địa hình trơn trượt, cát và đất xốp.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 12 KNTT, B9 (Mục II.2d), tr. 76–77",
+          "book": "SGK GDQP&AN 12 KNTT",
+          "unit": "gdqpan_12",
+          "group": null,
+          "lesson": "B9",
+          "section": "II.2d",
+          "printed_pages": [
+            76,
+            77
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
+    },
+    {
       "id": "dia-li-rural-settlement",
       "term_en": "rural settlement",
       "term_vi": "Quần cư nông thôn",
@@ -89435,6 +92771,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdqp-va-an-rush-and-halt",
+      "term_en": "rush and halt",
+      "term_vi": "Động tác vọt tiến, dừng lại",
+      "term_vi_display": "Động tác vọt tiến, dừng lại",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "A combat movement technique commonly used to sprint across open terrain during a pause in enemy fire. Selecting a stopping point beforehand, the soldier springs into a rapid sprint from a high posture (pushing off with both legs) or a low posture (pushing up with the left hand and both legs), then halts swiftly and decisively in a standing, kneeling, sitting, or prone position suited to the terrain and enemy situation.",
+      "explanation_vi": "Động tác vận động chiến đấu thường vận dụng khi vượt qua địa hình trống trải lúc địch tạm ngừng hoả lực. Sau khi chọn sẵn vị trí dừng phù hợp, chiến sĩ từ tư thế cao hoặc tư thế thấp dùng sức hai chân (kết hợp tay trái nếu ở tư thế thấp) bật người vụt chạy nhanh rồi dừng lại nhanh, gọn, dứt khoát ở tư thế đứng, quỳ, ngồi hoặc nằm tuỳ địa hình và tình hình địch.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 11 (Mục II.6): kĩ thuật cơ động đột biến vượt địa hình trống trải với súng tiểu liên AK.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 11"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B11 (Mục II.6), tr. 71–72",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B11",
+          "section": "II.6",
+          "printed_pages": [
+            71,
+            72
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "lich-su-russian-october-revolution",
@@ -90038,6 +93412,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "mi-thuat-scandinavian-interior-style",
+      "term_en": "Scandinavian interior style",
+      "term_vi": "Phong cách nội thất Bắc Âu",
+      "term_vi_display": "Phong cách nội thất Bắc Âu",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A regional interior design style adapted to harsh Nordic climates with long winters and limited daylight, characterized by light color palettes and open interior layouts that maximize natural light. Its furnishings commonly use low-thermal-conductivity materials such as wood, wool, cotton, and felt to retain warmth.",
+      "explanation_vi": "Phong cách thiết kế nội thất hình thành phù hợp với vùng khí hậu khắc nghiệt có mùa đông kéo dài và thời gian chiếu sáng mặt trời ngắn, nổi bật với tông màu sáng và không gian hướng mở nhằm tận dụng tối đa ánh sáng tự nhiên. Đồ đạc nội thất theo phong cách này thường dùng các vật liệu dẫn nhiệt thấp để giữ hơi ấm như gỗ, len, bông và nỉ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): Phân tích ảnh hưởng của khí hậu và vị trí địa lí tới thiết kế nội thất thông qua đặc trưng phong cách nội thất Bắc Âu.",
+          "disciplines": [
+            "Địa lí",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 11 Kiến trúc KNTT, B1 (Mục Nhận biết), tr. 14",
+          "book": "SGK Mĩ thuật 11 Kiến trúc KNTT",
+          "unit": "mi_thuat_kien_truc_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "lich-su-scientific-socialism",
@@ -93464,6 +96875,54 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-smart-greenhouse",
+      "term_en": "smart greenhouse",
+      "term_vi": "Nhà kính thông minh",
+      "term_vi_display": "Nhà kính thông minh",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A modern greenhouse system designed to raise yields and quality of vegetables, flowers, and fruits while reducing dependence on natural conditions by controlling environmental parameters manually, via proportional control, or fully automatically with IoT. Sensors continuously measure soil and air humidity and analyze fertilizer needs, irrigation volume, and pest or disease remedies within a closed scientific care process.",
+      "explanation_vi": "Mô hình nhà kính hiện đại giúp tăng năng suất, chất lượng cây trồng và giảm phụ thuộc điều kiện tự nhiên bằng cách kiểm soát thông số môi trường qua can thiệp bằng tay, cơ chế theo tỉ lệ hoặc tự động hoàn toàn nhờ tích hợp IoT. Các máy cảm ứng đo độ ẩm đất và không khí, phân tích nhu cầu phân bón, lượng nước tưới và giải pháp sâu, bệnh để chăm sóc cây theo quy trình khoa học khép kín.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 24 (Mục III.2): Mô tả cơ chế giám sát, kiểm soát khí hậu và chăm sóc cây tự động trong nhà kính thông minh.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 24"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B24 (Mục III.2), tr. 123",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương VII",
+          "lesson": "B24",
+          "section": "III.2",
+          "printed_pages": [
+            123
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VII, B24 (Mục III – Thông tin bổ sung), tr. 123",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương VII",
+          "lesson": "B24",
+          "section": "III – Thông tin bổ sung",
+          "printed_pages": [
+            123
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-snow-ice-and-glaciers",
       "term_en": "snow, ice, and glaciers",
       "term_vi": "Nước băng tuyết và sông băng",
@@ -94510,6 +97969,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Thông tin bổ sung): Định nghĩa khái niệm độ phì nhiêu của đất.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -94567,6 +98034,17 @@
           "section": "2",
           "printed_pages": [
             168
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương II, B4 (Thông tin bổ sung), tr. 26",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương II",
+          "lesson": "B4 (Thông tin bổ sung)",
+          "section": null,
+          "printed_pages": [
+            26
           ]
         }
       ],
@@ -96663,6 +100141,32 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 7, Bài 7 (Mục II): mục đích sử dụng và ba dạng chính của rừng đặc dụng ở Việt Nam.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 2 (Mục I.4): Đề cập việc ổn định đời sống dân cư trong rừng đặc dụng và vùng đệm.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 3 (Mục II.1): Trình bày nhiệm vụ trồng rừng đặc dụng tại vườn quốc gia, khu bảo tồn và di tích lịch sử.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -96699,6 +100203,39 @@
           "printed_pages": [
             136,
             137
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 7 KNTT, Chương II, B7 (Mục II), tr. 31",
+          "book": "SGK Công nghệ 7 KNTT",
+          "unit": "cong_nghe_7",
+          "group": "Chương II",
+          "lesson": "B7",
+          "section": "II",
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương I, B2 (Mục I.4), tr. 13",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.4",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương II, B3 (Mục II.1), tr. 22",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương II",
+          "lesson": "B3",
+          "section": "II.1",
+          "printed_pages": [
+            22
           ]
         }
       ],
@@ -96945,6 +100482,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Lich-su.md"
+    },
+    {
+      "id": "gdqp-va-an-spontaneous-migration",
+      "term_en": "spontaneous migration",
+      "term_vi": "Di cư tự do",
+      "term_vi_display": "Di cư tự do",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "The phenomenon of people freely leaving their place of residence to settle in another area or locality. It may arise from shifting-cultivation customs, armed conflict, poverty, or severe environmental changes—such as heavy pollution, degradation, drought, flooding, and sea-level rise—that make local living conditions unsustainable.",
+      "explanation_vi": "Hiện tượng con người rời bỏ nơi cư trú của mình một cách tự do đến một khu vực, địa điểm khác để sinh sống. Nguyên nhân có thể xuất phát từ tập quán du canh du cư, chiến tranh xung đột, đói nghèo hoặc biến đổi môi trường nghiêm trọng như ô nhiễm, suy thoái môi trường, hạn hán, lũ lụt và nước biển dâng làm mất điều kiện sống tại chỗ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 4 (Mục I.1b): hệ quả xã hội – môi trường gắn với biến đổi khí hậu và suy thoái môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B4 (Mục I.1b), tr. 26",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B4",
+          "section": "I.1b",
+          "printed_pages": [
+            26
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "dia-li-spontaneous-urbanization",
@@ -98837,6 +102411,45 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-subtropical-crop",
+      "term_en": "subtropical crop",
+      "term_vi": "Nhóm cây á nhiệt đới",
+      "term_vi_display": "Nhóm cây á nhiệt đới (cây trồng á nhiệt đới)",
+      "aliases_vi": [
+        "cây trồng á nhiệt đới"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Crop plants capable of growing under climatic conditions broadly similar to tropical crops, yet requiring a certain degree of cold temperature to flower and set fruit. They are usually cultivated in regions with cold winters and hot, humid summers, such as avocado and cherry in Vietnam.",
+      "explanation_vi": "Những loại cây trồng về cơ bản sinh trưởng, phát triển được trong điều kiện khí hậu giống cây nhiệt đới nhưng cần điều kiện nhiệt độ lạnh nhất định để ra hoa và kết quả. Nhóm cây này thường được trồng ở nơi có mùa đông lạnh và mùa hè nóng ẩm, như cây bơ và cherry ở nước ta.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 2 (Mục I.1): Phân loại cây trồng theo nguồn gốc khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B2 (Mục I.1), tr. 15",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            15
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-subtropical-environment",
       "term_en": "subtropical environment",
       "term_vi": "Môi trường cận nhiệt",
@@ -99520,6 +103133,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 19 (Mục I.6): Định nghĩa phát triển bền vững và yêu cầu bảo vệ môi trường trong thiết kế kĩ thuật.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 19"
         }
       ],
       "disambiguation_notes": [
@@ -99701,6 +103322,17 @@
           "section": "3",
           "printed_pages": [
             16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương III, B19 (Mục I.6), tr. 112",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương III",
+          "lesson": "B19",
+          "section": "I.6",
+          "printed_pages": [
+            112
           ]
         }
       ],
@@ -100724,6 +104356,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 1 (Mục I.3, II): Khái niệm, phân loại công nghệ và tác động của công nghệ đến tự nhiên, con người, xã hội.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -100759,6 +104399,28 @@
           "section": "II.1",
           "printed_pages": [
             7
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục I.3), tr. 8",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "I.3",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B1 (Mục II), tr. 10",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "II",
+          "printed_pages": [
+            10
           ]
         }
       ],
@@ -101078,6 +104740,45 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "cong-nghe-temperate-crop",
+      "term_en": "temperate crop",
+      "term_vi": "Nhóm cây ôn đới",
+      "term_vi_display": "Nhóm cây ôn đới (cây trồng ôn đới)",
+      "aliases_vi": [
+        "cây trồng ôn đới"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Crop plants originating from temperate climate regions and typically grown where winters are cold and summers are cool. In Vietnam, they are commonly cultivated in northern mountainous provinces such as Dien Bien, Son La, Lai Chau, and Lao Cai, including varieties of strawberry, plum, pear, and red apple.",
+      "explanation_vi": "Những loại cây trồng có nguồn gốc từ các vùng khí hậu ôn đới, thường được trồng ở nơi có mùa đông lạnh và mùa hè mát. Ở Việt Nam, nhóm cây này thường trồng tại các tỉnh miền núi phía Bắc như Điện Biên, Sơn La, Lai Châu, Lào Cai với một số giống dâu tây, mận, lê và táo đỏ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 2 (Mục I.1): Phân loại cây trồng theo nguồn gốc khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B2 (Mục I.1), tr. 14",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "dia-li-temperate-maritime-climate",
@@ -101928,6 +105629,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gdqp-va-an-terrain-and-feature-utilization",
+      "term_en": "terrain and feature utilization",
+      "term_vi": "Lợi dụng địa hình, địa vật",
+      "term_vi_display": "Lợi dụng địa hình, địa vật",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "An individual combat technique of using concealment objects, cover objects, and open terrain to conceal actions, facilitate weapon employment against the enemy, and protect oneself. It requires observing and engaging the enemy while remaining hard to detect or hit, acting stealthily, applying suitable camouflage without shaking or altering the object, and avoiding conspicuous isolated terrain features.",
+      "explanation_vi": "Kĩ thuật chiến đấu cá nhân sử dụng vật che khuất, vật che đỡ và đặc điểm địa hình trống trải để che giấu hành động, tạo thuận lợi cho việc dùng vũ khí tiêu diệt địch và bảo vệ mình. Yêu cầu đặt ra là theo dõi và đánh được địch nhưng địch khó phát hiện, khó đánh ta; hành động khéo léo, bí mật, nguỵ trang phù hợp màu sắc xung quanh, không làm thay đổi hình dáng hay rung động vật lợi dụng và tránh địa vật đột xuất.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 8 (Mục II.1): ý nghĩa và các yêu cầu cơ bản khi lợi dụng địa hình, địa vật trong chiến đấu.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 8"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B8 (Mục II.1), tr. 51",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B8",
+          "section": "II.1",
+          "printed_pages": [
+            51
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "dia-li-terrestrial-animal-diversity",
@@ -102810,6 +106548,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 11"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): vùng biển thuộc chủ quyền quốc gia và xác định ranh giới biên giới quốc gia trên biển theo Luật Biển Việt Nam.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -102882,6 +106628,17 @@
           "section": "2",
           "printed_pages": [
             148
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 9",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -102972,6 +106729,43 @@
         }
       ],
       "markdown_file": "Tu-dien-GD-KT-va-PL.md"
+    },
+    {
+      "id": "gdqp-va-an-territorial-sovereignty",
+      "term_en": "territorial sovereignty",
+      "term_vi": "Chủ quyền lãnh thổ",
+      "term_vi_display": "Chủ quyền lãnh thổ",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Quốc phòng và An ninh",
+      "explanation_en": "The independence, sovereignty, unity, and territorial integrity of the Socialist Republic of Vietnam over its mainland, islands, maritime zones, and airspace, affirmed as sacred and inviolable.",
+      "explanation_vi": "Quyền độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của nước Cộng hoà xã hội chủ nghĩa Việt Nam, bao gồm đất liền, hải đảo, vùng biển và vùng trời, mang tính thiêng liêng và bất khả xâm phạm.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.1): khái niệm nền tảng về chủ quyền lãnh thổ trong nhiệm vụ bảo vệ biên giới quốc gia.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.1), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.1",
+          "printed_pages": [
+            6
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GDQP-va-AN.md"
     },
     {
       "id": "dia-li-territory-of-vietnam",
@@ -107114,6 +110908,45 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "cong-nghe-tropical-crop",
+      "term_en": "tropical crop",
+      "term_vi": "Nhóm cây nhiệt đới",
+      "term_vi_display": "Nhóm cây nhiệt đới (cây trồng nhiệt đới)",
+      "aliases_vi": [
+        "cây trồng nhiệt đới"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Crop plants originating from tropical climate regions that cannot adapt to or grow in cold or freezing climates, though they can survive and develop in most other climatic conditions. Most crops grown in Vietnam belong to this group, such as lychee, mango, guava, and jackfruit.",
+      "explanation_vi": "Những loại cây trồng có nguồn gốc từ các vùng khí hậu nhiệt đới, không thể thích nghi và sinh trưởng trong điều kiện khí hậu lạnh hay băng giá nhưng có thể sinh sống, phát triển ở hầu hết các điều kiện khí hậu còn lại. Đa số cây trồng ở Việt Nam thuộc nhóm này như vải thiều, xoài, ổi và mít.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 2 (Mục I.1): Phân loại cây trồng theo nguồn gốc khí hậu.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương I, B2 (Mục I.1), tr. 14",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương I",
+          "lesson": "B2",
+          "section": "I.1",
+          "printed_pages": [
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "dia-li-tropical-environment",
       "term_en": "tropical environment",
       "term_vi": "Môi trường nhiệt đới",
@@ -107222,6 +111055,54 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "cong-nghe-tropical-fruit-tree",
+      "term_en": "tropical fruit tree",
+      "term_vi": "Cây ăn quả nhiệt đới",
+      "term_vi_display": "Cây ăn quả nhiệt đới",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Fruit tree species originating from tropical climates that cannot adapt to or survive cold or freezing regions, such as mango, longan, and durian.",
+      "explanation_vi": "Những loài cây ăn quả có nguồn gốc từ vùng khí hậu nhiệt đới, không thích nghi và không sinh sống được ở các khu vực khí hậu lạnh hay băng giá, như xoài, nhãn, sầu riêng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Trồng cây ăn quả), Bài 1 (Mục III.1) và Bảng giải thích thuật ngữ: phân nhóm cây ăn quả theo nguồn gốc khí hậu và yêu cầu nhiệt độ.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, B1 (Mục III.1), tr. 9",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "III.1",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Trồng cây ăn quả KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 67",
+          "book": "SGK Công nghệ 9 Trồng cây ăn quả KNTT",
+          "unit": "cong_nghe_trong_cay_an_qua_9",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            67
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "dia-li-tropical-humid-monsoon-climate",
@@ -108465,6 +112346,74 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "gd-kt-va-pl-underground-border",
+      "term_en": "underground border",
+      "term_vi": "Biên giới quốc gia trong lòng đất",
+      "term_vi_display": "Biên giới quốc gia trong lòng đất",
+      "aliases_vi": [],
+      "origin_discipline": "Giáo dục Kinh tế và Pháp luật",
+      "explanation_en": "The vertical plane extending downward into the subsoil from a state's land border and maritime border.",
+      "explanation_vi": "Mặt thẳng đứng kéo dài từ biên giới quốc gia trên đất liền và biên giới quốc gia trên biển xuống lòng đất.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Giáo dục Kinh tế và Pháp luật lớp 12, Bài 15 (Mục 2): bộ phận biên giới quốc gia xác định giới hạn vùng lòng đất thuộc chủ quyền quốc gia.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục II.2): một trong bốn bộ phận của biên giới quốc gia xác định giới hạn lãnh thổ trong lòng đất.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118, 119",
+          "book": "SGK GD KT&PL 12 KNTT",
+          "unit": "gd_kt_va_pl_12",
+          "group": "Chủ đề 09",
+          "lesson": "B15",
+          "section": "2",
+          "printed_pages": [
+            118,
+            119
+          ]
+        },
+        {
+          "raw": "SGK GD KT&PL 12 KNTT, Chủ đề 09, B15 (Mục 2), tr. 118",
+          "book": "SGK GD KT&PL 12 KNTT",
+          "unit": "gd_kt_va_pl_12",
+          "group": "Chủ đề 09",
+          "lesson": "B15",
+          "section": "2",
+          "printed_pages": [
+            118
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 11 KNTT, B1 (Mục II.2), tr. 6",
+          "book": "SGK GDQP&AN 11 KNTT",
+          "unit": "gdqpan_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "II.2",
+          "printed_pages": [
+            6
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-GD-KT-va-PL.md"
     },
     {
       "id": "lich-su-union-of-soviet-socialist-republics",
@@ -110637,6 +114586,15 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 1 (Mục I.1): mốc phát triển thống nhất lực lượng vũ trang cách mạng trước Cách mạng tháng Tám năm 1945.",
+          "disciplines": [
+            "Lịch sử",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -110650,6 +114608,17 @@
           "section": "2.b",
           "printed_pages": [
             36
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B1 (Mục I.1), tr. 6",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -110688,6 +114657,15 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 1 (Mục I.1): sự kiện khởi đầu lịch sử xây dựng, chiến đấu của Quân đội nhân dân Việt Nam.",
+          "disciplines": [
+            "Lịch sử",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -110724,6 +114702,17 @@
           "section": "2.b",
           "printed_pages": [
             36
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B1 (Mục I.1), tr. 6",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "I.1",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -111061,6 +115050,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Âm nhạc lớp 11, Chủ đề 3, Bài 4 (Mục 2): sự ra đời và phát triển của âm nhạc cung đình trong thời kì xây dựng quốc gia phong kiến độc lập tự chủ.",
+          "disciplines": [
+            "Âm nhạc"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 3"
         }
       ],
       "disambiguation_notes": [],
@@ -111085,6 +115082,18 @@
           "section": "3.b",
           "printed_pages": [
             72
+          ]
+        },
+        {
+          "raw": "SGK Âm nhạc 11 KNTT, Chủ đề 3, B4 (Mục 2), tr. 35–36",
+          "book": "SGK Âm nhạc 11 KNTT",
+          "unit": "am_nhac_11",
+          "group": "Chủ đề 3",
+          "lesson": "B4",
+          "section": "2",
+          "printed_pages": [
+            35,
+            36
           ]
         }
       ],
@@ -111728,6 +115737,130 @@
       "markdown_file": "Tu-dien-Dia-li.md"
     },
     {
+      "id": "tieng-anh-volleyball",
+      "term_en": "volleyball",
+      "term_vi": "môn bóng chuyền",
+      "term_vi_display": "môn bóng chuyền",
+      "aliases_vi": [],
+      "origin_discipline": "Tiếng Anh",
+      "explanation_en": "(n) /ˈvɒlibɔːl/ — A team sport in which two teams of six players use their hands to hit a large ball back and forth over a high net.",
+      "explanation_vi": "(danh từ) Môn thể thao đồng đội trong đó hai đội dùng tay đánh bóng qua lại trên một tấm lưới cao mà không để bóng chạm đất bên sân mình.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Tiếng Anh lớp 6, Unit 8 (Sports and games): dùng với động từ 'play' trong nhóm các môn thể thao đồng đội như 'Khang played volleyball last Saturday.'.",
+          "disciplines": [
+            "Tiếng Anh"
+          ],
+          "grade": 6,
+          "lesson_ref": null
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 10, Chủ đề 1, Bài 1–2 (Mục I, II, Kiến thức mới): tìm hiểu lịch sử hình thành, phát triển trên thế giới và Việt Nam cùng bản chất luật chơi của môn Bóng chuyền.",
+          "disciplines": [
+            "Lịch sử",
+            "Giáo dục thể chất"
+          ],
+          "grade": 10,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 11, Chủ đề 1, Bài 1 (Mục 1, 2): phân tích vai trò và tác dụng của bóng chuyền đối với các hệ cơ quan và phát triển thể chất toàn diện.",
+          "disciplines": [
+            "Giáo dục thể chất"
+          ],
+          "grade": 11,
+          "lesson_ref": "Chủ đề 1"
+        },
+        {
+          "raw": "Giáo dục thể chất lớp 12, Chủ đề 1, Bài 1 (Mục 1, 2): trình bày vai trò, ảnh hưởng của bóng chuyền đối với sức khoẻ, giáo dục, văn hoá, du lịch và kinh tế – xã hội.",
+          "disciplines": [
+            "Địa lí",
+            "Giáo dục thể chất"
+          ],
+          "grade": 12,
+          "lesson_ref": "Chủ đề 1"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8, tr. 17",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 08, Unit 8",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "raw": "SGK Tiếng Anh 6 Global Success Tập 2, Unit 08, Unit 8 (Mục LOOKING BACK), tr. 24",
+          "book": "SGK Tiếng Anh 6 Global Success Tập 2",
+          "unit": "tieng_anh_6",
+          "group": "Unit 08, Unit 8 (Mục LOOKING BACK)",
+          "lesson": null,
+          "section": null,
+          "printed_pages": [
+            24
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục I–II), tr. 10–13",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "I–II",
+          "printed_pages": [
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "raw": "SGK GDTC 10 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B2 (Mục Kiến thức mới), tr. 14",
+          "book": "SGK GDTC 10 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_10",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B2",
+          "section": "Kiến thức mới",
+          "printed_pages": [
+            14
+          ]
+        },
+        {
+          "raw": "SGK GDTC 11 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 9–11",
+          "book": "SGK GDTC 11 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_11",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "1–2",
+          "printed_pages": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "raw": "SGK GDTC 12 Bóng chuyền KNTT, Phần hai, Chủ đề 1, B1 (Mục 1–2), tr. 12–14",
+          "book": "SGK GDTC 12 Bóng chuyền KNTT",
+          "unit": "gdtc_bong_chuyen_12",
+          "group": "Phần hai, Chủ đề 1",
+          "lesson": "B1",
+          "section": "1–2",
+          "printed_pages": [
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Tieng-Anh.md"
+    },
+    {
       "id": "lich-su-war-communism",
       "term_en": "War Communism",
       "term_vi": "Chính sách cộng sản thời chiến",
@@ -111952,6 +116085,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Dia-li.md"
+    },
+    {
+      "id": "cong-nghe-warm-water-tropical-fish",
+      "term_en": "warm-water tropical fish",
+      "term_vi": "Cá nhiệt đới – nước ấm",
+      "term_vi_display": "Cá nhiệt đới – nước ấm",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Fish species adapted to tropical climates and warm water environments, exemplified by tilapia and pangasius.",
+      "explanation_vi": "Nhóm loài cá thích nghi với điều kiện khí hậu nhiệt đới và môi trường nước ấm, ví dụ như cá rô phi và cá tra.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 9 (Mục I.2c): Phân loại nhóm cá nhiệt đới – nước ấm theo điều kiện khí hậu môi trường.",
+          "disciplines": [
+            "Địa lí",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 9"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT, Chương IV, B9 (Mục I.2c), tr. 48",
+          "book": "SGK Công nghệ 12 Công nghệ lâm nghiệp – thuỷ sản KNTT",
+          "unit": "cong_nghe_lam_nghiep_thuy_san_12",
+          "group": "Chương IV",
+          "lesson": "B9",
+          "section": "I.2c",
+          "printed_pages": [
+            48
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "lich-su-warsaw-treaty-organization",

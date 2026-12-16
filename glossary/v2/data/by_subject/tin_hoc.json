@@ -3,12 +3,18 @@
     "schema_version": "2.0",
     "kind": "subject",
     "subject_filter": "Tin học",
-    "generated_at": "2026-11-23T01:19:44Z",
+    "generated_at": "2026-12-09T08:39:46Z",
     "source_markdown_files": [
+      "Tu-dien-Am-nhac.md",
+      "Tu-dien-Cong-nghe.md",
       "Tu-dien-Dia-li.md",
       "Tu-dien-GD-KT-va-PL.md",
+      "Tu-dien-GDQP-va-AN.md",
+      "Tu-dien-GDTC.md",
+      "Tu-dien-HDTN-va-HN.md",
       "Tu-dien-Hoa-hoc.md",
       "Tu-dien-Lich-su.md",
+      "Tu-dien-Mi-thuat.md",
       "Tu-dien-Ngu-van.md",
       "Tu-dien-Sinh-hoc.md",
       "Tu-dien-Tieng-Anh.md",
@@ -17,11 +23,13 @@
       "Tu-dien-Vat-li.md"
     ],
     "counts": {
-      "entries": 1507,
+      "entries": 1531,
       "by_origin_discipline": {
+        "Công nghệ": 17,
         "Giáo dục Kinh tế và Pháp luật": 24,
         "Hóa học": 1,
-        "Lịch sử": 1,
+        "Lịch sử": 2,
+        "Mĩ thuật": 6,
         "Ngữ văn": 2,
         "Sinh học": 4,
         "Tin học": 1407,
@@ -30,7 +38,7 @@
         "Vật lí": 11,
         "Địa lí": 2
       },
-      "multi_context_entries": 1415,
+      "multi_context_entries": 1423,
       "alt_explanation_entries": 142
     }
   },
@@ -153,6 +161,163 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "lich-su-3d-printing-technology",
+      "term_en": "3D printing technology",
+      "term_vi": "Công nghệ in 3D",
+      "term_vi_display": "Công nghệ in 3D",
+      "aliases_vi": [],
+      "origin_discipline": "Lịch sử",
+      "explanation_en": "A manufacturing process that creates three-dimensional objects from digital designs by successively depositing thin layers of material (such as liquid, plastic, metal, or cement) into a unified solid mass. It represents a breakthrough manufacturing and construction technology of the Fourth Industrial Revolution.",
+      "explanation_vi": "Quy trình sản xuất tạo ra vật thể ba chiều từ bản thiết kế kĩ thuật số bằng cách bồi đắp liên tiếp các lớp vật liệu mỏng (như chất lỏng, nhựa, kim loại hoặc xi măng) thành một khối hợp nhất. Đây là một trong những công nghệ chế tạo và xây dựng đột phá của cuộc Cách mạng công nghiệp lần thứ tư.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Lịch sử lớp 10, Bài 8 (Mục 2.b): Công nghệ sản xuất vật thể ba chiều ứng dụng trong chế tạo và xây dựng thời đại 4.0.",
+          "disciplines": [
+            "Lịch sử"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.3): Nguyên lí đắp lớp 2D và các lĩnh vực ứng dụng của công nghệ in 3D.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I): Sản xuất đắp dần (in 3D) trong nhóm công nghệ của Cách mạng công nghiệp 4.0.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nhận biết vai trò của phần mềm vẽ và công nghệ in 3D trong việc quan sát, điều chỉnh và tạo mẫu trang sức trước khi chế tác chính thức.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): tìm hiểu ứng dụng công nghệ in 3D trong giai đoạn gia công mô hình sản phẩm tạo dáng công nghiệp đối với các chi tiết phức tạp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 13): giải thích khái niệm công nghệ in 3D theo nguyên lí bồi đắp từng lớp vật liệu dưới sự kiểm soát của máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143",
+          "book": "SGK Lịch sử 10 KNTT",
+          "unit": "lich_su_10",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            143
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144",
+          "book": "SGK Lịch sử 10 KNTT",
+          "unit": "lich_su_10",
+          "group": null,
+          "lesson": "Bảng giải thích thuật ngữ",
+          "section": null,
+          "printed_pages": [
+            143,
+            144
+          ]
+        },
+        {
+          "raw": "SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72",
+          "book": "SGK Lịch sử 10 KNTT",
+          "unit": "lich_su_10",
+          "group": "Chủ đề 04",
+          "lesson": "B8",
+          "section": "2.b",
+          "printed_pages": [
+            72
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.3), tr. 25–26",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.3",
+          "printed_pages": [
+            25,
+            26
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 12",
+          "book": "SGK Mĩ thuật 11 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 13",
+          "book": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT",
+          "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Lich-su.md"
     },
     {
       "id": "tin-hoc-3g-network",
@@ -4425,6 +4590,24 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 21"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.5): Khái niệm công nghệ trí tuệ nhân tạo (AI) và ứng dụng trong đời sống, sản xuất.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của trí tuệ nhân tạo trong xử lí dữ liệu và gia công thông minh thời kì Công nghiệp 4.0.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -4617,6 +4800,39 @@
             112,
             113
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.5), tr. 27",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.5",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
@@ -4679,6 +4895,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-artificial-intelligence-engineer",
+      "term_en": "artificial intelligence engineer",
+      "term_vi": "Kĩ sư ngành trí tuệ nhân tạo",
+      "term_vi_display": "Kĩ sư ngành trí tuệ nhân tạo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A university graduate in information technology specializing in developing intelligent software applications, automation systems, robotics, and data programming.",
+      "explanation_vi": "Người tốt nghiệp đại học thuộc ngành công nghệ thông tin chuyên phát triển ứng dụng phần mềm thông minh, hệ thống tự động hoá, robot và lập trình dữ liệu.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.5): Kết nối nghề nghiệp giới thiệu công việc của kĩ sư ngành trí tuệ nhân tạo.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.5), tr. 27",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.5",
+          "printed_pages": [
+            27
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-artificial-intelligence-of-things",
@@ -7479,6 +7732,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 26"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của dữ liệu lớn trong quy trình xử lí dữ liệu và gia công thông minh.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -7583,6 +7844,28 @@
           "printed_pages": [
             142,
             143
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
           ]
         }
       ],
@@ -8396,6 +8679,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục I.2a): Tham số biểu diễn trạng thái mức điện áp cơ bản của tín hiệu số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [],
@@ -8433,6 +8724,17 @@
             13,
             14
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục I.2a), tr. 113",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "I.2a",
+          "printed_pages": [
+            113
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
@@ -8458,6 +8760,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục I.2b): Tham số đặc trưng cho tốc độ truyền của tín hiệu số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [
@@ -8495,6 +8805,17 @@
           "section": "2",
           "printed_pages": [
             32
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục I.2b), tr. 113",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "I.2b",
+          "printed_pages": [
+            113
           ]
         }
       ],
@@ -9431,6 +9752,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 5"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục II): Nền tảng toán học mô tả chức năng các cổng logic cơ bản trong điện tử số.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [],
@@ -9466,6 +9796,17 @@
           "section": "1.a",
           "printed_pages": [
             24
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 114",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "II",
+          "printed_pages": [
+            114
           ]
         }
       ],
@@ -9579,6 +9920,45 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-bootloader",
+      "term_en": "bootloader",
+      "term_vi": "Trình tải khởi động",
+      "term_vi_display": "Trình tải khởi động (bootloader)",
+      "aliases_vi": [
+        "bootloader"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Pre-installed firmware placed by the manufacturer on a microcontroller programming board that automatically coordinates with an integrated development environment (IDE) to receive machine-code files and write them into the microcontroller's memory.",
+      "explanation_vi": "Phần mềm được nhà sản xuất cài đặt sẵn trên bo mạch lập trình vi điều khiển, tự động phối hợp với môi trường lập trình tích hợp (IDE) để tiếp nhận tệp mã máy truyền từ máy tính và nạp vào bộ nhớ của vi điều khiển.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục IV.1): Cơ chế nạp mã máy tự động giữa máy tính và bo mạch lập trình vi điều khiển.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục IV.1), tr. 137",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "IV.1",
+          "printed_pages": [
+            137
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-branching-structure",
@@ -10478,6 +10858,85 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-cad",
+      "term_en": "CAD",
+      "term_vi": "CAD",
+      "term_vi_display": "CAD (Thiết kế có sự trợ giúp của máy tính; Phần mềm CAD)",
+      "aliases_vi": [
+        "Thiết kế có sự trợ giúp của máy tính",
+        "Phần mềm CAD"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Computer-Aided Design: technology and software (such as AutoCAD, SolidWorks, Tinkercad) that assist engineers in creating accurate 2D and 3D design drawings with complete dimensions and technical specifications. In the CAD/CAM/CNC workflow, CAD outputs the part design model passed to CAM.",
+      "explanation_vi": "Thiết kế có sự trợ giúp của máy tính (Computer-Aided Design), sử dụng các phần mềm chuyên dụng như AutoCAD, SolidWorks để lập bản vẽ thiết kế 2D và mô hình 3D có đầy đủ kích thước và yêu cầu kĩ thuật. Trong chu trình CAD/CAM/CNC, sản phẩm của CAD là bản vẽ thiết kế chi tiết chuyển sang bước CAM.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.2): Giai đoạn CAD trong quy trình công nghệ CAD/CAM/CNC.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 16 (Mục I): Khái niệm phần mềm CAD trong vẽ kĩ thuật trên máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bảng giải thích thuật ngữ: Giải thích thuật ngữ CAD (trang 23).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.2), tr. 24–25",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.2",
+          "printed_pages": [
+            24,
+            25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương II, B16 (Mục I), tr. 93",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương II",
+          "lesson": "B16",
+          "section": "I",
+          "printed_pages": [
+            93
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 135",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            135
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-canvas",
       "term_en": "canvas",
       "term_vi": "Vùng làm việc",
@@ -11182,6 +11641,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2a): Vai trò trung tâm của CPU trong sơ đồ khối chức năng của vi điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
         }
       ],
       "disambiguation_notes": [],
@@ -11228,6 +11695,17 @@
           "section": null,
           "printed_pages": [
             21
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2a), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2a",
+          "printed_pages": [
+            131
           ]
         }
       ],
@@ -12790,6 +13268,15 @@
           ],
           "grade": 7,
           "lesson_ref": "Bài 3"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.3): Giới thiệu điện toán đám mây và vai trò trong điều khiển sản xuất thông minh.",
+          "disciplines": [
+            "Toán học",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -12880,6 +13367,28 @@
           "section": null,
           "printed_pages": [
             83
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.3), tr. 67",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.3",
+          "printed_pages": [
+            67
           ]
         }
       ],
@@ -14416,6 +14925,43 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "cong-nghe-communication-interface-block",
+      "term_en": "communication interface block",
+      "term_vi": "Khối truyền thông",
+      "term_vi_display": "Khối truyền thông",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A functional block on a microcontroller programming board that provides protocol conversion between the microcontroller's native interface (typically UART) and external device interfaces such as USB or Wi-Fi to enable convenient data exchange.",
+      "explanation_vi": "Khối chức năng trên bo mạch lập trình vi điều khiển có nhiệm vụ cung cấp giao diện chuyển đổi giữa chuẩn kết nối của vi điều khiển (như UART) với chuẩn kết nối của thiết bị bên ngoài (như USB hoặc wifi), giúp trao đổi dữ liệu thuận lợi.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục II): Một trong năm khối thành phần chính trong cấu trúc bo mạch lập trình vi điều khiển.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục II), tr. 135",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "II",
+          "printed_pages": [
+            135
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-communication-message",
       "term_en": "communication message",
       "term_vi": "Thông điệp truyền thông",
@@ -15377,6 +15923,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2b): Vai trò lưu trữ và trao đổi đọc/ghi dữ liệu giữa CPU và bộ nhớ vi điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
         }
       ],
       "disambiguation_notes": [
@@ -15415,6 +15969,17 @@
           "section": "2",
           "printed_pages": [
             12
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2b",
+          "printed_pages": [
+            131
           ]
         }
       ],
@@ -16258,6 +16823,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-computer-aided-drafting",
+      "term_en": "computer-aided drafting",
+      "term_vi": "Vẽ kĩ thuật với sự trợ giúp của máy tính",
+      "term_vi_display": "Vẽ kĩ thuật với sự trợ giúp của máy tính",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The practice of creating technical drawings using CAD software, offering high accuracy, speed, and convenient editing, updating, and archiving through five steps: starting the software, creating a drawing, setting initial parameters, analyzing and drawing, and exporting.",
+      "explanation_vi": "Hoạt động sử dụng các phần mềm CAD để lập bản vẽ kĩ thuật một cách chính xác, nhanh chóng và dễ sửa chữa, bổ sung, lưu trữ. Quy trình thực hiện gồm năm bước: khởi động phần mềm, tạo bản vẽ mới, thiết lập thông số ban đầu, phân tích và tiến hành vẽ, kết xuất bản vẽ.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 16 (Mục I): Khái quát ưu điểm và năm bước lập bản vẽ kĩ thuật trên máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 16"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương II, B16 (Mục I), tr. 93",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương II",
+          "lesson": "B16",
+          "section": "I",
+          "printed_pages": [
+            93
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-concord-consortium",
@@ -20303,6 +20905,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục I.2): khái niệm pháp lí cốt lõi làm cơ sở tìm hiểu Luật An ninh mạng và bảo mật trên không gian mạng.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -20338,6 +20948,17 @@
           "section": "II.2",
           "printed_pages": [
             18
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục I.2), tr. 31",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "I.2",
+          "printed_pages": [
+            31
           ]
         }
       ],
@@ -22742,6 +23363,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 26"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục Kết nối nghề nghiệp): giới thiệu ngành khoa học dữ liệu trong bối cảnh chuyển đổi số và Cách mạng công nghiệp 4.0.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -22822,6 +23452,17 @@
           "section": "1.a",
           "printed_pages": [
             140
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục Kết nối nghề nghiệp), tr. 23",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B3",
+          "section": "Kết nối nghề nghiệp",
+          "printed_pages": [
+            23
           ]
         }
       ],
@@ -24082,6 +24723,80 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-database-and-computer-network-administration",
+      "term_en": "database and computer network administration",
+      "term_vi": "Quản trị cơ sở dữ liệu và mạng máy tính",
+      "term_vi_display": "Quản trị cơ sở dữ liệu và mạng máy tính",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A technical field dedicated to designing, building, controlling, and supporting information technology systems—including data, hardware, software, networks, and operating systems—to guarantee reliable operation and security.",
+      "explanation_vi": "Ngành thiết kế, xây dựng, kiểm soát và hỗ trợ các hệ thống công nghệ thông tin bao gồm dữ liệu, phần cứng, phần mềm, mạng và hệ điều hành nhằm đảm bảo vận hành ổn định và an toàn.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục Kết nối nghề nghiệp): giới thiệu ngành quản trị cơ sở dữ liệu và mạng máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục Kết nối nghề nghiệp), tr. 16",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "Kết nối nghề nghiệp",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
+      "id": "cong-nghe-database-and-network-administrator",
+      "term_en": "database and network administrator",
+      "term_vi": "Nhà quản trị cơ sở dữ liệu và mạng máy tính",
+      "term_vi_display": "Nhà quản trị cơ sở dữ liệu và mạng máy tính",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An IT specialist trained extensively in computer networks, cybersecurity, databases, and data management who ensures system operation and security at data firms, corporate IT departments, major telecommunications companies, or banks.",
+      "explanation_vi": "Chuyên gia được đào tạo chuyên sâu về mạng máy tính, an ninh mạng, cơ sở dữ liệu và quản trị dữ liệu, làm việc tại các công ty dữ liệu, bộ phận mạng doanh nghiệp, công ty viễn thông lớn hoặc ngân hàng.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 2 (Mục Kết nối nghề nghiệp): phạm vi chuyên môn và nơi làm việc của nhà quản trị cơ sở dữ liệu và mạng máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B2 (Mục Kết nối nghề nghiệp), tr. 16",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B2",
+          "section": "Kết nối nghề nghiệp",
+          "printed_pages": [
+            16
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-database-and-network-professionals",
@@ -30498,6 +31213,62 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-embedded-computer",
+      "term_en": "embedded computer",
+      "term_vi": "Máy tính nhúng",
+      "term_vi_display": "Máy tính nhúng",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A microcontroller integrated directly inside a host device to perform specialized control and monitoring tasks, such as electronic fuel injection, anti-lock braking (ABS), and climate control in modern automobiles or intelligent household appliances.",
+      "explanation_vi": "Vi điều khiển được tích hợp trực tiếp vào bên trong một thiết bị chủ để đảm nhiệm các chức năng kiểm soát và điều khiển chuyên biệt, ví dụ điều khiển phun xăng điện tử, chống bó cứng phanh (ABS), điều hoà nhiệt độ trên ô tô hoặc điều khiển thiết bị gia dụng thông minh.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 1 (Mục III.2): Ứng dụng máy tính nhúng giúp thiết bị gia dụng trở nên thông minh và tiết kiệm năng lượng.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục I.1): Tên gọi của vi điều khiển khi được tích hợp vào bên trong thiết bị chủ.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương I, B1 (Mục III.2), tr. 9",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương I",
+          "lesson": "B1",
+          "section": "III.2",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục I.1), tr. 129",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "I.1",
+          "printed_pages": [
+            129
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-embedded-device",
       "term_en": "embedded device",
       "term_vi": "Thiết bị nhúng",
@@ -32727,6 +33498,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "mi-thuat-fashion-design-software",
+      "term_en": "fashion design software",
+      "term_vi": "Phần mềm thiết kế thời trang",
+      "term_vi_display": "Phần mềm thiết kế thời trang",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "Computer applications run on desktop computers, laptops, or tablets that enable fashion designers to draft digital sketches and readily modify silhouettes, colors, and decorative patterns, boosting workflow efficiency and visual effects. Basic tools include Corel and Photoshop, while specialized programs include Illustrator, EdrawSoft, Printstyle, Marvelous Designer, Fashion Sketcher, D.dress, and Fashion.",
+      "explanation_vi": "Các ứng dụng chạy trên máy tính để bàn, máy tính xách tay hoặc máy tính bảng hỗ trợ nhà thiết kế phác thảo và thay đổi linh hoạt kiểu dáng, màu sắc, hoa văn trang trí nhằm tăng hiệu suất thời gian và hiệu ứng thiết kế. Nhóm phần mềm cơ bản gồm Corel, Photoshop, còn nhóm chuyên sâu gồm Illustrator, EdrawSoft, Printstyle, Marvelous Designer, Fashion Sketcher, D.dress và Fashion.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Vận dụng – Em có biết): giới thiệu lợi ích và liệt kê các phần mềm vẽ thiết kế thời trang cơ bản và chuyên sâu trên máy tính.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT, B2 (Mục Vận dụng – Em có biết), tr. 29–30",
+          "book": "SGK Mĩ thuật 10 Thiết kế thời trang KNTT",
+          "unit": "mi_thuat_thoi_trang_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Vận dụng – Em có biết",
+          "printed_pages": [
+            29,
+            30
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "tin-hoc-favicon",
@@ -35486,6 +36295,33 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 6 (Mục II.4): Bối cảnh ra đời, nền tảng công nghệ và vai trò của Cách mạng công nghiệp lần thứ tư.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I): Các công nghệ cốt lõi của Cách mạng công nghiệp 4.0 tác động đến tự động hoá sản xuất.",
+          "disciplines": [
+            "Lịch sử",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): giải thích khái niệm Cách mạng Công nghiệp 4.0 gắn với sự phát triển đa dạng của các xuất bản phẩm điện tử.",
+          "disciplines": [
+            "Lịch sử",
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -35565,6 +36401,39 @@
           "section": "4",
           "printed_pages": [
             43
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục II.4), tr. 37",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B6",
+          "section": "II.4",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            64
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 6",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            6
           ]
         }
       ],
@@ -37357,6 +38226,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): trình bày công thức xác định và ứng dụng bố cục tỉ lệ vàng trong thiết kế mĩ thuật giao diện website.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -37381,6 +38258,17 @@
           "section": null,
           "printed_pages": [
             26
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 17",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            17
           ]
         }
       ],
@@ -38291,6 +39179,62 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 33"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 1 (Mục Quan sát): nhận diện thiết kế đồ hoạ là một thể loại của mĩ thuật ứng dụng qua tranh cổ động và bìa sách.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 6, Bài 10 (Mục Em có biết): tìm hiểu các sản phẩm ứng dụng, nguyên lí tạo hình và phần mềm chuyên dụng của ngành thiết kế đồ hoạ.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Mĩ thuật lớp 7, Bài 4 (Mục Em có biết): xác định thiết kế tem bưu chính thuộc lĩnh vực thiết kế đồ hoạ.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 7,
+          "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): tìm hiểu khái niệm, đặc điểm kết hợp thẩm mĩ với công năng và các lĩnh vực ứng dụng của thiết kế đồ hoạ.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): nhận diện thiết kế đồ hoạ là phương tiện truyền thông bằng hình ảnh thông qua bốn yếu tố cơ bản là hình, đường nét, màu sắc và chữ nghệ thuật.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 5): giải thích khái niệm thiết kế đồ hoạ gắn với việc dùng yếu tố tạo hình để trang trí, làm đẹp sản phẩm.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 6): xác định thiết kế đồ hoạ là bộ phận của truyền thông thị giác sử dụng ngôn ngữ đồ hoạ để truyền tải thông điệp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -38361,6 +39305,85 @@
           "printed_pages": [
             156,
             157
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 1",
+          "lesson": "B1",
+          "section": "Quan sát",
+          "printed_pages": [
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 6 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 42, 44",
+          "book": "SGK Mĩ thuật 6 KNTT",
+          "unit": "mi_thuat_6",
+          "group": "Chủ đề 5",
+          "lesson": "B10",
+          "section": "Em có biết",
+          "printed_pages": [
+            42,
+            44
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 7 KNTT, Chủ đề 2, B4 (Mục Em có biết), tr. 19",
+          "book": "SGK Mĩ thuật 7 KNTT",
+          "unit": "mi_thuat_7",
+          "group": "Chủ đề 2",
+          "lesson": "B4",
+          "section": "Em có biết",
+          "printed_pages": [
+            19
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 8",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
           ]
         }
       ],
@@ -38484,6 +39507,101 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "mi-thuat-graphic-design-software",
+      "term_en": "graphic design software",
+      "term_vi": "Phần mềm thiết kế đồ hoạ",
+      "term_vi_display": "Phần mềm thiết kế đồ hoạ",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "Specialized computer applications that assist graphic designers in developing sketches, creating digital illustrations, and processing visual imagery for high aesthetic impact across publications, logos, and posters. Representative professional programs cited in the textbook include Adobe Illustrator, Adobe Photoshop, and CorelDRAW.",
+      "explanation_vi": "Các ứng dụng chuyên dụng trên máy tính hỗ trợ nhà thiết kế đồ hoạ hoàn thiện bản phác thảo tay, tạo hình vẽ kĩ thuật số và xử lí hình ảnh nhằm đạt hiệu quả thẩm mĩ và ấn tượng thị giác cao cho xuất bản phẩm, logo và tranh áp phích. Một số phần mềm chuyên nghiệp tiêu biểu gồm Adobe Illustrator, Adobe Photoshop và CorelDRAW.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): nhận biết vai trò hỗ trợ của máy tính và phần mềm thiết kế đồ hoạ trong quá trình tạo sản phẩm.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 18): đề cập việc đưa phác thảo tay lên máy tính để vẽ và hoàn thiện bằng phần mềm.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): giới thiệu hiệu quả xử lí hình ảnh bằng phần mềm thiết kế đồ hoạ cùng các ví dụ Adobe Illustrator, Adobe Photoshop, CorelDRAW.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): xác định hình vẽ bằng phần mềm chuyên dụng là một trong ba nguồn hình ảnh chính của tranh áp phích.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 8",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            8
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B2 (Mục Nhận biết), tr. 21",
+          "book": "SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            21
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "tin-hoc-graphic-designer",
       "term_en": "graphic designer",
       "term_vi": "Người thiết kế đồ hoạ",
@@ -38517,6 +39635,22 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 17"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): giới thiệu nghề nghiệp hoạ sĩ thiết kế đồ hoạ và vai trò nâng cao tính cạnh tranh của sản phẩm qua mẫu mã, kiểu dáng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nêu vai trò của nhà thiết kế trong việc sáng tạo hình thức thẩm mĩ giúp xuất bản phẩm tiếp cận gần gũi với người tiêu dùng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [
@@ -38578,6 +39712,29 @@
           "printed_pages": [
             88,
             89
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 7",
+          "book": "SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            7
           ]
         }
       ],
@@ -39999,6 +41156,43 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-high-tech-crop-harvesting",
+      "term_en": "high-tech crop harvesting",
+      "term_vi": "Công nghệ cao trong thu hoạch sản phẩm trồng trọt",
+      "term_vi_display": "Công nghệ cao trong thu hoạch sản phẩm trồng trọt",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "The combined application of modern technologies—such as automation, sensor technology, and artificial intelligence—to build harvesting robots capable of accurately identifying crops at harvest maturity (such as ripe fruits or ready vegetables) and harvesting them gently and carefully. It makes harvesting faster and more accurate while saving labor and minimizing crop losses.",
+      "explanation_vi": "Việc ứng dụng kết hợp các công nghệ hiện đại như tự động hoá, cảm biến và trí tuệ nhân tạo để chế tạo robot có khả năng xác định chính xác thời điểm thu hoạch (quả đúng độ chín, rau đến lứa) và thu hoạch khéo léo, cẩn trọng. Công nghệ này giúp quá trình thu hoạch nhanh chóng, chính xác, tiết kiệm công lao động và giảm thiểu tổn thất sản phẩm trồng trọt.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 10, Bài 20 (Mục I): Nêu ứng dụng của robot tích hợp tự động hoá, cảm biến và trí tuệ nhân tạo trong thu hoạch nông sản.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 20"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT, Chương VI, B20 (Mục I), tr. 101",
+          "book": "SGK Công nghệ 10 Công nghệ trồng trọt KNTT",
+          "unit": "cong_nghe_trong_trot_10",
+          "group": "Chương VI",
+          "lesson": "B20",
+          "section": "I",
+          "printed_pages": [
+            101
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-home-page",
       "term_en": "home page",
       "term_vi": "Trang chủ",
@@ -40033,6 +41227,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Em có biết): nhấn mạnh vai trò của trang chủ và cách sắp xếp nội dung trên màn hình đầu tiên trong thiết kế giao diện website.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -40103,6 +41305,17 @@
           "section": null,
           "printed_pages": [
             83
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 22",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            22
           ]
         }
       ],
@@ -43371,6 +44584,43 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-i-o-interface-block",
+      "term_en": "I/O interface block",
+      "term_vi": "Khối tín hiệu vào/ra",
+      "term_vi_display": "Khối tín hiệu vào/ra",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A functional block on a microcontroller programming board that provides accessible electrical and mechanical pin interfaces connecting the microcontroller's input/output ports to external sensors or actuators.",
+      "explanation_vi": "Khối chức năng trên bo mạch lập trình vi điều khiển có nhiệm vụ cung cấp giao diện kết nối thuận tiện giữa các cổng vào/ra của vi điều khiển với các cảm biến hoặc thiết bị chấp hành bên ngoài.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục II): Thành phần kết nối ngoại vi trong cấu trúc năm khối của bo mạch lập trình vi điều khiển.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục II), tr. 135",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "II",
+          "printed_pages": [
+            135
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-icon",
       "term_en": "icon",
       "term_vi": "Biểu tượng",
@@ -43388,6 +44638,22 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phác thảo các biểu tượng ở bước 5 của quy trình minh hoạ thiết kế giao diện website.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): phân tích chức năng thẩm mĩ và điều hướng của biểu tượng (icon) ở bước 5 quy trình thiết kế giao diện website.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -43435,6 +44701,28 @@
           "section": "1",
           "printed_pages": [
             6
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Nhận biết), tr. 13",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            13
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 28",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            28
           ]
         }
       ],
@@ -44333,6 +45621,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Em có biết): giới thiệu công dụng của phần mềm chỉnh sửa ảnh cùng mười thuật ngữ cơ bản và ảnh minh hoạ trước – sau hậu kì.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -44402,6 +45698,18 @@
           "printed_pages": [
             56,
             57
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 37–38",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            37,
+            38
           ]
         }
       ],
@@ -48288,6 +49596,22 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 16 (Mục III): Công dụng, quy ước đếm chân, phân loại theo ba tiêu chí và kiểm tra ngắn mạch IC.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 16"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bảng giải thích thuật ngữ: Định nghĩa khái quát mạch tích hợp IC.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [],
@@ -48325,9 +49649,82 @@
             7,
             8
           ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.1), tr. 87",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "III.1",
+          "printed_pages": [
+            87
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.2), tr. 88–89",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "III.2",
+          "printed_pages": [
+            88,
+            89
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 144",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": null,
+          "lesson": "Giải thích một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            144
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-integrated-development-environment",
+      "term_en": "integrated development environment",
+      "term_vi": "Môi trường lập trình tích hợp",
+      "term_vi_display": "Môi trường lập trình tích hợp (IDE)",
+      "aliases_vi": [
+        "IDE"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "Computer software supplied alongside a microcontroller programming board that unifies all programming stages—source code editing, error checking, compilation to machine code, and uploading to the microcontroller. A typical interface such as Arduino IDE comprises three main parts: a toolbar, a programming editor window, and a compiler message window.",
+      "explanation_vi": "Phần mềm chạy trên máy tính thường được nhà sản xuất cung cấp kèm bo mạch lập trình vi điều khiển, hợp nhất tất cả các bước lập trình gồm soạn thảo mã nguồn, kiểm tra lỗi, biên dịch sang mã máy và nạp vào vi điều khiển. Giao diện tiêu biểu như Arduino IDE gồm ba thành phần chính là thanh công cụ, cửa sổ lập trình và cửa sổ thông báo.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục IV.2): Giới thiệu ba thành phần giao diện và thực hành lập trình trên Arduino IDE.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục IV.2), tr. 137",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "IV.2",
+          "printed_pages": [
+            137
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-intelligent-robot",
@@ -49296,6 +50693,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 10, Bài 4 (Mục II.6): Khái niệm, nguồn gốc thuật ngữ và ứng dụng của công nghệ Internet vạn vật (IoT).",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 4"
         }
       ],
       "disambiguation_notes": [],
@@ -49400,6 +50805,17 @@
           "section": "4",
           "printed_pages": [
             43
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.6), tr. 28",
+          "book": "SGK Công nghệ 10 Thiết kế và Công nghệ KNTT",
+          "unit": "cong_nghe_thiet_ke_10",
+          "group": "Chương I",
+          "lesson": "B4",
+          "section": "II.6",
+          "printed_pages": [
+            28
           ]
         }
       ],
@@ -49767,6 +51183,44 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-inverting-summing-amplifier",
+      "term_en": "inverting summing amplifier",
+      "term_vi": "Mạch cộng đảo",
+      "term_vi_display": "Mạch cộng đảo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that adds multiple input voltages at the inverting input with individual weights determined by the ratio of feedback resistor $R_f$ to each input resistor: $U_{\\text{out}} = -\\left(\\frac{R_f}{R_1}U_{\\text{in}1} + \\frac{R_f}{R_2}U_{\\text{in}2}\\right)$.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán thực hiện cộng đảo các tín hiệu tại lối vào đảo với trọng số xác định bởi tỉ số giữa điện trở $R_f$ với các điện trở đầu vào tương ứng: $U_{\\text{ra}} = -\\left(\\frac{R_f}{R_1}U_{\\text{vào}1} + \\frac{R_f}{R_2}U_{\\text{vào}2}\\right)$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.3): Ứng dụng khuếch đại thuật toán để cộng đảo hai tín hiệu điện áp theo trọng số.",
+          "disciplines": [
+            "Toán học",
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.3), tr. 104",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.3",
+          "printed_pages": [
+            104
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-ios",
@@ -53978,6 +55432,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 21 (Mục II, III): Khái niệm chung và năm cổng logic cơ bản trong điện tử số.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 21"
         }
       ],
       "disambiguation_notes": [],
@@ -54024,6 +55486,17 @@
           "section": "2.a",
           "printed_pages": [
             25
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 113",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VIII",
+          "lesson": "B21",
+          "section": "II",
+          "printed_pages": [
+            113
           ]
         }
       ],
@@ -61697,6 +63170,44 @@
       "markdown_file": "Tu-dien-Tin-hoc.md"
     },
     {
+      "id": "cong-nghe-non-inverting-summing-amplifier",
+      "term_en": "non-inverting summing amplifier",
+      "term_vi": "Mạch cộng không đảo",
+      "term_vi_display": "Mạch cộng không đảo",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that sums two input voltages applied to the non-inverting input without phase inversion, using resistor-defined weights: $U_{\\text{out}} = \\left(1 + \\frac{R_f}{R_g}\\right)\\left(\\frac{R_2}{R_1 + R_2}U_{\\text{in}1} + \\frac{R_1}{R_1 + R_2}U_{\\text{in}2}\\right)$.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán thực hiện cộng không đảo hai tín hiệu $U_{\\text{vào}1}$ và $U_{\\text{vào}2}$ tại lối vào không đảo với trọng số xác định bởi các điện trở trong mạch theo công thức $U_{\\text{ra}} = \\left(1 + \\frac{R_f}{R_g}\\right)\\left(\\frac{R_2}{R_1 + R_2}U_{\\text{vào}1} + \\frac{R_1}{R_1 + R_2}U_{\\text{vào}2}\\right)$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.4): Ứng dụng khuếch đại thuật toán để cộng cùng pha hai tín hiệu điện áp theo trọng số.",
+          "disciplines": [
+            "Toán học",
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.4), tr. 104",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.4",
+          "printed_pages": [
+            104
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
+    },
+    {
       "id": "tin-hoc-non-redundancy",
       "term_en": "non-redundancy",
       "term_vi": "Tính không dư thừa",
@@ -63809,6 +65320,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-oscillator-block",
+      "term_en": "oscillator block",
+      "term_vi": "Khối dao động",
+      "term_vi_display": "Khối dao động",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A functional block on a microcontroller programming board that generates a periodic pulse train (clock signal) to synchronize the operation of all internal blocks inside the microcontroller.",
+      "explanation_vi": "Khối chức năng trên bo mạch lập trình vi điều khiển có nhiệm vụ phát ra chuỗi xung tuần hoàn để đồng bộ hoá hoạt động của các khối chức năng bên trong vi điều khiển.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục II): Thành phần tạo xung đồng bộ trong sơ đồ cấu trúc bo mạch lập trình vi điều khiển.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục II), tr. 134",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "II",
+          "printed_pages": [
+            134
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-output",
@@ -66263,6 +67811,14 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục III): nhận diện phạm vi dữ liệu định danh cần bảo mật khi tham gia không gian mạng.",
+          "disciplines": [
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -66299,6 +67855,17 @@
           "printed_pages": [
             42,
             43
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục III), tr. 34",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "III",
+          "printed_pages": [
+            34
           ]
         }
       ],
@@ -67994,6 +69561,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-power-supply-block",
+      "term_en": "power supply block",
+      "term_vi": "Khối nguồn",
+      "term_vi_display": "Khối nguồn",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "A functional block on a microcontroller programming board comprising external power connectors and voltage regulator circuits that supply a stable operating voltage to all other blocks on the board.",
+      "explanation_vi": "Khối chức năng trên bo mạch lập trình vi điều khiển bao gồm giao diện kết nối nguồn điện ngoài và các mạch ổn áp, có nhiệm vụ cung cấp nguồn nuôi ổn định cho các khối chức năng khác trên bo mạch.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 25 (Mục II): Thành phần cấp nguồn ổn định trong cấu trúc năm khối của bo mạch lập trình vi điều khiển.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 25"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B25 (Mục II), tr. 134",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B25",
+          "section": "II",
+          "printed_pages": [
+            134
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-power-supply-incidents-and-solutions",
@@ -71953,6 +73557,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2b): Phân biệt hai loại bộ nhớ ROM và RAM trang bị bên trong vi điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
         }
       ],
       "disambiguation_notes": [],
@@ -71999,6 +73611,17 @@
           "section": "1",
           "printed_pages": [
             22
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2b",
+          "printed_pages": [
+            131
           ]
         }
       ],
@@ -72202,6 +73825,14 @@
           ],
           "grade": 11,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 24 (Mục II.2b): Loại bộ nhớ lưu trữ lâu dài câu lệnh trong vi điều khiển.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 24"
         }
       ],
       "disambiguation_notes": [],
@@ -72248,6 +73879,17 @@
           "section": "1",
           "printed_pages": [
             22
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương IX",
+          "lesson": "B24",
+          "section": "II.2b",
+          "printed_pages": [
+            131
           ]
         }
       ],
@@ -74022,6 +75664,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 15"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): giới thiệu cấu tạo ba màu gốc ánh sáng, cơ chế tạo màu và ứng dụng hiển thị màn hình của mô hình màu RGB.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -74091,6 +75741,17 @@
           "section": null,
           "printed_pages": [
             83
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Em có biết), tr. 11",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Em có biết",
+          "printed_pages": [
+            11
           ]
         }
       ],
@@ -74165,6 +75826,14 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 12 (Mục I.1): Khái niệm robot và đặc điểm ứng dụng trong công nghiệp.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 12"
         }
       ],
       "disambiguation_notes": [],
@@ -74200,6 +75869,17 @@
           "section": "1.b",
           "printed_pages": [
             71
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B12 (Mục I.1), tr. 59",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B12",
+          "section": "I.1",
+          "printed_pages": [
+            59
           ]
         }
       ],
@@ -75734,6 +77414,46 @@
       "markdown_file": "Tu-dien-Tieng-Anh.md"
     },
     {
+      "id": "mi-thuat-screen-aspect-ratio",
+      "term_en": "screen aspect ratio",
+      "term_vi": "Tỉ lệ màn hình máy tính",
+      "term_vi_display": "Tỉ lệ màn hình máy tính (Tỉ lệ màn hình)",
+      "aliases_vi": [
+        "Tỉ lệ màn hình"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "The proportional relationship compatible with the dimensions of a displayed image, calculated by dividing screen width by screen height and expressed as two positive numbers separated by a colon (x:y, where x is width and y is height). Common computer display aspect ratios include 4:3, 16:9 (HD standard), 3:2, 5:4, 14:9, and 21:9.",
+      "explanation_vi": "Tỉ lệ tương thích với kích thước của hình ảnh đang hiển thị trên màn hình, tính bằng cách lấy chiều rộng chia cho chiều cao và biểu thị bằng hai số dương ngăn cách bởi dấu hai chấm (x:y, với x là chiều rộng và y là chiều cao). Các tỉ lệ màn hình phổ biến hiện nay gồm 4:3, 16:9 (chuẩn HD), 3:2, 5:4, 14:9 và 21:9.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Em có biết): định nghĩa tỉ lệ màn hình máy tính, cách tính và cách biểu thị cùng các chuẩn độ phân giải phổ biến.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 30–31",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            30,
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "ngu-van-script",
       "term_en": "script",
       "term_vi": "Kịch bản",
@@ -77039,6 +78759,22 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 8"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 14 (Mục II): Nhiệm vụ của cảm biến trong mạch điện điều khiển đơn giản.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 14"
+        },
+        {
+          "raw": "Công nghệ lớp 8, Bài 15 (Mục I): Định nghĩa và phân loại một số cảm biến thông dụng.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 15"
         }
       ],
       "disambiguation_notes": [],
@@ -77052,6 +78788,28 @@
           "section": "4",
           "printed_pages": [
             43
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B14 (Mục II), tr. 73",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B14",
+          "section": "II",
+          "printed_pages": [
+            73
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 8 KNTT, Chương IV, B15 (Mục I), tr. 75",
+          "book": "SGK Công nghệ 8 KNTT",
+          "unit": "cong_nghe_8",
+          "group": "Chương IV",
+          "lesson": "B15",
+          "section": "I",
+          "printed_pages": [
+            75
           ]
         }
       ],
@@ -78128,6 +79886,15 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 29"
+        },
+        {
+          "raw": "Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của công nghệ mô phỏng trong hệ thống vật lí không gian mạng.",
+          "disciplines": [
+            "Vật lí",
+            "Công nghệ"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 13"
         }
       ],
       "disambiguation_notes": [],
@@ -78164,6 +79931,28 @@
           "printed_pages": [
             155,
             156
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "I",
+          "printed_pages": [
+            65
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65",
+          "book": "SGK Công nghệ 11 Công nghệ cơ khí KNTT",
+          "unit": "cong_nghe_co_khi_11",
+          "group": "Phần một, Chương IV",
+          "lesson": "B13",
+          "section": "II.1",
+          "printed_pages": [
+            65
           ]
         }
       ],
@@ -78567,6 +80356,122 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "mi-thuat-sketch",
+      "term_en": "sketch",
+      "term_vi": "Kí hoạ",
+      "term_vi_display": "Kí hoạ (Phác thảo)",
+      "aliases_vi": [
+        "Phác thảo"
+      ],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A quick observational drawing—executed in media such as pencil or watercolor—that records static or dynamic human postures, shapes, and characteristic details from life by blocking main strokes, outlining form, capturing distinctive features, and refining the sketch. Painters also use sketching before landscapes or objects to distill visual imagery as reference for future compositions.",
+      "explanation_vi": "Bản vẽ ghi chép nhanh từ quan sát thực tế bằng chất liệu như chì hoặc màu nước nhằm nắm bắt dáng người tĩnh – động, hình dáng và đặc điểm mẫu vẽ qua các bước phác nét chính, dựng hình dáng, thể hiện đặc điểm và hoàn thiện. Trong sáng tác hội hoạ, hoạ sĩ dùng kí hoạ trước phong cảnh hoặc vật thể để chắt lọc hình ảnh gợi ý cho những sáng tác về sau.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 1 (Mục Thể hiện): chất liệu và bốn bước thực hành kí hoạ dáng người.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 8, Bài 9 (Mục Quan sát): tìm hiểu đặc điểm kĩ thuật của kí hoạ dáng người trong lao động.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 8,
+          "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Mĩ thuật lớp 9, Bài 7 (Mục Quan sát): vai trò của kí hoạ trong việc chắt lọc hình ảnh khi tìm cảm hứng sáng tạo trực tiếp.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 7"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): hướng dẫn bước phác thảo sơ bộ 5–10 phương án cùng lưu ý về tính cân bằng và kích thước trong sáng tác logo.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 18): định nghĩa phác thảo bằng tay và quá trình chuyển lên máy tính hoàn thiện trong thiết kế đồ hoạ.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 1, B1 (Mục Thể hiện), tr. 6–7",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 1",
+          "lesson": "B1",
+          "section": "Thể hiện",
+          "printed_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 8 KNTT, Chủ đề 5, B9 (Mục Quan sát), tr. 39",
+          "book": "SGK Mĩ thuật 8 KNTT",
+          "unit": "mi_thuat_8",
+          "group": "Chủ đề 5",
+          "lesson": "B9",
+          "section": "Quan sát",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 9 KNTT, Chủ đề 4, B7 (Mục Quan sát), tr. 29",
+          "book": "SGK Mĩ thuật 9 KNTT",
+          "unit": "mi_thuat_9",
+          "group": "Chủ đề 4",
+          "lesson": "B7",
+          "section": "Quan sát",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B2 (Mục Nhận biết), tr. 28",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT",
+          "unit": "mi_thuat_thiet_ke_do_hoa_10",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
     },
     {
       "id": "tin-hoc-slide-hyperlink-insertion",
@@ -79485,6 +81390,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 3 (Mục I–II): Khái niệm, các nhóm hệ thống và ba đặc điểm cốt lõi của ngôi nhà thông minh.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -79532,6 +81445,29 @@
           "printed_pages": [
             119,
             120
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương I, B3 (Mục I), tr. 16",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương I, B3 (Mục II), tr. 18–19",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "II",
+          "printed_pages": [
+            18,
+            19
           ]
         }
       ],
@@ -79605,6 +81541,14 @@
           ],
           "grade": 12,
           "lesson_ref": "Bài 22"
+        },
+        {
+          "raw": "Công nghệ lớp 6, Bài 3 (Mục I, Thông tin bổ sung): Năm nhóm hệ thống và nguyên tắc hoạt động Nhận lệnh → Xử lí → Chấp hành.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 6,
+          "lesson_ref": "Bài 3"
         }
       ],
       "disambiguation_notes": [],
@@ -79641,6 +81585,28 @@
           "printed_pages": [
             119,
             120
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương I, B3 (Mục I), tr. 16",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "I",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 6 KNTT, Chương I, B3 (Mục Thông tin bổ sung), tr. 17",
+          "book": "SGK Công nghệ 6 KNTT",
+          "unit": "cong_nghe_6",
+          "group": "Chương I",
+          "lesson": "B3",
+          "section": "Thông tin bổ sung",
+          "printed_pages": [
+            17
           ]
         }
       ],
@@ -80407,6 +82373,15 @@
           ],
           "grade": 10,
           "lesson_ref": "Bài 34"
+        },
+        {
+          "raw": "Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục Kết nối nghề nghiệp): nhiệm vụ, môi trường làm việc và yêu cầu của nghề lập trình viên.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 9,
+          "lesson_ref": "Bài 1"
         }
       ],
       "disambiguation_notes": [],
@@ -80443,6 +82418,17 @@
           "printed_pages": [
             161,
             162
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục Kết nối nghề nghiệp), tr. 9",
+          "book": "SGK Công nghệ 9 Định hướng nghề nghiệp KNTT",
+          "unit": "cong_nghe_dinh_huong_9",
+          "group": null,
+          "lesson": "B1",
+          "section": "Kết nối nghề nghiệp",
+          "printed_pages": [
+            9
           ]
         }
       ],
@@ -82763,6 +84749,126 @@
       "markdown_file": "Tu-dien-Toan-hoc.md"
     },
     {
+      "id": "mi-thuat-stage-design-drawing",
+      "term_en": "stage design drawing",
+      "term_vi": "Bản vẽ thiết kế mĩ thuật sân khấu",
+      "term_vi_display": "Bản vẽ thiết kế mĩ thuật sân khấu",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A visual sketch or detailed perspective rendering of a theatrical scene—created by hand with gouache, colored pencil, pastel, or watercolor, or via computer graphics with 3D effects—that expresses the designer's artistic intent as agreed with the director. Serving as the core reference for staging, acting, lighting integration in simulated theater space, and construction drawings, it directly guides on-site scenic fabrication.",
+      "explanation_vi": "Bản vẽ phác thảo hoặc bản vẽ chi tiết phối cảnh mĩ thuật cho từng phân đoạn vở diễn (vẽ tay bằng màu bột, màu chì, màu sáp, màu nước,... hoặc thực hiện bằng đồ hoạ máy tính tạo hiệu ứng ba chiều), thể hiện ý đồ, thủ pháp nghệ thuật của hoạ sĩ và sự thống nhất cộng tác với đạo diễn. Tài liệu này giữ vai trò tham chiếu trung tâm cho mọi hoạt động dàn dựng, diễn xuất, xây dựng bản vẽ thi công, thử nghiệm kết hợp ánh sáng trong không gian giả định và thi công hiện trường.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Khám phá và Mục Nhận biết): phân tích vai trò then chốt của bản vẽ thiết kế mĩ thuật sân khấu, so sánh vẽ tay với vẽ máy tính và minh hoạ quy trình từ phác thảo sang bản vẽ thi công kết hợp ánh sáng.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Nhận biết), tr. 22, 28",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            22,
+            28
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
+      "id": "mi-thuat-stage-model",
+      "term_en": "stage model",
+      "term_vi": "Mô hình sân khấu",
+      "term_vi_display": "Mô hình sân khấu",
+      "aliases_vi": [],
+      "origin_discipline": "Mĩ thuật",
+      "explanation_en": "A three-dimensional scale representation of a theatrical set—ranging from simple physical arrangements, painted foam-board mockups, and detailed dioramas to precise 3D computer models—built according to concepts agreed upon with the director. By assembling the stage frame, painted backdrop, structures, props, and actor figures in scale, it enables unified decisions on spatial handling and staging details prior to technical drafting and construction.",
+      "explanation_vi": "Sản phẩm tạo hình ba chiều theo tỉ lệ mô phỏng không gian, bối cảnh, đạo cụ và diễn viên của vở diễn—từ sắp đặt đơn giản, dựng kiểu vẽ bìa xốp, kiểu sa bàn phức tạp đến mô hình 3D chính xác trên máy tính—được thực hiện theo ý tưởng đã thống nhất với đạo diễn. Thông qua việc dựng khung, vẽ hậu cảnh, chế tác kiến trúc, vật dụng và gắn mô hình diễn viên, sản phẩm này giúp thống nhất cách xử lí không gian sân khấu và chi tiết dàn dựng trước khi vẽ kĩ thuật và thi công.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): nêu nhiệm vụ sáng tạo mô hình theo tỉ lệ của bối cảnh đối với nhà thiết kế bối cảnh.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 10, Bài 2 (Mục Khám phá và Mục Nhận biết): giới thiệu mô hình 3D trên máy tính, mô hình bìa xốp, sa bàn và hướng dẫn 10 bước dựng mô hình sân khấu phân cảnh vở Tấm Cám.",
+          "disciplines": [
+            "Tin học",
+            "Mĩ thuật"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 2"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B1 (Mục Khám phá), tr. 7",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Khám phá), tr. 16",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            16
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT, B2 (Mục Nhận biết), tr. 21–23, 29–30",
+          "book": "SGK Mĩ thuật 10 Thiết kế mĩ thuật sân khấu – điện ảnh KNTT",
+          "unit": "mi_thuat_san_khau_dien_anh_10",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            21,
+            22,
+            23,
+            29,
+            30
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Mi-thuat.md"
+    },
+    {
       "id": "tin-hoc-standard-big-o-functions",
       "term_en": "standard Big-O functions",
       "term_vi": "Các hàm chuẩn của kí hiệu O-lớn",
@@ -84843,6 +86949,43 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-subtractor-circuit",
+      "term_en": "subtractor circuit",
+      "term_vi": "Mạch trừ",
+      "term_vi_display": "Mạch trừ",
+      "aliases_vi": [],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that computes a weighted difference between two signals applied to the non-inverting and inverting inputs according to $U_{\\text{out}} = \\left(\\frac{R_4}{R_3 + R_4}\\right)\\left(1 + \\frac{R_2}{R_1}\\right)U_{\\text{in}2} - \\frac{R_2}{R_1}U_{\\text{in}1}$.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán thực hiện lấy hiệu có trọng số giữa hai tín hiệu đưa tới lối vào không đảo và lối vào đảo theo công thức $U_{\\text{ra}} = \\left(\\frac{R_4}{R_3 + R_4}\\right)\\left(1 + \\frac{R_2}{R_1}\\right)U_{\\text{vào}2} - \\frac{R_2}{R_1}U_{\\text{vào}1}$.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.5): Sơ đồ nguyên lí và biểu thức điện áp ra của mạch trừ dùng khuếch đại thuật toán.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.5), tr. 104",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.5",
+          "printed_pages": [
+            104
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-sum-function",
@@ -91283,6 +93426,14 @@
           ],
           "grade": 8,
           "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Công nghệ lớp 12, Bài 16 (Mục III.2): Cấp mật độ tích hợp cao nhất trong bốn cấp phân loại IC.",
+          "disciplines": [
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 16"
         }
       ],
       "disambiguation_notes": [],
@@ -91307,6 +93458,17 @@
           "section": null,
           "printed_pages": [
             95
+          ]
+        },
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.2), tr. 88",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VI",
+          "lesson": "B16",
+          "section": "III.2",
+          "printed_pages": [
+            88
           ]
         }
       ],
@@ -91495,6 +93657,30 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 10"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nêu vai trò của cỡ cảnh đối với việc ghép nối cảnh thuận lợi trong quá trình dựng phim hậu kì.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): trình bày các thao tác ghép nối hình ảnh, âm thanh và chỉnh màu trong bước tiến hành dựng phim.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (tham chiếu tr. 7): định nghĩa thuật ngữ dựng phim.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bảng giải thích thuật ngữ"
         }
       ],
       "disambiguation_notes": [
@@ -91546,6 +93732,39 @@
             73,
             74
           ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Nhận biết), tr. 7",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B1",
+          "section": "Nhận biết",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 26",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, Một số thuật ngữ dùng trong sách, tr. 31",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "Một số thuật ngữ dùng trong sách",
+          "section": null,
+          "printed_pages": [
+            31
+          ]
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
@@ -91584,6 +93803,14 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 9"
+        },
+        {
+          "raw": "Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết; Mục Em có biết): hướng dẫn lựa chọn phần mềm dựng phim phù hợp cấu hình thiết bị và giới thiệu một số phần mềm dựng phim đơn giản.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 11,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -91654,6 +93881,28 @@
           "printed_pages": [
             55,
             56
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 25",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Nhận biết",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 27",
+          "book": "SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_11",
+          "group": null,
+          "lesson": "B2",
+          "section": "Em có biết",
+          "printed_pages": [
+            27
           ]
         }
       ],
@@ -92534,6 +94783,15 @@
           ],
           "grade": 9,
           "lesson_ref": "Bài 4"
+        },
+        {
+          "raw": "Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục II, Mục Ghi nhớ): cơ sở pháp lí bảo đảm hoạt động an toàn, đúng pháp luật và bảo vệ chủ quyền trên không gian mạng.",
+          "disciplines": [
+            "Giáo dục Kinh tế và Pháp luật",
+            "Giáo dục Quốc phòng và An ninh"
+          ],
+          "grade": 10,
+          "lesson_ref": "Bài 6"
         }
       ],
       "disambiguation_notes": [],
@@ -92570,6 +94828,29 @@
           "printed_pages": [
             18,
             19
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục II), tr. 32–33",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "II",
+          "printed_pages": [
+            32,
+            33
+          ]
+        },
+        {
+          "raw": "SGK GDQP&AN 10 KNTT, B6 (Mục Ghi nhớ), tr. 35",
+          "book": "SGK GDQP&AN 10 KNTT",
+          "unit": "gdqpan_10",
+          "group": null,
+          "lesson": "B6",
+          "section": "Ghi nhớ",
+          "printed_pages": [
+            35
           ]
         }
       ],
@@ -93435,6 +95716,46 @@
         }
       ],
       "markdown_file": "Tu-dien-Tin-hoc.md"
+    },
+    {
+      "id": "cong-nghe-voltage-comparator",
+      "term_en": "voltage comparator",
+      "term_vi": "Mạch so sánh điện áp",
+      "term_vi_display": "Mạch so sánh điện áp (mạch so sánh tương tự)",
+      "aliases_vi": [
+        "mạch so sánh tương tự"
+      ],
+      "origin_discipline": "Công nghệ",
+      "explanation_en": "An operational-amplifier circuit that compares an input voltage $U_{\\text{in}}$ against a threshold voltage $U_{\\text{th}}$, driving the output near the positive supply $+U_{cc}$ when the non-inverting input exceeds the inverting input and near the negative supply $-U_{cc}$ otherwise. Depending on which terminal receives $U_{\\text{in}}$, it operates as an inverting comparator or a non-inverting comparator.",
+      "explanation_vi": "Mạch ứng dụng khuếch đại thuật toán so sánh hai điện áp lối vào là $U_{\\text{vào}}$ và điện áp ngưỡng $U_{\\text{ngưỡng}}$, cho điện áp lối ra xấp xỉ nguồn dương $+U_{cc}$ khi lối vào không đảo lớn hơn lối vào đảo và xấp xỉ nguồn âm $-U_{cc}$ trong trường hợp ngược lại. Tuỳ vị trí đưa $U_{\\text{vào}}$ vào chân đảo hay không đảo, mạch chia thành mạch so sánh đảo và mạch so sánh không đảo.",
+      "alt_explanations": [],
+      "contexts": [
+        {
+          "raw": "Công nghệ lớp 12, Bài 19 (Mục II.6): Nguyên lí và hai cấu hình đảo, không đảo của mạch so sánh dùng khuếch đại thuật toán.",
+          "disciplines": [
+            "Tin học",
+            "Công nghệ"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 19"
+        }
+      ],
+      "disambiguation_notes": [],
+      "sources": [
+        {
+          "raw": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VII, B19 (Mục II.6), tr. 104–105",
+          "book": "SGK Công nghệ 12 Công nghệ điện – điện tử KNTT",
+          "unit": "cong_nghe_dien_dien_tu_12",
+          "group": "Chương VII",
+          "lesson": "B19",
+          "section": "II.6",
+          "printed_pages": [
+            104,
+            105
+          ]
+        }
+      ],
+      "markdown_file": "Tu-dien-Cong-nghe.md"
     },
     {
       "id": "tin-hoc-von-neumann-architecture",
@@ -94964,6 +97285,22 @@
           ],
           "grade": 6,
           "lesson_ref": "Bài 6"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 1 (Mục Khám phá): giới thiệu khái niệm, vai trò và đặc điểm truy cập của website trên không gian mạng.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 1"
+        },
+        {
+          "raw": "Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): mở rộng khái niệm website từ góc độ dữ liệu hiển thị, cấu trúc rõ ràng và khả năng tương thích trình duyệt.",
+          "disciplines": [
+            "Mĩ thuật"
+          ],
+          "grade": 12,
+          "lesson_ref": "Bài 2"
         }
       ],
       "disambiguation_notes": [],
@@ -95000,6 +97337,28 @@
           "printed_pages": [
             27,
             28
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Khám phá), tr. 5",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B1",
+          "section": "Khám phá",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "raw": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Khám phá), tr. 15",
+          "book": "SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT",
+          "unit": "mi_thuat_da_phuong_tien_12",
+          "group": null,
+          "lesson": "B2",
+          "section": "Khám phá",
+          "printed_pages": [
+            15
           ]
         }
       ],

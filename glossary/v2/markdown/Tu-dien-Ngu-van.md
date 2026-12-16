@@ -66,8 +66,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Ngữ văn lớp 10, Bài 2 (Mục Đọc): cảm nhận chiều sâu thẩm mĩ trong thơ hai-cư truyền thống và thơ trữ tình hiện đại.
   - *Lưu ý:* Phân biệt với giá trị thẩm mĩ (phẩm chất về cái đẹp kết tinh khách quan trong bản thân tác phẩm nghệ thuật).
-- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 163; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2, tr. 46; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2 (Mục VIẾT), tr. 64
-
+  - Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): tìm hiểu ảnh hưởng của các xu hướng nghệ thuật thế kỉ 19 đối với tư duy mĩ cảm của thời kì hiện đại.
+  - Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 35, tham chiếu trang 21): giải thích khái niệm mĩ cảm là cảm nhận thẩm mĩ về vấn đề hay xu thế nghệ thuật của thời đại.
+- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 163; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2, tr. 46; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2 (Mục VIẾT), tr. 64; SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, B2 (Mục Nhận biết), tr. 21; SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, Một số thuật ngữ dùng trong sách, tr. 35
 ### aesthetic value
 - **Tiếng Việt:** Giá trị thẩm mĩ
 - **Chuyên ngành gốc:** Ngữ văn
@@ -79,8 +80,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Ngữ văn lớp 12, Bài 9 (Mục Tri thức ngữ văn): phân tích vẻ đẹp của hình tượng, ngôn từ nghệ thuật và khả năng bồi dưỡng cảm quan cái đẹp của tác phẩm văn học.
   - *Lưu ý:* Phân biệt với mĩ cảm (rung động, cảm xúc chủ quan về cái đẹp được gợi lên ở người cảm thụ).
   - *Lưu ý:* Xét trong lí luận văn học (giá trị cốt lõi tạo nên đặc trưng nghệ thuật của tác phẩm văn học).
-- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 162; SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 162, 163; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2, tr. 58; SGK Ngữ văn 12 KNTT Tập 2, Tập hai, B9, tr. 92; SGK Ngữ văn 12 KNTT Tập 2, Tập hai, B9, tr. 92, 93; SGK Ngữ văn 12 KNTT Tập 2, Bảng giải thích thuật ngữ, tr. 132
-
+  - Mĩ thuật lớp 6, Bài 12 (Mục Em có biết): tìm hiểu mối kết hợp giữa giá trị thẩm mĩ và công năng sử dụng trong hàng hoá tiêu dùng.
+  - Mĩ thuật lớp 6, Bảng giải thích thuật ngữ (trang 68, tham chiếu trang 53): giải thích khái niệm giá trị thẩm mĩ theo phương diện chủ quan và khách quan.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): Phân tích giá trị thẩm mĩ của công trình kiến trúc qua ví dụ Chùa Một Cột (Hà Nội) và Trung tâm văn hoá Heydar Aliyev của kiến trúc sư Zaha Hadid.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): xác định giá trị thẩm mĩ là một trong bốn đối tượng nghiên cứu trọng tâm của lí luận mĩ thuật.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Em có biết): minh hoạ giá trị thẩm mĩ bên cạnh giá trị lịch sử và văn hoá qua tác phẩm sơn mài Kết nạp Đảng ở Điện Biên Phủ của Nguyễn Sáng.
+- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 162; SGK Ngữ văn 10 KNTT Tập 1, Bảng giải thích thuật ngữ, tr. 162, 163; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B2, tr. 58; SGK Ngữ văn 12 KNTT Tập 2, Tập hai, B9, tr. 92; SGK Ngữ văn 12 KNTT Tập 2, Tập hai, B9, tr. 92, 93; SGK Ngữ văn 12 KNTT Tập 2, Bảng giải thích thuật ngữ, tr. 132; SGK Mĩ thuật 6 KNTT, Chủ đề 6, B12 (Mục Em có biết), tr. 53; SGK Mĩ thuật 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 68; SGK Mĩ thuật 10 Kiến trúc KNTT, B1 (Mục Em có biết), tr. 11–12; SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT, B1 (Mục Nhận biết), tr. 7; SGK Mĩ thuật 11 Lí luận và lịch sử mĩ thuật KNTT, B1 (Mục Em có biết), tr. 8
 ### affirmative quality
 - **Tiếng Việt:** Tính khẳng định
 - **Chuyên ngành gốc:** Ngữ văn
@@ -528,8 +533,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Ngữ văn lớp 10, Bài 5 (Mục Tri thức ngữ văn): Đọc hiểu đặc trưng kịch bản chèo cổ qua đoạn trích Xuý Vân giả dại.
   - *Lưu ý:* Phân biệt với tuồng là loại hình kịch hát cổ truyền phát triển mạnh ở vùng Trung Bộ gồm cả hai dòng cung đình và dân gian với tính ước lệ cao.
-- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 125; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 125, 126; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126
-
+  - Âm nhạc lớp 12, Chủ đề 3, Bài 4 (Mục 1): Tìm hiểu đặc điểm không gian diễn xướng, làn điệu, lời ca và dàn nhạc của nghệ thuật chèo.
+- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 125; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 125, 126; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126; SGK Âm nhạc 12 KNTT, Chủ đề 3, B4 (Mục 1), tr. 37
 ### chronological organization
 - **Tiếng Việt:** Tổ chức thông tin theo trật tự thời gian
 - **Chuyên ngành gốc:** Ngữ văn
@@ -575,8 +580,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Ngữ văn lớp 9, Bài 1 (Mục Tri thức ngữ văn; Thực hành tiếng Việt): nhận diện và phân tích tác dụng gợi liên tưởng hàm súc, trang nhã của điển tích trong văn bản trung đại.
   - *Lưu ý:* Phân biệt tương đối với điển cố: điển tích nhấn mạnh câu chuyện trong sách xưa được dẫn lại cô đúc, còn điển cố chỉ sự việc hoặc câu chữ trong sách xưa; nhiều trường hợp hai khái niệm được gộp chung là điển.
-- **Nguồn:** SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 9; SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 9, 10; SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 12
-
+  - Mĩ thuật lớp 7, Bài 1 (Mục Em có biết): nhận biết vai trò của điển tích thần thoại trong sự chuyển biến đề tài của mĩ thuật trung đại phương Đông.
+  - Mĩ thuật lớp 7, Bảng giải thích thuật ngữ (trang 71, tham chiếu trang 7): giải thích ngắn gọn nghĩa của thuật ngữ điển tích.
+- **Nguồn:** SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 9; SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 9, 10; SGK Ngữ văn 9 KNTT Tập 1, Tập một, B1, tr. 12; SGK Mĩ thuật 7 KNTT, Chủ đề 1, B1 (Mục Em có biết), tr. 7; SGK Mĩ thuật 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 71
 ### classical style
 - **Tiếng Việt:** Phong cách cổ điển
 - **Chuyên ngành gốc:** Ngữ văn
@@ -962,9 +968,13 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Ngữ văn
 - **Giải thích (EN):** A form of oral communication centered on a specific issue with opposing viewpoints, in which participants employ critical counterargument to refute the opposing side's reasoning, affirm their own position, and persuade the audience.
 - **Giải thích (VI):** Hình thức giao tiếp bằng lời xoay quanh một vấn đề xác định có các quan điểm trái chiều, trong đó các bên vận dụng tư duy phản biện để phản bác lập luận của đối phương nhằm khẳng định góc nhìn của mình và thuyết phục người nghe.
-- **Bối cảnh:** Ngữ văn lớp 11, Bài 8 (Mục Nói và nghe và Bảng giải thích thuật ngữ): Phân biệt hoạt động đối kháng lập luận giữa hai phe tán thành – phản đối với thảo luận thông thường.
-- **Nguồn:** SGK Ngữ văn 11 KNTT Tập 2, Bảng giải thích thuật ngữ, tr. 127; SGK Ngữ văn 11 KNTT Tập 2, Tập hai, B8, tr. 86; SGK Ngữ văn 11 KNTT Tập 2, Tập hai, B8, tr. 87
-
+- **Bối cảnh:**
+  - Ngữ văn lớp 11, Bài 8 (Mục Nói và nghe và Bảng giải thích thuật ngữ): Phân biệt hoạt động đối kháng lập luận giữa hai phe tán thành – phản đối với thảo luận thông thường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 4 (Mục 2) và Chủ đề 5 (Mục 3): tranh biện ủng hộ hoặc phản đối quan điểm về sắp xếp nơi ở và học sinh làm việc nhà.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Bảng giải thích thuật ngữ: giải thích thuật ngữ tranh biện dùng trong Chủ đề 4 và Chủ đề 5.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 3 (Mục 2): tranh biện về tính an toàn và rủi ro khi sử dụng mạng xã hội.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 2 (Mục 2): tìm hiểu quy trình ba bước, lưu ý khi tranh biện và nhận diện, rèn luyện khả năng tranh biện của bản thân.
+- **Nguồn:** SGK Ngữ văn 11 KNTT Tập 2, Bảng giải thích thuật ngữ, tr. 127; SGK Ngữ văn 11 KNTT Tập 2, Tập hai, B8, tr. 86; SGK Ngữ văn 11 KNTT Tập 2, Tập hai, B8, tr. 87; SGK HĐTN-HN 6 KNTT, Chủ đề 4, Mục 2, tr. 22; SGK HĐTN-HN 6 KNTT, Chủ đề 5, Mục 3, tr. 30; SGK HĐTN-HN 6 KNTT, Một số thuật ngữ dùng trong sách, tr. 51; SGK HĐTN-HN 7 KNTT, Chủ đề 3, Mục 2, tr. 24; SGK HĐTN-HN 8 KNTT, Chủ đề 2, Mục 2, tr. 16–17, 19
 ### debating a real-life issue
 - **Tiếng Việt:** Tranh biện về một vấn đề trong đời sống
 - **Chuyên ngành gốc:** Ngữ văn
@@ -3395,9 +3405,21 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Ngữ văn
 - **Giải thích (EN):** A display piece featuring large lettering on paper, cardboard, or wood combined with suitable layout design and illustrations to introduce or promote a product.
 - **Giải thích (VI):** Bản trình bày bằng chữ to trên giấy, bìa hoặc gỗ kết hợp với hình thức thiết kế và hình vẽ phù hợp nhằm giới thiệu hoặc quảng bá một sản phẩm.
-- **Bối cảnh:** Ngữ văn lớp 6, Bài 10 (Mục Thách thức đầu tiên): thiết kế pô-xtơ giới thiệu và quảng bá cuốn sách yêu thích.
-- **Nguồn:** SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10, tr. 115; SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10 (Mục 1), tr. 115; SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10 (Mục 2), tr. 115
-
+- **Bối cảnh:**
+  - Ngữ văn lớp 6, Bài 10 (Mục Thách thức đầu tiên): thiết kế pô-xtơ giới thiệu và quảng bá cuốn sách yêu thích.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Chủ đề 1 (Mục 2): lựa chọn áp phích làm hình thức thiết kế sản phẩm giới thiệu truyền thống nhà trường.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 7, Bảng giải thích thuật ngữ: giải thích thuật ngữ áp phích dùng trong Chủ đề 1.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 1): thiết kế áp phích giới thiệu vẻ đẹp cảnh quan thiên nhiên và kêu gọi bảo tồn.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Vận dụng): vận dụng chất liệu màu bột để vẽ poster giới thiệu về một loại hình di sản văn hoá phi vật thể.
+  - Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 32, tham chiếu trang 31): định nghĩa khái niệm Poster là ấn phẩm truyền tải thông tin qua chữ và hình ảnh.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): nhận diện áp phích là một trong các hình thức xuất bản phẩm phổ biến.
+  - Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 5): định nghĩa áp phích (poster) là ấn phẩm tuyên truyền, cổ động truyền đạt thông tin chính về sản phẩm, sự kiện hoặc vấn đề.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Khám phá): giới thiệu nguồn gốc tên gọi, ngôn ngữ hình ảnh – chữ, mục đích truyền thông thị giác và phương pháp nhân bản tranh áp phích.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phân tích hiệu quả truyền thông của tranh áp phích trong việc khái quát hình tượng, tạo cảm xúc thẩm mĩ và kêu gọi hành động.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Em có biết): tìm hiểu tính phổ thông, khả năng in hàng loạt và sự xuất hiện công khai của tranh áp phích trong đời sống.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): nhận diện giá trị tư liệu lịch sử và các hình thức trưng bày tranh áp phích trong nhà, ngoài trời và phiên bản điện tử.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Em có biết): so sánh sự khác biệt giữa tranh áp phích và tranh vẽ hội hoạ về lĩnh vực, phương pháp sản xuất, chi phí, vật liệu và thời gian sử dụng.
+- **Nguồn:** SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10, tr. 115; SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10 (Mục 1), tr. 115; SGK Ngữ văn 6 KNTT Tập 2, Tập hai, B10 (Mục 2), tr. 115; SGK HĐTN-HN 7 KNTT, Chủ đề 1, Mục 2, tr. 10; SGK HĐTN-HN 7 KNTT, Một số thuật ngữ dùng trong sách, tr. 64; SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 1, tr. 50; SGK Mĩ thuật 12 Hội hoạ KNTT, B2 (Mục Vận dụng), tr. 31; SGK Mĩ thuật 12 Hội hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 32; SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5; SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 10; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B1 (Mục Em có biết), tr. 11; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B2 (Mục Khám phá), tr. 15–16; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, B2 (Mục Em có biết), tr. 25
 ### preface
 - **Tiếng Việt:** Tựa
 - **Chuyên ngành gốc:** Ngữ văn
@@ -4515,8 +4537,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Ngữ văn lớp 10, Bài 5 (Mục Tri thức ngữ văn): Đọc hiểu đặc điểm thể loại qua đoạn trích tuồng đồ Huyện đường và tuồng pho Hồn thiêng đưa đường.
   - *Lưu ý:* Phân biệt với chèo là kịch hát dân gian phổ biến ở đồng bằng Bắc Bộ thiên về đề tài sinh hoạt, đạo đức bình dân gần gũi.
-- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126, 127; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 132
-
+  - Âm nhạc lớp 12, Chủ đề 3, Bài 4 (Mục 2): Tìm hiểu vùng phân bố, đặc trưng thẩm mĩ, lớp trò tiêu biểu và dàn nhạc của nghệ thuật tuồng (hát bội).
+- **Nguồn:** SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 126, 127; SGK Ngữ văn 10 KNTT Tập 1, Tập một, B5, tr. 132; SGK Âm nhạc 12 KNTT, Chủ đề 3, B4 (Mục 2), tr. 38
 ### verb phrase
 - **Tiếng Việt:** Cụm động từ
 - **Chuyên ngành gốc:** Ngữ văn

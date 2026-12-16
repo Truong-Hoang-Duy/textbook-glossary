@@ -528,8 +528,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Tin học lớp 12, Bài 1 (Mục 1): Định nghĩa khái niệm, mục tiêu phát triển và các đặc trưng cơ bản của Trí tuệ nhân tạo.
   - Tin học lớp 8, Bài 1 (Mục 2): Đặc trưng thông minh cốt lõi của các thiết bị thuộc thế hệ máy tính thứ năm.
   - Lịch sử và Địa lí lớp 9, Bài 21 (Mục 1.a, 1.b): Thành tựu hạt nhân của Cách mạng 4.0 và những thời cơ, thách thức đặt ra đối với Việt Nam.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.a), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2, tr. 11; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Địa lí 11 KNTT, Phần hai, B9 (Mục III.3), tr. 43; SGK Địa lí 11 KNTT, Bảng giải thích thuật ngữ, tr. 165; SGK Tin học CS 12 KNTT, Chủ đề 01, B1, tr. 5; SGK Tin học CS 12 KNTT, Chủ đề 01, B1 (Mục 1), tr. 5; SGK Tin học CS 12 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6; SGK Tin học ICT 12 KNTT, Chủ đề 01, B1, tr. 5; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 8; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a, 1.b), tr. 112, 114; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 111; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 112; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 112, 113
-
+  - Công nghệ lớp 10, Bài 4 (Mục II.5): Khái niệm công nghệ trí tuệ nhân tạo (AI) và ứng dụng trong đời sống, sản xuất.
+  - Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của trí tuệ nhân tạo trong xử lí dữ liệu và gia công thông minh thời kì Công nghiệp 4.0.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.a), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2, tr. 11; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Địa lí 11 KNTT, Phần hai, B9 (Mục III.3), tr. 43; SGK Địa lí 11 KNTT, Bảng giải thích thuật ngữ, tr. 165; SGK Tin học CS 12 KNTT, Chủ đề 01, B1, tr. 5; SGK Tin học CS 12 KNTT, Chủ đề 01, B1 (Mục 1), tr. 5; SGK Tin học CS 12 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6; SGK Tin học ICT 12 KNTT, Chủ đề 01, B1, tr. 5; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 8; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a, 1.b), tr. 112, 114; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 111; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 112; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 07, B21 (Mục 1.a), tr. 112, 113; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.5), tr. 27; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65
 ### artificial intelligence and machine learning programming
 - **Tiếng Việt:** Lập trình trí tuệ nhân tạo/máy học
 - **Chuyên ngành gốc:** Tin học
@@ -891,8 +892,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử lớp 10, Bài 8 (Mục 2.b): Thành tựu lưu trữ và khai thác tập hợp dữ liệu quy mô lớn trong Cách mạng công nghiệp lần thứ tư.
   - Tin học lớp 10, Bài 2 (Mục 1.b): Một trong những thành tựu công nghệ thông tin cốt lõi của cuộc cách mạng công nghiệp 4.0.
   - Tin học lớp 12, Bài 26 (Mục 2): Nguồn dữ liệu nền tảng thúc đẩy sự phát triển và thành tựu của Khoa học dữ liệu, Trí tuệ nhân tạo và Học máy.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12, 13; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1.b), tr. 142; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 2), tr. 142; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 2), tr. 142, 143
-
+  - Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của dữ liệu lớn trong quy trình xử lí dữ liệu và gia công thông minh.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12, 13; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1.b), tr. 142; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 2), tr. 142; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 2), tr. 142, 143; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65
 ### big-O notation
 - **Tiếng Việt:** Kí hiệu O-lớn (O-lớn; big-O)
 - **Chuyên ngành gốc:** Tin học
@@ -963,9 +964,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A binary digit taking one of two symbol values, 0 or 1 (contracted from Binary digIT). The bit is the smallest unit used to represent, store, and measure information capacity in a computer.
 - **Giải thích (VI):** Chữ số nhị phân nhận một trong hai giá trị kí hiệu 0 hoặc 1 (viết tắt từ cụm từ tiếng Anh Binary digIT). Bit là đơn vị nhỏ nhất dùng để biểu diễn, lưu trữ và đo dung lượng thông tin trong máy tính.
-- **Bối cảnh:** Tin học lớp 6, Bài 3 (Mục 1): Xác định đơn vị cơ sở nhỏ nhất đo dung lượng thông tin và bộ nhớ máy tính.
-- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 01, B3, tr. 13; SGK Tin học 6 KNTT, Chủ đề 01, B3 (Mục 1), tr. 13; SGK Tin học 6 KNTT, Chủ đề 01, B3 (Mục 1), tr. 13, 14
-
+- **Bối cảnh:**
+  - Tin học lớp 6, Bài 3 (Mục 1): Xác định đơn vị cơ sở nhỏ nhất đo dung lượng thông tin và bộ nhớ máy tính.
+  - Công nghệ lớp 12, Bài 21 (Mục I.2a): Tham số biểu diễn trạng thái mức điện áp cơ bản của tín hiệu số.
+- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 01, B3, tr. 13; SGK Tin học 6 KNTT, Chủ đề 01, B3 (Mục 1), tr. 13; SGK Tin học 6 KNTT, Chủ đề 01, B3 (Mục 1), tr. 13, 14; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục I.2a), tr. 113
 ### bit rate
 - **Tiếng Việt:** Tốc độ bit (bit-rate; bit rate)
 - **Chuyên ngành gốc:** Tin học
@@ -974,8 +976,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 10, Bài 6 (Mục 1.a): Đại lượng đo lượng bit biểu diễn một giây âm thanh số.
   - *Lưu ý:* Trong Bài 6 SGK Tin học 10, tốc độ bit được xét cho dữ liệu âm thanh số (số bit biểu diễn một giây âm thanh), phân biệt với tốc độ truyền bit trên đường truyền mạng.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 1.a), tr. 29; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 1.b), tr. 29; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 32
-
+  - Công nghệ lớp 12, Bài 21 (Mục I.2b): Tham số đặc trưng cho tốc độ truyền của tín hiệu số.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 1.a), tr. 29; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 1.b), tr. 29; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 32; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục I.2b), tr. 113
 ### bit string
 - **Tiếng Việt:** Dãy bit
 - **Chuyên ngành gốc:** Tin học
@@ -1318,9 +1320,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** The core component of a computer responsible for executing programs, performing operations, and controlling overall system activity. It consists of two main units—the arithmetic logic unit (ALU) and the control unit—supported by a system clock, registers, and cache memory.
 - **Giải thích (VI):** Thành phần quan trọng nhất của máy tính đảm nhận việc thực thi chương trình, thực hiện các phép toán và điều khiển toàn bộ hoạt động của hệ thống. Cấu tạo của bộ xử lí trung tâm gồm hai bộ phận chính là bộ số học và lôgic (ALU) cùng bộ điều khiển (Control Unit), kết hợp với đồng hồ xung, thanh ghi và bộ nhớ đệm.
-- **Bối cảnh:** Tin học lớp 11, Bài 4 (Mục 1.a): Cấu tạo và vai trò điều hành, tính toán cốt lõi của bộ xử lí bên trong thân máy.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4, tr. 21; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4, tr. 21
-
+- **Bối cảnh:**
+  - Tin học lớp 11, Bài 4 (Mục 1.a): Cấu tạo và vai trò điều hành, tính toán cốt lõi của bộ xử lí bên trong thân máy.
+  - Công nghệ lớp 12, Bài 24 (Mục II.2a): Vai trò trung tâm của CPU trong sơ đồ khối chức năng của vi điều khiển.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4, tr. 21; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4, tr. 21; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2a), tr. 131
 ### central topic
 - **Tiếng Việt:** Chủ đề chính
 - **Chuyên ngành gốc:** Tin học
@@ -1519,8 +1522,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Tin học lớp 10, Bài 8 (Mục 3.b): Khái niệm tổng quát và ba loại hình dịch vụ chủ yếu của điện toán đám mây.
   - Tin học lớp 12, Bài 27 (Mục 1): Nền tảng hạ tầng tính toán và lưu trữ hỗ trợ triển khai các dự án Khoa học dữ liệu.
   - Tin học lớp 7, Bài 3 (Mục 2.a): ứng dụng lưu trữ trực tuyến và sao lưu từ xa, phân tích ưu nhược điểm so với thiết bị lưu trữ vật lí.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.a), tr. 40; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.b), tr. 41; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.c), tr. 41; SGK Tin học CS 12 KNTT, Chủ đề 07, B27 (Mục 1), tr. 146; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 1), tr. 14; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 2), tr. 14; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 2.a), tr. 14; SGK Tin học 7 KNTT, Bảng giải thích thuật ngữ, tr. 83
-
+  - Công nghệ lớp 11, Bài 13 (Mục I, II.3): Giới thiệu điện toán đám mây và vai trò trong điều khiển sản xuất thông minh.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.a), tr. 40; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.b), tr. 41; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 3.c), tr. 41; SGK Tin học CS 12 KNTT, Chủ đề 07, B27 (Mục 1), tr. 146; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 1), tr. 14; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 2), tr. 14; SGK Tin học 7 KNTT, Chủ đề 01, B3 (Mục 2.a), tr. 14; SGK Tin học 7 KNTT, Bảng giải thích thuật ngữ, tr. 83; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.3), tr. 67
 ### cloud drive
 - **Tiếng Việt:** Ổ đĩa trực tuyến
 - **Chuyên ngành gốc:** Tin học
@@ -1840,8 +1843,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 6, Bài 2 (Mục 2): Xác định thành phần đảm nhiệm bước lưu trữ thông tin trong cấu trúc máy tính.
   - *Lưu ý:* Bộ phận lưu trữ dữ liệu trong máy tính, phân biệt với trí nhớ sinh học của con người.
-- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 11; SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 11, 12; SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 12
-
+  - Công nghệ lớp 12, Bài 24 (Mục II.2b): Vai trò lưu trữ và trao đổi đọc/ghi dữ liệu giữa CPU và bộ nhớ vi điều khiển.
+- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 11; SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 11, 12; SGK Tin học 6 KNTT, Chủ đề 01, B2 (Mục 2), tr. 12; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131
 ### computer monitor
 - **Tiếng Việt:** Màn hình
 - **Chuyên ngành gốc:** Tin học
@@ -2420,9 +2423,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** The assurance that activities in cyberspace do not harm national security, social order and safety, or the lawful rights and interests of agencies, organizations, and individuals.
 - **Giải thích (VI):** Sự bảo đảm hoạt động trên không gian mạng không gây hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.
-- **Bối cảnh:** Địa lí lớp 11, Bài 4 (Mục II.1.d): Thách thức an ninh mạng trong nhóm vấn đề an ninh phi truyền thống toàn cầu và giải pháp bảo vệ.
-- **Nguồn:** SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.c), tr. 18; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.d), tr. 18; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.2), tr. 18
-
+- **Bối cảnh:**
+  - Địa lí lớp 11, Bài 4 (Mục II.1.d): Thách thức an ninh mạng trong nhóm vấn đề an ninh phi truyền thống toàn cầu và giải pháp bảo vệ.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục I.2): khái niệm pháp lí cốt lõi làm cơ sở tìm hiểu Luật An ninh mạng và bảo mật trên không gian mạng.
+- **Nguồn:** SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.c), tr. 18; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.1.d), tr. 18; SGK Địa lí 11 KNTT, Phần một, B4 (Mục II.2), tr. 18; SGK GDQP&AN 10 KNTT, B6 (Mục I.2), tr. 31
 ### cyberspace
 - **Tiếng Việt:** Không gian mạng (mạng; thế giới ảo)
 - **Chuyên ngành gốc:** Tin học
@@ -2687,8 +2691,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 11, Bài 10 (Mục 2): Lĩnh vực khoa học liên ngành hình thành từ nhu cầu lưu trữ và khai thác khối lượng dữ liệu lớn.
   - Tin học lớp 12, Bài 26 (Mục 1.a): Khái niệm trung tâm về lĩnh vực khai thác và khám phá tri thức từ dữ liệu phục vụ ra quyết định.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 2), tr. 51; SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 3), tr. 51; SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 3), tr. 51, 52; SGK Tin học ICT 11 KNTT, Chủ đề 04, B10 (Mục 2), tr. 51; SGK Tin học CS 12 KNTT, Chủ đề 07, B26, tr. 140; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1), tr. 140; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1.a), tr. 140
-
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 3 (Mục Kết nối nghề nghiệp): giới thiệu ngành khoa học dữ liệu trong bối cảnh chuyển đổi số và Cách mạng công nghiệp 4.0.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 2), tr. 51; SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 3), tr. 51; SGK Tin học CS 11 KNTT, Chủ đề 04, B10 (Mục 3), tr. 51, 52; SGK Tin học ICT 11 KNTT, Chủ đề 04, B10 (Mục 2), tr. 51; SGK Tin học CS 12 KNTT, Chủ đề 07, B26, tr. 140; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1), tr. 140; SGK Tin học CS 12 KNTT, Chủ đề 07, B26 (Mục 1.a), tr. 140; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B3 (Mục Kết nối nghề nghiệp), tr. 23
 ### data science process
 - **Tiếng Việt:** Quy trình Khoa học dữ liệu
 - **Chuyên ngành gốc:** Tin học
@@ -4678,8 +4682,14 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 10, Bài 12 (Mục 1): giới thiệu khái niệm thiết kế đồ hoạ mở đầu chủ đề ứng dụng tin học.
   - Tin học lớp 10, Bài 33 (Mục 1): khái niệm và bản chất sáng tạo của lĩnh vực thiết kế đồ hoạ máy tính trong định hướng nghề nghiệp.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 04, B12, tr. 63; SGK Tin học 10 KNTT, Chủ đề 04, B12 (Mục 1), tr. 63; SGK Tin học 10 KNTT, Chủ đề 04, B12 (Mục 1), tr. 63, 64; SGK Tin học 10 KNTT, Chủ đề 06, B33, tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156, 157
-
+  - Mĩ thuật lớp 6, Bài 1 (Mục Quan sát): nhận diện thiết kế đồ hoạ là một thể loại của mĩ thuật ứng dụng qua tranh cổ động và bìa sách.
+  - Mĩ thuật lớp 6, Bài 10 (Mục Em có biết): tìm hiểu các sản phẩm ứng dụng, nguyên lí tạo hình và phần mềm chuyên dụng của ngành thiết kế đồ hoạ.
+  - Mĩ thuật lớp 7, Bài 4 (Mục Em có biết): xác định thiết kế tem bưu chính thuộc lĩnh vực thiết kế đồ hoạ.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): tìm hiểu khái niệm, đặc điểm kết hợp thẩm mĩ với công năng và các lĩnh vực ứng dụng của thiết kế đồ hoạ.
+  - Mĩ thuật lớp 10, Bài 1 (Mục Nhận biết): nhận diện thiết kế đồ hoạ là phương tiện truyền thông bằng hình ảnh thông qua bốn yếu tố cơ bản là hình, đường nét, màu sắc và chữ nghệ thuật.
+  - Mĩ thuật lớp 10, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 5): giải thích khái niệm thiết kế đồ hoạ gắn với việc dùng yếu tố tạo hình để trang trí, làm đẹp sản phẩm.
+  - Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 6): xác định thiết kế đồ hoạ là bộ phận của truyền thông thị giác sử dụng ngôn ngữ đồ hoạ để truyền tải thông điệp.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 04, B12, tr. 63; SGK Tin học 10 KNTT, Chủ đề 04, B12 (Mục 1), tr. 63; SGK Tin học 10 KNTT, Chủ đề 04, B12 (Mục 1), tr. 63, 64; SGK Tin học 10 KNTT, Chủ đề 06, B33, tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156, 157; SGK Mĩ thuật 6 KNTT, Chủ đề 1, B1 (Mục Quan sát), tr. 6; SGK Mĩ thuật 6 KNTT, Chủ đề 5, B10 (Mục Em có biết), tr. 42, 44; SGK Mĩ thuật 7 KNTT, Chủ đề 2, B4 (Mục Em có biết), tr. 19; SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6; SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 8; SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31; SGK Mĩ thuật 12 Thiết kế đồ hoạ KNTT, Một số thuật ngữ dùng trong sách, tr. 31
 ### graphic design education and training
 - **Tiếng Việt:** Học tập ngành thiết kế đồ hoạ
 - **Chuyên ngành gốc:** Tin học
@@ -4706,8 +4716,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Tin học lớp 10, Bài 33 (Mục 1): nhiệm vụ chuyên môn của người làm công việc thiết kế đồ hoạ.
   - Tin học lớp 9, Bài 17 (Mục 1): Nghề cụ thể thuộc nhóm nhà thiết kế đồ hoạ và truyền thông đa phương tiện theo hướng Tin học ứng dụng.
   - *Lưu ý:* Là một nghề cụ thể nằm trong nhóm nghề rộng hơn là nhà thiết kế đồ hoạ và truyền thông đa phương tiện.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 06, B33, tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156, 157; SGK Tin học 9 KNTT, Chủ đề 06, B17 (Mục 1), tr. 88; SGK Tin học 9 KNTT, Chủ đề 06, B17 (Mục 1), tr. 88, 89
-
+  - Mĩ thuật lớp 10, Bài 1 (Mục Khám phá): giới thiệu nghề nghiệp hoạ sĩ thiết kế đồ hoạ và vai trò nâng cao tính cạnh tranh của sản phẩm qua mẫu mã, kiểu dáng.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nêu vai trò của nhà thiết kế trong việc sáng tạo hình thức thẩm mĩ giúp xuất bản phẩm tiếp cận gần gũi với người tiêu dùng.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 06, B33, tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156; SGK Tin học 10 KNTT, Chủ đề 06, B33 (Mục 1), tr. 156, 157; SGK Tin học 9 KNTT, Chủ đề 06, B17 (Mục 1), tr. 88; SGK Tin học 9 KNTT, Chủ đề 06, B17 (Mục 1), tr. 88, 89; SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 5–6; SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Nhận biết), tr. 7
 ### graphic image
 - **Tiếng Việt:** Hình ảnh đồ hoạ
 - **Chuyên ngành gốc:** Tin học
@@ -4901,8 +4912,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 12, Bài 26 (Khởi động, Nhiệm vụ 1): Vai trò của trang đầu tiên trong cấu trúc phân cấp website và cách liên kết từ phần tóm tắt ở trang chủ tới các trang chi tiết.
   - Tin học lớp 6, Bài 6 (Mục 1): Trang mở đầu của một website, từ đó người dùng có thể theo các liên kết đi tới những trang web khác.
-- **Nguồn:** SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 144; SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 144, 145; SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 145; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 28; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 2), tr. 28, 29; SGK Tin học 6 KNTT, Bảng giải thích thuật ngữ, tr. 83
-
+  - Mĩ thuật lớp 12, Bài 2 (Mục Em có biết): nhấn mạnh vai trò của trang chủ và cách sắp xếp nội dung trên màn hình đầu tiên trong thiết kế giao diện website.
+- **Nguồn:** SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 144; SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 144, 145; SGK Tin học ICT 12 KNTT, Chủ đề 07, B26, tr. 145; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 28; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 2), tr. 28, 29; SGK Tin học 6 KNTT, Bảng giải thích thuật ngữ, tr. 83; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 22
 ### home screen
 - **Tiếng Việt:** Màn hình chính
 - **Chuyên ngành gốc:** Tin học
@@ -5280,9 +5291,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A compact, memorable graphical symbol on a user interface that visually represents a computer object such as a file, directory, application, or command button.
 - **Giải thích (VI):** Hình ảnh đồ hoạ nhỏ gọn, dễ gợi nhớ trên giao diện người dùng, đại diện trực quan cho một đối tượng trong máy tính như tệp, thư mục, ứng dụng hoặc nút lệnh.
-- **Bối cảnh:** Tin học lớp 11, Bài 1 (Mục 1): Thành phần hình ảnh đại diện cho đối tượng làm việc trong giao diện đồ hoạ.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6; SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1.a), tr. 6; SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1.a), tr. 6, 7; SGK Tin học ICT 11 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6
-
+- **Bối cảnh:**
+  - Tin học lớp 11, Bài 1 (Mục 1): Thành phần hình ảnh đại diện cho đối tượng làm việc trong giao diện đồ hoạ.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): phác thảo các biểu tượng ở bước 5 của quy trình minh hoạ thiết kế giao diện website.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Nhận biết): phân tích chức năng thẩm mĩ và điều hướng của biểu tượng (icon) ở bước 5 quy trình thiết kế giao diện website.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6; SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1.a), tr. 6; SGK Tin học CS 11 KNTT, Chủ đề 01, B1 (Mục 1.a), tr. 6, 7; SGK Tin học ICT 11 KNTT, Chủ đề 01, B1 (Mục 1), tr. 6; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Nhận biết), tr. 13; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 28
 ### identifying information sources
 - **Tiếng Việt:** Xác định nguồn thông tin
 - **Chuyên ngành gốc:** Tin học
@@ -5410,8 +5423,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 11, Bài 25 (Mục 2): Nhóm phần mềm ứng dụng phục vụ biên tập và xử lí ảnh số.
   - Tin học lớp 8, Bài 8b (Mục 1, 4): Làm quen với các chức năng cơ bản của phần mềm chỉnh sửa ảnh thông qua phần mềm GIMP.
-- **Nguồn:** SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 1), tr. 117; SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 2), tr. 117; SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 2.a), tr. 117; SGK Tin học 8 KNTT, Chủ đề 04, B8b, tr. 56; SGK Tin học 8 KNTT, Chủ đề 04, B8b (Mục 1), tr. 56; SGK Tin học 8 KNTT, Chủ đề 04, B8b (Mục 1), tr. 56, 57
-
+  - Mĩ thuật lớp 10, Bài 2 (Mục Em có biết): giới thiệu công dụng của phần mềm chỉnh sửa ảnh cùng mười thuật ngữ cơ bản và ảnh minh hoạ trước – sau hậu kì.
+- **Nguồn:** SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 1), tr. 117; SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 2), tr. 117; SGK Tin học ICT 11 KNTT, Chủ đề 07, B25 (Mục 2.a), tr. 117; SGK Tin học 8 KNTT, Chủ đề 04, B8b, tr. 56; SGK Tin học 8 KNTT, Chủ đề 04, B8b (Mục 1), tr. 56; SGK Tin học 8 KNTT, Chủ đề 04, B8b (Mục 1), tr. 56, 57; SGK Mĩ thuật 10 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 37–38
 ### image layer
 - **Tiếng Việt:** Lớp ảnh (Layer; phân lớp)
 - **Chuyên ngành gốc:** Tin học
@@ -5954,9 +5967,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A microcircuit component integrating multiple semiconductor elements, serving as the primary electronic component of third-generation computers to reduce size and increase computing speed compared to discrete-transistor machines.
 - **Giải thích (VI):** Linh kiện vi mạch tích hợp nhiều phần tử bán dẫn, đóng vai trò thành phần điện tử chính của máy tính thế hệ thứ ba giúp giảm kích thước và tăng tốc độ tính toán so với thế hệ dùng bóng bán dẫn rời.
-- **Bối cảnh:** Tin học lớp 8, Bài 1 (Mục 2): Công nghệ vi mạch đánh dấu sự ra đời của máy tính điện tử thế hệ thứ ba.
-- **Nguồn:** SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 6; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 7; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 7, 8
-
+- **Bối cảnh:**
+  - Tin học lớp 8, Bài 1 (Mục 2): Công nghệ vi mạch đánh dấu sự ra đời của máy tính điện tử thế hệ thứ ba.
+  - Công nghệ lớp 12, Bài 16 (Mục III): Công dụng, quy ước đếm chân, phân loại theo ba tiêu chí và kiểm tra ngắn mạch IC.
+  - Công nghệ lớp 12, Bảng giải thích thuật ngữ: Định nghĩa khái quát mạch tích hợp IC.
+- **Nguồn:** SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 6; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 7; SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 7, 8; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.1), tr. 87; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.2), tr. 88–89; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 144
 ### intelligent robot
 - **Tiếng Việt:** Robot thông minh
 - **Chuyên ngành gốc:** Tin học
@@ -6079,8 +6094,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử lớp 10, Bài 8 (Mục 2.b): Công nghệ kết nối thiết bị thông minh qua mạng để thu thập và trao đổi dữ liệu trong Cách mạng công nghiệp lần thứ tư.
   - Tin học lớp 10, Bài 2 (Mục 1.b): Thành tựu công nghệ thông tin cốt lõi kết nối thế giới thực và không gian số trong cách mạng công nghiệp 4.0.
   - Tin học lớp 10, Bài 8 (Mục 4): Khái niệm, lợi ích và ứng dụng của công nghệ IoT trong cuộc cách mạng công nghiệp lần thứ tư.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12, 13; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 42; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 42, 43; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43
-
+  - Công nghệ lớp 10, Bài 4 (Mục II.6): Khái niệm, nguồn gốc thuật ngữ và ứng dụng của công nghệ Internet vạn vật (IoT).
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12, 13; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 42; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 42, 43; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.6), tr. 28
 ### Internet Protocol
 - **Tiếng Việt:** Giao thức liên mạng (IP; Giao thức IP)
 - **Chuyên ngành gốc:** Tin học
@@ -6623,9 +6638,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** An elementary logic circuit that performs a basic logical operation such as AND, OR, NOT, or XOR and is represented by a dedicated schematic symbol. Every complex logic circuit can be synthesized from the three basic gates AND, OR, and NOT.
 - **Giải thích (VI):** Mạch lôgic cơ sở thực hiện một phép toán lôgic cơ bản như AND, OR, NOT hoặc XOR và có kí hiệu sơ đồ riêng. Mọi mạch lôgic phức tạp đều có thể tổng hợp được từ ba loại cổng cơ bản là AND, OR và NOT.
-- **Bối cảnh:** Tin học lớp 11, Bài 4 (Mục 2.a, 2.c): phần tử mạch số cơ bản dùng để ghép nối thành các mạch tính toán trong CPU.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.a), tr. 25; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.b), tr. 25; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.c), tr. 26; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 2.a), tr. 25
-
+- **Bối cảnh:**
+  - Tin học lớp 11, Bài 4 (Mục 2.a, 2.c): phần tử mạch số cơ bản dùng để ghép nối thành các mạch tính toán trong CPU.
+  - Công nghệ lớp 12, Bài 21 (Mục II, III): Khái niệm chung và năm cổng logic cơ bản trong điện tử số.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.a), tr. 25; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.b), tr. 25; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 2.c), tr. 26; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 2.a), tr. 25; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VIII, B21 (Mục II), tr. 113
 ### logical analysis for fault localization
 - **Tiếng Việt:** Phân tích lôgic để tìm lỗi
 - **Chuyên ngành gốc:** Tin học
@@ -8194,9 +8210,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** Information associated with a specific individual (such as home address, phone number, accounts, etc.) that is protected by law and must be kept confidential to prevent theft and misuse on the Internet.
 - **Giải thích (VI):** Những thông tin gắn liền với một cá nhân cụ thể (như địa chỉ, số điện thoại, tài khoản,...) được pháp luật bảo vệ và cần giữ bí mật để tránh bị kẻ xấu đánh cắp, lợi dụng trên Internet.
-- **Bối cảnh:** Tin học lớp 6, Bài 9 (Mục 1, 3): Đối tượng cần bảo mật khi tham gia môi trường mạng, chỉ chia sẻ cho người biết rõ và tin tưởng ở thế giới thực khi thật sự cần thiết.
-- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 04, B9, tr. 42; SGK Tin học 6 KNTT, Chủ đề 04, B9 (Mục 1), tr. 42; SGK Tin học 6 KNTT, Chủ đề 04, B9 (Mục 1), tr. 42, 43
-
+- **Bối cảnh:**
+  - Tin học lớp 6, Bài 9 (Mục 1, 3): Đối tượng cần bảo mật khi tham gia môi trường mạng, chỉ chia sẻ cho người biết rõ và tin tưởng ở thế giới thực khi thật sự cần thiết.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 6 (Mục III): nhận diện phạm vi dữ liệu định danh cần bảo mật khi tham gia không gian mạng.
+- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 04, B9, tr. 42; SGK Tin học 6 KNTT, Chủ đề 04, B9 (Mục 1), tr. 42; SGK Tin học 6 KNTT, Chủ đề 04, B9 (Mục 1), tr. 42, 43; SGK GDQP&AN 10 KNTT, B6 (Mục III), tr. 34
 ### PhET Interactive Simulations
 - **Tiếng Việt:** PhET
 - **Chuyên ngành gốc:** Tin học
@@ -8896,9 +8913,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A type of main memory that allows both reading and writing temporary data while programs are running. Data in RAM is volatile and is erased when the computer is turned off or loses power.
 - **Giải thích (VI):** Loại bộ nhớ trong cho phép cả đọc và ghi dữ liệu tạm thời trong khi chạy các chương trình. Dữ liệu trong RAM không lưu giữ được lâu dài và sẽ bị xoá khi tắt máy hoặc mất nguồn điện.
-- **Bối cảnh:** Tin học lớp 11, Bài 4 (Mục 1.b): bộ nhớ trong khả biến lưu dữ liệu tạm thời khi thực thi chương trình.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.b), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22
-
+- **Bối cảnh:**
+  - Tin học lớp 11, Bài 4 (Mục 1.b): bộ nhớ trong khả biến lưu dữ liệu tạm thời khi thực thi chương trình.
+  - Công nghệ lớp 12, Bài 24 (Mục II.2b): Phân biệt hai loại bộ nhớ ROM và RAM trang bị bên trong vi điều khiển.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.b), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131
 ### range address
 - **Tiếng Việt:** Địa chỉ vùng
 - **Chuyên ngành gốc:** Tin học
@@ -8930,9 +8948,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A type of main memory written using specialized equipment that application programs can only read and cannot overwrite or erase. ROM retains data permanently without a power supply and typically stores fixed system data as well as diagnostic and boot programs.
 - **Giải thích (VI):** Loại bộ nhớ trong được ghi bằng thiết bị chuyên dùng mà các chương trình ứng dụng chỉ có thể đọc chứ không thể ghi hay xoá. ROM không cần nguồn nuôi để duy trì dữ liệu lâu dài, thường dùng để lưu dữ liệu hệ thống cố định và chương trình kiểm tra, khởi động máy tính.
-- **Bối cảnh:** Tin học lớp 11, Bài 4 (Mục 1.b): bộ nhớ trong bất khả biến lưu dữ liệu hệ thống và chương trình khởi động.
-- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.b), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22
-
+- **Bối cảnh:**
+  - Tin học lớp 11, Bài 4 (Mục 1.b): bộ nhớ trong bất khả biến lưu dữ liệu hệ thống và chương trình khởi động.
+  - Công nghệ lớp 12, Bài 24 (Mục II.2b): Loại bộ nhớ lưu trữ lâu dài câu lệnh trong vi điều khiển.
+- **Nguồn:** SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.a), tr. 22; SGK Tin học CS 11 KNTT, Chủ đề 01, B4 (Mục 1.b), tr. 22; SGK Tin học ICT 11 KNTT, Chủ đề 01, B4 (Mục 1), tr. 22; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương IX, B24 (Mục II.2b), tr. 131
 ### real-time collaboration
 - **Tiếng Việt:** Cộng tác theo thời gian thực
 - **Chuyên ngành gốc:** Tin học
@@ -9184,8 +9203,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 10, Bài 6 (Mục 2): Hệ màu cơ bản dùng để tạo màu trên màn hình máy tính và ti vi.
   - Tin học lớp 12, Bài 15 (Mục 1): Xác định mã màu cho chữ, nền và khung viền trong HTML và CSS.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 30; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 30, 31; SGK Tin học CS 12 KNTT, Chủ đề 04, B15, tr. 83; SGK Tin học CS 12 KNTT, Chủ đề 04, B15 (Mục 1), tr. 83; SGK Tin học CS 12 KNTT, Chủ đề 04, B15 (Mục 1.a), tr. 83; SGK Tin học ICT 12 KNTT, Chủ đề 04, B15, tr. 83
-
+  - Mĩ thuật lớp 10, Bài 1 (Mục Em có biết): giới thiệu cấu tạo ba màu gốc ánh sáng, cơ chế tạo màu và ứng dụng hiển thị màn hình của mô hình màu RGB.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 30; SGK Tin học 10 KNTT, Chủ đề 01, B6 (Mục 2), tr. 30, 31; SGK Tin học CS 12 KNTT, Chủ đề 04, B15, tr. 83; SGK Tin học CS 12 KNTT, Chủ đề 04, B15 (Mục 1), tr. 83; SGK Tin học CS 12 KNTT, Chủ đề 04, B15 (Mục 1.a), tr. 83; SGK Tin học ICT 12 KNTT, Chủ đề 04, B15, tr. 83; SGK Mĩ thuật 10 Thiết kế đồ hoạ KNTT, B1 (Mục Em có biết), tr. 11
 ### ring topology
 - **Tiếng Việt:** Cấu trúc dạng vòng (ring topology)
 - **Chuyên ngành gốc:** Tin học
@@ -9199,9 +9218,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** An artificial machine (typically an electromechanical system) capable of performing tasks automatically under the control of a computer or pre-programmed electronic microcircuits. Robotics helps liberate human labor, improve industrial productivity and product quality, and can integrate artificial intelligence to carry out complex activities.
 - **Giải thích (VI):** Loại máy nhân tạo (thường là hệ thống cơ khí – điện tử) có khả năng thực hiện công việc một cách tự động dưới sự điều khiển của máy tính hoặc các vi mạch điện tử lập trình sẵn. Công nghệ rô-bốt giúp giải phóng sức lao động của con người, nâng cao năng suất, chất lượng sản phẩm công nghiệp và có thể tích hợp trí tuệ nhân tạo để thực hiện các hoạt động phức tạp.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 8 (Mở đầu, Mục 1.b, 2.b): Thành tựu tiêu biểu của công nghệ tự động hoá và trí tuệ nhân tạo trong các cuộc cách mạng công nghiệp thời kì hiện đại.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.b), tr. 71
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 8 (Mở đầu, Mục 1.b, 2.b): Thành tựu tiêu biểu của công nghệ tự động hoá và trí tuệ nhân tạo trong các cuộc cách mạng công nghiệp thời kì hiện đại.
+  - Công nghệ lớp 11, Bài 12 (Mục I.1): Khái niệm robot và đặc điểm ứng dụng trong công nghiệp.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.b), tr. 71; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B12 (Mục I.1), tr. 59
 ### role of information quality in problem solving
 - **Tiếng Việt:** Vai trò của chất lượng thông tin trong giải quyết vấn đề
 - **Chuyên ngành gốc:** Tin học
@@ -9683,9 +9703,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A technique for recreating real-world objects, events, processes, or systems under experimental conditions by constructing a virtual model for research or training. This method enables investigating, interacting with, and predicting system behavior under specific conditions without direct execution on the physical system, thereby saving costs and minimizing risks.
 - **Giải thích (VI):** Kĩ thuật tái tạo các sự vật, sự kiện, quy trình hay hệ thống thực tế trong điều kiện thử nghiệm thông qua việc xây dựng mô hình ảo để phục vụ nghiên cứu hoặc đào tạo. Phương pháp này cho phép khảo sát, tương tác và dự đoán cách thức hoạt động của hệ thống trong những điều kiện cụ thể mà không cần thực hiện trực tiếp trên hệ thống thực, qua đó tiết kiệm chi phí và giảm thiểu rủi ro.
-- **Bối cảnh:** Tin học lớp 12, Bài 29 (Mục 1): Phương pháp ứng dụng công nghệ thông tin để giải quyết vấn đề, kiểm chứng giả thuyết và hỗ trợ đào tạo.
-- **Nguồn:** SGK Tin học CS 12 KNTT, Chủ đề 07, B29, tr. 155; SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155; SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155, 156
-
+- **Bối cảnh:**
+  - Tin học lớp 12, Bài 29 (Mục 1): Phương pháp ứng dụng công nghệ thông tin để giải quyết vấn đề, kiểm chứng giả thuyết và hỗ trợ đào tạo.
+  - Công nghệ lớp 11, Bài 13 (Mục I, II.1): Vai trò của công nghệ mô phỏng trong hệ thống vật lí không gian mạng.
+- **Nguồn:** SGK Tin học CS 12 KNTT, Chủ đề 07, B29, tr. 155; SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155; SGK Tin học CS 12 KNTT, Chủ đề 07, B29 (Mục 1), tr. 155, 156; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục II.1), tr. 65
 ### simulation software
 - **Tiếng Việt:** Phần mềm mô phỏng
 - **Chuyên ngành gốc:** Tin học
@@ -9869,8 +9890,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 10, Bài 8 (Mục 4): Ví dụ minh hoạ ứng dụng của hệ thống IoT trong đời sống gia đình.
   - Tin học lớp 12, Bài 22 (Mục 1b): Định nghĩa, mục tiêu sử dụng và xu hướng điều khiển từ xa qua Internet của nhà thông minh.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 1.b), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119, 120
-
+  - Công nghệ lớp 6, Bài 3 (Mục I–II): Khái niệm, các nhóm hệ thống và ba đặc điểm cốt lõi của ngôi nhà thông minh.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 1.b), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119, 120; SGK Công nghệ 6 KNTT, Chương I, B3 (Mục I), tr. 16; SGK Công nghệ 6 KNTT, Chương I, B3 (Mục II), tr. 18–19
 ### smart home application
 - **Tiếng Việt:** Phần mềm nhà thông minh (App nhà thông minh)
 - **Chuyên ngành gốc:** Tin học
@@ -9884,9 +9905,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A management and control platform for smart home devices that interacts with users through touch panels, web-based interfaces, or most commonly dedicated applications on smartphones and tablets.
 - **Giải thích (VI):** Hệ thống quản lí và điều khiển hoạt động của các thiết bị trong nhà thông minh, giao tiếp với người dùng qua bảng cảm ứng, ứng dụng giao diện web hoặc phổ biến nhất là ứng dụng trên điện thoại thông minh và máy tính bảng.
-- **Bối cảnh:** Tin học lớp 12, Bài 22 (Mục 1b): Mô tả các giao diện tương tác giữa người dùng và hệ thống điều khiển trong nhà thông minh.
-- **Nguồn:** SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 1.b), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119, 120
-
+- **Bối cảnh:**
+  - Tin học lớp 12, Bài 22 (Mục 1b): Mô tả các giao diện tương tác giữa người dùng và hệ thống điều khiển trong nhà thông minh.
+  - Công nghệ lớp 6, Bài 3 (Mục I, Thông tin bổ sung): Năm nhóm hệ thống và nguyên tắc hoạt động Nhận lệnh → Xử lí → Chấp hành.
+- **Nguồn:** SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 1.b), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119; SGK Tin học ICT 12 KNTT, Chủ đề 06, B22 (Mục 2), tr. 119, 120; SGK Công nghệ 6 KNTT, Chương I, B3 (Mục I), tr. 16; SGK Công nghệ 6 KNTT, Chương I, B3 (Mục Thông tin bổ sung), tr. 17
 ### smart home device Internet setup
 - **Tiếng Việt:** Quy trình kết nối thiết bị nhà thông minh với Internet
 - **Chuyên ngành gốc:** Tin học
@@ -9990,9 +10012,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A professional or team member participating in one or more stages of the software development process, including investigation and survey, system analysis and design, programming, testing, deployment, maintenance, or project management.
 - **Giải thích (VI):** Chuyên gia hoặc nhân sự tham gia vào một hay nhiều công đoạn của quá trình phát triển phần mềm, bao gồm điều tra khảo sát, phân tích và thiết kế hệ thống, lập trình, kiểm thử, chuyển giao, bảo trì hoặc quản trị dự án.
-- **Bối cảnh:** Tin học lớp 10, Bài 34 (Mục 1): danh xưng chung cho mọi nhân sự tham gia quy trình phát triển phần mềm, rộng hơn vai trò lập trình viên.
-- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 1), tr. 161; SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 2), tr. 161; SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 2), tr. 161, 162
-
+- **Bối cảnh:**
+  - Tin học lớp 10, Bài 34 (Mục 1): danh xưng chung cho mọi nhân sự tham gia quy trình phát triển phần mềm, rộng hơn vai trò lập trình viên.
+  - Công nghệ lớp 9 (Định hướng nghề nghiệp), Bài 1 (Mục Kết nối nghề nghiệp): nhiệm vụ, môi trường làm việc và yêu cầu của nghề lập trình viên.
+- **Nguồn:** SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 1), tr. 161; SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 2), tr. 161; SGK Tin học 10 KNTT, Chủ đề 06, B34 (Mục 2), tr. 161, 162; SGK Công nghệ 9 Định hướng nghề nghiệp KNTT, B1 (Mục Kết nối nghề nghiệp), tr. 9
 ### software development
 - **Tiếng Việt:** Phát triển phần mềm
 - **Chuyên ngành gốc:** Tin học
@@ -11311,9 +11334,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A microcircuit technology with very high integration density, packing from tens of thousands to hundreds of thousands or millions of semiconductor components onto a single chip to form a monolithic processor.
 - **Giải thích (VI):** Vi mạch có mật độ tích hợp rất cao, chứa từ vài chục nghìn đến vài trăm nghìn hoặc hàng triệu linh kiện bán dẫn trên một chip để tạo nên bộ xử lí nguyên khối.
-- **Bối cảnh:** Tin học lớp 8, Bài 1 (Mục 2): Công nghệ vi mạch nền tảng chế tạo bộ vi xử lí của máy tính thế hệ thứ tư.
-- **Nguồn:** SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 8; SGK Tin học 8 KNTT, Bảng giải thích thuật ngữ, tr. 95
-
+- **Bối cảnh:**
+  - Tin học lớp 8, Bài 1 (Mục 2): Công nghệ vi mạch nền tảng chế tạo bộ vi xử lí của máy tính thế hệ thứ tư.
+  - Công nghệ lớp 12, Bài 16 (Mục III.2): Cấp mật độ tích hợp cao nhất trong bốn cấp phân loại IC.
+- **Nguồn:** SGK Tin học 8 KNTT, Chủ đề 01, B1 (Mục 2), tr. 8; SGK Tin học 8 KNTT, Bảng giải thích thuật ngữ, tr. 95; SGK Công nghệ 12 Công nghệ điện – điện tử KNTT, Chương VI, B16 (Mục III.2), tr. 88
 ### VGA port
 - **Tiếng Việt:** Cổng VGA
 - **Chuyên ngành gốc:** Tin học
@@ -11341,8 +11365,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 9, Bài 10b (Mục 1) và Bài 13b (Mục 1, 2): Bước thứ tư thực hiện ngay sau khi dựng video và trước khi xuất tệp thành phẩm.
   - *Lưu ý:* Trong quy trình 5 bước của SGK, biên tập video là khâu kiểm tra và hoàn thiện sau bước dựng video ban đầu trên bàn dựng.
-- **Nguồn:** SGK Tin học 9 KNTT, Chủ đề 04, B10b, tr. 60; SGK Tin học 9 KNTT, Chủ đề 04, B10b (Mục 1), tr. 60; SGK Tin học 9 KNTT, Chủ đề 04, B10b (Mục 1), tr. 60, 61; SGK Tin học 9 KNTT, Chủ đề 04, B13b (Mục 1), tr. 73, 74
-
+  - Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nêu vai trò của cỡ cảnh đối với việc ghép nối cảnh thuận lợi trong quá trình dựng phim hậu kì.
+  - Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết): trình bày các thao tác ghép nối hình ảnh, âm thanh và chỉnh màu trong bước tiến hành dựng phim.
+  - Mĩ thuật lớp 11, Bảng giải thích thuật ngữ (tham chiếu tr. 7): định nghĩa thuật ngữ dựng phim.
+- **Nguồn:** SGK Tin học 9 KNTT, Chủ đề 04, B10b, tr. 60; SGK Tin học 9 KNTT, Chủ đề 04, B10b (Mục 1), tr. 60; SGK Tin học 9 KNTT, Chủ đề 04, B10b (Mục 1), tr. 60, 61; SGK Tin học 9 KNTT, Chủ đề 04, B13b (Mục 1), tr. 73, 74; SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Nhận biết), tr. 7; SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 26; SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, Một số thuật ngữ dùng trong sách, tr. 31
 ### video editing software
 - **Tiếng Việt:** Phần mềm làm phim (Phần mềm làm video)
 - **Chuyên ngành gốc:** Tin học
@@ -11352,8 +11378,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Tin học lớp 11, Bài 29 (Mục 1): Khái niệm tổng quát về công cụ phần mềm dựng và biên tập phim từ tư liệu đa phương tiện.
   - Tin học lớp 9, Bài 9b (Mục 1): Phân biệt phần mềm ứng dụng dựng video với phần mềm quay hoặc xem video đơn thuần.
-- **Nguồn:** SGK Tin học ICT 11 KNTT, Chủ đề 07, B29, tr. 137; SGK Tin học ICT 11 KNTT, Chủ đề 07, B29 (Mục 1), tr. 137; SGK Tin học ICT 11 KNTT, Chủ đề 07, B29 (Mục 1), tr. 137, 138; SGK Tin học 9 KNTT, Chủ đề 04, B9b, tr. 55; SGK Tin học 9 KNTT, Chủ đề 04, B9b (Mục 1), tr. 55; SGK Tin học 9 KNTT, Chủ đề 04, B9b (Mục 1), tr. 55, 56
-
+  - Mĩ thuật lớp 11, Bài 2 (Mục Nhận biết; Mục Em có biết): hướng dẫn lựa chọn phần mềm dựng phim phù hợp cấu hình thiết bị và giới thiệu một số phần mềm dựng phim đơn giản.
+- **Nguồn:** SGK Tin học ICT 11 KNTT, Chủ đề 07, B29, tr. 137; SGK Tin học ICT 11 KNTT, Chủ đề 07, B29 (Mục 1), tr. 137; SGK Tin học ICT 11 KNTT, Chủ đề 07, B29 (Mục 1), tr. 137, 138; SGK Tin học 9 KNTT, Chủ đề 04, B9b, tr. 55; SGK Tin học 9 KNTT, Chủ đề 04, B9b (Mục 1), tr. 55; SGK Tin học 9 KNTT, Chủ đề 04, B9b (Mục 1), tr. 55, 56; SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Nhận biết), tr. 25; SGK Mĩ thuật 11 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Em có biết), tr. 27
 ### video export
 - **Tiếng Việt:** Xuất bản phim (Export Video; Xuất video)
 - **Chuyên ngành gốc:** Tin học
@@ -11771,9 +11797,11 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Tin học
 - **Giải thích (EN):** A collection of related web pages managed by an individual or organization and accessed through a single common address.
 - **Giải thích (VI):** Tập hợp các trang web có liên quan với nhau, do một cá nhân hoặc tổ chức quản lí và được truy cập thông qua một địa chỉ chung.
-- **Bối cảnh:** Tin học lớp 6, Bài 6 (Mục 1): Cách tổ chức các trang web liên quan dưới sự quản lí của một cá nhân hoặc tổ chức trên Internet.
-- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 03, B6, tr. 27; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 27; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 27, 28
-
+- **Bối cảnh:**
+  - Tin học lớp 6, Bài 6 (Mục 1): Cách tổ chức các trang web liên quan dưới sự quản lí của một cá nhân hoặc tổ chức trên Internet.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Khám phá): giới thiệu khái niệm, vai trò và đặc điểm truy cập của website trên không gian mạng.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Khám phá): mở rộng khái niệm website từ góc độ dữ liệu hiển thị, cấu trúc rõ ràng và khả năng tương thích trình duyệt.
+- **Nguồn:** SGK Tin học 6 KNTT, Chủ đề 03, B6, tr. 27; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 27; SGK Tin học 6 KNTT, Chủ đề 03, B6 (Mục 1), tr. 27, 28; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B1 (Mục Khám phá), tr. 5; SGK Mĩ thuật 12 Thiết kế mĩ thuật đa phương tiện KNTT, B2 (Mục Khám phá), tr. 15
 ### website address
 - **Tiếng Việt:** Địa chỉ của website
 - **Chuyên ngành gốc:** Tin học

@@ -194,8 +194,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử lớp 12, Bài 9 (Mục 2.c): Nêu cơ sở pháp lí quốc tế quan trọng trong cuộc đấu tranh bảo vệ chủ quyền biển đảo của Việt Nam trên Biển Đông.
   - Lịch sử và Địa lí lớp 8, Chủ đề chung 2 (Mục 3.b): cơ sở pháp lí quốc tế quan trọng nhất để bảo vệ chủ quyền, các quyền và lợi ích hợp pháp trên Biển Đông.
-- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.b), tr. 57; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57, 58; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 3.b), tr. 167; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 4), tr. 167; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 4), tr. 167, 168
-
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.1): cơ sở pháp lí quốc tế xác định các vùng biển và chủ quyền biển, đảo của Việt Nam.
+- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.b), tr. 57; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 57, 58; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 3.b), tr. 167; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 4), tr. 167; SGK Lịch sử và Địa lí 8 KNTT, Chủ đề chung, Chủ đề chung 2 (Mục 4), tr. 167, 168; SGK GDQP&AN 11 KNTT, B1 (Mục III.1), tr. 7–8
 ### 1991 Paris Peace Agreements on Cambodia
 - **Tiếng Việt:** Hiệp định Pa-ri về Cam-pu-chia
 - **Chuyên ngành gốc:** Lịch sử
@@ -227,9 +227,14 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** A manufacturing process that creates three-dimensional objects from digital designs by successively depositing thin layers of material (such as liquid, plastic, metal, or cement) into a unified solid mass. It represents a breakthrough manufacturing and construction technology of the Fourth Industrial Revolution.
 - **Giải thích (VI):** Quy trình sản xuất tạo ra vật thể ba chiều từ bản thiết kế kĩ thuật số bằng cách bồi đắp liên tiếp các lớp vật liệu mỏng (như chất lỏng, nhựa, kim loại hoặc xi măng) thành một khối hợp nhất. Đây là một trong những công nghệ chế tạo và xây dựng đột phá của cuộc Cách mạng công nghiệp lần thứ tư.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 8 (Mục 2.b): Công nghệ sản xuất vật thể ba chiều ứng dụng trong chế tạo và xây dựng thời đại 4.0.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 8 (Mục 2.b): Công nghệ sản xuất vật thể ba chiều ứng dụng trong chế tạo và xây dựng thời đại 4.0.
+  - Công nghệ lớp 10, Bài 4 (Mục II.3): Nguyên lí đắp lớp 2D và các lĩnh vực ứng dụng của công nghệ in 3D.
+  - Công nghệ lớp 11, Bài 13 (Mục I): Sản xuất đắp dần (in 3D) trong nhóm công nghệ của Cách mạng công nghiệp 4.0.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Nhận biết): nhận biết vai trò của phần mềm vẽ và công nghệ in 3D trong việc quan sát, điều chỉnh và tạo mẫu trang sức trước khi chế tác chính thức.
+  - Mĩ thuật lớp 12, Bài 1 (Mục Nhận biết): tìm hiểu ứng dụng công nghệ in 3D trong giai đoạn gia công mô hình sản phẩm tạo dáng công nghiệp đối với các chi tiết phức tạp.
+  - Mĩ thuật lớp 12, Bảng giải thích thuật ngữ (trang 31, tham chiếu trang 13): giải thích khái niệm công nghệ in 3D theo nguyên lí bồi đắp từng lớp vật liệu dưới sự kiểm soát của máy tính.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B4 (Mục II.3), tr. 25–26; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 65; SGK Mĩ thuật 11 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 12; SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, B1 (Mục Nhận biết), tr. 13; SGK Mĩ thuật 12 Thiết kế công nghiệp KNTT, Một số thuật ngữ dùng trong sách, tr. 31
 ### absolute monarchy
 - **Tiếng Việt:** Nhà nước quân chủ chuyên chế (Quân chủ chuyên chế)
 - **Chuyên ngành gốc:** Lịch sử
@@ -1587,9 +1592,12 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** Activities aimed at protecting and safeguarding historical values as well as material and spiritual cultural achievements so as to transmit them to future generations.
 - **Giải thích (VI):** Hoạt động nhằm bảo vệ, gìn giữ sự tồn tại và giá trị của các di tích lịch sử, thành tựu văn hoá vật chất và tinh thần để truyền lại cho các thế hệ mai sau.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 4 (Mục 1): Khái niệm chung chỉ hoạt động gìn giữ giá trị lịch sử – văn hoá trong quản lí di sản, công nghiệp văn hoá và du lịch.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 02, B4, tr. 26
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 4 (Mục 1): Khái niệm chung chỉ hoạt động gìn giữ giá trị lịch sử – văn hoá trong quản lí di sản, công nghiệp văn hoá và du lịch.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 6, Chủ đề 7 (Mục 2): xác định và thực hiện những việc nên làm, không nên làm để bảo tồn cảnh quan thiên nhiên.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Chủ đề 7 (Mục 1): phân tích trách nhiệm của học sinh, chính quyền, người dân và cơ sở sản xuất trong bảo tồn cảnh quan địa phương.
+  - Hoạt động trải nghiệm, hướng nghiệp lớp 8, Bảng giải thích thuật ngữ: giải thích thuật ngữ bảo tồn dùng trong Chủ đề 7.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử 10 KNTT, Chủ đề 02, B4, tr. 26; SGK HĐTN-HN 6 KNTT, Chủ đề 7, Mục 2, tr. 39–40; SGK HĐTN-HN 8 KNTT, Chủ đề 7, Mục 1, tr. 48, 50–52; SGK HĐTN-HN 8 KNTT, Một số thuật ngữ dùng trong sách, tr. 71
 ### constitutional monarchy
 - **Tiếng Việt:** Quân chủ lập hiến
 - **Chuyên ngành gốc:** Lịch sử
@@ -2145,8 +2153,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử lớp 10, Bài 11 (Mục 1.b): Minh chứng đỉnh cao kĩ thuật đúc đồng và đời sống văn hoá tinh thần của cư dân Văn Lang – Âu Lạc.
   - Lịch sử và Địa lí lớp 6, Bài 14 (Mục 3.a): di vật khảo cổ minh chứng trình độ luyện kim và đời sống văn hoá cư dân Văn Lang – Âu Lạc.
   - *Lưu ý:* Đi sâu vào hiện vật trống đồng tiêu biểu cho kĩ thuật đúc đồng và đời sống tinh thần của văn minh Văn Lang – Âu Lạc (Bài 11), phân biệt với nhóm hiện vật trống đồng và thạp đồng Đông Sơn xét chung trong nghệ thuật tạo hình Đông Nam Á (Bài 10).
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 96; SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 96, 97; SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 98; SGK Lịch sử và Địa lí 6 KNTT, Phần Lịch sử, Chương 05, B14 (Mục 3.a), tr. 63; SGK Lịch sử và Địa lí 6 KNTT, Phần Lịch sử, Chương 05, B14 (Mục 3.a), tr. 63, 64
-
+  - Mĩ thuật lớp 6, Bài 16 (Mục Quan sát): tìm hiểu đặc điểm hình dáng, cấu trúc hình khối và hệ thống hoa văn trên trống đồng Đông Sơn.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 96; SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 96, 97; SGK Lịch sử 10 KNTT, Chủ đề 06, B11 (Mục 1.b), tr. 98; SGK Lịch sử và Địa lí 6 KNTT, Phần Lịch sử, Chương 05, B14 (Mục 3.a), tr. 63; SGK Lịch sử và Địa lí 6 KNTT, Phần Lịch sử, Chương 05, B14 (Mục 3.a), tr. 63, 64; SGK Mĩ thuật 6 KNTT, Chủ đề 8, B16 (Mục Quan sát), tr. 65
 ### Dong Son bronze drums and jars
 - **Tiếng Việt:** Trống đồng, thạp đồng Đông Sơn
 - **Chuyên ngành gốc:** Lịch sử
@@ -2756,9 +2764,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** The industrial revolution that began in Great Britain in the mid-eighteenth century before spreading across Europe and North America, centered on textile mechanization, advances in metallurgy and transportation, and the invention of the steam engine that initiated industrialization.
 - **Giải thích (VI):** Cuộc cách mạng công nghiệp khởi đầu tại nước Anh vào giữa thế kỉ XVIII rồi lan sang châu Âu và Bắc Mỹ, trọng tâm là việc cơ khí hoá ngành dệt, cải tiến luyện kim, giao thông vận tải và phát minh ra máy hơi nước mở đầu quá trình công nghiệp hoá.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 7 (Mục 1): Bối cảnh lịch sử và những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ nhất.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.a), tr. 59; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.b), tr. 61; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.a), tr. 62
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 7 (Mục 1): Bối cảnh lịch sử và những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ nhất.
+  - Công nghệ lớp 10, Bài 6 (Mục II.1): Bối cảnh ra đời, thành tựu công nghệ, đặc điểm và vai trò của Cách mạng công nghiệp lần thứ nhất.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.a), tr. 59; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.b), tr. 61; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.a), tr. 62; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục II.1), tr. 34
 ### First International
 - **Tiếng Việt:** Quốc tế thứ nhất (Hội Liên hiệp lao động quốc tế)
 - **Chuyên ngành gốc:** Lịch sử
@@ -2945,8 +2954,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
   - Lịch sử lớp 10, Bài 8 (Mục 2.a, 2.b): Bối cảnh lịch sử và các lĩnh vực công nghệ đột phá của cuộc Cách mạng công nghiệp lần thứ tư đầu thế kỉ XXI.
   - Tin học lớp 10, Bài 2 (Mục 1.b): Bối cảnh phát triển của sản xuất thông minh dựa trên thiết bị thông minh và công nghệ số.
   - Tin học lớp 10, Bài 8 (Mục 4): Khẳng định vị trí chủ chốt của Internet vạn vật (IoT) trong cuộc cách mạng công nghiệp lần thứ tư.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.a), tr. 72; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2, tr. 11; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43
-
+  - Công nghệ lớp 10, Bài 6 (Mục II.4): Bối cảnh ra đời, nền tảng công nghệ và vai trò của Cách mạng công nghiệp lần thứ tư.
+  - Công nghệ lớp 11, Bài 13 (Mục I): Các công nghệ cốt lõi của Cách mạng công nghiệp 4.0 tác động đến tự động hoá sản xuất.
+  - Mĩ thuật lớp 11, Bài 1 (Mục Khám phá): giải thích khái niệm Cách mạng Công nghiệp 4.0 gắn với sự phát triển đa dạng của các xuất bản phẩm điện tử.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.a), tr. 72; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 2.b), tr. 72; SGK Tin học 10 KNTT, Chủ đề 01, B2, tr. 11; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.a), tr. 12; SGK Tin học 10 KNTT, Chủ đề 01, B2 (Mục 1.b), tr. 12; SGK Tin học 10 KNTT, Chủ đề 02, B8 (Mục 4), tr. 43; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục II.4), tr. 37; SGK Công nghệ 11 Công nghệ cơ khí KNTT, Phần một, Chương IV, B13 (Mục I), tr. 64; SGK Mĩ thuật 11 Thiết kế đồ hoạ KNTT, B1 (Mục Khám phá), tr. 6
 ### Franco-Vietnamese Modus Vivendi
 - **Tiếng Việt:** Tạm ước
 - **Chuyên ngành gốc:** Lịch sử
@@ -3290,9 +3301,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** A regular and paramount task in national heritage management encompassing the protection, preservation, restoration, and rehabilitation of heritage based on scientific evidence and methods. Its core requirement is maintaining the original state and constituent original elements while safeguarding the authenticity, integrity, and outstanding value of the heritage.
 - **Giải thích (VI):** Công tác thường xuyên và trọng yếu trong quản lí di sản quốc gia bao gồm các hoạt động bảo vệ, bảo quản, tu bổ và phục hồi di sản dựa trên cứ liệu và phương pháp khoa học. Yêu cầu cốt lõi của hoạt động này là đảm bảo tính nguyên trạng, giữ gìn yếu tố gốc cấu thành di tích cũng như tính xác thực, tính toàn vẹn và giá trị nổi bật của di sản.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 4 (Mục 1.a): Nguyên tắc chuyên môn cốt lõi khi thực hiện tu bổ, phục hồi di sản văn hoá và di sản thiên nhiên.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 02, B4, tr. 26; SGK Lịch sử 10 KNTT, Chủ đề 02, B4 (Mục 1.a), tr. 26; SGK Lịch sử 10 KNTT, Chủ đề 02, B4 (Mục 1.a), tr. 26, 27
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 4 (Mục 1.a): Nguyên tắc chuyên môn cốt lõi khi thực hiện tu bổ, phục hồi di sản văn hoá và di sản thiên nhiên.
+  - Mĩ thuật lớp 12, Bài 2 (Mục Khám phá) và Bảng giải thích thuật ngữ (mục giải thích cho tr. 11): Tìm hiểu khái niệm chung về bảo tồn và hệ thống các cấp độ, giải pháp bảo tồn di sản.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 02, B4, tr. 26; SGK Lịch sử 10 KNTT, Chủ đề 02, B4 (Mục 1.a), tr. 26; SGK Lịch sử 10 KNTT, Chủ đề 02, B4 (Mục 1.a), tr. 26, 27; SGK Mĩ thuật 12 Kiến trúc KNTT, B1 (Mục Nhận biết), tr. 11; SGK Mĩ thuật 12 Kiến trúc KNTT, B2 (Mục Khám phá), tr. 17; SGK Mĩ thuật 12 Kiến trúc KNTT, Giải thích một số thuật ngữ dùng trong sách, tr. 31
 ### heroic notable
 - **Tiếng Việt:** Hào kiệt
 - **Chuyên ngành gốc:** Lịch sử
@@ -3820,8 +3832,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử lớp 10, Bài 7 (Mục 1.b): Khái niệm trung tâm xuyên suốt các cuộc cách mạng công nghiệp thời kì cận – hiện đại.
   - Lịch sử và Địa lí lớp 8, Bài 3 (Mục 1, 2, 3): quá trình cơ giới hoá sản xuất và tác động kinh tế – xã hội toàn diện từ nửa sau thế kỉ XVIII đến giữa thế kỉ XIX.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7, tr. 58; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.b), tr. 60; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3, tr. 15; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 15, 16; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 3), tr. 17; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 15; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 16
-
+  - Công nghệ lớp 10, Bài 6 (Mục I): Khái niệm chung và đặc trưng khái quát của bốn cuộc cách mạng công nghiệp.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7, tr. 58; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 1.b), tr. 60; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143; SGK Lịch sử 10 KNTT, Bảng giải thích thuật ngữ, tr. 143, 144; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3, tr. 15; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 15, 16; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 3), tr. 17; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 15; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 01, B3 (Mục 1), tr. 16; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục I), tr. 33
 ### Industry 4.0
 - **Tiếng Việt:** Cách mạng 4.0 (Cuộc Cách mạng công nghiệp lần thứ tư)
 - **Chuyên ngành gốc:** Lịch sử
@@ -4188,9 +4200,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** A national statute passed by the National Assembly of Vietnam in 2012 establishing the domestic legal foundation for firmly safeguarding maritime and island sovereignty and developing the marine economy.
 - **Giải thích (VI):** Đạo luật do Quốc hội Việt Nam thông qua năm 2012 nhằm xác lập cơ sở pháp lí quốc gia vững chắc để bảo vệ chủ quyền biển đảo và phát triển kinh tế biển.
-- **Bối cảnh:** Lịch sử lớp 12, Bài 9 (Mục 2.c): Nêu đạo luật khẳng định cơ sở pháp lí quốc gia bảo vệ chủ quyền biển đảo và phát triển kinh tế biển của Việt Nam.
-- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 58; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 3), tr. 58
-
+- **Bối cảnh:**
+  - Lịch sử lớp 12, Bài 9 (Mục 2.c): Nêu đạo luật khẳng định cơ sở pháp lí quốc gia bảo vệ chủ quyền biển đảo và phát triển kinh tế biển của Việt Nam.
+  - Giáo dục Quốc phòng và An ninh lớp 11, Bài 1 (Mục III.2): văn bản luật quốc gia cụ thể hoá phạm vi các vùng biển, đảo và nguyên tắc quản lí, bảo vệ biển, đảo Việt Nam.
+- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 2.c), tr. 58; SGK Lịch sử 12 KNTT, Chủ đề 03, B9 (Mục 3), tr. 58; SGK GDQP&AN 11 KNTT, B1 (Mục III.2), tr. 8
 ### law of universal gravitation
 - **Tiếng Việt:** Thuyết vạn vật hấp dẫn
 - **Chuyên ngành gốc:** Lịch sử
@@ -4389,8 +4402,9 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử lớp 12, Bài 8 (Mục 2.a): Lực lượng đấu tranh tiêu biểu của phụ nữ miền Nam từ phong trào Đồng khởi Bến Tre.
   - Lịch sử và Địa lí lớp 9, Bài 16 (Mục 2.a): lực lượng đấu tranh chính trị tiêu biểu của phụ nữ Bến Tre và miền Nam trong phong trào Đồng khởi và kháng chiến chống Mỹ.
-- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 1), tr. 46; SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 2.a), tr. 46; SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 2.a), tr. 46, 47; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 236; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 04, B16 (Mục 2.a), tr. 83; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 236, 237
-
+  - Giáo dục Quốc phòng và An ninh lớp 12, Bài 5 (Mục I.3c): Lực lượng chính trị quần chúng tiêu biểu phối hợp với lực lượng vũ trang địa phương đánh giặc.
+  - Giáo dục Quốc phòng và An ninh lớp 12, Bảng giải thích thuật ngữ (giải thích cho tr. 43): Giải thích nguồn gốc và vai trò đấu tranh của Đội quân tóc dài.
+- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 1), tr. 46; SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 2.a), tr. 46; SGK Lịch sử 12 KNTT, Chủ đề 03, B8 (Mục 2.a), tr. 46, 47; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 236; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 04, B16 (Mục 2.a), tr. 83; SGK Lịch sử và Địa lí 9 KNTT, Bảng giải thích thuật ngữ, tr. 236, 237; SGK GDQP&AN 12 KNTT, B5 (Mục I.3c), tr. 43; SGK GDQP&AN 12 KNTT, Bảng giải thích một số thuật ngữ, tr. 79
 ### lunar calendar
 - **Tiếng Việt:** Âm lịch
 - **Chuyên ngành gốc:** Lịch sử
@@ -6121,9 +6135,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** The body of European achievements in painting, sculpture, and architecture originating in Italy and reaching its peak in the fifteenth and sixteenth centuries, emphasizing geometry, symmetry, and proportion through masters such as Leonardo da Vinci, Michelangelo, and Raphael.
 - **Giải thích (VI):** Hệ thống thành tựu hội hoạ, điêu khắc và kiến trúc châu Âu khởi nguồn từ I-ta-li-a và đạt đỉnh cao vào thế kỉ XV – XVI, chú trọng yếu tố hình học, tính đối xứng, tỉ lệ với các đại diện kiệt xuất như Lê-ô-na đờ Vanh-xi, Mi-ken-lăng-giơ và Ra-pha-en.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 6 (Mục 2.b): Thành tựu đỉnh cao trên lĩnh vực nghệ thuật của văn minh Tây Âu thời kì Phục hưng.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.b), tr. 55, 56; SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.a), tr. 55; SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.b), tr. 55
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 6 (Mục 2.b): Thành tựu đỉnh cao trên lĩnh vực nghệ thuật của văn minh Tây Âu thời kì Phục hưng.
+  - Mĩ thuật lớp 10, Bài 2 (Mục Nhận biết): nhận biết nguồn gốc tên gọi, giá trị nhân văn và các đặc trưng tạo hình của mĩ thuật giai đoạn Phục hưng.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.b), tr. 55, 56; SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.a), tr. 55; SGK Lịch sử 10 KNTT, Chủ đề 03, B6 (Mục 2.b), tr. 55; SGK Mĩ thuật 10 Lí luận và lịch sử mĩ thuật KNTT, B2 (Mục Nhận biết), tr. 19
 ### renovation
 - **Tiếng Việt:** Đổi mới
 - **Chuyên ngành gốc:** Lịch sử
@@ -6479,9 +6494,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** The industrial revolution spanning from the mid-nineteenth century to the outbreak of World War I (1914) across Europe and North America, driven by large-scale financial capital investment and the direct application of breakthroughs in physics, chemistry, and biology to industrial production.
 - **Giải thích (VI):** Cuộc cách mạng công nghiệp diễn ra từ giữa thế kỉ XIX đến trước Chiến tranh thế giới thứ nhất (1914) ở châu Âu và Bắc Mỹ, phát triển trên nền tảng đầu tư tư bản tài chính lớn và sự ứng dụng trực tiếp các thành tựu khoa học tự nhiên về Vật lí, Hoá học, Sinh học vào sản xuất.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 7 (Mục 2): Bối cảnh lịch sử và các thành tựu trọng tâm của cuộc Cách mạng công nghiệp lần thứ hai.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.a), tr. 62; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 62, 63; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 62
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 7 (Mục 2): Bối cảnh lịch sử và các thành tựu trọng tâm của cuộc Cách mạng công nghiệp lần thứ hai.
+  - Công nghệ lớp 10, Bài 6 (Mục II.2): Thành tựu điện khí hoá, sản xuất hàng loạt và vai trò của Cách mạng công nghiệp lần thứ hai.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.a), tr. 62; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 62, 63; SGK Lịch sử 10 KNTT, Chủ đề 04, B7 (Mục 2.b), tr. 62; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục II.2), tr. 35
 ### Second International
 - **Tiếng Việt:** Quốc tế thứ hai
 - **Chuyên ngành gốc:** Lịch sử
@@ -7034,9 +7050,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** A widespread traditional residential architectural form among ethnic minority communities in Vietnam, constructed primarily from plant materials such as wood, bamboo, reed, and thatch leaves. Alongside stilt houses, some ethnic minority groups inhabit earthen-floor ground-level houses or half-stilt, half-ground houses.
 - **Giải thích (VI):** Loại hình kiến trúc nhà ở truyền thống phổ biến của cư dân các dân tộc thiểu số ở Việt Nam, làm chủ yếu từ các nguyên liệu thực vật như gỗ, tre, nứa, lá. Bên cạnh nhà sàn, cư dân một số dân tộc thiểu số còn sinh sống trong nhà trệt nền đất hoặc nhà nửa sàn nửa trệt.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 13 (Mục 2b): Loại hình kiến trúc nhà ở truyền thống phổ biến của đồng bào các dân tộc thiểu số Việt Nam.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 130; SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 130, 131; SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 131
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 13 (Mục 2b): Loại hình kiến trúc nhà ở truyền thống phổ biến của đồng bào các dân tộc thiểu số Việt Nam.
+  - Công nghệ lớp 6, Bài 1 (Mục III.3.a): Kiến trúc nhà ở đặc thù ở vùng cao Việt Nam.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 130; SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 130, 131; SGK Lịch sử 10 KNTT, Chủ đề 07, B13 (Mục 2.b), tr. 131; SGK Công nghệ 6 KNTT, Chương I, B1 (Mục III.3.a), tr. 11
 ### stipendiary land grant system
 - **Tiếng Việt:** Chế độ lộc điền
 - **Chuyên ngành gốc:** Lịch sử
@@ -7359,9 +7376,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** An industrial transformation (also known as the Digital Revolution) taking place in the second half of the 20th century, built upon early 20th-century scientific and technical advances such as modern atomic theory and the theory of relativity. It produced breakthrough achievements including electronic computers, automated systems, robotics, the Internet, information technology, new materials, new energy sources, and space exploration.
 - **Giải thích (VI):** Cuộc cách mạng trong lĩnh vực sản xuất (còn có tên là Cách mạng kĩ thuật số) diễn ra vào khoảng nửa sau thế kỉ XX trên nền tảng các tiến bộ khoa học – kĩ thuật đầu thế kỉ XX như lí thuyết nguyên tử hiện đại và Thuyết tương đối. Cuộc cách mạng này tạo ra nhiều thành tựu đột phá gồm máy tính điện tử, hệ thống tự động hoá, người máy, internet, công nghệ thông tin, vật liệu mới, nguồn năng lượng mới và công cuộc chinh phục vũ trụ.
-- **Bối cảnh:** Lịch sử lớp 10, Bài 8 (Mục 1.a, 1.b): Bối cảnh ra đời và những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ ba nửa sau thế kỉ XX.
-- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.a), tr. 68, 69; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.a), tr. 69
-
+- **Bối cảnh:**
+  - Lịch sử lớp 10, Bài 8 (Mục 1.a, 1.b): Bối cảnh ra đời và những thành tựu tiêu biểu của cuộc Cách mạng công nghiệp lần thứ ba nửa sau thế kỉ XX.
+  - Công nghệ lớp 10, Bài 6 (Mục II.3): Bối cảnh, thành tựu công nghệ thông tin, tự động hoá và tác động của Cách mạng công nghiệp lần thứ ba.
+- **Nguồn:** SGK Lịch sử 10 KNTT, Chủ đề 04, B8, tr. 68; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.a), tr. 68, 69; SGK Lịch sử 10 KNTT, Chủ đề 04, B8 (Mục 1.a), tr. 69; SGK Công nghệ 10 Thiết kế và Công nghệ KNTT, Chương I, B6 (Mục II.3), tr. 36
 ### Third National Congress of the Vietnam Workers' Party
 - **Tiếng Việt:** Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam
 - **Chuyên ngành gốc:** Lịch sử
@@ -7776,9 +7794,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** The unified revolutionary armed force established by decision of the Tonkin Revolutionary Military Conference on April 15, 1945 through the merger of the National Salvation Army and the Vietnam Propaganda Liberation Army, tasked with expanding armed forces and building anti-Japanese base areas.
 - **Giải thích (VI):** Lực lượng vũ trang cách mạng thống nhất ra đời theo quyết định của Hội nghị Quân sự cách mạng Bắc Kì ngày 15 – 4 – 1945 trên cơ sở hợp nhất Cứu quốc quân và Đội Việt Nam Tuyên truyền Giải phóng quân, nhằm phát triển lực lượng vũ trang và xây dựng căn cứ địa kháng Nhật.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 9, Bài 8 (Mục 2.b, Mục 3.a): Lực lượng vũ trang thống nhất của cách mạng Việt Nam trước thềm Tổng khởi nghĩa tháng Tám năm 1945.
-- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 02, B8 (Mục 2.b), tr. 36
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 9, Bài 8 (Mục 2.b, Mục 3.a): Lực lượng vũ trang thống nhất của cách mạng Việt Nam trước thềm Tổng khởi nghĩa tháng Tám năm 1945.
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 1 (Mục I.1): mốc phát triển thống nhất lực lượng vũ trang cách mạng trước Cách mạng tháng Tám năm 1945.
+- **Nguồn:** SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 02, B8 (Mục 2.b), tr. 36; SGK GDQP&AN 10 KNTT, B1 (Mục I.1), tr. 6
 ### Vietnam National Liberation Committee
 - **Tiếng Việt:** Uỷ ban Dân tộc giải phóng Việt Nam
 - **Chuyên ngành gốc:** Lịch sử
@@ -7806,8 +7825,8 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Bối cảnh:**
   - Lịch sử lớp 12, Bài 16 (Mục 3): Bước chuẩn bị về lực lượng vũ trang dưới sự chỉ đạo của Hồ Chí Minh trước Cách mạng tháng Tám năm 1945.
   - Lịch sử và Địa lí lớp 9, Bài 8 (Mục 2.b): Đội quân chủ lực đầu tiên của cách mạng Việt Nam, tiền thân của Quân đội nhân dân Việt Nam.
-- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 06, B16 (Mục 3), tr. 99; SGK Lịch sử 12 KNTT, Chủ đề 06, B16 (Mục 3), tr. 99, 100; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 02, B8 (Mục 2.b), tr. 36
-
+  - Giáo dục Quốc phòng và An ninh lớp 10, Bài 1 (Mục I.1): sự kiện khởi đầu lịch sử xây dựng, chiến đấu của Quân đội nhân dân Việt Nam.
+- **Nguồn:** SGK Lịch sử 12 KNTT, Chủ đề 06, B16 (Mục 3), tr. 99; SGK Lịch sử 12 KNTT, Chủ đề 06, B16 (Mục 3), tr. 99, 100; SGK Lịch sử và Địa lí 9 KNTT, Phần Lịch sử, Chương 02, B8 (Mục 2.b), tr. 36; SGK GDQP&AN 10 KNTT, B1 (Mục I.1), tr. 6
 ### Vietnam Restoration League
 - **Tiếng Việt:** Việt Nam Quang phục hội (Quang phục hội)
 - **Chuyên ngành gốc:** Lịch sử
@@ -7867,9 +7886,10 @@ Tài liệu tuân thủ quy chuẩn `SPEC-GLOSSARY-V2` (`glossary/v2/rules/2026-
 - **Chuyên ngành gốc:** Lịch sử
 - **Giải thích (EN):** A genre of royal court music that originated during the Ly–Tran dynasties and reached its peak under the Nguyen Dynasty, created and performed for the imperial court by skilled folk musicians and artists recruited into the palace. In 2008, this art form was inscribed by UNESCO on the Representative List of the Intangible Cultural Heritage of Humanity.
 - **Giải thích (VI):** Loại hình âm nhạc cung đình xuất hiện từ thời Lý – Trần và phát triển đến đỉnh cao dưới thời Nguyễn, do các nhạc sĩ, nghệ sĩ giỏi từ dân gian được tuyển vào cung sáng tạo và biểu diễn phục vụ triều đình. Năm 2008, loại hình nghệ thuật này được UNESCO ghi danh là Di sản văn hoá phi vật thể đại diện của nhân loại.
-- **Bối cảnh:** Lịch sử và Địa lí lớp 8, Bài 16 (Mục 3.b): Thành tựu nghệ thuật cung đình tiêu biểu của Việt Nam phát triển rực rỡ dưới triều Nguyễn.
-- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 07, B16 (Mục 3.a), tr. 72; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 07, B16 (Mục 3.b), tr. 72
-
+- **Bối cảnh:**
+  - Lịch sử và Địa lí lớp 8, Bài 16 (Mục 3.b): Thành tựu nghệ thuật cung đình tiêu biểu của Việt Nam phát triển rực rỡ dưới triều Nguyễn.
+  - Âm nhạc lớp 11, Chủ đề 3, Bài 4 (Mục 2): sự ra đời và phát triển của âm nhạc cung đình trong thời kì xây dựng quốc gia phong kiến độc lập tự chủ.
+- **Nguồn:** SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 07, B16 (Mục 3.a), tr. 72; SGK Lịch sử và Địa lí 8 KNTT, Phần Lịch sử, Chương 07, B16 (Mục 3.b), tr. 72; SGK Âm nhạc 11 KNTT, Chủ đề 3, B4 (Mục 2), tr. 35–36
 ### Vietnamese Declaration of Independence
 - **Tiếng Việt:** Tuyên ngôn Độc lập (Tuyên ngôn Độc lập năm 1945)
 - **Chuyên ngành gốc:** Lịch sử

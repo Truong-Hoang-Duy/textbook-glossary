@@ -173,6 +173,15 @@ python tools/v2/build_glossary_v2.py                               # xuất dữ
 
 Đã hoàn thành trọn vẹn 60/60 bộ SGK cốt lõi từ lớp 6 đến lớp 12 trên toàn bộ hệ thống (2026-11-23): Tầng 1 (1.707 bài học nguyên văn, 135 phụ lục/bảng thuật ngữ cuối sách & 7.272 hình minh hoạ 300 DPI), Từ điển v1 (60 bộ dữ liệu với 13.683 mục thuật ngữ theo lớp/chương, kiểm tra mẫu cuối 0% lỗi) và Từ điển song ngữ liên môn – liên cấp v2 (`glossary/v2/` với 10 từ điển chuyên ngành, 10.801 mục từ chuẩn hoá Anh – Việt, 9.857 mục đa ngữ cảnh, 1.373 giải thích đối chiếu theo sách, 45 xung đột đồng âm đã phân tách, 155 mục xem xét ngoài nguồn, 0 lỗi & 0 cảnh báo kiểm định).
 
+Đã hoàn thành mở rộng trọn vẹn **80/80 bộ SGK KNTT các môn còn lại (6 môn, lớp 6–12)** (2026-12-09 — không tạo từ điển v1 theo yêu cầu, đầy đủ 100% Tầng 1 + hình 300 DPI + Từ điển song ngữ v2):
+- **Công nghệ 6–12** (13 cuốn: `cong_nghe_6..8`, 4 chuyên đề lớp 9, 6 sách lớp 10–12): 274 tệp Tầng 1 đạt Cổng 1, 1.408 hình 300 DPI; `Tu-dien-Cong-nghe.md` (1.381 mục từ mới + 159 gộp liên môn = 1.540 mục từ trong `by_subject/cong_nghe.json`).
+- **Giáo dục Quốc phòng và An ninh 10–12** (3 cuốn: `gdqpan_10..12`): 34 tệp Tầng 1 đạt Cổng 1, 212 hình 300 DPI; `Tu-dien-GDQP-va-AN.md` (316 mục từ mới + 40 gộp liên môn = 357 mục từ trong `by_subject/gdqp_va_an.json`).
+- **Âm nhạc 6–12** (7 cuốn: `am_nhac_6..12`): 82 tệp Tầng 1 đạt Cổng 1, 855 hình 300 DPI (cắt trọn bản nhạc/khuông nhạc/nhạc cụ); `Tu-dien-Am-nhac.md` (267 mục từ mới + 4 gộp liên môn = 271 mục từ trong `by_subject/am_nhac.json`).
+- **Hoạt động trải nghiệm, hướng nghiệp 6–12** (7 cuốn: `hdtn_6..12`): 74 tệp Tầng 1 đạt Cổng 1, 123 hình 300 DPI; `Tu-dien-HDTN-va-HN.md` (100 mục từ mới + 32 gộp liên môn = 132 mục từ trong `by_subject/hdtn_va_hn.json`).
+- **Giáo dục thể chất 6–12** (16 cuốn: `gdtc_6..9` + 4 môn Bóng chuyền, Bóng đá, Bóng rổ, Cầu lông lớp 10–12): 252 tệp Tầng 1 đạt Cổng 1, 1.371 hình 300 DPI; `Tu-dien-GDTC.md` (554 mục từ mới + 31 gộp liên môn = 585 mục từ trong `by_subject/gdtc.json`).
+- **Mĩ thuật 6–12** (34 cuốn: `mi_thuat_6..9` + 10 mạch chuyên đề lớp 10–12): 168 tệp Tầng 1 đạt Cổng 1, 2.335 hình 300 DPI; `Tu-dien-Mi-thuat.md` (780 mục từ mới + 46 gộp liên môn = 826 mục từ trong `by_subject/mi_thuat.json`).
+- **Tổng toàn kho KNTT lớp 6–12 (140/140 bộ sách, 16/16 chuyên ngành v2):** `glossary/v2/data/glossary_master.json` gồm **14.199 mục từ** chuẩn hoá Anh – Việt, 75 xung đột đồng âm đã phân tách, 155 mục xem xét, kiểm định `check_glossary_v2.py --strict-warnings` đạt **0 lỗi, 0 cảnh báo**, `0 lỗi schema`, hậu kiểm 5.817 trích dẫn nguồn Tầng 1 mới đạt **0 trang ngoài dải** (mẫu 24/24 khớp nguyên văn).
+
 Trạng thái gồm: chưa bắt đầu / đang dựng khung / Tầng 1 / Tầng 2 / đã kiểm tra cuối (<số mục>; mẫu <n>, <số sai> sai — YYYY-MM-DD).
 
 ## 10. Agent sinh câu hỏi dùng dữ liệu thế nào
