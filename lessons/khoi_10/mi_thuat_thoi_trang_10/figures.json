@@ -1,0 +1,388 @@
+{
+  "H10-mi_thuat_thoi_trang-b01-01": {
+    "pdf_page": 6,
+    "bbox": [69, 327, 466, 602]
+  },
+  "H10-mi_thuat_thoi_trang-b01-02": {
+    "pdf_page": 7,
+    "bbox": [37, 54, 502, 194]
+  },
+  "H10-mi_thuat_thoi_trang-b01-03": {
+    "pdf_page": 7,
+    "bbox": [58, 336, 484, 616]
+  },
+  "H10-mi_thuat_thoi_trang-b01-04": {
+    "pdf_page": 8,
+    "bbox": [261, 87, 482, 279],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên cột nền màu đỏ hồng của trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b01-05": {
+    "pdf_page": 8,
+    "bbox": [262, 288, 483, 460],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên cột nền màu đỏ hồng của trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b01-06": {
+    "pdf_page": 8,
+    "bbox": [262, 469, 483, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên cột nền màu đỏ hồng của trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b01-07": {
+    "pdf_page": 9,
+    "bbox": [279, 1, 537, 350],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề trên và phải, chú thích nằm trên nền màu đỏ hồng"
+  },
+  "H10-mi_thuat_thoi_trang-b01-08": {
+    "pdf_page": 9,
+    "bbox": [279, 360, 485, 535],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên cột nền màu đỏ hồng của trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b01-09": {
+    "pdf_page": 9,
+    "bbox": [279, 543, 485, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên cột nền màu đỏ hồng của trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b01-10": {
+    "pdf_page": 9,
+    "bbox": [55, 441, 252, 591]
+  },
+  "H10-mi_thuat_thoi_trang-b01-11": {
+    "pdf_page": 10,
+    "bbox": [65, 167, 483, 359]
+  },
+  "H10-mi_thuat_thoi_trang-b01-12": {
+    "pdf_page": 10,
+    "bbox": [212, 370, 482, 554]
+  },
+  "H10-mi_thuat_thoi_trang-b01-13": {
+    "pdf_page": 11,
+    "bbox": [254, 242, 484, 665],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mảng nền đỏ hồng trang trí cắt ngang cạnh trái và phải của ảnh"
+  },
+  "H10-mi_thuat_thoi_trang-b01-14": {
+    "pdf_page": 12,
+    "bbox": [267, 43, 465, 368],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mảng nền đỏ hồng trang trí bao quanh ảnh và chú thích"
+  },
+  "H10-mi_thuat_thoi_trang-b01-15": {
+    "pdf_page": 12,
+    "bbox": [247, 410, 537, 600],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải và nằm trên mảng nền đỏ hồng trang trí"
+  },
+  "H10-mi_thuat_thoi_trang-b01-16": {
+    "pdf_page": 13,
+    "bbox": [57, 210, 252, 396]
+  },
+  "H10-mi_thuat_thoi_trang-b01-17": {
+    "pdf_page": 13,
+    "bbox": [282, 210, 479, 396]
+  },
+  "H10-mi_thuat_thoi_trang-b01-18": {
+    "pdf_page": 13,
+    "bbox": [65, 541, 191, 704],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b01-19": {
+    "pdf_page": 14,
+    "bbox": [349, 30, 487, 218],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b01-20": {
+    "pdf_page": 14,
+    "bbox": [40, 252, 158, 436]
+  },
+  "H10-mi_thuat_thoi_trang-b01-21": {
+    "pdf_page": 14,
+    "bbox": [166, 252, 263, 416]
+  },
+  "H10-mi_thuat_thoi_trang-b01-22": {
+    "pdf_page": 14,
+    "bbox": [272, 252, 374, 414]
+  },
+  "H10-mi_thuat_thoi_trang-b01-23": {
+    "pdf_page": 14,
+    "bbox": [385, 252, 482, 425]
+  },
+  "H10-mi_thuat_thoi_trang-b01-24": {
+    "pdf_page": 14,
+    "bbox": [264, 448, 483, 581],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Áp phích nằm chồng lên nền đỏ hồng ở nửa dưới trang sách"
+  },
+  "H10-mi_thuat_thoi_trang-b02-01": {
+    "pdf_page": 15,
+    "bbox": [57, 415, 485, 671]
+  },
+  "H10-mi_thuat_thoi_trang-b02-02": {
+    "pdf_page": 16,
+    "bbox": [57, 117, 253, 293]
+  },
+  "H10-mi_thuat_thoi_trang-b02-03": {
+    "pdf_page": 16,
+    "bbox": [285, 139, 483, 293]
+  },
+  "H10-mi_thuat_thoi_trang-b02-04": {
+    "pdf_page": 16,
+    "bbox": [57, 353, 216, 555]
+  },
+  "H10-mi_thuat_thoi_trang-b02-05": {
+    "pdf_page": 16,
+    "bbox": [226, 348, 360, 555]
+  },
+  "H10-mi_thuat_thoi_trang-b02-06": {
+    "pdf_page": 16,
+    "bbox": [366, 365, 485, 555]
+  },
+  "H10-mi_thuat_thoi_trang-b02-07": {
+    "pdf_page": 17,
+    "bbox": [58, 198, 296, 654],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng của mục Em có biết và sát đường phân cách hình kế bên"
+  },
+  "H10-mi_thuat_thoi_trang-b02-08": {
+    "pdf_page": 17,
+    "bbox": [305, 198, 484, 665],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng của mục Em có biết và sát đường phân cách hình kế bên"
+  },
+  "H10-mi_thuat_thoi_trang-b02-09": {
+    "pdf_page": 18,
+    "bbox": [57, 207, 496, 366]
+  },
+  "H10-mi_thuat_thoi_trang-b02-10": {
+    "pdf_page": 18,
+    "bbox": [310, 375, 497, 582]
+  },
+  "H10-mi_thuat_thoi_trang-b02-11": {
+    "pdf_page": 19,
+    "bbox": [118, 113, 400, 242],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền đỏ hồng của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-12": {
+    "pdf_page": 19,
+    "bbox": [285, 286, 405, 469]
+  },
+  "H10-mi_thuat_thoi_trang-b02-13": {
+    "pdf_page": 19,
+    "bbox": [63, 427, 230, 612],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên nền đỏ hồng của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-14": {
+    "pdf_page": 20,
+    "bbox": [83, 163, 229, 304]
+  },
+  "H10-mi_thuat_thoi_trang-b02-15": {
+    "pdf_page": 20,
+    "bbox": [275, 163, 425, 304]
+  },
+  "H10-mi_thuat_thoi_trang-b02-16": {
+    "pdf_page": 20,
+    "bbox": [52, 351, 148, 452]
+  },
+  "H10-mi_thuat_thoi_trang-b02-17": {
+    "pdf_page": 20,
+    "bbox": [163, 350, 262, 452]
+  },
+  "H10-mi_thuat_thoi_trang-b02-18": {
+    "pdf_page": 20,
+    "bbox": [273, 350, 374, 452]
+  },
+  "H10-mi_thuat_thoi_trang-b02-19": {
+    "pdf_page": 20,
+    "bbox": [381, 350, 496, 452]
+  },
+  "H10-mi_thuat_thoi_trang-b02-20": {
+    "pdf_page": 21,
+    "bbox": [174, 134, 441, 306]
+  },
+  "H10-mi_thuat_thoi_trang-b02-21": {
+    "pdf_page": 21,
+    "bbox": [84, 542, 309, 687],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đường viền khung hồng của thẻ phối màu cắt ngang cạnh trái và phải"
+  },
+  "H10-mi_thuat_thoi_trang-b02-22": {
+    "pdf_page": 22,
+    "bbox": [70, 44, 274, 182],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đường viền khung hồng của thẻ phối màu cắt ngang cạnh trái và phải"
+  },
+  "H10-mi_thuat_thoi_trang-b02-23": {
+    "pdf_page": 22,
+    "bbox": [70, 203, 274, 346],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đường viền khung hồng của thẻ phối màu cắt ngang cạnh trái và phải"
+  },
+  "H10-mi_thuat_thoi_trang-b02-24": {
+    "pdf_page": 22,
+    "bbox": [70, 359, 274, 478],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đường viền khung hồng của thẻ phối màu cắt ngang cạnh trái và phải"
+  },
+  "H10-mi_thuat_thoi_trang-b02-25": {
+    "pdf_page": 22,
+    "bbox": [70, 510, 274, 649],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đường viền khung hồng của thẻ phối màu cắt ngang cạnh trái và phải"
+  },
+  "H10-mi_thuat_thoi_trang-b02-26": {
+    "pdf_page": 23,
+    "bbox": [151, 154, 226, 261],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm sát mảng nền đỏ hồng ở cột trái và khung bố cục"
+  },
+  "H10-mi_thuat_thoi_trang-b02-27": {
+    "pdf_page": 23,
+    "bbox": [151, 289, 226, 390],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm sát mảng nền đỏ hồng ở cột trái và khung bố cục"
+  },
+  "H10-mi_thuat_thoi_trang-b02-28": {
+    "pdf_page": 23,
+    "bbox": [151, 420, 226, 526],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm sát mảng nền đỏ hồng ở cột trái và khung bố cục"
+  },
+  "H10-mi_thuat_thoi_trang-b02-29": {
+    "pdf_page": 23,
+    "bbox": [151, 553, 226, 660],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm sát mảng nền đỏ hồng ở cột trái và khung bố cục"
+  },
+  "H10-mi_thuat_thoi_trang-b02-30": {
+    "pdf_page": 24,
+    "bbox": [251, 160, 520, 485],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền đỏ hồng trang trí chạm cạnh phải và dưới của bảng ý tưởng"
+  },
+  "H10-mi_thuat_thoi_trang-b02-31": {
+    "pdf_page": 24,
+    "bbox": [83, 491, 519, 688],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền đỏ hồng trang trí chạy sát cạnh phải khung mẫu thiết kế"
+  },
+  "H10-mi_thuat_thoi_trang-b02-32": {
+    "pdf_page": 25,
+    "bbox": [164, 204, 388, 363]
+  },
+  "H10-mi_thuat_thoi_trang-b02-33": {
+    "pdf_page": 25,
+    "bbox": [157, 415, 386, 603]
+  },
+  "H10-mi_thuat_thoi_trang-b02-34": {
+    "pdf_page": 26,
+    "bbox": [62, 106, 473, 266]
+  },
+  "H10-mi_thuat_thoi_trang-b02-35": {
+    "pdf_page": 26,
+    "bbox": [62, 307, 473, 467]
+  },
+  "H10-mi_thuat_thoi_trang-b02-36": {
+    "pdf_page": 26,
+    "bbox": [63, 514, 473, 691]
+  },
+  "H10-mi_thuat_thoi_trang-b02-37": {
+    "pdf_page": 27,
+    "bbox": [64, 389, 276, 662]
+  },
+  "H10-mi_thuat_thoi_trang-b02-38": {
+    "pdf_page": 27,
+    "bbox": [303, 374, 457, 662]
+  },
+  "H10-mi_thuat_thoi_trang-b02-39": {
+    "pdf_page": 28,
+    "bbox": [69, 263, 260, 457],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-40": {
+    "pdf_page": 28,
+    "bbox": [285, 263, 480, 457],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-41": {
+    "pdf_page": 28,
+    "bbox": [67, 516, 260, 711],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-42": {
+    "pdf_page": 28,
+    "bbox": [285, 516, 480, 711],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-43": {
+    "pdf_page": 29,
+    "bbox": [60, 170, 157, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-44": {
+    "pdf_page": 29,
+    "bbox": [165, 170, 263, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-45": {
+    "pdf_page": 29,
+    "bbox": [270, 170, 374, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-46": {
+    "pdf_page": 29,
+    "bbox": [381, 170, 483, 276],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-47": {
+    "pdf_page": 29,
+    "bbox": [59, 315, 264, 475],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-48": {
+    "pdf_page": 29,
+    "bbox": [281, 315, 485, 475],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-49": {
+    "pdf_page": 29,
+    "bbox": [58, 485, 262, 645],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-50": {
+    "pdf_page": 29,
+    "bbox": [281, 485, 485, 645],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-51": {
+    "pdf_page": 31,
+    "bbox": [129, 223, 433, 444],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  },
+  "H10-mi_thuat_thoi_trang-b02-52": {
+    "pdf_page": 31,
+    "bbox": [129, 450, 433, 678],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền đỏ hồng toàn trang của mục Em có biết"
+  }
+}

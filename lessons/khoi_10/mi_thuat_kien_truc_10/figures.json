@@ -1,0 +1,312 @@
+{
+  "H10-mi_thuat_kien_truc-b01-01": {
+    "pdf_page": 6,
+    "bbox": [286, 319, 486, 493]
+  },
+  "H10-mi_thuat_kien_truc-b01-02": {
+    "pdf_page": 6,
+    "bbox": [286, 503, 486, 654]
+  },
+  "H10-mi_thuat_kien_truc-b01-03": {
+    "pdf_page": 7,
+    "bbox": [244, 160, 488, 324]
+  },
+  "H10-mi_thuat_kien_truc-b01-04": {
+    "pdf_page": 7,
+    "bbox": [244, 333, 488, 502]
+  },
+  "H10-mi_thuat_kien_truc-b01-05": {
+    "pdf_page": 7,
+    "bbox": [244, 512, 488, 682]
+  },
+  "H10-mi_thuat_kien_truc-b01-06": {
+    "pdf_page": 8,
+    "bbox": [63, 219, 256, 335]
+  },
+  "H10-mi_thuat_kien_truc-b01-07": {
+    "pdf_page": 8,
+    "bbox": [273, 219, 472, 335]
+  },
+  "H10-mi_thuat_kien_truc-b01-08": {
+    "pdf_page": 8,
+    "bbox": [64, 343, 256, 459]
+  },
+  "H10-mi_thuat_kien_truc-b01-09": {
+    "pdf_page": 8,
+    "bbox": [270, 343, 475, 459]
+  },
+  "H10-mi_thuat_kien_truc-b01-10": {
+    "pdf_page": 8,
+    "bbox": [281, 536, 476, 690],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái ảnh tiếp giáp trực tiếp khung nền xám chứa đoạn giới thiệu bên trái"
+  },
+  "H10-mi_thuat_kien_truc-b01-11": {
+    "pdf_page": 9,
+    "bbox": [232, 57, 486, 271]
+  },
+  "H10-mi_thuat_kien_truc-b01-12": {
+    "pdf_page": 9,
+    "bbox": [56, 340, 486, 631]
+  },
+  "H10-mi_thuat_kien_truc-b01-13": {
+    "pdf_page": 10,
+    "bbox": [54, 150, 260, 289],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên dải nền xám tràn ngang của mục Công trình dân dụng"
+  },
+  "H10-mi_thuat_kien_truc-b01-14": {
+    "pdf_page": 10,
+    "bbox": [278, 150, 484, 289],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên dải nền xám tràn ngang của mục Công trình dân dụng"
+  },
+  "H10-mi_thuat_kien_truc-b01-15": {
+    "pdf_page": 10,
+    "bbox": [54, 341, 258, 469]
+  },
+  "H10-mi_thuat_kien_truc-b01-16": {
+    "pdf_page": 10,
+    "bbox": [278, 341, 484, 469]
+  },
+  "H10-mi_thuat_kien_truc-b01-17": {
+    "pdf_page": 10,
+    "bbox": [54, 535, 259, 673]
+  },
+  "H10-mi_thuat_kien_truc-b01-18": {
+    "pdf_page": 10,
+    "bbox": [278, 527, 484, 673]
+  },
+  "H10-mi_thuat_kien_truc-b01-19": {
+    "pdf_page": 11,
+    "bbox": [55, 99, 486, 316]
+  },
+  "H10-mi_thuat_kien_truc-b01-20": {
+    "pdf_page": 12,
+    "bbox": [68, 155, 263, 294]
+  },
+  "H10-mi_thuat_kien_truc-b01-21": {
+    "pdf_page": 12,
+    "bbox": [68, 301, 263, 466]
+  },
+  "H10-mi_thuat_kien_truc-b01-22": {
+    "pdf_page": 12,
+    "bbox": [276, 155, 465, 466]
+  },
+  "H10-mi_thuat_kien_truc-b01-23": {
+    "pdf_page": 12,
+    "bbox": [54, 551, 226, 688],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải ảnh tiếp giáp trực tiếp đường viền khung chú giải Chùa Một Cột"
+  },
+  "H10-mi_thuat_kien_truc-b01-24": {
+    "pdf_page": 13,
+    "bbox": [98, 88, 285, 198]
+  },
+  "H10-mi_thuat_kien_truc-b01-25": {
+    "pdf_page": 13,
+    "bbox": [56, 283, 259, 417]
+  },
+  "H10-mi_thuat_kien_truc-b01-26": {
+    "pdf_page": 13,
+    "bbox": [273, 283, 486, 417]
+  },
+  "H10-mi_thuat_kien_truc-b01-27": {
+    "pdf_page": 13,
+    "bbox": [274, 562, 478, 692]
+  },
+  "H10-mi_thuat_kien_truc-b02-01": {
+    "pdf_page": 14,
+    "bbox": [232, 287, 482, 437]
+  },
+  "H10-mi_thuat_kien_truc-b02-02": {
+    "pdf_page": 14,
+    "bbox": [238, 447, 482, 693],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái khung mặt bằng tiếp giáp trực tiếp khối chú giải nền xám (1–14) bên trái"
+  },
+  "H10-mi_thuat_kien_truc-b02-03": {
+    "pdf_page": 15,
+    "bbox": [0, 159, 286, 437],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-04": {
+    "pdf_page": 15,
+    "bbox": [298, 180, 490, 437],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải ảnh tiếp giáp dải nền xám tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-05": {
+    "pdf_page": 15,
+    "bbox": [206, 447, 538, 601],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và cạnh trái tiếp giáp trực tiếp khung nền xám chứa văn bản"
+  },
+  "H10-mi_thuat_kien_truc-b02-06": {
+    "pdf_page": 16,
+    "bbox": [95, 159, 474, 287]
+  },
+  "H10-mi_thuat_kien_truc-b02-07": {
+    "pdf_page": 16,
+    "bbox": [108, 296, 478, 493]
+  },
+  "H10-mi_thuat_kien_truc-b02-08": {
+    "pdf_page": 16,
+    "bbox": [72, 501, 475, 650]
+  },
+  "H10-mi_thuat_kien_truc-b02-09": {
+    "pdf_page": 17,
+    "bbox": [0, 108, 344, 483],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-10": {
+    "pdf_page": 17,
+    "bbox": [356, 108, 538, 352],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-11": {
+    "pdf_page": 17,
+    "bbox": [356, 362, 538, 476],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-12": {
+    "pdf_page": 17,
+    "bbox": [260, 488, 485, 686],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền xám tràn ngang trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-13": {
+    "pdf_page": 18,
+    "bbox": [44, 331, 510, 648]
+  },
+  "H10-mi_thuat_kien_truc-b02-14": {
+    "pdf_page": 19,
+    "bbox": [0, 202, 265, 403],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-15": {
+    "pdf_page": 19,
+    "bbox": [274, 202, 538, 403],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-16": {
+    "pdf_page": 19,
+    "bbox": [0, 412, 265, 613],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-17": {
+    "pdf_page": 19,
+    "bbox": [274, 412, 538, 613],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-18": {
+    "pdf_page": 20,
+    "bbox": [274, 110, 538, 309],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-19": {
+    "pdf_page": 20,
+    "bbox": [0, 316, 265, 516],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái trang sách, phía dưới tiếp giáp viền xám khung Em có biết"
+  },
+  "H10-mi_thuat_kien_truc-b02-20": {
+    "pdf_page": 20,
+    "bbox": [274, 316, 538, 516],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải trang sách, phía dưới tiếp giáp viền xám khung Em có biết"
+  },
+  "H10-mi_thuat_kien_truc-b02-21": {
+    "pdf_page": 21,
+    "bbox": [58, 276, 486, 420]
+  },
+  "H10-mi_thuat_kien_truc-b02-22": {
+    "pdf_page": 21,
+    "bbox": [58, 431, 489, 631]
+  },
+  "H10-mi_thuat_kien_truc-b02-23": {
+    "pdf_page": 22,
+    "bbox": [38, 256, 495, 577]
+  },
+  "H10-mi_thuat_kien_truc-b02-24": {
+    "pdf_page": 23,
+    "bbox": [6, 67, 538, 651],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Bản vẽ Mặt cắt và cây xanh in tràn lề phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-25": {
+    "pdf_page": 24,
+    "bbox": [0, 72, 538, 557],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Bộ ảnh thực tế công trình in tràn lề trái và phải trang sách"
+  },
+  "H10-mi_thuat_kien_truc-b02-26": {
+    "pdf_page": 25,
+    "bbox": [79, 108, 258, 244]
+  },
+  "H10-mi_thuat_kien_truc-b02-27": {
+    "pdf_page": 25,
+    "bbox": [293, 108, 469, 244]
+  },
+  "H10-mi_thuat_kien_truc-b02-28": {
+    "pdf_page": 25,
+    "bbox": [311, 251, 459, 350]
+  },
+  "H10-mi_thuat_kien_truc-b02-29": {
+    "pdf_page": 25,
+    "bbox": [318, 362, 454, 487]
+  },
+  "H10-mi_thuat_kien_truc-b02-30": {
+    "pdf_page": 26,
+    "bbox": [67, 169, 467, 336]
+  },
+  "H10-mi_thuat_kien_truc-b02-31": {
+    "pdf_page": 26,
+    "bbox": [67, 343, 263, 499]
+  },
+  "H10-mi_thuat_kien_truc-b02-32": {
+    "pdf_page": 26,
+    "bbox": [278, 343, 469, 500]
+  },
+  "H10-mi_thuat_kien_truc-b02-33": {
+    "pdf_page": 26,
+    "bbox": [67, 506, 290, 670]
+  },
+  "H10-mi_thuat_kien_truc-b02-34": {
+    "pdf_page": 26,
+    "bbox": [305, 506, 469, 670]
+  },
+  "H10-mi_thuat_kien_truc-phu-luc-01": {
+    "pdf_page": 27,
+    "bbox": [24, 173, 538, 643],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trục dòng thời gian in tràn lề phải nối sang trang đối diện"
+  },
+  "H10-mi_thuat_kien_truc-phu-luc-02": {
+    "pdf_page": 28,
+    "bbox": [0, 161, 496, 640],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trục dòng thời gian in tràn lề trái nối từ trang đối diện"
+  },
+  "H10-mi_thuat_kien_truc-phu-luc-03": {
+    "pdf_page": 29,
+    "bbox": [38, 107, 538, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trục dòng thời gian in tràn lề phải nối sang trang đối diện"
+  },
+  "H10-mi_thuat_kien_truc-phu-luc-04": {
+    "pdf_page": 30,
+    "bbox": [0, 108, 504, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trục dòng thời gian in tràn lề trái nối từ trang đối diện"
+  }
+}

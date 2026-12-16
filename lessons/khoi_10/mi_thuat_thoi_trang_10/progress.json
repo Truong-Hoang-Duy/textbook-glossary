@@ -1,0 +1,114 @@
+{
+  "unit": "mi_thuat_thoi_trang_10",
+  "subject": "mi_thuat_thoi_trang",
+  "subject_name": "Mĩ thuật – Thiết kế thời trang",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "volume": null,
+      "page_count": 34,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Khái quát về thiết kế thời trang",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Khai-quat-ve-thiet-ke-thoi-trang.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        14
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Thiết kế mẫu thời trang đơn giản",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Thiet-ke-mau-thoi-trang-don-gian.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        15,
+        31
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke thoi trang - KNTT.pdf",
+      "pdf_pages": [
+        32,
+        32
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục, PDF 6 = trang in 5 Bài 1 .. PDF 32 = trang in 31).",
+    "Trang in 31 (PDF 32) gồm cả Một số thuật ngữ dùng trong sách và Bảng tra cứu tên riêng nước ngoài trên cùng một trang."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

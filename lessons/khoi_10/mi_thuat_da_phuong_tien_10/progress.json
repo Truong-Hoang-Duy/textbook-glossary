@@ -1,0 +1,114 @@
+{
+  "unit": "mi_thuat_da_phuong_tien_10",
+  "subject": "mi_thuat_da_phuong_tien",
+  "subject_name": "Mĩ thuật – Thiết kế mĩ thuật đa phương tiện",
+  "grade": 10,
+  "files": [
+    {
+      "file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "volume": null,
+      "page_count": 42,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Khái quát về nghệ thuật nhiếp ảnh",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Khai-quat-ve-nghe-thuat-nhiep-anh.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        18
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Những điều cần biết để chụp và thưởng thức một bức ảnh",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Nhung-dieu-can-biet-de-chup-va-thuong-thuc-mot-buc.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        19,
+        39
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 10 Thiet ke mi thuat da phuong tien - KNTT.pdf",
+      "pdf_pages": [
+        40,
+        40
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục, PDF 6 = trang in 5 Bài 1 .. PDF 40 = trang in 39).",
+    "Trang in 39 (PDF 40) gồm cả Một số thuật ngữ dùng trong sách và Bảng tra cứu tên riêng nước ngoài trên cùng một trang."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

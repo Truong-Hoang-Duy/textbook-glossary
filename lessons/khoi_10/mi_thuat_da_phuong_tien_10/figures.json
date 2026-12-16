@@ -1,0 +1,530 @@
+{
+  "H10-mi_thuat_da_phuong_tien-b01-01": {
+    "pdf_page": 6,
+    "bbox": [230, 268, 493, 464],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích nằm trên mảng nền màu vàng kem trang trí của trang 6."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-02": {
+    "pdf_page": 6,
+    "bbox": [155, 479, 493, 689],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 6."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-03": {
+    "pdf_page": 7,
+    "bbox": [327, 59, 473, 236]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-04": {
+    "pdf_page": 7,
+    "bbox": [58, 193, 296, 403]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-05": {
+    "pdf_page": 7,
+    "bbox": [317, 243, 485, 423]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-06": {
+    "pdf_page": 7,
+    "bbox": [60, 510, 161, 672]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-07": {
+    "pdf_page": 7,
+    "bbox": [170, 510, 295, 672]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-08": {
+    "pdf_page": 7,
+    "bbox": [305, 431, 484, 672]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-09": {
+    "pdf_page": 8,
+    "bbox": [81, 452, 221, 675],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-10": {
+    "pdf_page": 8,
+    "bbox": [279, 452, 476, 688],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-11": {
+    "pdf_page": 9,
+    "bbox": [72, 255, 249, 403]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-12": {
+    "pdf_page": 9,
+    "bbox": [265, 255, 484, 395]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-13": {
+    "pdf_page": 9,
+    "bbox": [265, 415, 484, 700],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 9."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-14": {
+    "pdf_page": 10,
+    "bbox": [56, 59, 309, 259],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 10."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-15": {
+    "pdf_page": 10,
+    "bbox": [56, 348, 481, 636],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung viền kẻ màu vàng kem trang trí chạm sát cạnh trên và cạnh phải ảnh."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-16": {
+    "pdf_page": 11,
+    "bbox": [264, 165, 484, 325]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-17": {
+    "pdf_page": 11,
+    "bbox": [264, 333, 484, 509]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-18": {
+    "pdf_page": 11,
+    "bbox": [264, 516, 484, 692]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-19": {
+    "pdf_page": 12,
+    "bbox": [49, 104, 489, 684]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-20": {
+    "pdf_page": 13,
+    "bbox": [216, 82, 484, 294]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-21": {
+    "pdf_page": 13,
+    "bbox": [72, 371, 484, 654],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc dưới bên trái ảnh chồng lên mảng nền màu vàng kem trang trí của trang 13."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-22": {
+    "pdf_page": 14,
+    "bbox": [44, 135, 170, 360],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí của trang 14."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-23": {
+    "pdf_page": 14,
+    "bbox": [185, 135, 476, 350],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí của trang 14."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-24": {
+    "pdf_page": 14,
+    "bbox": [44, 446, 334, 670],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí của trang 14."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-25": {
+    "pdf_page": 14,
+    "bbox": [340, 446, 479, 670],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí của trang 14."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-26": {
+    "pdf_page": 15,
+    "bbox": [72, 126, 263, 286]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-27": {
+    "pdf_page": 15,
+    "bbox": [290, 126, 484, 291]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-28": {
+    "pdf_page": 15,
+    "bbox": [57, 480, 484, 675],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-29": {
+    "pdf_page": 16,
+    "bbox": [0, 214, 237, 414],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái của trang 16."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-30": {
+    "pdf_page": 16,
+    "bbox": [247, 214, 538, 414],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 16."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-31": {
+    "pdf_page": 16,
+    "bbox": [0, 422, 271, 620],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái của trang 16."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-32": {
+    "pdf_page": 16,
+    "bbox": [281, 422, 538, 632],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 16."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-33": {
+    "pdf_page": 17,
+    "bbox": [217, 96, 502, 297]
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-34": {
+    "pdf_page": 17,
+    "bbox": [235, 444, 478, 678],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-35": {
+    "pdf_page": 18,
+    "bbox": [66, 45, 251, 272],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b01-36": {
+    "pdf_page": 18,
+    "bbox": [249, 452, 482, 646],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-01": {
+    "pdf_page": 19,
+    "bbox": [58, 335, 247, 492],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 19."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-02": {
+    "pdf_page": 19,
+    "bbox": [257, 335, 485, 492],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 19."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-03": {
+    "pdf_page": 19,
+    "bbox": [58, 498, 307, 678],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 19."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-04": {
+    "pdf_page": 19,
+    "bbox": [318, 498, 484, 678],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 19."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-05": {
+    "pdf_page": 20,
+    "bbox": [56, 59, 261, 228],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 20."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-06": {
+    "pdf_page": 20,
+    "bbox": [282, 59, 474, 228],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 20."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-07": {
+    "pdf_page": 20,
+    "bbox": [56, 240, 242, 437],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 20."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-08": {
+    "pdf_page": 20,
+    "bbox": [253, 240, 481, 426],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải khung trang trí màu vàng kem chạy ngang phía sau hàng ảnh trang 20."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-09": {
+    "pdf_page": 20,
+    "bbox": [289, 588, 471, 657],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Kí hiệu nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-10": {
+    "pdf_page": 21,
+    "bbox": [165, 400, 395, 688]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-11": {
+    "pdf_page": 22,
+    "bbox": [107, 53, 248, 256]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-12": {
+    "pdf_page": 22,
+    "bbox": [332, 49, 408, 283]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-13": {
+    "pdf_page": 22,
+    "bbox": [177, 418, 349, 649]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-14": {
+    "pdf_page": 23,
+    "bbox": [135, 168, 418, 379],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 23."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-15": {
+    "pdf_page": 23,
+    "bbox": [74, 446, 264, 644],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 23."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-16": {
+    "pdf_page": 23,
+    "bbox": [286, 446, 485, 644],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 23."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-17": {
+    "pdf_page": 24,
+    "bbox": [45, 115, 495, 250],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-18": {
+    "pdf_page": 24,
+    "bbox": [45, 318, 495, 453],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-19": {
+    "pdf_page": 24,
+    "bbox": [45, 490, 495, 625],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-20": {
+    "pdf_page": 25,
+    "bbox": [58, 154, 259, 299]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-21": {
+    "pdf_page": 25,
+    "bbox": [280, 154, 480, 299]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-22": {
+    "pdf_page": 25,
+    "bbox": [58, 432, 259, 576]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-23": {
+    "pdf_page": 25,
+    "bbox": [280, 432, 480, 576]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-24": {
+    "pdf_page": 26,
+    "bbox": [54, 110, 481, 636],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Bộ 6 sơ đồ nằm trên nền màu vàng kem của hộp Em có biết."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-25": {
+    "pdf_page": 27,
+    "bbox": [133, 114, 420, 447],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí của trang 27."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-26": {
+    "pdf_page": 27,
+    "bbox": [0, 491, 265, 681],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái của trang 27."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-27": {
+    "pdf_page": 27,
+    "bbox": [272, 491, 538, 681],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 27."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-28": {
+    "pdf_page": 28,
+    "bbox": [70, 172, 269, 345]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-29": {
+    "pdf_page": 28,
+    "bbox": [295, 59, 484, 192]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-30": {
+    "pdf_page": 28,
+    "bbox": [294, 201, 484, 426],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 28."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-31": {
+    "pdf_page": 28,
+    "bbox": [76, 434, 485, 681],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí của trang 28."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-32": {
+    "pdf_page": 29,
+    "bbox": [58, 150, 266, 371]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-33": {
+    "pdf_page": 29,
+    "bbox": [285, 59, 538, 380],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 29."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-34": {
+    "pdf_page": 29,
+    "bbox": [0, 417, 316, 656],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái và nằm trên mảng nền màu vàng kem trang trí của trang 29."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-35": {
+    "pdf_page": 29,
+    "bbox": [332, 417, 538, 695],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 29."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-36": {
+    "pdf_page": 30,
+    "bbox": [245, 0, 538, 201],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trên, lề phải và chồng lên mảng nền màu vàng kem trang trí trang 30."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-37": {
+    "pdf_page": 30,
+    "bbox": [238, 214, 538, 436],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và nằm trên mảng nền màu vàng kem trang trí của trang 30."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-38": {
+    "pdf_page": 30,
+    "bbox": [0, 474, 261, 692],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái của trang 30."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-39": {
+    "pdf_page": 30,
+    "bbox": [272, 474, 538, 694],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và góc dưới phải chạm dải màu vàng kem trang trí trang 30."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-40": {
+    "pdf_page": 31,
+    "bbox": [0, 110, 261, 305],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề trái và chú thích nằm trên dải nền màu vàng kem trang 31."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-41": {
+    "pdf_page": 31,
+    "bbox": [272, 110, 538, 305],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và chú thích nằm trên dải nền màu vàng kem trang 31."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-42": {
+    "pdf_page": 31,
+    "bbox": [2, 379, 287, 613],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí trang 31."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-43": {
+    "pdf_page": 31,
+    "bbox": [300, 379, 538, 613],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và nằm trên mảng nền màu vàng kem trang trí trang 31."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-44": {
+    "pdf_page": 32,
+    "bbox": [129, 62, 538, 468],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và nằm trên mảng nền màu vàng kem trang trí trang 32."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-45": {
+    "pdf_page": 32,
+    "bbox": [56, 476, 538, 661],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải và phần bên phải nằm trên mảng nền màu vàng kem trang 32."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-46": {
+    "pdf_page": 33,
+    "bbox": [268, 76, 538, 304],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 33."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-47": {
+    "pdf_page": 33,
+    "bbox": [58, 322, 538, 675],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh in tràn lề phải của trang 33."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-48": {
+    "pdf_page": 34,
+    "bbox": [95, 130, 481, 428]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-49": {
+    "pdf_page": 34,
+    "bbox": [196, 437, 481, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền màu vàng kem trang trí chạy ngang phía sau ảnh trang 34."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-50": {
+    "pdf_page": 35,
+    "bbox": [59, 120, 195, 344],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí trang 35."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-51": {
+    "pdf_page": 35,
+    "bbox": [221, 120, 498, 344],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí trang 35."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-52": {
+    "pdf_page": 35,
+    "bbox": [56, 419, 327, 626]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-53": {
+    "pdf_page": 35,
+    "bbox": [343, 419, 498, 626]
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-54": {
+    "pdf_page": 36,
+    "bbox": [238, 93, 494, 279],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên mảng nền màu vàng kem trang trí trang 36."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-55": {
+    "pdf_page": 36,
+    "bbox": [52, 288, 490, 665],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên mảng nền màu vàng kem trang trí trang 36."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-56": {
+    "pdf_page": 37,
+    "bbox": [44, 218, 262, 464],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên nền màu vàng kem của mục Phần tham khảo."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-57": {
+    "pdf_page": 37,
+    "bbox": [271, 227, 484, 413],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên nền màu vàng kem của mục Phần tham khảo."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-58": {
+    "pdf_page": 37,
+    "bbox": [45, 480, 262, 663],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên nền màu vàng kem của mục Phần tham khảo."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-59": {
+    "pdf_page": 37,
+    "bbox": [271, 418, 512, 688],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên nền màu vàng kem của mục Phần tham khảo."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-60": {
+    "pdf_page": 39,
+    "bbox": [58, 59, 493, 244],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới cặp ảnh và chú thích nằm trên dải nền màu vàng kem trang trí trang 39."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-61": {
+    "pdf_page": 39,
+    "bbox": [56, 272, 476, 446],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới cặp ảnh và chú thích nằm trên dải nền màu vàng kem trang trí trang 39."
+  },
+  "H10-mi_thuat_da_phuong_tien-b02-62": {
+    "pdf_page": 39,
+    "bbox": [58, 480, 483, 656],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới cặp ảnh và chú thích nằm trên dải nền màu vàng kem trang trí trang 39."
+  }
+}

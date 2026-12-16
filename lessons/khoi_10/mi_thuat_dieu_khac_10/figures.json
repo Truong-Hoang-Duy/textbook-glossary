@@ -1,0 +1,336 @@
+{
+  "H10-mi_thuat_dieu_khac-b01-01": {
+    "pdf_page": 6,
+    "bbox": [51, 447, 283, 668]
+  },
+  "H10-mi_thuat_dieu_khac-b01-02": {
+    "pdf_page": 6,
+    "bbox": [296, 440, 495, 668]
+  },
+  "H10-mi_thuat_dieu_khac-b01-03": {
+    "pdf_page": 7,
+    "bbox": [54, 56, 243, 241]
+  },
+  "H10-mi_thuat_dieu_khac-b01-04": {
+    "pdf_page": 7,
+    "bbox": [329, 256, 492, 613],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái cắt qua dải màu trang trí nối tiếp sát mép trái ảnh tượng"
+  },
+  "H10-mi_thuat_dieu_khac-b01-05": {
+    "pdf_page": 7,
+    "bbox": [0, 444, 140, 621],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề trái trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-06": {
+    "pdf_page": 8,
+    "bbox": [54, 240, 276, 437]
+  },
+  "H10-mi_thuat_dieu_khac-b01-07": {
+    "pdf_page": 8,
+    "bbox": [300, 56, 538, 431],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-08": {
+    "pdf_page": 8,
+    "bbox": [0, 449, 263, 651],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề trái trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-09": {
+    "pdf_page": 8,
+    "bbox": [271, 449, 538, 651],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-10": {
+    "pdf_page": 9,
+    "bbox": [0, 168, 256, 634],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nền màu tràn lề trái trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-11": {
+    "pdf_page": 9,
+    "bbox": [266, 165, 488, 346]
+  },
+  "H10-mi_thuat_dieu_khac-b01-12": {
+    "pdf_page": 9,
+    "bbox": [268, 353, 538, 634],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-13": {
+    "pdf_page": 10,
+    "bbox": [53, 153, 267, 344]
+  },
+  "H10-mi_thuat_dieu_khac-b01-14": {
+    "pdf_page": 10,
+    "bbox": [0, 353, 538, 631],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn hai lề trái và phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b01-15": {
+    "pdf_page": 11,
+    "bbox": [248, 42, 487, 266]
+  },
+  "H10-mi_thuat_dieu_khac-b01-16": {
+    "pdf_page": 11,
+    "bbox": [55, 316, 487, 627]
+  },
+  "H10-mi_thuat_dieu_khac-b01-17": {
+    "pdf_page": 12,
+    "bbox": [80, 120, 446, 320],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Đỉnh đầu tượng (y=117) chồng lấn dọc 3 pt với chân chữ dòng văn bản phía trên bên trái (y=119); ưu tiên lấy trọn tượng"
+  },
+  "H10-mi_thuat_dieu_khac-b01-18": {
+    "pdf_page": 12,
+    "bbox": [282, 327, 452, 631],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua dải màu trang trí ngang phía sau tượng"
+  },
+  "H10-mi_thuat_dieu_khac-b01-19": {
+    "pdf_page": 13,
+    "bbox": [56, 371, 486, 602],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b01-20": {
+    "pdf_page": 14,
+    "bbox": [290, 74, 491, 359]
+  },
+  "H10-mi_thuat_dieu_khac-b01-21": {
+    "pdf_page": 14,
+    "bbox": [53, 463, 490, 678]
+  },
+  "H10-mi_thuat_dieu_khac-b01-22": {
+    "pdf_page": 15,
+    "bbox": [66, 106, 256, 323]
+  },
+  "H10-mi_thuat_dieu_khac-b01-23": {
+    "pdf_page": 15,
+    "bbox": [265, 106, 491, 323]
+  },
+  "H10-mi_thuat_dieu_khac-b01-24": {
+    "pdf_page": 15,
+    "bbox": [81, 416, 487, 645]
+  },
+  "H10-mi_thuat_dieu_khac-b01-25": {
+    "pdf_page": 16,
+    "bbox": [0, 270, 247, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề trái và nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b01-26": {
+    "pdf_page": 17,
+    "bbox": [54, 231, 250, 424],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b01-27": {
+    "pdf_page": 17,
+    "bbox": [277, 231, 482, 411],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b01-28": {
+    "pdf_page": 17,
+    "bbox": [51, 428, 257, 597],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b01-29": {
+    "pdf_page": 17,
+    "bbox": [264, 421, 502, 588],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b02-01": {
+    "pdf_page": 18,
+    "bbox": [56, 357, 340, 640],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua dải màu trang trí ngang phía sau phù điêu"
+  },
+  "H10-mi_thuat_dieu_khac-b02-02": {
+    "pdf_page": 18,
+    "bbox": [345, 345, 488, 640],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua dải màu trang trí ngang phía sau phù điêu"
+  },
+  "H10-mi_thuat_dieu_khac-b02-03": {
+    "pdf_page": 19,
+    "bbox": [57, 76, 485, 340],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua mảng nền màu trang trí bên phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b02-04": {
+    "pdf_page": 19,
+    "bbox": [57, 346, 485, 656],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua mảng nền màu trang trí bên phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b02-05": {
+    "pdf_page": 20,
+    "bbox": [262, 78, 538, 290],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải và nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b02-06": {
+    "pdf_page": 20,
+    "bbox": [0, 301, 538, 607],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn hai lề trái và phải trang in"
+  },
+  "H10-mi_thuat_dieu_khac-b02-07": {
+    "pdf_page": 21,
+    "bbox": [66, 156, 271, 306]
+  },
+  "H10-mi_thuat_dieu_khac-b02-08": {
+    "pdf_page": 21,
+    "bbox": [68, 333, 474, 673]
+  },
+  "H10-mi_thuat_dieu_khac-b02-09": {
+    "pdf_page": 22,
+    "bbox": [260, 36, 450, 259],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua mảng nền màu trang trí phía sau phù điêu"
+  },
+  "H10-mi_thuat_dieu_khac-b02-10": {
+    "pdf_page": 22,
+    "bbox": [53, 264, 483, 501],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Khung đi qua mảng nền màu trang trí phía sau phù điêu"
+  },
+  "H10-mi_thuat_dieu_khac-b02-11": {
+    "pdf_page": 23,
+    "bbox": [55, 124, 280, 303]
+  },
+  "H10-mi_thuat_dieu_khac-b02-12": {
+    "pdf_page": 23,
+    "bbox": [289, 63, 494, 219]
+  },
+  "H10-mi_thuat_dieu_khac-b02-13": {
+    "pdf_page": 23,
+    "bbox": [55, 326, 282, 493]
+  },
+  "H10-mi_thuat_dieu_khac-b02-14": {
+    "pdf_page": 23,
+    "bbox": [291, 244, 496, 495]
+  },
+  "H10-mi_thuat_dieu_khac-b02-15": {
+    "pdf_page": 23,
+    "bbox": [66, 526, 166, 640]
+  },
+  "H10-mi_thuat_dieu_khac-b02-16": {
+    "pdf_page": 24,
+    "bbox": [54, 85, 481, 253]
+  },
+  "H10-mi_thuat_dieu_khac-b02-17": {
+    "pdf_page": 24,
+    "bbox": [54, 264, 481, 515]
+  },
+  "H10-mi_thuat_dieu_khac-b02-18": {
+    "pdf_page": 24,
+    "bbox": [54, 524, 481, 693]
+  },
+  "H10-mi_thuat_dieu_khac-b02-19": {
+    "pdf_page": 25,
+    "bbox": [61, 78, 266, 233]
+  },
+  "H10-mi_thuat_dieu_khac-b02-20": {
+    "pdf_page": 25,
+    "bbox": [280, 78, 485, 233]
+  },
+  "H10-mi_thuat_dieu_khac-b02-21": {
+    "pdf_page": 25,
+    "bbox": [60, 401, 480, 656]
+  },
+  "H10-mi_thuat_dieu_khac-b02-22": {
+    "pdf_page": 26,
+    "bbox": [52, 97, 483, 695],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (các bước 1–5 làm bảng đất)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-23": {
+    "pdf_page": 27,
+    "bbox": [97, 78, 469, 227],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 6 tạo hình cho phù điêu)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-24": {
+    "pdf_page": 27,
+    "bbox": [97, 259, 469, 412],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 7 gọt đất tạo độ sâu cho hình)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-25": {
+    "pdf_page": 27,
+    "bbox": [98, 440, 248, 560],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 8 tạo mặt phẳng cho nền)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-26": {
+    "pdf_page": 27,
+    "bbox": [98, 565, 248, 701],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 9 tạo chi tiết cho hình)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-27": {
+    "pdf_page": 27,
+    "bbox": [268, 444, 493, 635],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 10 hoàn thiện phù điêu)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-28": {
+    "pdf_page": 28,
+    "bbox": [70, 82, 461, 227],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 1 tạo hình cho sản phẩm)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-29": {
+    "pdf_page": 28,
+    "bbox": [70, 237, 461, 381],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 2 đắp đất tạo chiều sâu)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-30": {
+    "pdf_page": 28,
+    "bbox": [70, 388, 234, 535],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 3 tạo phẳng hình đã đắp nổi)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-31": {
+    "pdf_page": 28,
+    "bbox": [70, 550, 234, 691],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 4 tạo chi tiết cho hình)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-32": {
+    "pdf_page": 28,
+    "bbox": [246, 434, 473, 622],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang nền nâu đậm (bước 5 hoàn thiện phù điêu)"
+  },
+  "H10-mi_thuat_dieu_khac-b02-33": {
+    "pdf_page": 29,
+    "bbox": [25, 105, 505, 676]
+  },
+  "H10-mi_thuat_dieu_khac-b02-34": {
+    "pdf_page": 30,
+    "bbox": [46, 102, 498, 606]
+  },
+  "H10-mi_thuat_dieu_khac-b02-35": {
+    "pdf_page": 31,
+    "bbox": [56, 261, 268, 450],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  },
+  "H10-mi_thuat_dieu_khac-b02-36": {
+    "pdf_page": 31,
+    "bbox": [273, 261, 487, 450],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình và chú thích nằm trên nền màu hộp Em có biết"
+  }
+}

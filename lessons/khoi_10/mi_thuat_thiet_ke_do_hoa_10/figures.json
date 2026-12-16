@@ -1,0 +1,316 @@
+{
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-01": {
+    "pdf_page": 6,
+    "bbox": [95, 422, 442, 672]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-02": {
+    "pdf_page": 7,
+    "bbox": [87, 205, 212, 389]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-03": {
+    "pdf_page": 7,
+    "bbox": [230, 194, 487, 389]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-04": {
+    "pdf_page": 7,
+    "bbox": [34, 405, 327, 645],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-05": {
+    "pdf_page": 7,
+    "bbox": [343, 396, 495, 645],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-06": {
+    "pdf_page": 8,
+    "bbox": [72, 57, 481, 277],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-07": {
+    "pdf_page": 8,
+    "bbox": [77, 287, 477, 617]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-08": {
+    "pdf_page": 9,
+    "bbox": [252, 120, 490, 321]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-09": {
+    "pdf_page": 9,
+    "bbox": [285, 330, 457, 504]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-10": {
+    "pdf_page": 9,
+    "bbox": [58, 525, 484, 659]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-11": {
+    "pdf_page": 10,
+    "bbox": [72, 61, 186, 250],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-12": {
+    "pdf_page": 10,
+    "bbox": [53, 256, 196, 427],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-13": {
+    "pdf_page": 10,
+    "bbox": [232, 58, 477, 427],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-14": {
+    "pdf_page": 10,
+    "bbox": [41, 444, 491, 624]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-15": {
+    "pdf_page": 11,
+    "bbox": [68, 136, 258, 414]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-16": {
+    "pdf_page": 11,
+    "bbox": [276, 136, 474, 424]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-17": {
+    "pdf_page": 11,
+    "bbox": [66, 429, 238, 614]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-18": {
+    "pdf_page": 11,
+    "bbox": [243, 429, 487, 620]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-19": {
+    "pdf_page": 12,
+    "bbox": [54, 203, 483, 272]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-20": {
+    "pdf_page": 12,
+    "bbox": [325, 353, 494, 691],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-21": {
+    "pdf_page": 13,
+    "bbox": [56, 461, 230, 612]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-22": {
+    "pdf_page": 13,
+    "bbox": [250, 77, 471, 497]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-23": {
+    "pdf_page": 13,
+    "bbox": [280, 508, 432, 656]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-24": {
+    "pdf_page": 14,
+    "bbox": [51, 55, 265, 377],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-25": {
+    "pdf_page": 14,
+    "bbox": [281, 55, 484, 377],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Góc trên bên trái chạm mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-26": {
+    "pdf_page": 14,
+    "bbox": [121, 399, 415, 634],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải tiếp giáp trực tiếp mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-27": {
+    "pdf_page": 15,
+    "bbox": [58, 255, 484, 696],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-28": {
+    "pdf_page": 16,
+    "bbox": [63, 136, 486, 313]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-29": {
+    "pdf_page": 16,
+    "bbox": [54, 422, 482, 643]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-30": {
+    "pdf_page": 17,
+    "bbox": [58, 160, 264, 499],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-31": {
+    "pdf_page": 17,
+    "bbox": [270, 160, 484, 499],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hình và chú thích nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-32": {
+    "pdf_page": 17,
+    "bbox": [58, 517, 484, 646],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên mảng nền xanh trang trí của trang sách"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b01-33": {
+    "pdf_page": 18,
+    "bbox": [67, 171, 498, 393],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên đi qua phần thân trên chai nước cam vì cổ chai nằm song song bên phải đoạn văn bản"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-01": {
+    "pdf_page": 19,
+    "bbox": [314, 321, 487, 519]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-02": {
+    "pdf_page": 19,
+    "bbox": [307, 534, 495, 618]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-03": {
+    "pdf_page": 20,
+    "bbox": [76, 206, 246, 384]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-04": {
+    "pdf_page": 20,
+    "bbox": [294, 216, 484, 384]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-05": {
+    "pdf_page": 20,
+    "bbox": [66, 439, 274, 609]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-06": {
+    "pdf_page": 20,
+    "bbox": [325, 405, 444, 609]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-07": {
+    "pdf_page": 21,
+    "bbox": [103, 106, 469, 217]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-08": {
+    "pdf_page": 21,
+    "bbox": [77, 243, 266, 432]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-09": {
+    "pdf_page": 21,
+    "bbox": [270, 237, 468, 442]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-10": {
+    "pdf_page": 22,
+    "bbox": [328, 53, 465, 208]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-11": {
+    "pdf_page": 22,
+    "bbox": [312, 229, 487, 370]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-12": {
+    "pdf_page": 22,
+    "bbox": [85, 481, 465, 650]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-13": {
+    "pdf_page": 23,
+    "bbox": [80, 380, 253, 537]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-14": {
+    "pdf_page": 23,
+    "bbox": [309, 389, 483, 548]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-15": {
+    "pdf_page": 23,
+    "bbox": [88, 551, 454, 673]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-16": {
+    "pdf_page": 24,
+    "bbox": [63, 188, 292, 315]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-17": {
+    "pdf_page": 24,
+    "bbox": [320, 184, 482, 315]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-18": {
+    "pdf_page": 24,
+    "bbox": [70, 536, 306, 665]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-19": {
+    "pdf_page": 24,
+    "bbox": [334, 527, 478, 665]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-20": {
+    "pdf_page": 25,
+    "bbox": [71, 120, 309, 284]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-21": {
+    "pdf_page": 25,
+    "bbox": [314, 154, 496, 462]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-22": {
+    "pdf_page": 26,
+    "bbox": [56, 202, 479, 467],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-23": {
+    "pdf_page": 26,
+    "bbox": [56, 478, 479, 665],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-24": {
+    "pdf_page": 27,
+    "bbox": [219, 42, 484, 248],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-25": {
+    "pdf_page": 27,
+    "bbox": [58, 476, 256, 655],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-26": {
+    "pdf_page": 27,
+    "bbox": [265, 476, 484, 655],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-27": {
+    "pdf_page": 28,
+    "bbox": [67, 255, 461, 587]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-28": {
+    "pdf_page": 29,
+    "bbox": [92, 293, 443, 490]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-29": {
+    "pdf_page": 29,
+    "bbox": [123, 503, 257, 699]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-30": {
+    "pdf_page": 29,
+    "bbox": [277, 503, 412, 699]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-31": {
+    "pdf_page": 30,
+    "bbox": [340, 74, 476, 262]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-32": {
+    "pdf_page": 30,
+    "bbox": [348, 281, 466, 465]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-33": {
+    "pdf_page": 30,
+    "bbox": [85, 550, 253, 702]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-34": {
+    "pdf_page": 30,
+    "bbox": [279, 544, 447, 702]
+  },
+  "H10-mi_thuat_thiet_ke_do_hoa-b02-35": {
+    "pdf_page": 31,
+    "bbox": [346, 281, 485, 465],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên nền xanh của hộp Em có biết"
+  }
+}
