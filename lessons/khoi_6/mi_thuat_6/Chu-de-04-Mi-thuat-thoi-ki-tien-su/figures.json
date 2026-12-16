@@ -1,0 +1,128 @@
+{
+  "H6-mi_thuat-b07-01": {
+    "pdf_page": 32,
+    "bbox": [54, 318, 273, 484],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang bao quanh phần dưới hình và chú thích"
+  },
+  "H6-mi_thuat-b07-02": {
+    "pdf_page": 32,
+    "bbox": [289, 318, 489, 484],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang bao quanh phần dưới hình và chú thích"
+  },
+  "H6-mi_thuat-b07-03": {
+    "pdf_page": 32,
+    "bbox": [301, 496, 498, 690],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc toàn trang bao quanh tượng đá và chú thích"
+  },
+  "H6-mi_thuat-b07-04": {
+    "pdf_page": 33,
+    "bbox": [44, 58, 275, 277],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền vàng cam chuyển sắc toàn trang ở nửa trên trang in bao quanh hình"
+  },
+  "H6-mi_thuat-b07-05": {
+    "pdf_page": 33,
+    "bbox": [291, 75, 504, 277],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền vàng cam chuyển sắc toàn trang ở nửa trên trang in bao quanh tượng"
+  },
+  "H6-mi_thuat-b07-06": {
+    "pdf_page": 33,
+    "bbox": [64, 308, 470, 520],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang ở nửa dưới trang in bao quanh hình và chú thích"
+  },
+  "H6-mi_thuat-b07-07": {
+    "pdf_page": 34,
+    "bbox": [57, 166, 179, 311]
+  },
+  "H6-mi_thuat-b07-08": {
+    "pdf_page": 34,
+    "bbox": [214, 184, 355, 311]
+  },
+  "H6-mi_thuat-b07-09": {
+    "pdf_page": 34,
+    "bbox": [378, 155, 477, 300]
+  },
+  "H6-mi_thuat-b07-10": {
+    "pdf_page": 34,
+    "bbox": [58, 325, 193, 475],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang ở nửa dưới trang in bao quanh hình bước 4 và chú thích"
+  },
+  "H6-mi_thuat-b07-11": {
+    "pdf_page": 34,
+    "bbox": [58, 491, 180, 698],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang bao quanh hình bước 5 và chú thích"
+  },
+  "H6-mi_thuat-b07-12": {
+    "pdf_page": 34,
+    "bbox": [240, 326, 465, 687],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh ngọc chuyển sắc toàn trang bao quanh hình bước 6 và chú thích"
+  },
+  "H6-mi_thuat-b07-13": {
+    "pdf_page": 35,
+    "bbox": [118, 169, 420, 414]
+  },
+  "H6-mi_thuat-b07-14": {
+    "pdf_page": 35,
+    "bbox": [93, 452, 432, 678]
+  },
+  "H6-mi_thuat-b07-15": {
+    "pdf_page": 36,
+    "bbox": [91, 246, 441, 561]
+  },
+  "H6-mi_thuat-b08-01": {
+    "pdf_page": 37,
+    "bbox": [52, 256, 260, 368]
+  },
+  "H6-mi_thuat-b08-02": {
+    "pdf_page": 37,
+    "bbox": [311, 240, 466, 422]
+  },
+  "H6-mi_thuat-b08-03": {
+    "pdf_page": 37,
+    "bbox": [80, 406, 188, 582]
+  },
+  "H6-mi_thuat-b08-04": {
+    "pdf_page": 37,
+    "bbox": [297, 467, 471, 582]
+  },
+  "H6-mi_thuat-b08-05": {
+    "pdf_page": 38,
+    "bbox": [57, 108, 196, 241]
+  },
+  "H6-mi_thuat-b08-06": {
+    "pdf_page": 38,
+    "bbox": [206, 108, 344, 252]
+  },
+  "H6-mi_thuat-b08-07": {
+    "pdf_page": 38,
+    "bbox": [57, 262, 196, 441]
+  },
+  "H6-mi_thuat-b08-08": {
+    "pdf_page": 38,
+    "bbox": [206, 262, 344, 431]
+  },
+  "H6-mi_thuat-b08-09": {
+    "pdf_page": 38,
+    "bbox": [355, 108, 492, 441]
+  },
+  "H6-mi_thuat-b08-10": {
+    "pdf_page": 38,
+    "bbox": [80, 520, 256, 705]
+  },
+  "H6-mi_thuat-b08-11": {
+    "pdf_page": 39,
+    "bbox": [64, 262, 448, 524]
+  },
+  "H6-mi_thuat-b08-12": {
+    "pdf_page": 39,
+    "bbox": [54, 538, 504, 704]
+  }
+}

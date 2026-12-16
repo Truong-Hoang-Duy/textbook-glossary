@@ -1,0 +1,72 @@
+{
+  "H7-mi_thuat-b07-01": {
+    "pdf_page": 30,
+    "bbox": [62, 405, 450, 643]
+  },
+  "H7-mi_thuat-b07-02": {
+    "pdf_page": 31,
+    "bbox": [48, 55, 327, 260]
+  },
+  "H7-mi_thuat-b07-03": {
+    "pdf_page": 31,
+    "bbox": [59, 270, 478, 631]
+  },
+  "H7-mi_thuat-b07-04": {
+    "pdf_page": 32,
+    "bbox": [298, 56, 476, 206]
+  },
+  "H7-mi_thuat-b07-05": {
+    "pdf_page": 32,
+    "bbox": [45, 214, 488, 559]
+  },
+  "H7-mi_thuat-b07-06": {
+    "pdf_page": 33,
+    "bbox": [68, 324, 466, 696]
+  },
+  "H7-mi_thuat-b08-01": {
+    "pdf_page": 34,
+    "bbox": [80, 342, 476, 703]
+  },
+  "H7-mi_thuat-b08-02": {
+    "pdf_page": 35,
+    "bbox": [98, 115, 462, 696],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn bộ trang 35 phủ nền màu xanh lam nhạt vượt ngưỡng độ bão hoà"
+  },
+  "H7-mi_thuat-b08-03": {
+    "pdf_page": 36,
+    "bbox": [224, 56, 484, 246],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn bộ trang 36 phủ nền màu xanh lam nhạt vượt ngưỡng độ bão hoà"
+  },
+  "H7-mi_thuat-b08-04": {
+    "pdf_page": 36,
+    "bbox": [53, 256, 189, 442],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn bộ trang 36 phủ nền màu xanh lam nhạt vượt ngưỡng độ bão hoà"
+  },
+  "H7-mi_thuat-b08-05": {
+    "pdf_page": 36,
+    "bbox": [206, 256, 484, 636],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn bộ trang 36 phủ nền màu xanh lam nhạt vượt ngưỡng độ bão hoà"
+  },
+  "H7-mi_thuat-b08-06": {
+    "pdf_page": 37,
+    "bbox": [70, 236, 249, 400],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên dải nền trang trí xanh lam nhạt tràn ngang trang 37"
+  },
+  "H7-mi_thuat-b08-07": {
+    "pdf_page": 37,
+    "bbox": [280, 236, 478, 400],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên dải nền trang trí xanh lam nhạt tràn ngang trang 37"
+  },
+  "H7-mi_thuat-b08-08": {
+    "pdf_page": 37,
+    "bbox": [140, 409, 398, 616],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình nằm trên dải nền trang trí xanh lam nhạt tràn ngang trang 37"
+  }
+}

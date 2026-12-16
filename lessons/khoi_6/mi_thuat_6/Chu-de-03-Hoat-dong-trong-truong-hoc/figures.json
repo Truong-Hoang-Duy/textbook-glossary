@@ -1,0 +1,100 @@
+{
+  "H6-mi_thuat-b05-01": {
+    "pdf_page": 23,
+    "bbox": [62, 332, 455, 613]
+  },
+  "H6-mi_thuat-b05-02": {
+    "pdf_page": 24,
+    "bbox": [115, 71, 438, 304]
+  },
+  "H6-mi_thuat-b05-03": {
+    "pdf_page": 24,
+    "bbox": [105, 380, 452, 612]
+  },
+  "H6-mi_thuat-b05-04": {
+    "pdf_page": 25,
+    "bbox": [52, 139, 192, 253]
+  },
+  "H6-mi_thuat-b05-05": {
+    "pdf_page": 25,
+    "bbox": [199, 139, 340, 253]
+  },
+  "H6-mi_thuat-b05-06": {
+    "pdf_page": 25,
+    "bbox": [347, 139, 488, 253]
+  },
+  "H6-mi_thuat-b05-07": {
+    "pdf_page": 25,
+    "bbox": [100, 274, 259, 413]
+  },
+  "H6-mi_thuat-b05-08": {
+    "pdf_page": 25,
+    "bbox": [271, 274, 435, 413]
+  },
+  "H6-mi_thuat-b05-09": {
+    "pdf_page": 25,
+    "bbox": [121, 431, 402, 646],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền xanh lam chuyển sắc toàn trang ở nửa dưới trang in bao quanh hình bước 6 và chú thích"
+  },
+  "H6-mi_thuat-b05-10": {
+    "pdf_page": 26,
+    "bbox": [66, 168, 269, 328]
+  },
+  "H6-mi_thuat-b05-11": {
+    "pdf_page": 26,
+    "bbox": [281, 168, 481, 328]
+  },
+  "H6-mi_thuat-b05-12": {
+    "pdf_page": 26,
+    "bbox": [100, 359, 442, 648]
+  },
+  "H6-mi_thuat-b05-13": {
+    "pdf_page": 27,
+    "bbox": [103, 225, 439, 418]
+  },
+  "H6-mi_thuat-b05-14": {
+    "pdf_page": 27,
+    "bbox": [67, 439, 444, 722]
+  },
+  "H6-mi_thuat-b06-01": {
+    "pdf_page": 28,
+    "bbox": [80, 294, 207, 526]
+  },
+  "H6-mi_thuat-b06-02": {
+    "pdf_page": 28,
+    "bbox": [260, 312, 494, 703]
+  },
+  "H6-mi_thuat-b06-03": {
+    "pdf_page": 29,
+    "bbox": [50, 147, 196, 279]
+  },
+  "H6-mi_thuat-b06-04": {
+    "pdf_page": 29,
+    "bbox": [204, 147, 338, 279]
+  },
+  "H6-mi_thuat-b06-05": {
+    "pdf_page": 29,
+    "bbox": [345, 147, 484, 279]
+  },
+  "H6-mi_thuat-b06-06": {
+    "pdf_page": 29,
+    "bbox": [76, 302, 458, 582]
+  },
+  "H6-mi_thuat-b06-07": {
+    "pdf_page": 30,
+    "bbox": [101, 169, 432, 395]
+  },
+  "H6-mi_thuat-b06-08": {
+    "pdf_page": 30,
+    "bbox": [103, 414, 430, 637]
+  },
+  "H6-mi_thuat-b06-09": {
+    "pdf_page": 31,
+    "bbox": [87, 269, 442, 425]
+  },
+  "H6-mi_thuat-b06-10": {
+    "pdf_page": 31,
+    "bbox": [130, 437, 418, 711]
+  }
+}

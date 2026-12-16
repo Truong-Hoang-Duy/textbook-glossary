@@ -1,0 +1,458 @@
+{
+  "unit": "mi_thuat_9",
+  "subject": "mi_thuat",
+  "subject_name": "Mĩ thuật",
+  "grade": 9,
+  "files": [
+    {
+      "file": "SGK Mi thuat 9 - KNTT.pdf",
+      "volume": null,
+      "page_count": 75,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Cuộc sống muôn màu",
+      "dir": "Chu-de-01-Cuoc-song-muon-mau",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Vẻ đẹp cuộc sống trong tác phẩm mĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Ve-dep-cuoc-song-trong-tac-pham-mi-thuat.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            7,
+            10
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Thiết kế phụ kiện thời trang",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Thiet-ke-phu-kien-thoi-trang.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            11,
+            14
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd02",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Nghệ thuật đương đại thế giới",
+      "dir": "Chu-de-02-Nghe-thuat-duong-dai-the-gioi",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Một số trào lưu của nghệ thuật đương đại thế giới",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Mot-so-trao-luu-cua-nghe-thuat-duong-dai-the-gioi.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            15,
+            18
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Thiết kế giá đỡ thiết bị công nghệ",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Thiet-ke-gia-do-thiet-bi-cong-nghe.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            19,
+            22
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd03",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Thiết kế mĩ thuật sách",
+      "dir": "Chu-de-03-Thiet-ke-mi-thuat-sach",
+      "children": [
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Thiết kế bìa sách",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Thiet-ke-bia-sach.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            23,
+            26
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Tranh minh hoạ",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Tranh-minh-hoa.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            27,
+            30
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd04",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Cảm hứng trong sáng tạo mĩ thuật",
+      "dir": "Chu-de-04-Cam-hung-trong-sang-tao-mi-thuat",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Cảm hứng trong sáng tạo hội hoạ",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Cam-hung-trong-sang-tao-hoi-hoa.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            31,
+            34
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Thiết kế hình ảnh nhận diện thương hiệu",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Thiet-ke-hinh-anh-nhan-dien-thuong-hieu.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            35,
+            38
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "kt-hk1",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Kiểm tra, trưng bày sản phẩm cuối học kì I",
+      "lesson_type": "on_tap",
+      "file": "Kiem-tra-trung-bay-san-pham-cuoi-hoc-ki-I.md",
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        39,
+        39
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Vẻ đẹp của nguyên mẫu trong thực hành, sáng tạo",
+      "dir": "Chu-de-05-Ve-dep-cua-nguyen-mau-trong-thuc-hanh-sang-tao",
+      "children": [
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Tỉ lệ và hình khối của đồ vật",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Ti-le-va-hinh-khoi-cua-do-vat.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            40,
+            43
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Nguyên mẫu trong tác phẩm điêu khắc",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Nguyen-mau-trong-tac-pham-dieu-khac.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            44,
+            47
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd06",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Nghệ thuật múa rối",
+      "dir": "Chu-de-06-Nghe-thuat-mua-roi",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Vẻ đẹp tạo hình con rối",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Ve-dep-tao-hinh-con-roi.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            48,
+            51
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Tạo hình nhân vật múa rối nước",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Tao-hinh-nhan-vat-mua-roi-nuoc.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            52,
+            55
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd07",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Mĩ thuật đương đại Việt Nam",
+      "dir": "Chu-de-07-Mi-thuat-duong-dai-Viet-Nam",
+      "children": [
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Khuynh hướng sáng tác mĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Khuynh-huong-sang-tac-mi-thuat.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            56,
+            59
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Thiết kế sản phẩm đồ gia dụng từ vật liệu đã qua sử dụng",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Thiet-ke-san-pham-do-gia-dung-tu-vat-lieu-da-qua.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            60,
+            63
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd08",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Hướng nghiệp",
+      "dir": "Chu-de-08-Huong-nghiep",
+      "children": [
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Ngành, nghề liên quan đến mĩ thuật ứng dụng",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Nganh-nghe-lien-quan-den-mi-thuat-ung-dung.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            64,
+            67
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Đặc trưng của ngành, nghề liên quan đến mĩ thuật ứng dụng",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Dac-trung-cua-nganh-nghe-lien-quan-den-mi-thuat.md",
+          "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+          "pdf_pages": [
+            68,
+            71
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "kt-cn",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Kiểm tra, trưng bày sản phẩm cuối năm",
+      "lesson_type": "on_tap",
+      "file": "Kiem-tra-trung-bay-san-pham-cuoi-nam.md",
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        72,
+        72
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 9 - KNTT.pdf",
+      "pdf_pages": [
+        73,
+        73
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục, PDF 7 = trang in 5 Bài 1 .. PDF 73 = trang in 71).",
+    "Trang in 71 (PDF 73) gồm cả Một số thuật ngữ dùng trong sách và Bảng phiên âm tên riêng nước ngoài trên cùng một trang."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

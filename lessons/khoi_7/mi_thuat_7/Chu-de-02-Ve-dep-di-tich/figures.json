@@ -1,0 +1,88 @@
+{
+  "H7-mi_thuat-b03-01": {
+    "pdf_page": 14,
+    "bbox": [52, 405, 263, 554]
+  },
+  "H7-mi_thuat-b03-02": {
+    "pdf_page": 14,
+    "bbox": [272, 405, 484, 554]
+  },
+  "H7-mi_thuat-b03-03": {
+    "pdf_page": 14,
+    "bbox": [52, 559, 255, 713]
+  },
+  "H7-mi_thuat-b03-04": {
+    "pdf_page": 14,
+    "bbox": [272, 559, 484, 684]
+  },
+  "H7-mi_thuat-b03-05": {
+    "pdf_page": 15,
+    "bbox": [44, 125, 500, 343]
+  },
+  "H7-mi_thuat-b03-06": {
+    "pdf_page": 15,
+    "bbox": [96, 410, 440, 655]
+  },
+  "H7-mi_thuat-b03-07": {
+    "pdf_page": 16,
+    "bbox": [53, 126, 276, 275]
+  },
+  "H7-mi_thuat-b03-08": {
+    "pdf_page": 16,
+    "bbox": [302, 126, 480, 265]
+  },
+  "H7-mi_thuat-b03-09": {
+    "pdf_page": 16,
+    "bbox": [53, 278, 196, 542]
+  },
+  "H7-mi_thuat-b03-10": {
+    "pdf_page": 16,
+    "bbox": [202, 278, 482, 485]
+  },
+  "H7-mi_thuat-b03-11": {
+    "pdf_page": 17,
+    "bbox": [0, 226, 518, 522],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Hình mô hình Khuê Văn Các tràn sát mép trái trang in (x=0)"
+  },
+  "H7-mi_thuat-b04-01": {
+    "pdf_page": 18,
+    "bbox": [50, 384, 486, 531]
+  },
+  "H7-mi_thuat-b04-02": {
+    "pdf_page": 18,
+    "bbox": [50, 540, 486, 701]
+  },
+  "H7-mi_thuat-b04-03": {
+    "pdf_page": 19,
+    "bbox": [52, 128, 281, 344]
+  },
+  "H7-mi_thuat-b04-04": {
+    "pdf_page": 19,
+    "bbox": [288, 128, 487, 344]
+  },
+  "H7-mi_thuat-b04-05": {
+    "pdf_page": 19,
+    "bbox": [70, 380, 476, 688]
+  },
+  "H7-mi_thuat-b04-06": {
+    "pdf_page": 20,
+    "bbox": [48, 120, 486, 468]
+  },
+  "H7-mi_thuat-b04-07": {
+    "pdf_page": 21,
+    "bbox": [57, 198, 298, 403]
+  },
+  "H7-mi_thuat-b04-08": {
+    "pdf_page": 21,
+    "bbox": [308, 198, 486, 403]
+  },
+  "H7-mi_thuat-b04-09": {
+    "pdf_page": 21,
+    "bbox": [57, 413, 257, 606]
+  },
+  "H7-mi_thuat-b04-10": {
+    "pdf_page": 21,
+    "bbox": [267, 413, 486, 606]
+  }
+}

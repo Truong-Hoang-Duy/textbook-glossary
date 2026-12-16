@@ -1,0 +1,72 @@
+{
+  "H6-mi_thuat-b15-01": {
+    "pdf_page": 63,
+    "bbox": [33, 344, 208, 529]
+  },
+  "H6-mi_thuat-b15-02": {
+    "pdf_page": 63,
+    "bbox": [213, 312, 488, 529]
+  },
+  "H6-mi_thuat-b15-03": {
+    "pdf_page": 63,
+    "bbox": [330, 543, 472, 688]
+  },
+  "H6-mi_thuat-b15-04": {
+    "pdf_page": 64,
+    "bbox": [56, 122, 508, 448],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chuỗi bước thực hành nằm trên dải nền màu xanh dương tràn ngang toàn trang; các cạnh khung nằm hoàn toàn trên phần nền trống, không cắt qua hình hay chữ."
+  },
+  "H6-mi_thuat-b15-05": {
+    "pdf_page": 64,
+    "bbox": [52, 543, 282, 698],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mép phải đế mô hình kim tự tháp (x≈285) và chữ đầu chú thích hình bên phải (x≈285) chồng lấn theo phương ngang nên cạnh phải khung chạm nhẹ."
+  },
+  "H6-mi_thuat-b15-06": {
+    "pdf_page": 64,
+    "bbox": [288, 514, 508, 698],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dòng 2 chú thích vươn sang trái tới x≈285 ngang mép phải đế mô hình bên cạnh nên cạnh trái khung chạm nhẹ phần góc đế hình bên trái."
+  },
+  "H6-mi_thuat-b15-07": {
+    "pdf_page": 65,
+    "bbox": [68, 254, 267, 570]
+  },
+  "H6-mi_thuat-b15-08": {
+    "pdf_page": 65,
+    "bbox": [277, 254, 460, 570]
+  },
+  "H6-mi_thuat-b16-01": {
+    "pdf_page": 66,
+    "bbox": [51, 277, 190, 448]
+  },
+  "H6-mi_thuat-b16-02": {
+    "pdf_page": 66,
+    "bbox": [219, 277, 331, 448]
+  },
+  "H6-mi_thuat-b16-03": {
+    "pdf_page": 66,
+    "bbox": [370, 278, 495, 448]
+  },
+  "H6-mi_thuat-b16-04": {
+    "pdf_page": 66,
+    "bbox": [317, 499, 518, 682]
+  },
+  "H6-mi_thuat-b16-05": {
+    "pdf_page": 67,
+    "bbox": [64, 124, 462, 658]
+  },
+  "H6-mi_thuat-b16-06": {
+    "pdf_page": 68,
+    "bbox": [114, 101, 417, 255]
+  },
+  "H6-mi_thuat-b16-07": {
+    "pdf_page": 68,
+    "bbox": [94, 550, 270, 706]
+  },
+  "H6-mi_thuat-b16-08": {
+    "pdf_page": 68,
+    "bbox": [327, 543, 438, 706]
+  }
+}

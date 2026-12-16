@@ -1,0 +1,62 @@
+{
+  "H6-mi_thuat-b13-01": {
+    "pdf_page": 56,
+    "bbox": [280, 290, 494, 452]
+  },
+  "H6-mi_thuat-b13-02": {
+    "pdf_page": 56,
+    "bbox": [64, 394, 256, 583]
+  },
+  "H6-mi_thuat-b13-03": {
+    "pdf_page": 56,
+    "bbox": [288, 462, 492, 631]
+  },
+  "H6-mi_thuat-b13-04": {
+    "pdf_page": 57,
+    "bbox": [144, 81, 486, 366]
+  },
+  "H6-mi_thuat-b13-05": {
+    "pdf_page": 57,
+    "bbox": [46, 371, 486, 546]
+  },
+  "H6-mi_thuat-b13-06": {
+    "pdf_page": 58,
+    "bbox": [42, 146, 498, 682],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang in 57 (PDF 58) có nền xanh dương phủ kín toàn trang; các cạnh khung nằm trên phần nền trống, không cắt qua hình hay chữ."
+  },
+  "H6-mi_thuat-b13-07": {
+    "pdf_page": 59,
+    "bbox": [52, 110, 179, 271]
+  },
+  "H6-mi_thuat-b13-08": {
+    "pdf_page": 59,
+    "bbox": [184, 124, 330, 271]
+  },
+  "H6-mi_thuat-b13-09": {
+    "pdf_page": 59,
+    "bbox": [338, 124, 493, 271]
+  },
+  "H6-mi_thuat-b13-10": {
+    "pdf_page": 59,
+    "bbox": [162, 416, 498, 697],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Mô hình 3D đặt lồng chữ L cạnh đoạn văn bên trái nên cạnh trái khung chữ nhật chạm nhẹ phần cuối dòng chữ bên cạnh."
+  },
+  "H6-mi_thuat-b14-01": {
+    "pdf_page": 60,
+    "bbox": [69, 260, 475, 666]
+  },
+  "H6-mi_thuat-b14-02": {
+    "pdf_page": 61,
+    "bbox": [98, 157, 417, 670]
+  },
+  "H6-mi_thuat-b14-03": {
+    "pdf_page": 62,
+    "bbox": [66, 292, 263, 570]
+  },
+  "H6-mi_thuat-b14-04": {
+    "pdf_page": 62,
+    "bbox": [280, 391, 490, 570]
+  }
+}

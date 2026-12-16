@@ -1,0 +1,66 @@
+{
+  "H6-mi_thuat-b09-01": {
+    "pdf_page": 40,
+    "bbox": [54, 371, 488, 660]
+  },
+  "H6-mi_thuat-b09-02": {
+    "pdf_page": 41,
+    "bbox": [80, 118, 267, 281]
+  },
+  "H6-mi_thuat-b09-03": {
+    "pdf_page": 41,
+    "bbox": [283, 118, 471, 270]
+  },
+  "H6-mi_thuat-b09-04": {
+    "pdf_page": 41,
+    "bbox": [93, 292, 433, 565]
+  },
+  "H6-mi_thuat-b09-05": {
+    "pdf_page": 42,
+    "bbox": [137, 213, 416, 588]
+  },
+  "H6-mi_thuat-b10-01": {
+    "pdf_page": 43,
+    "bbox": [49, 319, 206, 669]
+  },
+  "H6-mi_thuat-b10-02": {
+    "pdf_page": 43,
+    "bbox": [216, 319, 486, 533]
+  },
+  "H6-mi_thuat-b10-03": {
+    "pdf_page": 44,
+    "bbox": [87, 129, 232, 328]
+  },
+  "H6-mi_thuat-b10-04": {
+    "pdf_page": 44,
+    "bbox": [299, 132, 450, 319]
+  },
+  "H6-mi_thuat-b10-05": {
+    "pdf_page": 44,
+    "bbox": [83, 342, 244, 480]
+  },
+  "H6-mi_thuat-b10-06": {
+    "pdf_page": 44,
+    "bbox": [293, 342, 452, 480]
+  },
+  "H6-mi_thuat-b10-07": {
+    "pdf_page": 44,
+    "bbox": [61, 506, 238, 696]
+  },
+  "H6-mi_thuat-b10-08": {
+    "pdf_page": 44,
+    "bbox": [273, 502, 482, 685]
+  },
+  "H6-mi_thuat-b10-09": {
+    "pdf_page": 45,
+    "bbox": [50, 81, 460, 556],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền sóng màu xanh nhạt chạy ngang toàn trang cắt qua cạnh khung hình"
+  },
+  "H6-mi_thuat-b10-10": {
+    "pdf_page": 46,
+    "bbox": [36, 191, 513, 580],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền sóng màu xanh nhạt chạy ngang toàn trang cắt qua cạnh khung hình"
+  }
+}

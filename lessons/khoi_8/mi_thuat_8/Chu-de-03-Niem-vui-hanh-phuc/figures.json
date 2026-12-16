@@ -1,0 +1,66 @@
+{
+  "H8-mi_thuat-b05-01": {
+    "pdf_page": 23,
+    "bbox": [78, 454, 474, 689]
+  },
+  "H8-mi_thuat-b05-02": {
+    "pdf_page": 24,
+    "bbox": [243, 40, 491, 290]
+  },
+  "H8-mi_thuat-b05-03": {
+    "pdf_page": 24,
+    "bbox": [50, 299, 489, 670]
+  },
+  "H8-mi_thuat-b05-04": {
+    "pdf_page": 25,
+    "bbox": [48, 144, 491, 520]
+  },
+  "H8-mi_thuat-b05-05": {
+    "pdf_page": 26,
+    "bbox": [81, 178, 234, 421],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải cắt qua logo chìm KNTT nằm trên dải nền xanh nhạt sát mép phải hình 1"
+  },
+  "H8-mi_thuat-b05-06": {
+    "pdf_page": 26,
+    "bbox": [278, 178, 442, 421]
+  },
+  "H8-mi_thuat-b05-07": {
+    "pdf_page": 26,
+    "bbox": [147, 436, 410, 639],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên cắt qua dòng chữ chìm 'KẾT NỐI TRI THỨC' phủ sát mép trên hình 3 trên nền xanh nhạt"
+  },
+  "H8-mi_thuat-b06-01": {
+    "pdf_page": 27,
+    "bbox": [77, 349, 267, 487]
+  },
+  "H8-mi_thuat-b06-02": {
+    "pdf_page": 27,
+    "bbox": [77, 496, 267, 631]
+  },
+  "H8-mi_thuat-b06-03": {
+    "pdf_page": 27,
+    "bbox": [279, 349, 470, 631]
+  },
+  "H8-mi_thuat-b06-04": {
+    "pdf_page": 28,
+    "bbox": [52, 97, 502, 703]
+  },
+  "H8-mi_thuat-b06-05": {
+    "pdf_page": 29,
+    "bbox": [48, 73, 491, 527]
+  },
+  "H8-mi_thuat-b06-06": {
+    "pdf_page": 30,
+    "bbox": [54, 185, 253, 399]
+  },
+  "H8-mi_thuat-b06-07": {
+    "pdf_page": 30,
+    "bbox": [57, 408, 247, 609]
+  },
+  "H8-mi_thuat-b06-08": {
+    "pdf_page": 30,
+    "bbox": [271, 204, 494, 571]
+  }
+}

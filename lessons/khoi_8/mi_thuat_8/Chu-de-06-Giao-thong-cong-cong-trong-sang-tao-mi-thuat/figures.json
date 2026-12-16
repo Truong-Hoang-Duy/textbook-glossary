@@ -1,0 +1,56 @@
+{
+  "H8-mi_thuat-b11-01": {
+    "pdf_page": 48,
+    "bbox": [64, 441, 278, 513]
+  },
+  "H8-mi_thuat-b11-02": {
+    "pdf_page": 48,
+    "bbox": [284, 424, 443, 537]
+  },
+  "H8-mi_thuat-b11-03": {
+    "pdf_page": 48,
+    "bbox": [70, 527, 255, 613]
+  },
+  "H8-mi_thuat-b11-04": {
+    "pdf_page": 48,
+    "bbox": [288, 549, 422, 613]
+  },
+  "H8-mi_thuat-b11-05": {
+    "pdf_page": 49,
+    "bbox": [48, 145, 504, 675]
+  },
+  "H8-mi_thuat-b11-06": {
+    "pdf_page": 50,
+    "bbox": [48, 106, 492, 485]
+  },
+  "H8-mi_thuat-b11-07": {
+    "pdf_page": 51,
+    "bbox": [25, 204, 501, 637],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Biểu tượng trang trí mục Vận dụng ở góc dưới bên trái nằm ngang tầm chú thích hình 3 nên không thể tách rời bằng khung chữ nhật"
+  },
+  "H8-mi_thuat-b12-01": {
+    "pdf_page": 52,
+    "bbox": [58, 452, 298, 669]
+  },
+  "H8-mi_thuat-b12-02": {
+    "pdf_page": 52,
+    "bbox": [315, 337, 490, 669]
+  },
+  "H8-mi_thuat-b12-03": {
+    "pdf_page": 53,
+    "bbox": [48, 145, 498, 682]
+  },
+  "H8-mi_thuat-b12-04": {
+    "pdf_page": 54,
+    "bbox": [36, 94, 488, 485]
+  },
+  "H8-mi_thuat-b12-05": {
+    "pdf_page": 55,
+    "bbox": [273, 122, 488, 326]
+  },
+  "H8-mi_thuat-b12-06": {
+    "pdf_page": 55,
+    "bbox": [98, 337, 434, 625]
+  }
+}

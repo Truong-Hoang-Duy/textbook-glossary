@@ -1,0 +1,54 @@
+{
+  "H9-mi_thuat-b07-01": {
+    "pdf_page": 31,
+    "bbox": [66, 470, 300, 629]
+  },
+  "H9-mi_thuat-b07-02": {
+    "pdf_page": 31,
+    "bbox": [308, 373, 495, 629]
+  },
+  "H9-mi_thuat-b07-03": {
+    "pdf_page": 32,
+    "bbox": [241, 54, 486, 304]
+  },
+  "H9-mi_thuat-b07-04": {
+    "pdf_page": 32,
+    "bbox": [102, 312, 486, 603]
+  },
+  "H9-mi_thuat-b07-05": {
+    "pdf_page": 33,
+    "bbox": [43, 124, 490, 551]
+  },
+  "H9-mi_thuat-b07-06": {
+    "pdf_page": 34,
+    "bbox": [54, 182, 265, 355]
+  },
+  "H9-mi_thuat-b07-07": {
+    "pdf_page": 34,
+    "bbox": [54, 381, 265, 576]
+  },
+  "H9-mi_thuat-b07-08": {
+    "pdf_page": 34,
+    "bbox": [273, 204, 493, 548]
+  },
+  "H9-mi_thuat-b08-01": {
+    "pdf_page": 35,
+    "bbox": [61, 395, 486, 669]
+  },
+  "H9-mi_thuat-b08-02": {
+    "pdf_page": 36,
+    "bbox": [54, 84, 486, 344]
+  },
+  "H9-mi_thuat-b08-03": {
+    "pdf_page": 36,
+    "bbox": [54, 351, 486, 627]
+  },
+  "H9-mi_thuat-b08-04": {
+    "pdf_page": 37,
+    "bbox": [54, 115, 486, 524]
+  },
+  "H9-mi_thuat-b08-05": {
+    "pdf_page": 38,
+    "bbox": [54, 197, 486, 623]
+  }
+}

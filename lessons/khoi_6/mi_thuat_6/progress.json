@@ -1,0 +1,426 @@
+{
+  "unit": "mi_thuat_6",
+  "subject": "mi_thuat",
+  "subject_name": "Mĩ thuật",
+  "grade": 6,
+  "files": [
+    {
+      "file": "SGK Mi thuat 6 - KNTT.pdf",
+      "volume": null,
+      "page_count": 71,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Xây dựng ý tưởng trong sáng tác mĩ thuật",
+      "dir": "Chu-de-01-Xay-dung-y-tuong-trong-sang-tac-mi-thuat",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Một số thể loại mĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Mot-so-the-loai-mi-thuat.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            6,
+            9
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Xây dựng ý tưởng trong sáng tác theo chủ đề",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Xay-dung-y-tuong-trong-sang-tac-theo-chu-de.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            10,
+            12
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd02",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Ngôi nhà yêu thương",
+      "dir": "Chu-de-02-Ngoi-nha-yeu-thuong",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Tạo hình ngôi nhà",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Tao-hinh-ngoi-nha.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            13,
+            18
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Thiết kế quà lưu niệm",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Thiet-ke-qua-luu-niem.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            19,
+            22
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd03",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Hoạt động trong trường học",
+      "dir": "Chu-de-03-Hoat-dong-trong-truong-hoc",
+      "children": [
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Tạo hình hoạt động trong nhà trường",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Tao-hinh-hoat-dong-trong-nha-truong.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            23,
+            27
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Thiết kế đồ chơi",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Thiet-ke-do-choi.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            28,
+            31
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd04",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Mĩ thuật thời kì tiền sử",
+      "dir": "Chu-de-04-Mi-thuat-thoi-ki-tien-su",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Mĩ thuật thế giới thời kì tiền sử",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Mi-thuat-the-gioi-thoi-ki-tien-su.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            32,
+            36
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Mĩ thuật Việt Nam thời kì tiền sử",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Mi-thuat-Viet-Nam-thoi-ki-tien-su.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            37,
+            39
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd05",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Trò chơi dân gian",
+      "dir": "Chu-de-05-Tro-choi-dan-gian",
+      "children": [
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Sáng tạo mĩ thuật với trò chơi dân gian",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Sang-tao-mi-thuat-voi-tro-choi-dan-gian.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            40,
+            42
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Thiết kế thiệp chúc mừng",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Thiet-ke-thiep-chuc-mung.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            43,
+            46
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd06",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Sắc màu lễ hội",
+      "dir": "Chu-de-06-Sac-mau-le-hoi",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Hoà sắc trong tranh chủ đề lễ hội",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Hoa-sac-trong-tranh-chu-de-le-hoi.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            47,
+            51
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Màu sắc lễ hội trong thiết kế lịch treo tường",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Mau-sac-le-hoi-trong-thiet-ke-lich-treo-tuong.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            52,
+            55
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd07",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Cuộc sống thường ngày",
+      "dir": "Chu-de-07-Cuoc-song-thuong-ngay",
+      "children": [
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Sáng tạo mĩ thuật với hình ảnh trong cuộc sống",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-Sang-tao-mi-thuat-voi-hinh-anh-trong-cuoc-song.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            56,
+            59
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Thiết kế thời gian biểu",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Thiet-ke-thoi-gian-bieu.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            60,
+            62
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd08",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Mĩ thuật thời kì cổ đại",
+      "dir": "Chu-de-08-Mi-thuat-thoi-ki-co-dai",
+      "children": [
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Mĩ thuật thế giới thời kì cổ đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Mi-thuat-the-gioi-thoi-ki-co-dai.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            63,
+            65
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Mĩ thuật Việt Nam thời kì cổ đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Mi-thuat-Viet-Nam-thoi-ki-co-dai.md",
+          "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+          "pdf_pages": [
+            66,
+            68
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 6 - KNTT.pdf",
+      "pdf_pages": [
+        69,
+        69
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục, PDF 6 = trang in 5 Bài 1 .. PDF 69 = trang in 68).",
+    "Trang in 68 (PDF 69) gồm cả Một số thuật ngữ dùng trong sách và Bảng phiên âm tên riêng nước ngoài trên cùng một trang."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

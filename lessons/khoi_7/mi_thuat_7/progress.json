@@ -1,0 +1,458 @@
+{
+  "unit": "mi_thuat_7",
+  "subject": "mi_thuat",
+  "subject_name": "Mĩ thuật",
+  "grade": 7,
+  "files": [
+    {
+      "file": "SGK Mi thuat 7 - KNTT.pdf",
+      "volume": null,
+      "page_count": 74,
+      "printed_offset": 1
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        3,
+        3
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "cd01",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 1",
+      "number": 1,
+      "title": "Mĩ thuật thế giới thời kì trung đại",
+      "dir": "Chu-de-01-Mi-thuat-the-gioi-thoi-ki-trung-dai",
+      "children": [
+        {
+          "id": "b01",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 1",
+          "number": 1,
+          "title": "Mĩ thuật tạo hình thời kì trung đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B01-Mi-thuat-tao-hinh-thoi-ki-trung-dai.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            6,
+            9
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b02",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 2",
+          "number": 2,
+          "title": "Mĩ thuật ứng dụng thời kì trung đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B02-Mi-thuat-ung-dung-thoi-ki-trung-dai.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            10,
+            13
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd02",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 2",
+      "number": 2,
+      "title": "Vẻ đẹp di tích",
+      "dir": "Chu-de-02-Ve-dep-di-tich",
+      "children": [
+        {
+          "id": "b03",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 3",
+          "number": 3,
+          "title": "Hình ảnh di tích trong sáng tạo mĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B03-Hinh-anh-di-tich-trong-sang-tao-mi-thuat.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            14,
+            17
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b04",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 4",
+          "number": 4,
+          "title": "Hình ảnh di tích trong thiết kế tem bưu chính",
+          "lesson_type": "ly_thuyet",
+          "file": "B04-Hinh-anh-di-tich-trong-thiet-ke-tem-buu-chinh.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            18,
+            21
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd03",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 3",
+      "number": 3,
+      "title": "Yếu tố dân tộc trong mĩ thuật",
+      "dir": "Chu-de-03-Yeu-to-dan-toc-trong-mi-thuat",
+      "children": [
+        {
+          "id": "b05",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 5",
+          "number": 5,
+          "title": "Yếu tố dân tộc trong tranh của một số hoạ sĩ",
+          "lesson_type": "ly_thuyet",
+          "file": "B05-Yeu-to-dan-toc-trong-tranh-cua-mot-so-hoa-si.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            22,
+            25
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b06",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 6",
+          "number": 6,
+          "title": "Thiết kế logo",
+          "lesson_type": "ly_thuyet",
+          "file": "B06-Thiet-ke-logo.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            26,
+            29
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd04",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 4",
+      "number": 4,
+      "title": "Vẻ đẹp trong tác phẩm hội hoạ",
+      "dir": "Chu-de-04-Ve-dep-trong-tac-pham-hoi-hoa",
+      "children": [
+        {
+          "id": "b07",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 7",
+          "number": 7,
+          "title": "Không gian trong tác phẩm hội hoạ thế giới thời kì trung đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B07-Khong-gian-trong-tac-pham-hoi-hoa-the-gioi-thoi-ki.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            30,
+            33
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b08",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 8",
+          "number": 8,
+          "title": "Tranh tĩnh vật",
+          "lesson_type": "ly_thuyet",
+          "file": "B08-Tranh-tinh-vat.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            34,
+            37
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "kt-hk1",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Kiểm tra, trưng bày cuối học kì I",
+      "lesson_type": "on_tap",
+      "file": "Kiem-tra-trung-bay-cuoi-hoc-ki-I.md",
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        38,
+        38
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "cd05",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 5",
+      "number": 5,
+      "title": "Hiện thực cuộc sống trong sáng tạo mĩ thuật",
+      "dir": "Chu-de-05-Hien-thuc-cuoc-song-trong-sang-tao-mi-thuat",
+      "children": [
+        {
+          "id": "b09",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 9",
+          "number": 9,
+          "title": "Tìm hiểu nguồn sáng trong tranh",
+          "lesson_type": "ly_thuyet",
+          "file": "B09-Tim-hieu-nguon-sang-trong-tranh.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            39,
+            42
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b10",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 10",
+          "number": 10,
+          "title": "Thiết kế tạo mẫu trang phục",
+          "lesson_type": "ly_thuyet",
+          "file": "B10-Thiet-ke-tao-mau-trang-phuc.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            43,
+            46
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd06",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 6",
+      "number": 6,
+      "title": "Tạo hình ngôi nhà trong sáng tạo mĩ thuật",
+      "dir": "Chu-de-06-Tao-hinh-ngoi-nha-trong-sang-tao-mi-thuat",
+      "children": [
+        {
+          "id": "b11",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 11",
+          "number": 11,
+          "title": "Tạo hình ngôi nhà từ vật liệu sẵn có",
+          "lesson_type": "ly_thuyet",
+          "file": "B11-Tao-hinh-ngoi-nha-tu-vat-lieu-san-co.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            47,
+            50
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b12",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 12",
+          "number": 12,
+          "title": "Tranh cổ động",
+          "lesson_type": "ly_thuyet",
+          "file": "B12-Tranh-co-dong.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            51,
+            54
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd07",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 7",
+      "number": 7,
+      "title": "Sum họp gia đình",
+      "dir": "Chu-de-07-Sum-hop-gia-dinh",
+      "children": [
+        {
+          "id": "b13",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 13",
+          "number": 13,
+          "title": "Đề tài gia đình trong sáng tạo mĩ thuật",
+          "lesson_type": "ly_thuyet",
+          "file": "B13-De-tai-gia-dinh-trong-sang-tao-mi-thuat.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            55,
+            58
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b14",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 14",
+          "number": 14,
+          "title": "Thiết kế khung ảnh từ vật liệu sẵn có",
+          "lesson_type": "ly_thuyet",
+          "file": "B14-Thiet-ke-khung-anh-tu-vat-lieu-san-co.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            59,
+            62
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "cd08",
+      "role": "group",
+      "kind": "chu_de",
+      "label": "Chủ đề 8",
+      "number": 8,
+      "title": "Mĩ thuật Việt Nam thời kì trung đại",
+      "dir": "Chu-de-08-Mi-thuat-Viet-Nam-thoi-ki-trung-dai",
+      "children": [
+        {
+          "id": "b15",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 15",
+          "number": 15,
+          "title": "Di sản mĩ thuật Việt Nam thời kì trung đại",
+          "lesson_type": "ly_thuyet",
+          "file": "B15-Di-san-mi-thuat-Viet-Nam-thoi-ki-trung-dai.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            63,
+            66
+          ],
+          "status": "layer1"
+        },
+        {
+          "id": "b16",
+          "role": "lesson",
+          "kind": "bai",
+          "label": "Bài 16",
+          "number": 16,
+          "title": "Khai thác giá trị tạo hình truyền thống trong trang trí đồ vật",
+          "lesson_type": "ly_thuyet",
+          "file": "B16-Khai-thac-gia-tri-tao-hinh-truyen-thong-trong.md",
+          "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+          "pdf_pages": [
+            67,
+            70
+          ],
+          "status": "layer1"
+        }
+      ]
+    },
+    {
+      "id": "kt-cn",
+      "role": "lesson",
+      "kind": "on_tap",
+      "label": null,
+      "number": null,
+      "title": "Kiểm tra, trưng bày cuối năm",
+      "lesson_type": "on_tap",
+      "file": "Kiem-tra-trung-bay-cuoi-nam.md",
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        71,
+        71
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 7 - KNTT.pdf",
+      "pdf_pages": [
+        72,
+        72
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +1 thống nhất (PDF 5 = trang in 4 Mục lục, PDF 6 = trang in 5 Bài 1 .. PDF 72 = trang in 71).",
+    "Trang in 71 (PDF 72) gồm cả Một số thuật ngữ dùng trong sách và Bảng phiên âm tên riêng nước ngoài trên cùng một trang."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}
