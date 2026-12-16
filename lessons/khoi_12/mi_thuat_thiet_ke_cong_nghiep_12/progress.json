@@ -1,0 +1,113 @@
+{
+  "unit": "mi_thuat_thiet_ke_cong_nghiep_12",
+  "subject": "mi_thuat_thiet_ke_cong_nghiep",
+  "subject_name": "Mĩ thuật – Thiết kế công nghiệp",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "volume": null,
+      "page_count": 35,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Thiết kế sản phẩm tạo dáng công nghiệp",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Thiet-ke-san-pham-tao-dang-cong-nghiep.md",
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        17
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Thiết kế đồ dùng sinh hoạt bằng vật liệu sẵn có",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Thiet-ke-do-dung-sinh-hoat-bang-vat-lieu-san-co.md",
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        18,
+        32
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 12 Thiet ke cong nghiep - KNTT.pdf",
+      "pdf_pages": [
+        33,
+        33
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục, PDF 7 = trang in 5 Bài 1 .. PDF 33 = trang in 31)."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

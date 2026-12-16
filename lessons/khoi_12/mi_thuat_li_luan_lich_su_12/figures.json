@@ -1,0 +1,162 @@
+{
+  "H12-mi_thuat_li_luan_lich_su-b01-01": {
+    "pdf_page": 7,
+    "bbox": [73, 438, 465, 666]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-02": {
+    "pdf_page": 8,
+    "bbox": [88, 360, 466, 629]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-03": {
+    "pdf_page": 9,
+    "bbox": [85, 150, 434, 650]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-04": {
+    "pdf_page": 10,
+    "bbox": [252, 85, 488, 392]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-05": {
+    "pdf_page": 10,
+    "bbox": [54, 410, 488, 644]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-06": {
+    "pdf_page": 11,
+    "bbox": [52, 220, 484, 550]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-07": {
+    "pdf_page": 12,
+    "bbox": [112, 161, 436, 351]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-08": {
+    "pdf_page": 12,
+    "bbox": [112, 439, 436, 626]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-09": {
+    "pdf_page": 13,
+    "bbox": [80, 148, 485, 382]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-10": {
+    "pdf_page": 13,
+    "bbox": [221, 398, 485, 604]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-11": {
+    "pdf_page": 14,
+    "bbox": [200, 450, 488, 663]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b01-12": {
+    "pdf_page": 15,
+    "bbox": [67, 288, 485, 669]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-01": {
+    "pdf_page": 16,
+    "bbox": [218, 352, 488, 575]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-02": {
+    "pdf_page": 17,
+    "bbox": [91, 136, 440, 395],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền khung xanh nhạt chung bao quanh hai ảnh trên trang 17"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-03": {
+    "pdf_page": 17,
+    "bbox": [91, 408, 440, 653],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền khung xanh nhạt chung bao quanh hai ảnh trên trang 17"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-04": {
+    "pdf_page": 18,
+    "bbox": [56, 182, 486, 624]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-05": {
+    "pdf_page": 19,
+    "bbox": [49, 78, 507, 335]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-06": {
+    "pdf_page": 19,
+    "bbox": [54, 344, 483, 624]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-07": {
+    "pdf_page": 20,
+    "bbox": [195, 95, 538, 338],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát lề phải trang sách"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-08": {
+    "pdf_page": 20,
+    "bbox": [55, 365, 488, 666]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-09": {
+    "pdf_page": 21,
+    "bbox": [52, 154, 485, 569]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-10": {
+    "pdf_page": 22,
+    "bbox": [120, 208, 421, 408]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-11": {
+    "pdf_page": 22,
+    "bbox": [120, 427, 421, 665]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-12": {
+    "pdf_page": 23,
+    "bbox": [251, 126, 467, 289],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền khung xanh nhạt chung bao quanh ba hình minh hoạ trên trang 23"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-13": {
+    "pdf_page": 23,
+    "bbox": [251, 305, 467, 454],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền khung xanh nhạt chung bao quanh ba hình minh hoạ trên trang 23"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-14": {
+    "pdf_page": 23,
+    "bbox": [251, 478, 467, 667],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Nền khung xanh nhạt chung bao quanh ba hình minh hoạ trên trang 23"
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-15": {
+    "pdf_page": 24,
+    "bbox": [55, 158, 463, 332]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-16": {
+    "pdf_page": 24,
+    "bbox": [108, 404, 432, 655]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-17": {
+    "pdf_page": 25,
+    "bbox": [59, 178, 480, 678]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-18": {
+    "pdf_page": 26,
+    "bbox": [56, 158, 486, 617]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-19": {
+    "pdf_page": 27,
+    "bbox": [110, 250, 425, 510]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-20": {
+    "pdf_page": 28,
+    "bbox": [54, 137, 493, 631]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-21": {
+    "pdf_page": 29,
+    "bbox": [99, 124, 437, 298]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-22": {
+    "pdf_page": 29,
+    "bbox": [66, 326, 484, 629]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-23": {
+    "pdf_page": 30,
+    "bbox": [56, 95, 486, 620]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-24": {
+    "pdf_page": 31,
+    "bbox": [80, 406, 485, 653]
+  },
+  "H12-mi_thuat_li_luan_lich_su-b02-25": {
+    "pdf_page": 32,
+    "bbox": [57, 148, 486, 594]
+  }
+}

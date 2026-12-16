@@ -1,0 +1,301 @@
+{
+  "H12-mi_thuat_thoi_trang-b01-01": {
+    "pdf_page": 7,
+    "bbox": [72, 395, 262, 648],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trong khung nền màu tím nhạt chung cho hai ảnh (x=56–482, y=375–662), các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-02": {
+    "pdf_page": 7,
+    "bbox": [281, 395, 471, 648],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trong khung nền màu tím nhạt chung cho hai ảnh (x=56–482, y=375–662), các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-03": {
+    "pdf_page": 8,
+    "bbox": [58, 59, 484, 365],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa trên trang (y=0–374), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-04": {"pdf_page": 8, "bbox": [58, 434, 180, 628]},
+  "H12-mi_thuat_thoi_trang-b01-05": {"pdf_page": 8, "bbox": [215, 434, 330, 628]},
+  "H12-mi_thuat_thoi_trang-b01-06": {"pdf_page": 8, "bbox": [368, 434, 484, 628]},
+  "H12-mi_thuat_thoi_trang-b01-07": {
+    "pdf_page": 9,
+    "bbox": [56, 284, 482, 588],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=256–608), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-08": {"pdf_page": 10, "bbox": [58, 147, 253, 299]},
+  "H12-mi_thuat_thoi_trang-b01-09": {"pdf_page": 10, "bbox": [288, 147, 484, 299]},
+  "H12-mi_thuat_thoi_trang-b01-10": {"pdf_page": 10, "bbox": [58, 350, 484, 613]},
+  "H12-mi_thuat_thoi_trang-b01-11": {
+    "pdf_page": 11,
+    "bbox": [339, 60, 479, 271],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa trên trang (y=0–279), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-12": {"pdf_page": 11, "bbox": [56, 350, 482, 613]},
+  "H12-mi_thuat_thoi_trang-b01-13": {
+    "pdf_page": 12,
+    "bbox": [271, 60, 484, 286],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên nền màu tím nhạt đầu trang (y=0–201), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-14": {"pdf_page": 12, "bbox": [58, 301, 484, 604]},
+  "H12-mi_thuat_thoi_trang-b01-15": {"pdf_page": 13, "bbox": [307, 59, 481, 287]},
+  "H12-mi_thuat_thoi_trang-b01-16": {
+    "pdf_page": 13,
+    "bbox": [56, 330, 481, 618],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=300–630), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-17": {"pdf_page": 14, "bbox": [266, 214, 498, 416]},
+  "H12-mi_thuat_thoi_trang-b01-18": {
+    "pdf_page": 14,
+    "bbox": [266, 456, 538, 661],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn lề phải trang và nằm trên khối nền màu tím nhạt góc dưới phải (x=266–539, y=424–757), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-19": {
+    "pdf_page": 15,
+    "bbox": [56, 148, 481, 410],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa trên trang (y=0–424), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-20": {"pdf_page": 15, "bbox": [253, 464, 481, 645]},
+  "H12-mi_thuat_thoi_trang-b01-21": {"pdf_page": 16, "bbox": [95, 211, 202, 620]},
+  "H12-mi_thuat_thoi_trang-b01-22": {
+    "pdf_page": 16,
+    "bbox": [239, 183, 472, 306],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trong hộp nền màu tím nhạt cột phải (x=226–484, y=59–617), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-23": {
+    "pdf_page": 16,
+    "bbox": [239, 462, 472, 605],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trong hộp nền màu tím nhạt cột phải (x=226–484, y=59–617), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b01-24": {"pdf_page": 17, "bbox": [41, 220, 498, 477]},
+  "H12-mi_thuat_thoi_trang-b02-01": {"pdf_page": 18, "bbox": [285, 379, 483, 520]},
+  "H12-mi_thuat_thoi_trang-b02-02": {"pdf_page": 18, "bbox": [285, 533, 483, 675]},
+  "H12-mi_thuat_thoi_trang-b02-03": {
+    "pdf_page": 19,
+    "bbox": [226, 83, 344, 258],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-04": {
+    "pdf_page": 19,
+    "bbox": [358, 83, 494, 258],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-05": {
+    "pdf_page": 19,
+    "bbox": [226, 272, 344, 471],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-06": {
+    "pdf_page": 19,
+    "bbox": [358, 272, 494, 471],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-07": {
+    "pdf_page": 19,
+    "bbox": [226, 486, 344, 639],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-08": {
+    "pdf_page": 19,
+    "bbox": [358, 486, 494, 639],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ gần toàn trang (y=0–656), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-09": {
+    "pdf_page": 20,
+    "bbox": [73, 59, 182, 382],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa trên trang (y=0–394), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-10": {
+    "pdf_page": 20,
+    "bbox": [238, 136, 475, 382],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa trên trang (y=0–394), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-11": {"pdf_page": 20, "bbox": [72, 482, 217, 661]},
+  "H12-mi_thuat_thoi_trang-b02-12": {"pdf_page": 20, "bbox": [259, 421, 460, 653]},
+  "H12-mi_thuat_thoi_trang-b02-13": {"pdf_page": 21, "bbox": [101, 128, 211, 336]},
+  "H12-mi_thuat_thoi_trang-b02-14": {"pdf_page": 21, "bbox": [294, 59, 480, 336]},
+  "H12-mi_thuat_thoi_trang-b02-15": {
+    "pdf_page": 21,
+    "bbox": [107, 410, 215, 606],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=349–622), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-16": {
+    "pdf_page": 21,
+    "bbox": [269, 410, 480, 606],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=349–622), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-17": {
+    "pdf_page": 22,
+    "bbox": [101, 170, 449, 421],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-18": {
+    "pdf_page": 22,
+    "bbox": [274, 455, 487, 653],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-19": {
+    "pdf_page": 23,
+    "bbox": [56, 77, 288, 342],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-20": {
+    "pdf_page": 23,
+    "bbox": [243, 398, 480, 653],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-21": {
+    "pdf_page": 24,
+    "bbox": [331, 236, 484, 427],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa dưới trang và khung góc phải (y=220–757), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-22": {
+    "pdf_page": 24,
+    "bbox": [58, 439, 210, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa dưới trang (y=396–757), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-23": {
+    "pdf_page": 24,
+    "bbox": [223, 439, 347, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa dưới trang (y=396–757), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-24": {
+    "pdf_page": 24,
+    "bbox": [359, 439, 486, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ nửa dưới trang (y=396–757), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-25": {"pdf_page": 25, "bbox": [114, 100, 422, 345]},
+  "H12-mi_thuat_thoi_trang-b02-26": {"pdf_page": 25, "bbox": [114, 426, 422, 665]},
+  "H12-mi_thuat_thoi_trang-b02-27": {
+    "pdf_page": 26,
+    "bbox": [100, 193, 250, 346],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chung cho cặp ảnh (x=58–484, y=205–356), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-28": {
+    "pdf_page": 26,
+    "bbox": [303, 193, 440, 346],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chung cho cặp ảnh (x=58–484, y=205–356), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-29": {
+    "pdf_page": 26,
+    "bbox": [99, 492, 243, 661],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chung cho cặp ảnh (x=58–484, y=520–670), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-30": {
+    "pdf_page": 26,
+    "bbox": [304, 492, 448, 650],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chung cho cặp ảnh (x=58–484, y=520–670), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-31": {
+    "pdf_page": 27,
+    "bbox": [56, 69, 480, 282],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ phần trên trang (y=0–589), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-32": {
+    "pdf_page": 27,
+    "bbox": [56, 320, 480, 557],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên nền màu tím nhạt phủ phần trên trang (y=0–589), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-33": {
+    "pdf_page": 28,
+    "bbox": [204, 120, 443, 253],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-34": {
+    "pdf_page": 28,
+    "bbox": [108, 302, 431, 466],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-35": {
+    "pdf_page": 28,
+    "bbox": [72, 509, 469, 655],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-36": {
+    "pdf_page": 29,
+    "bbox": [56, 88, 480, 244],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-37": {
+    "pdf_page": 29,
+    "bbox": [56, 306, 480, 461],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-38": {
+    "pdf_page": 29,
+    "bbox": [56, 527, 480, 683],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-39": {
+    "pdf_page": 30,
+    "bbox": [58, 110, 484, 353],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=87–641), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-40": {
+    "pdf_page": 30,
+    "bbox": [58, 384, 484, 627],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu tím nhạt chạy ngang toàn trang (y=87–641), không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-41": {"pdf_page": 31, "bbox": [83, 424, 255, 668]},
+  "H12-mi_thuat_thoi_trang-b02-42": {"pdf_page": 31, "bbox": [298, 424, 470, 668]},
+  "H12-mi_thuat_thoi_trang-b02-43": {
+    "pdf_page": 32,
+    "bbox": [394, 185, 484, 275],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-44": {
+    "pdf_page": 32,
+    "bbox": [291, 288, 484, 558],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_thoi_trang-b02-45": {
+    "pdf_page": 32,
+    "bbox": [59, 573, 484, 692],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Trang mục Em có biết phủ nền màu tím đậm toàn trang, các cạnh chỉ đi qua nền màu và không cắt chữ hay hình"
+  }
+}

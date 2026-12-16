@@ -1,0 +1,324 @@
+{
+  "H12-mi_thuat_dieu_khac-b01-01": {
+    "pdf_page": 7,
+    "bbox": [246, 316, 484, 668]
+  },
+  "H12-mi_thuat_dieu_khac-b01-02": {
+    "pdf_page": 8,
+    "bbox": [301, 56, 465, 328]
+  },
+  "H12-mi_thuat_dieu_khac-b01-03": {
+    "pdf_page": 8,
+    "bbox": [58, 335, 483, 642],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh nằm trên dải nền màu be trang trí tràn ngang trang sách"
+  },
+  "H12-mi_thuat_dieu_khac-b01-04": {
+    "pdf_page": 9,
+    "bbox": [318, 100, 486, 326]
+  },
+  "H12-mi_thuat_dieu_khac-b01-05": {
+    "pdf_page": 9,
+    "bbox": [56, 335, 538, 650],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát mép phải trang sách và tiếp giáp dải nền màu be bên trái"
+  },
+  "H12-mi_thuat_dieu_khac-b01-06": {
+    "pdf_page": 10,
+    "bbox": [295, 76, 487, 336],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên nền màu be trang trí"
+  },
+  "H12-mi_thuat_dieu_khac-b01-07": {
+    "pdf_page": 10,
+    "bbox": [0, 355, 483, 620],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát mép trái trang sách và tiếp giáp mảng nền màu be bên phải, trên, dưới"
+  },
+  "H12-mi_thuat_dieu_khac-b01-08": {
+    "pdf_page": 11,
+    "bbox": [291, 76, 484, 362]
+  },
+  "H12-mi_thuat_dieu_khac-b01-09": {
+    "pdf_page": 11,
+    "bbox": [54, 373, 483, 672],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên dải nền màu be cuối trang"
+  },
+  "H12-mi_thuat_dieu_khac-b01-10": {
+    "pdf_page": 12,
+    "bbox": [56, 76, 293, 289],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích nằm trên mảng nền màu be tràn sát mép trái"
+  },
+  "H12-mi_thuat_dieu_khac-b01-11": {
+    "pdf_page": 12,
+    "bbox": [0, 353, 485, 660],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát mép trái trang sách"
+  },
+  "H12-mi_thuat_dieu_khac-b01-12": {
+    "pdf_page": 13,
+    "bbox": [277, 0, 538, 329],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát mép trên và mép phải trang sách, cạnh trái cắt qua dải nền màu be đầu trang"
+  },
+  "H12-mi_thuat_dieu_khac-b01-13": {
+    "pdf_page": 13,
+    "bbox": [53, 334, 538, 628],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh tràn sát mép phải trang sách"
+  },
+  "H12-mi_thuat_dieu_khac-b01-14": {
+    "pdf_page": 14,
+    "bbox": [54, 90, 500, 697]
+  },
+  "H12-mi_thuat_dieu_khac-b01-15": {
+    "pdf_page": 15,
+    "bbox": [124, 105, 408, 260],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-16": {
+    "pdf_page": 15,
+    "bbox": [87, 266, 224, 402],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-17": {
+    "pdf_page": 15,
+    "bbox": [296, 268, 451, 402],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-18": {
+    "pdf_page": 15,
+    "bbox": [120, 414, 414, 663],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-19": {
+    "pdf_page": 16,
+    "bbox": [56, 228, 267, 396],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên dải nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-20": {
+    "pdf_page": 16,
+    "bbox": [275, 208, 486, 396],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên dải nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b01-21": {
+    "pdf_page": 16,
+    "bbox": [140, 408, 405, 623],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trên dải nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-01": {
+    "pdf_page": 17,
+    "bbox": [54, 470, 265, 655],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải cắt qua dải nền màu be trang trí giữa hai ảnh"
+  },
+  "H12-mi_thuat_dieu_khac-b02-02": {
+    "pdf_page": 17,
+    "bbox": [272, 470, 483, 645],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái và phải cắt qua dải nền màu be trang trí ngang phía sau ảnh"
+  },
+  "H12-mi_thuat_dieu_khac-b02-03": {
+    "pdf_page": 18,
+    "bbox": [56, 57, 505, 380],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên dải nền màu be đầu trang"
+  },
+  "H12-mi_thuat_dieu_khac-b02-04": {
+    "pdf_page": 19,
+    "bbox": [54, 57, 483, 360],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần trên ảnh nằm trên dải nền màu be đầu trang"
+  },
+  "H12-mi_thuat_dieu_khac-b02-05": {
+    "pdf_page": 19,
+    "bbox": [54, 365, 483, 694]
+  },
+  "H12-mi_thuat_dieu_khac-b02-06": {
+    "pdf_page": 20,
+    "bbox": [57, 386, 484, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới lưới phác thảo và chú thích nằm trên mảng nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-07": {
+    "pdf_page": 21,
+    "bbox": [53, 159, 271, 403]
+  },
+  "H12-mi_thuat_dieu_khac-b02-08": {
+    "pdf_page": 21,
+    "bbox": [295, 159, 483, 403]
+  },
+  "H12-mi_thuat_dieu_khac-b02-09": {
+    "pdf_page": 21,
+    "bbox": [55, 481, 483, 670],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới cụm 3 ảnh và chú thích nằm trên mảng nền màu be cuối trang"
+  },
+  "H12-mi_thuat_dieu_khac-b02-10": {
+    "pdf_page": 22,
+    "bbox": [108, 127, 435, 395],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trong mảng nền màu be lớn"
+  },
+  "H12-mi_thuat_dieu_khac-b02-11": {
+    "pdf_page": 22,
+    "bbox": [108, 403, 435, 661],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trong mảng nền màu be lớn"
+  },
+  "H12-mi_thuat_dieu_khac-b02-12": {
+    "pdf_page": 23,
+    "bbox": [69, 145, 190, 288],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-13": {
+    "pdf_page": 23,
+    "bbox": [207, 145, 342, 288],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-14": {
+    "pdf_page": 23,
+    "bbox": [358, 145, 481, 288],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-15": {
+    "pdf_page": 23,
+    "bbox": [69, 340, 207, 476],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-16": {
+    "pdf_page": 23,
+    "bbox": [235, 340, 316, 476],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-17": {
+    "pdf_page": 23,
+    "bbox": [341, 340, 481, 476],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-18": {
+    "pdf_page": 23,
+    "bbox": [116, 550, 246, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-19": {
+    "pdf_page": 23,
+    "bbox": [290, 550, 421, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Toàn trang hộp Em có biết in trên nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-20": {
+    "pdf_page": 24,
+    "bbox": [65, 128, 485, 403]
+  },
+  "H12-mi_thuat_dieu_khac-b02-21": {
+    "pdf_page": 24,
+    "bbox": [65, 450, 485, 697],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới hai ảnh và chú thích nằm trên mảng nền màu be cuối trang"
+  },
+  "H12-mi_thuat_dieu_khac-b02-22": {
+    "pdf_page": 25,
+    "bbox": [55, 92, 239, 244],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Chú thích và phần dưới ảnh nằm trên mảng nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-23": {
+    "pdf_page": 25,
+    "bbox": [251, 164, 482, 318],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm hoàn toàn trong mảng nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-24": {
+    "pdf_page": 25,
+    "bbox": [55, 336, 482, 676],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên và góc phải trên ảnh tiếp giáp mảng nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-25": {
+    "pdf_page": 26,
+    "bbox": [70, 111, 259, 374]
+  },
+  "H12-mi_thuat_dieu_khac-b02-26": {
+    "pdf_page": 26,
+    "bbox": [295, 111, 486, 374]
+  },
+  "H12-mi_thuat_dieu_khac-b02-27": {
+    "pdf_page": 26,
+    "bbox": [72, 446, 475, 699],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trái khung phác thảo cắt qua dải nền màu be trang trí"
+  },
+  "H12-mi_thuat_dieu_khac-b02-28": {
+    "pdf_page": 27,
+    "bbox": [125, 88, 411, 401]
+  },
+  "H12-mi_thuat_dieu_khac-b02-29": {
+    "pdf_page": 27,
+    "bbox": [55, 449, 238, 699]
+  },
+  "H12-mi_thuat_dieu_khac-b02-30": {
+    "pdf_page": 27,
+    "bbox": [253, 449, 483, 699]
+  },
+  "H12-mi_thuat_dieu_khac-b02-31": {
+    "pdf_page": 28,
+    "bbox": [56, 56, 484, 365],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Ảnh và chú thích nằm trong mảng nền màu be nửa trên trang"
+  },
+  "H12-mi_thuat_dieu_khac-b02-32": {
+    "pdf_page": 28,
+    "bbox": [202, 386, 484, 695],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới ảnh và chú thích nằm trên mảng nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-33": {
+    "pdf_page": 29,
+    "bbox": [53, 55, 483, 489]
+  },
+  "H12-mi_thuat_dieu_khac-b02-34": {
+    "pdf_page": 30,
+    "bbox": [56, 102, 452, 227],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Phần dưới khung phác thảo và chú thích nằm trên dải nền màu be"
+  },
+  "H12-mi_thuat_dieu_khac-b02-35": {
+    "pdf_page": 30,
+    "bbox": [167, 270, 364, 472]
+  },
+  "H12-mi_thuat_dieu_khac-b02-36": {
+    "pdf_page": 30,
+    "bbox": [55, 510, 486, 698]
+  },
+  "H12-mi_thuat_dieu_khac-b02-37": {
+    "pdf_page": 31,
+    "bbox": [74, 73, 462, 365]
+  },
+  "H12-mi_thuat_dieu_khac-b02-38": {
+    "pdf_page": 31,
+    "bbox": [74, 370, 462, 666]
+  },
+  "H12-mi_thuat_dieu_khac-b02-39": {
+    "pdf_page": 32,
+    "bbox": [100, 106, 438, 446],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Sơ đồ hộp Em có biết in trên nền màu be nửa trên trang"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "unit": "mi_thuat_dieu_khac_12",
+  "subject": "mi_thuat_dieu_khac",
+  "subject_name": "Mĩ thuật – Điêu khắc",
+  "grade": 12,
+  "files": [
+    {
+      "file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "volume": null,
+      "page_count": 35,
+      "printed_offset": 2
+    }
+  ],
+  "toc": [
+    {
+      "id": "huong-dan",
+      "role": "front_matter",
+      "kind": "huong_dan",
+      "label": null,
+      "number": null,
+      "title": "Hướng dẫn sử dụng sách",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        4,
+        4
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "loi-noi-dau",
+      "role": "front_matter",
+      "kind": "loi_noi_dau",
+      "label": null,
+      "number": null,
+      "title": "Lời nói đầu",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        5,
+        5
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "muc-luc",
+      "role": "front_matter",
+      "kind": "muc_luc",
+      "label": null,
+      "number": null,
+      "title": "Mục lục",
+      "file": null,
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        6,
+        6
+      ],
+      "status": "skip"
+    },
+    {
+      "id": "b01",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 1",
+      "number": 1,
+      "title": "Khái quát về sắp đặt sản phẩm điêu khắc",
+      "lesson_type": "ly_thuyet",
+      "file": "B01-Khai-quat-ve-sap-dat-san-pham-dieu-khac.md",
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        7,
+        16
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "b02",
+      "role": "lesson",
+      "kind": "bai",
+      "label": "Bài 2",
+      "number": 2,
+      "title": "Sắp đặt sản phẩm điêu khắc bằng vật liệu sẵn có",
+      "lesson_type": "ly_thuyet",
+      "file": "B02-Sap-dat-san-pham-dieu-khac-bang-vat-lieu-san-co.md",
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        17,
+        32
+      ],
+      "status": "layer1"
+    },
+    {
+      "id": "bang-tra-cuu",
+      "role": "back_matter",
+      "kind": "bang_tra_cuu",
+      "label": null,
+      "number": null,
+      "title": "Một số thuật ngữ dùng trong sách",
+      "file": "Mot-so-thuat-ngu-dung-trong-sach.md",
+      "source_file": "SGK Mi thuat 12 Dieu khac - KNTT.pdf",
+      "pdf_pages": [
+        33,
+        33
+      ],
+      "status": "layer1"
+    }
+  ],
+  "notes": [
+    "Độ lệch trang +2 thống nhất (PDF 6 = trang in 4 Mục lục, PDF 7 = trang in 5 Bài 1 .. PDF 33 = trang in 31).",
+    "Trang in 31 (PDF 33) gồm cả Một số thuật ngữ dùng trong sách và Bảng tra cứu tên riêng nước ngoài trên cùng một trang.",
+    "Mục lục in nhầm số trang 32 cho bảng thuật ngữ và bảng tra cứu tên riêng; thực tế cả hai in ở trang 31 (PDF 33), trang PDF 34 là trang bản quyền."
+  ],
+  "audits": [],
+  "last_session_note": "2026-12-09: Khởi tạo progress.json từ ảnh mục lục và trang mở đầu/cuối sách SGK chính thức KNTT."
+}

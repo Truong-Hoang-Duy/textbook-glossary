@@ -1,0 +1,97 @@
+{
+  "H12-mi_thuat_hoi_hoa-b01-01": {"pdf_page": 7, "bbox": [56, 390, 482, 518]},
+  "H12-mi_thuat_hoi_hoa-b01-02": {"pdf_page": 7, "bbox": [265, 524, 482, 695]},
+  "H12-mi_thuat_hoi_hoa-b01-03": {"pdf_page": 8, "bbox": [78, 84, 257, 359]},
+  "H12-mi_thuat_hoi_hoa-b01-04": {"pdf_page": 8, "bbox": [273, 84, 476, 369]},
+  "H12-mi_thuat_hoi_hoa-b01-05": {"pdf_page": 8, "bbox": [111, 376, 417, 643]},
+  "H12-mi_thuat_hoi_hoa-b01-06": {
+    "pdf_page": 9,
+    "bbox": [56, 194, 286, 385],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh khung chỉ đi qua nền màu toàn trang chồng hình mờ bản quyền KNTT ở giữa trang, không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_hoi_hoa-b01-07": {
+    "pdf_page": 9,
+    "bbox": [300, 194, 480, 385],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh khung chỉ đi qua nền màu toàn trang chồng hình mờ bản quyền KNTT ở giữa trang, không cắt chữ hay hình"
+  },
+  "H12-mi_thuat_hoi_hoa-b01-08": {
+    "pdf_page": 10,
+    "bbox": [265, 154, 483, 342],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền màu trang trí chạy ngang toàn trang (y=179–271) cắt qua cạnh trái và phải khung ảnh"
+  },
+  "H12-mi_thuat_hoi_hoa-b01-09": {"pdf_page": 10, "bbox": [82, 401, 473, 674]},
+  "H12-mi_thuat_hoi_hoa-b01-10": {"pdf_page": 11, "bbox": [118, 92, 428, 307]},
+  "H12-mi_thuat_hoi_hoa-b01-11": {"pdf_page": 11, "bbox": [118, 370, 428, 626]},
+  "H12-mi_thuat_hoi_hoa-b01-12": {"pdf_page": 12, "bbox": [185, 83, 484, 295]},
+  "H12-mi_thuat_hoi_hoa-b01-13": {"pdf_page": 12, "bbox": [59, 344, 484, 637]},
+  "H12-mi_thuat_hoi_hoa-b01-14": {"pdf_page": 13, "bbox": [48, 97, 493, 572]},
+  "H12-mi_thuat_hoi_hoa-b01-15": {"pdf_page": 14, "bbox": [59, 132, 484, 674]},
+  "H12-mi_thuat_hoi_hoa-b01-16": {"pdf_page": 15, "bbox": [68, 145, 259, 323]},
+  "H12-mi_thuat_hoi_hoa-b01-17": {
+    "pdf_page": 15,
+    "bbox": [68, 376, 255, 533],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh phải đi qua hình mờ bản quyền KNTT trên nền hộp xám ở khoảng trống giữa ảnh và cột chữ bên phải"
+  },
+  "H12-mi_thuat_hoi_hoa-b01-18": {"pdf_page": 16, "bbox": [71, 124, 484, 613]},
+  "H12-mi_thuat_hoi_hoa-b01-19": {"pdf_page": 17, "bbox": [56, 109, 484, 672]},
+  "H12-mi_thuat_hoi_hoa-b01-20": {"pdf_page": 18, "bbox": [68, 86, 476, 672]},
+  "H12-mi_thuat_hoi_hoa-b01-21": {"pdf_page": 19, "bbox": [69, 204, 274, 385]},
+  "H12-mi_thuat_hoi_hoa-b01-22": {"pdf_page": 19, "bbox": [283, 204, 481, 373]},
+  "H12-mi_thuat_hoi_hoa-b01-23": {"pdf_page": 19, "bbox": [56, 495, 481, 658]},
+  "H12-mi_thuat_hoi_hoa-b02-01": {"pdf_page": 20, "bbox": [58, 369, 483, 676]},
+  "H12-mi_thuat_hoi_hoa-b02-02": {"pdf_page": 21, "bbox": [56, 100, 481, 421]},
+  "H12-mi_thuat_hoi_hoa-b02-03": {"pdf_page": 21, "bbox": [56, 435, 261, 603]},
+  "H12-mi_thuat_hoi_hoa-b02-04": {"pdf_page": 21, "bbox": [270, 435, 481, 603]},
+  "H12-mi_thuat_hoi_hoa-b02-05": {"pdf_page": 22, "bbox": [178, 136, 484, 381]},
+  "H12-mi_thuat_hoi_hoa-b02-06": {"pdf_page": 22, "bbox": [178, 408, 484, 675]},
+  "H12-mi_thuat_hoi_hoa-b02-07": {"pdf_page": 23, "bbox": [56, 192, 482, 368]},
+  "H12-mi_thuat_hoi_hoa-b02-08": {"pdf_page": 23, "bbox": [56, 454, 482, 628]},
+  "H12-mi_thuat_hoi_hoa-b02-09": {"pdf_page": 24, "bbox": [57, 71, 484, 285]},
+  "H12-mi_thuat_hoi_hoa-b02-10": {"pdf_page": 24, "bbox": [57, 386, 484, 580]},
+  "H12-mi_thuat_hoi_hoa-b02-11": {"pdf_page": 25, "bbox": [62, 60, 460, 576]},
+  "H12-mi_thuat_hoi_hoa-b02-12": {"pdf_page": 26, "bbox": [220, 199, 486, 595]},
+  "H12-mi_thuat_hoi_hoa-b02-13": {"pdf_page": 27, "bbox": [56, 189, 480, 366]},
+  "H12-mi_thuat_hoi_hoa-b02-14": {"pdf_page": 27, "bbox": [68, 376, 467, 675]},
+  "H12-mi_thuat_hoi_hoa-b02-15": {"pdf_page": 28, "bbox": [108, 171, 430, 423]},
+  "H12-mi_thuat_hoi_hoa-b02-16": {"pdf_page": 28, "bbox": [108, 430, 430, 677]},
+  "H12-mi_thuat_hoi_hoa-b02-17": {"pdf_page": 29, "bbox": [79, 80, 458, 365]},
+  "H12-mi_thuat_hoi_hoa-b02-18": {"pdf_page": 29, "bbox": [79, 373, 458, 672]},
+  "H12-mi_thuat_hoi_hoa-b02-19": {"pdf_page": 30, "bbox": [96, 98, 421, 360]},
+  "H12-mi_thuat_hoi_hoa-b02-20": {"pdf_page": 30, "bbox": [94, 368, 421, 629]},
+  "H12-mi_thuat_hoi_hoa-b02-21": {
+    "pdf_page": 31,
+    "bbox": [90, 214, 261, 357],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh dưới nằm gọn trong khe trống (y=361) giữa chú thích và tranh dưới nhưng đi qua hình mờ bản quyền KNTT trên nền màu toàn trang"
+  },
+  "H12-mi_thuat_hoi_hoa-b02-22": {
+    "pdf_page": 31,
+    "bbox": [272, 214, 456, 357],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh dưới nằm gọn trong khe trống (y=361) giữa chú thích và tranh dưới nhưng đi qua hình mờ bản quyền KNTT trên nền màu toàn trang"
+  },
+  "H12-mi_thuat_hoi_hoa-b02-23": {
+    "pdf_page": 31,
+    "bbox": [90, 366, 456, 657],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Cạnh trên nằm gọn trong khe trống (y=362) giữa chú thích trên và tranh nhưng đi qua hình mờ bản quyền KNTT trên nền màu toàn trang"
+  },
+  "H12-mi_thuat_hoi_hoa-b02-24": {"pdf_page": 32, "bbox": [269, 196, 479, 380]},
+  "H12-mi_thuat_hoi_hoa-b02-25": {"pdf_page": 32, "bbox": [74, 388, 480, 671]},
+  "H12-mi_thuat_hoi_hoa-b02-26": {
+    "pdf_page": 33,
+    "bbox": [56, 170, 211, 435],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền màu trang trí chạy ngang toàn trang (y=225–601) cắt qua cạnh trái, phải và dưới khung ảnh"
+  },
+  "H12-mi_thuat_hoi_hoa-b02-27": {
+    "pdf_page": 33,
+    "bbox": [226, 201, 498, 662],
+    "allow_edge_ink": true,
+    "edge_ink_note": "Dải nền màu trang trí chạy ngang toàn trang (y=225–601) cắt qua cạnh trái và phải khung ảnh"
+  }
+}
